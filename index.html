@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sing to Learn</title>
+<meta name="claude:search" content="A language-learning songbook, with original recordings from YouTube synced line by line on the hosted version, where you pick a song by difficulty or search for one, then study its lyrics with translations, pronunciation respellings and a melody strip with a bouncing ball. You can hear each song sung by a synthesised singer or as plain notes, hear the words spoken, sing along, and get a score for pitch, words and timing. Works like a karaoke lyric sheet for French, Spanish, Italian and German.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, warm and lively, like a music class songbook
+   IDEA a karaoke lyric sheet: each line printed under its melody strip, a ball bouncing on the notes
+   PICTURE the melody roll of the current line, note bars sized by beat with syllables beneath and a yellow ball riding them
+   COLOUR tomato red band, white sheet, ink, teal for notes, sun yellow for what is being sung now
+   TYPE Baloo 2 display + Nunito Sans text
+   LAYOUT red band with title, search, filters and the song shelf; stage full width; lyric sheet and singing coach side by side over 960px, stacked below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141317);--ink:light-dark(#18181d,#f3f1ec);--soft:light-dark(#5d5b66,#b4b0bd);--red:#e4472f;--redd:light-dark(#c63a24,#b9341f);--teal:light-dark(#0e8c7f,#3cc2b2);--tealbg:light-dark(#e6f4f2,#16302d);--sun:#ffc63a;--panel:light-dark(#f7f5f1,#1e1d23);--line:light-dark(#e4e0d8,#33313b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+h3{font-size:19px;font-weight:600}
+.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--red);color:#fff}
+.top .lede{max-width:60ch;margin:6px 0 18px;font-size:17px;color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select,textarea,button{font:inherit;font-size:16px}
+.search{flex:1 1 280px;padding:12px 16px;border-radius:999px;border:2px solid #fff;background:#fff;color:#18181d;min-height:48px}
+.search:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font-weight:800;cursor:pointer}
+.chip[aria-pressed=true]{background:#fff;color:var(--redd)}
+.top select{min-height:44px;border-radius:999px;border:2px solid #fff;background:var(--redd);color:#fff;padding:8px 14px;font-weight:700}
+.shelf{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 6px;margin-top:6px}
+.card{flex:0 0 210px;scroll-snap-align:start;text-align:left;background:#fff;color:#18181d;border:0;border-radius:16px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;box-shadow:0 3px 0 #0003}
+.card[aria-current=true]{outline:4px solid var(--sun)}
+.card b{font-family:"Baloo 2";font-size:20px;line-height:1.1}
+.card small{color:#5d5b66;font-size:14px}
+.meta{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:800}
+.lang{background:#18181d;color:#fff;border-radius:6px;padding:1px 7px}
+.dots{color:var(--red);letter-spacing:2px}
+.empty{color:#fff;padding:14px 0}
+.ask{flex:0 0 260px;scroll-snap-align:start;background:var(--sun);color:#18181d;border-radius:16px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.ask button{min-height:44px;border-radius:999px;border:0;background:#18181d;color:#fff;font-weight:800;cursor:pointer;padding:8px 14px}
+.stagewrap{background:var(--tealbg)}
+.songhead{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between}
+.songhead p{margin:4px 0 0;color:var(--soft)}
+.stage{overflow-x:auto;margin-top:16px;background:var(--bg);border-radius:18px;padding:14px 14px 8px;border:1px solid var(--line)}
+.roll{position:relative}
+.roll svg{display:block}
+.sylls{display:grid;margin-top:4px}
+.syl{font-weight:800;font-size:15px;text-align:center;padding:4px 1px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.syl.on{background:var(--sun);color:#18181d}
+.nowline{margin-top:14px;display:grid;gap:2px}
+.nowline .orig{font-family:"Baloo 2";font-size:clamp(24px,3.4vw,34px);font-weight:800;line-height:1.15}
+.nowline .pr{color:var(--teal);font-weight:800;font-size:17px}
+.nowline .tr{color:var(--soft);font-size:17px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font-weight:800;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn.go{background:var(--red);border-color:var(--red);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:hover:not(:disabled){transform:translateY(-1px)}
+label.inl{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+input[type=range]{accent-color:var(--teal);width:130px}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:960px){.cols{grid-template-columns:minmax(0,1fr)}}
+.lines{display:grid;gap:10px;margin-top:14px}
+.ln{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;cursor:pointer;background:var(--bg)}
+.ln[aria-current=true]{border-color:var(--teal);box-shadow:inset 4px 0 0 var(--teal)}
+.ln .n{grid-row:span 4;font-family:"Baloo 2";font-weight:800;color:var(--teal);font-size:20px;width:1.4em}
+.ln .o{font-weight:800;font-size:17px}
+.ln .p{color:var(--teal);font-weight:700;font-size:15px}
+.ln .t{color:var(--soft);font-size:15px}
+.gl{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.gl span{font-size:13px;background:var(--panel);border-radius:6px;padding:2px 8px}
+.gl b{font-weight:800}
+.guide{background:var(--panel);border-radius:16px;padding:16px 18px;margin-top:14px}
+.guide ul{margin:8px 0 0;padding-left:20px}
+.guide li{margin:3px 0}
+.coach{background:var(--panel);border-radius:18px;padding:18px;position:sticky;top:12px}
+@media(max-width:960px){.coach{position:static}}
+.coach .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+.coach select{min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 10px}
+.status{margin-top:12px;font-weight:700;min-height:1.5em}
+.live{color:var(--soft);font-style:italic;font-size:15px;min-height:1.4em}
+.upl{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;font-size:15px;color:var(--soft)}
+.upl input{font-size:15px;max-width:100%;color:var(--ink)}
+.score{display:flex;gap:16px;align-items:center;margin-top:16px}
+.big{font-family:"Baloo 2";font-weight:800;font-size:clamp(56px,8vw,80px);line-height:.9;color:var(--red);white-space:nowrap}
+.meters{display:grid;gap:8px;flex:1}
+.m{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px;font-weight:700}
+.m .tr{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.m .fl{height:100%;background:var(--teal);border-radius:6px}
+.m .v{text-align:right;white-space:nowrap}
+.fig{position:relative;height:190px;margin-top:14px;background:var(--bg);border-radius:12px;border:1px solid var(--line)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--soft);margin-top:6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:14px;height:8px;border-radius:3px;margin-right:5px;vertical-align:middle}
+.fb{margin:12px 0 0;padding-left:20px}
+.fb li{margin:4px 0}
+.pl{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+.pl td{padding:5px 4px;border-top:1px solid var(--line)}
+.pl td:last-child{text-align:right;white-space:nowrap;font-weight:800}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.custom{background:var(--panel);border-radius:18px;padding:18px;margin-top:16px;display:none}
+.custom.show{display:block}
+.custom textarea{width:100%;min-height:150px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:10px}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(12em,1fr));gap:8px;margin:10px 0}
+.vocab div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:15px}
+.bigline{font-family:"Baloo 2";font-weight:800;font-size:clamp(26px,4vw,40px);line-height:1.15;padding:18px 6px}
+
+.yt{margin-top:18px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px}
+.yt .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.yt input[type=url]{flex:1 1 260px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px}
+.ytp{position:relative;aspect-ratio:16/9;max-width:720px;margin-top:12px;border-radius:12px;overflow:hidden;background:#000}
+.ytp iframe,.ytp>div{position:absolute;inset:0;width:100%;height:100%}
+.tap{font-size:20px;min-height:60px;padding:10px 24px}
+.own{display:grid;gap:10px;max-width:720px}
+.own input,.own select{min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px}
+footer{background:var(--red);color:#fff;font-size:14px}
+footer a{color:#fff}
+@media(max-width:600px){.score{flex-direction:column;align-items:stretch}.card{flex-basis:180px}}
+@media(prefers-reduced-motion:reduce){.btn:hover:not(:disabled){transform:none}}
+</style>
+</head>
+<body>
+<header class="top band">
+ <div class="wrap">
+  <h1>Sing to learn</h1>
+  <p class="lede">Pick a song, see what every line means and how to say it, follow the melody, then sing it and get a score.</p>
+  <div class="bar">
+   <input id="q" class="search" type="search" placeholder="Type a song name, e.g. Frère Jacques or Despacito" aria-label="Search songs">
+   <div class="bar" role="group" aria-label="Difficulty" id="diffs"></div>
+   <select id="langSel" aria-label="Language"></select>
+  </div>
+  <div class="shelf" id="shelf" aria-label="Songs"></div>
+ </div>
+</header>
+
+<section class="band stagewrap">
+ <div class="wrap">
+  <div class="songhead">
+   <div><h2 id="sTitle">Song</h2><p id="sMeta"></p></div>
+   <div class="controls" style="margin-top:0">
+    <label class="inl" for="tempo">Tempo <input id="tempo" type="range" min="50" max="120" step="5" value="85"><span id="tempoV">85%</span></label>
+   </div>
+  </div>
+  <div class="stage" id="stage"><div class="roll" id="roll"></div><div class="sylls" id="sylls"></div></div>
+  <div class="nowline"><div class="orig" id="nowO"></div><div class="pr" id="nowP"></div><div class="tr" id="nowT"></div></div>
+  <div class="controls">
+   <button class="btn main" id="bLine">▶ Play this line</button>
+   <button class="btn" id="bSong">▶ Play whole song</button>
+   <button class="btn" id="bSay">Say the words</button>
+   <button class="btn" id="bSlow">Say slowly</button>
+   <button class="btn" id="bStop">■ Stop</button>
+   <select id="sound" aria-label="Sound" class="btn"><option value="neural">Sound: AI singer</option><option value="voice">Sound: classic singer (crisper words)</option><option value="notes">Sound: notes only</option></select>
+   <button class="btn" id="bPrev" aria-label="Previous line">‹ Line</button>
+   <button class="btn" id="bNext" aria-label="Next line">Line ›</button>
+  </div>
+  <div class="yt" id="ytBox"></div>
+ </div>
+</section>
+
+<main class="band">
+ <div class="wrap">
+  <div class="custom" id="custom"></div>
+  <div class="cols">
+   <section>
+    <h2>Lyrics, meaning and pronunciation</h2>
+    <div class="guide" id="guide"></div>
+    <div class="lines" id="lines"></div>
+   </section>
+   <aside class="coach" aria-label="Singing coach">
+    <h2>Sing and get scored</h2>
+    <div class="row">
+     <select id="range" aria-label="What to sing"><option value="line">This line</option><option value="song">Whole song</option></select>
+     <select id="backing" aria-label="Backing"><option value="voice">Singer guide (wear headphones)</option><option value="soft">Soft melody (wear headphones)</option><option value="clicks">Count-in only</option></select>
+    </div>
+    <div class="row">
+     <button class="btn go" id="bSing">● Start singing</button>
+     <button class="btn" id="bDone" disabled>Finish</button>
+    </div>
+    <div class="status" id="status">Press Start, wait for the 4 clicks, then sing with the ball.</div>
+    <div class="live" id="liveT"></div>
+    <div class="upl">
+     <label for="file"><b>Or upload a recording</b> of yourself singing the same part (any voice memo). The pitch and timing are scored from the file.</label><br>
+     <input id="file" type="file" accept="audio/*,video/*">
+    </div>
+    <div id="result"></div>
+   </aside>
+  </div>
+ </div>
+</main>
+<footer class="band"><div class="wrap">Songbook: traditional and public-domain songs, plus one set of original lyrics written for this site. The AI singer is a neural voice (Piper) retuned to each song's exact melody and rhythm; the classic singer uses recorded-voice synthesis (MBROLA). Searching for any other song gives a study guide made by Claude; full lyrics of copyrighted songs are not shown, but you can paste lyrics you have for line-by-line help.</div></footer>
+
+<script>
+{
+const NM={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const midiOf=s=>{const m=/^([A-G])(#?)(\d)$/.exec(s);return 12*(+m[3]+1)+NM[m[1]]+(m[2]?1:0)};
+const NAMES=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const SOL={C:'do',D:'re',E:'mi',F:'fa',G:'sol',A:'la',B:'si'};
+const nn=m=>NAMES[m%12]+(Math.floor(m/12)-1);
+const P=(n,b)=>({n:n.split(' '),b:b.split(' ').map(Number)});
+const cat=(...a)=>({n:a.flatMap(x=>x.n),b:a.flatMap(x=>x.b)});
+const ones=k=>Array(k).fill(1).join(' ');
+const FJ1=P('C4 D4 E4 C4 C4 D4 E4 C4',ones(8)),FJ2=P('E4 F4 G4 E4 F4 G4','1 1 2 1 1 2'),FJ3=P('G4 A4 G4 F4 E4 C4 G4 A4 G4 F4 E4 C4','.5 .5 .5 .5 1 1 .5 .5 .5 .5 1 1'),FJ4=P('C4 G3 C4 C4 G3 C4','1 1 2 1 1 2');
+const TW1=P('C4 C4 G4 G4 A4 A4 G4','1 1 1 1 1 1 2'),TW2=P('F4 F4 E4 E4 D4 D4 C4','1 1 1 1 1 1 2'),TW3=P('G4 G4 F4 F4 E4 E4 D4','1 1 1 1 1 1 2');
+const AC1=P('C4 C4 C4 D4 E4 D4 C4 E4 D4 D4 C4','1 1 1 1 2 2 1 1 1 1 4'),AC3=P('D4 D4 D4 D4 A3 A3 D4 C4 B3 A3 G3','1 1 1 1 2 2 1 1 1 1 4');
+const AM1=P('C4 D4 E4 F4 G4 G4','1 1 1 1 2 2'),AM2=P('A4 A4 A4 A4 G4 A4 A4 A4 A4 G4','1 1 1 1 4 1 1 1 1 4'),AM3=P('F4 F4 F4 F4 E4 E4','1 1 1 1 2 2'),AM4=P('D4 D4 D4 D4 C4','1 1 1 1 4');
+const HK1=P('G4 E4 E4 F4 D4 D4 C4 D4 E4 F4 G4 G4 G4','1 1 2 1 1 2 1 1 1 1 1 1 2'),HK2=P('G4 E4 E4 F4 D4 D4 C4 E4 G4 G4 C4','1 1 2 1 1 2 1 1 1 1 4'),HK3=P('D4 D4 D4 D4 D4 E4 F4 E4 E4 E4 E4 E4 F4 G4','1 1 1 1 1 1 2 1 1 1 1 1 1 2');
+const OJ1=P('E4 E4 F4 G4 G4 F4 E4 D4',ones(8)),OJ2=P('C4 C4 D4 E4 E4 D4 D4','1 1 1 1 1.5 .5 2'),OJ4=P('C4 C4 D4 E4 D4 C4 C4','1 1 1 1 1.5 .5 2'),OJ5=P('D4 D4 E4 C4 D4 E4+F4 E4 C4 D4 E4+F4 E4 D4 C4 D4 G3','1 1 1 1 1 1 1 1 1 1 1 1 1 1 2'),OJ6=cat(OJ1,OJ4);
+const L=(s,m,t,tr,pr,g)=>({s,m,t,tr,pr,g});
+const DIN=[['ding dang dong','bell sounds']];
+const SONGS=[
+{id:'frere',title:'Frère Jacques',en:'Are You Sleeping, Brother John?',lang:'fr',ln:'French',diff:'Beginner',bpm:100,src:'Traditional French round, 18th century',
+ tips:['Sing it as a round: a second singer starts line 1 when you reach line 2.','French has no strong word stress; give every syllable the same weight and lean a little on the last one.','The R in frère is made in the throat, like a soft gargle.'],
+ lines:[L('Frè re Jac ques Frè re Jac ques',FJ1,'Frère Jacques, frère Jacques','Brother Jacques, Brother Jacques','FREHR-uh ZHAHK, FREHR-uh ZHAHK',[['frère','brother'],['Jacques','James / John']]),
+ L('Dor mez vous Dor mez vous',FJ2,'Dormez-vous ? Dormez-vous ?','Are you sleeping? Are you sleeping?','dor-MAY VOO? dor-MAY VOO?',[['dormir','to sleep'],['vous','you (polite)']]),
+ L('Son nez les ma ti nes son nez les ma ti nes',FJ3,'Sonnez les matines, sonnez les matines','Ring the morning bells, ring the morning bells','soh-NAY lay mah-TEE-nuh, soh-NAY lay mah-TEE-nuh',[['sonner','to ring'],['les matines','morning prayers']]),
+ L('Ding dang dong Ding dang dong',FJ4,'Ding, dang, dong. Ding, dang, dong.','Ding, dang, dong (the bells)','deeng, dahng, dohng (nasal, through the nose)',DIN)]},
+{id:'martinillo',title:'Martinillo',en:'Little Martin (Frère Jacques in Spanish)',lang:'es',ln:'Spanish',diff:'Beginner',bpm:100,src:'Traditional Spanish version of Frère Jacques',
+ tips:['Spanish vowels are short and pure: a, e, i, o, u never glide.','In "dónde estás" the two E sounds join into one syllable when sung.','The double L in Martinillo sounds like the Y in "yes".'],
+ lines:[L('Mar ti ni llo Mar ti ni llo',FJ1,'Martinillo, Martinillo','Little Martin, little Martin','mar-tee-NEE-yoh, mar-tee-NEE-yoh',[['-illo','little (a fond ending)']]),
+ L('Dón de_es tás Dón de_es tás',FJ2,'¿Dónde estás? ¿Dónde estás?','Where are you? Where are you?','DOHN-dehs TAHS? DOHN-dehs TAHS?',[['dónde','where'],['estás','you are (estar)']]),
+ L('To ca la cam pa na to ca la cam pa na',FJ3,'Toca la campana, toca la campana','Ring the bell, ring the bell','TOH-kah lah kahm-PAH-nah',[['tocar','to play, to ring'],['la campana','the bell']]),
+ L('Din don dan Din don dan',FJ4,'Din, don, dan. Din, don, dan.','Ding, dong, dang','deen, dohn, dahn',DIN)]},
+{id:'framartino',title:'Fra Martino',en:'Brother Martin (Frère Jacques in Italian)',lang:'it',ln:'Italian',diff:'Beginner',bpm:100,src:'Traditional Italian version of Frère Jacques',
+ tips:['Italian double consonants are held a little longer, but this song has few: enjoy the open vowels.','Stress falls on the second-to-last syllable: mar-TI-no, cam-pa-NA-ro.','"Suona" starts with a quick glide: SWOH-nah, in one syllable.'],
+ lines:[L('Fra Mar ti no cam pa na ro',FJ1,'Fra Martino campanaro','Brother Martin, the bell-ringer','frah mar-TEE-noh kahm-pah-NAH-roh',[['fra','brother (a friar)'],['campanaro','bell-ringer']]),
+ L('Dor mi tu Dor mi tu',FJ2,'Dormi tu? Dormi tu?','Are you sleeping? Are you sleeping?','DOR-mee TOO? DOR-mee TOO?',[['dormire','to sleep'],['tu','you (friendly)']]),
+ L('Suo na le cam pa ne suo na le cam pa ne',FJ3,'Suona le campane, suona le campane','Ring the bells, ring the bells','SWOH-nah leh kahm-PAH-neh',[['suonare','to ring, to play'],['le campane','the bells']]),
+ L('Din don dan Din don dan',FJ4,'Din, don, dan. Din, don, dan.','Ding, dong, dang','deen, dohn, dahn',DIN)]},
+{id:'jakob',title:'Bruder Jakob',en:'Brother Jacob (Frère Jacques in German)',lang:'de',ln:'German',diff:'Beginner',bpm:100,src:'Traditional German version of Frère Jacques',
+ tips:['German J sounds like an English Y: YAH-kop.','The ö in "hörst" is an E said with rounded lips.','"Ch" in "noch" is a soft scrape at the back of the mouth, as in Scottish "loch".'],
+ lines:[L('Bru der Ja kob Bru der Ja kob',FJ1,'Bruder Jakob, Bruder Jakob','Brother Jacob, Brother Jacob','BROO-der YAH-kop, BROO-der YAH-kop',[['der Bruder','the brother']]),
+ L('Schläfst du noch Schläfst du noch',FJ2,'Schläfst du noch? Schläfst du noch?','Are you still sleeping? Are you still sleeping?','SHLAYFST doo NOKH?',[['schlafen','to sleep'],['noch','still']]),
+ L('Hörst du nicht die Glo cken Hörst du nicht die Glo cken',FJ3,'Hörst du nicht die Glocken? Hörst du nicht die Glocken?','Don’t you hear the bells? Don’t you hear the bells?','HURST doo nikht dee GLOK-en',[['hören','to hear'],['nicht','not'],['die Glocken','the bells']]),
+ L('Ding dang dong Ding dang dong',FJ4,'Ding, dang, dong. Ding, dang, dong.','Ding, dang, dong','ding, dahng, dong',DIN)]},
+{id:'entchen',title:'Alle meine Entchen',en:'All My Little Ducklings',lang:'de',ln:'German',diff:'Beginner',bpm:108,src:'Traditional German children’s song, 19th century',
+ tips:['The melody climbs a scale, then steps down: picture ducks diving in and tails popping up.','-chen makes things small and cute: Ente (duck) becomes Entchen.','Hold "See" and "Höh’" for a full four beats.'],
+ lines:[L('Al le mei ne Ent chen',AM1,'Alle meine Entchen','All my little ducklings','AH-leh MY-neh ENT-khen',[['alle','all'],['meine','my'],['das Entchen','little duck']]),
+ L('schwim men auf dem See schwim men auf dem See',AM2,'schwimmen auf dem See, schwimmen auf dem See','are swimming on the lake, swimming on the lake','SHVIM-en owf daym ZAY',[['schwimmen','to swim'],['der See','the lake']]),
+ L('Köpf chen in das Was ser',AM3,'Köpfchen in das Wasser','little heads into the water','KURPF-khen in dahs VAH-ser',[['der Kopf','the head'],['das Wasser','the water']]),
+ L('Schwänz chen in die Höh',AM4,'Schwänzchen in die Höh’','little tails up in the air','SHVENTS-khen in dee HUR',[['der Schwanz','the tail'],['die Höhe','height, up high']])]},
+{id:'clair',title:'Au clair de la lune',en:'By the Light of the Moon',lang:'fr',ln:'French',diff:'Intermediate',bpm:100,src:'Traditional French song, 18th century',
+ tips:['Lines 1, 2 and 4 share one tune; line 3 sinks low, so breathe before it.','The French U (lune, plume) is an EE said with lips pushed into an O.','Silent final letters: Pierrot is pyeh-ROH, mot is MOH.'],
+ lines:[L('Au clair de la lu ne mon a mi Pier rot',AC1,'Au clair de la lune, mon ami Pierrot','By the light of the moon, my friend Pierrot','oh KLEHR duh lah LÜ-nuh, mohn ah-MEE pyeh-ROH',[['le clair de lune','moonlight'],['un ami','a friend']]),
+ L('Prê te moi ta plu me pour é cri r\'un mot',AC1,'Prête-moi ta plume pour écrire un mot','Lend me your pen so I can write a word','PREH-tuh-mwah tah PLÜ-muh poor ay-KREE-ruhn MOH',[['prêter','to lend'],['la plume','the quill pen'],['un mot','a word']]),
+ L('Ma chan del l\'est mor te je n\'ai plus de feu',AC3,'Ma chandelle est morte, je n\'ai plus de feu','My candle has gone out, I have no more fire','mah shahn-DEH-leh MOR-tuh, zhuh nay PLÜ duh FUH',[['la chandelle','the candle'],['ne…plus','no more'],['le feu','the fire']]),
+ L('Ou vre moi ta por te pour l\'a mour de Dieu',AC1,'Ouvre-moi ta porte pour l\'amour de Dieu','Open your door to me, for the love of God','OO-vruh-mwah tah POR-tuh poor lah-MOOR duh DYUH',[['ouvrir','to open'],['la porte','the door'],['l\'amour','love']])]},
+{id:'estrellita',title:'Estrellita, ¿dónde estás?',en:'Twinkle, Twinkle, Little Star',lang:'es',ln:'Spanish',diff:'Intermediate',bpm:100,src:'Traditional Spanish words to the French tune "Ah! vous dirai-je, maman" (1761)',
+ tips:['When one word ends in a vowel and the next starts with one, sing them as one syllable: "cielo y" becomes cie-lo_y.','The double L in estrellita sounds like Y: ehs-treh-YEE-tah.','Each line ends on a two-beat note: let it ring, then breathe.'],
+ lines:[L('Es tre lli ta dón de_es tás',TW1,'Estrellita, ¿dónde estás?','Little star, where are you?','ehs-treh-YEE-tah, DOHN-dehs TAHS',[['la estrella','the star'],['-ita','little']]),
+ L('Me pre gun to qué se rás',TW2,'Me pregunto qué serás','I wonder what you are','meh preh-GOON-toh KEH seh-RAHS',[['preguntarse','to wonder'],['serás','you will be (ser)']]),
+ L('En el cie lo_y en el mar',TW3,'En el cielo y en el mar','In the sky and in the sea','ehn ehl SYEH-loh ee ehn ehl MAR',[['el cielo','the sky'],['el mar','the sea']]),
+ L('un dia man te de ver dad',TW3,'un diamante de verdad','a real diamond','oon dyah-MAHN-teh deh vehr-DAHD',[['el diamante','the diamond'],['de verdad','real, true']]),
+ L('Es tre lli ta dón de_es tás',TW1,'Estrellita, ¿dónde estás?','Little star, where are you?','ehs-treh-YEE-tah, DOHN-dehs TAHS',[['¿dónde?','where?']]),
+ L('Me pre gun to qué se rás',TW2,'Me pregunto qué serás','I wonder what you are','meh preh-GOON-toh KEH seh-RAHS',[['qué','what']])]},
+{id:'haenschen',title:'Hänschen klein',en:'Little Hans',lang:'de',ln:'German',diff:'Intermediate',bpm:108,src:'Traditional German song, words by Franz Wiedemann (1860)',
+ tips:['"ei" sounds like English "eye" (klein, allein); "ie" sounds like "ee" (die).','Line 3 repeats one note for five syllables: keep it steady and let the words carry it.','The story: Hans leaves home, his mother cries, and he hurries back.'],
+ lines:[L('Häns chen klein ging al lein in die wei te Welt hin ein',HK1,'Hänschen klein ging allein in die weite Welt hinein','Little Hans went off alone into the wide world','HENS-khen KLINE ging ah-LINE in dee VY-teh VELT hin-INE',[['klein','little'],['allein','alone'],['die Welt','the world']]),
+ L('Stock und Hut steht ihm gut ist gar wohl ge mut',HK2,'Stock und Hut steht ihm gut, ist gar wohlgemut','His stick and hat suit him well, he is in high spirits','SHTOK oont HOOT shtayt eem GOOT, ist gar VOHL-geh-moot',[['der Stock','walking stick'],['der Hut','the hat'],['wohlgemut','cheerful']]),
+ L('A ber Mut ter wei net sehr hat ja nun kein Häns chen mehr',HK3,'Aber Mutter weinet sehr, hat ja nun kein Hänschen mehr','But mother cries a lot, now she has no Hans anymore','AH-ber MOO-ter VY-net ZAIR, haht yah noon kine HENS-khen MAIR',[['die Mutter','the mother'],['weinen','to cry'],['kein…mehr','no more']]),
+ L('Da be sinnt sich das Kind kehrt nach Haus ge schwind',HK2,'Da besinnt sich das Kind, kehrt nach Haus geschwind','Then the child thinks again and hurries home','dah beh-ZINT zikh dahs KINT, kairt nahkh HOWS geh-SHVINT',[['sich besinnen','to think again'],['nach Haus','home'],['geschwind','quickly']])]},
+{id:'freude',title:'Ode an die Freude',en:'Ode to Joy',lang:'de',ln:'German',diff:'Advanced',bpm:96,src:'Words by Friedrich Schiller (1785), melody by Ludwig van Beethoven (1824)',
+ tips:['Poetic, old-fashioned German: many words are compounds (Götter + Funken = spark of the gods).','Watch the dotted rhythm near the end of lines 2, 4 and 6: long-short-long.','In line 5, "den" and "die" each slide across two notes. Keep the vowel open while you move.'],
+ lines:[L('Freu de schö ner Göt ter fun ken',OJ1,'Freude, schöner Götterfunken','Joy, beautiful spark of the gods','FROY-deh, SHUR-ner GUR-ter-foong-ken',[['die Freude','joy'],['schön','beautiful'],['der Funke','the spark']]),
+ L('Toch ter aus E ly si um',OJ2,'Tochter aus Elysium','daughter of Elysium (paradise)','TOKH-ter ows eh-LÜ-zee-oom',[['die Tochter','the daughter'],['aus','from, out of']]),
+ L('Wir be tre ten feu er trun ken',OJ1,'Wir betreten feuertrunken','We enter, drunk with fire,','veer beh-TRAY-ten FOY-er-troong-ken',[['betreten','to enter'],['das Feuer','the fire'],['trunken','drunk']]),
+ L('Himm li sche dein Hei lig tum',OJ4,'Himmlische, dein Heiligtum!','heavenly one, your holy place!','HIM-li-sheh, dine HY-likh-toom',[['himmlisch','heavenly'],['das Heiligtum','the sanctuary']]),
+ L('Dei ne Zau ber bin den wie der was die Mo de streng ge teilt',OJ5,'Deine Zauber binden wieder, was die Mode streng geteilt','Your magic joins again what custom sharply divided','DY-neh TSOW-ber BIN-den VEE-der, vahs dee MOH-deh SHTRENG geh-TYLT',[['der Zauber','magic'],['binden','to bind'],['teilen','to divide']]),
+ L('al le Men schen wer den Brü der wo dein sanf ter Flü gel weilt',OJ6,'alle Menschen werden Brüder, wo dein sanfter Flügel weilt','all people become brothers where your gentle wing rests','AH-leh MEN-shen VAIR-den BRÜ-der, voh dine ZAHNF-ter FLÜ-gel VYLT',[['die Menschen','people'],['sanft','gentle'],['der Flügel','the wing']])]},
+{id:'alegria',title:'Canción de la alegría',en:'Song of Joy (original lyrics, Beethoven’s tune)',lang:'es',ln:'Spanish',diff:'Advanced',bpm:96,src:'Original Spanish lyrics written for this site, set to Beethoven’s Ode to Joy melody',
+ tips:['Grammar to spot: "aunque" + subjunctive (sople, caiga) means "even if".','"Cantaremos" is the future tense: we will sing.','Sung Spanish joins vowels across words (que_el, ca_en, ta_el): one syllable each.'],
+ lines:[L('Can ta can ta com pa ñe ro',OJ1,'Canta, canta, compañero,','Sing, sing, my friend,','KAHN-tah, KAHN-tah, kohm-pah-NYEH-roh',[['cantar','to sing'],['el compañero','companion, friend']]),
+ L('con la luz del nue vo sol',OJ2,'con la luz del nuevo sol;','with the light of the new sun;','kohn lah LOOS dehl NWEH-voh SOHL',[['la luz','the light'],['nuevo','new'],['el sol','the sun']]),
+ L('ca da dí a que des pier to',OJ1,'cada día que despierto','every day that I wake up','KAH-dah DEE-ah keh dehs-PYEHR-toh',[['cada','each, every'],['despertar','to wake up']]),
+ L('lle vo mú si ca_en mi voz',OJ4,'llevo música en mi voz.','I carry music in my voice.','YEH-voh MOO-see-kahn mee VOHS',[['llevar','to carry'],['la voz','the voice']]),
+ L('Aun que_el vien to so ple fuer te aun que cai ga la llu via',OJ5,'Aunque el viento sople fuerte, aunque caiga la lluvia,','Even if the wind blows hard, even if the rain falls,','OWN-kehl VYEHN-toh SOH-pleh FWEHR-teh, OWN-keh KY-gah lah YOO-vyah',[['aunque','even if'],['soplar','to blow'],['la lluvia','the rain']]),
+ L('can ta re mos to dos jun tos co mo can ta_el rui se ñor',OJ6,'cantaremos todos juntos como canta el ruiseñor.','we will all sing together the way the nightingale sings.','kahn-tah-REH-mohs TOH-dohs HOON-tohs KOH-moh KAHN-tahl rwee-seh-NYOR',[['juntos','together'],['como','like, as'],['el ruiseñor','the nightingale']])]}
+];
+const LC={fr:'fr-FR',es:'es-ES',it:'it-IT',de:'de-DE'};
+for(const s of SONGS){for(const l of s.lines){const sy=l.s.split(' ');if(sy.length!==l.m.n.length)console.warn('mismatch',s.id,l.t);l.toks=sy.map((x,i)=>({s:x.replace(/_/g,' '),notes:l.m.n[i].split('+').map(midiOf),b:l.m.b[i]}));l.beats=l.toks.reduce((a,t)=>a+t.b,0)}const all=s.lines.flatMap(l=>l.toks.flatMap(t=>t.notes));s.lo=Math.min(...all);s.hi=Math.max(...all)}
+
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let best=store.get('sing2learn.best',{});
+let diff=store.get('sing2learn.diff','All'),langF='All',song=SONGS[0],cur=0,tempo=0.85;
+let ac=null,play=null,geo=[],tts=null,dict=null,sample=null,session=null,customSongs=[];
+
+/* filters */
+const DIFFS=['All','Beginner','Intermediate','Advanced'];
+$('#diffs').innerHTML=DIFFS.map(d=>`<button class="chip" data-d="${d}" aria-pressed="${d===diff}">${d}</button>`).join('');
+$('#diffs').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;diff=b.dataset.d;store.set('sing2learn.diff',diff);[...$('#diffs').children].forEach(c=>c.setAttribute('aria-pressed',c.dataset.d===diff));renderShelf()};
+const langs=[...new Set(SONGS.map(s=>s.ln))];
+$('#langSel').innerHTML=['All languages',...langs].map((l,i)=>`<option value="${i?l:'All'}">${l}</option>`).join('');
+$('#langSel').onchange=e=>{langF=e.target.value;renderShelf()};
+$('#q').oninput=()=>renderShelf();
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ß ]+/g,' ').replace(/\s+/g,' ').trim();
+const dotsOf=d=>({Beginner:'●○○',Intermediate:'●●○',Advanced:'●●●'}[d]||'');
+function renderShelf(){
+ const q=norm($('#q').value);
+ const list=[...customSongs,...SONGS].filter(s=>(diff==='All'||s.diff===diff)&&(langF==='All'||s.ln===langF)&&(!q||norm(s.title+' '+s.en+' '+s.ln).includes(q)));
+ let h=list.map(s=>`<button class="card" data-id="${esc(s.id)}" aria-current="${s===song}"><span class="meta"><span class="lang">${esc(s.lang.toUpperCase())}</span><span class="dots" aria-label="${esc(s.diff)}">${dotsOf(s.diff)}</span>${esc(s.diff)}</span><b>${esc(s.title)}</b><small>${esc(s.en)}</small><small>${s.lines.length} lines${best[s.id]!=null?' · best '+best[s.id]:''}</small></button>`).join('');
+ if(q){h+=`<div class="ask"><b>Not in the songbook?</b><span>Let Claude build a study guide for “${esc($('#q').value.trim())}”: meaning, key words, pronunciation and singing tips.</span>${sample?`<button id="askBtn">Build study guide</button>`:`<button id="ownBtn">Add it with your own lyrics</button>`}</div>`}
+ else if(!list.length)h='<div class="empty">No songs match these filters.</div>';
+ $('#shelf').innerHTML=h;
+}
+$('#shelf').onclick=e=>{if(e.target.id==='askBtn')return askSong($('#q').value.trim());if(e.target.id==='ownBtn')return ownForm($('#q').value.trim());const c=e.target.closest('.card');if(!c)return;const s=[...customSongs,...SONGS].find(x=>x.id===c.dataset.id);if(s)loadSong(s)};
+
+/* song view */
+function loadSong(s){stopAll();cancelAnimationFrame(ytRaf);syncing=null;song=s;cur=0;setTimeout(renderYT,0);$('#custom').classList.toggle('show',!!s.custom&&!!s.info);if(s.custom&&s.info)renderInfo(s.info,true);
+ $('#sTitle').textContent=s.title;
+ $('#sMeta').textContent=`${s.ln} · ${s.diff} · ${s.en}`+(s.custom?'':` · ${s.bpm} beats per minute · range ${nn(s.lo)} to ${nn(s.hi)}`)+` · ${s.src}`;
+ ['#bLine','#bSong','#sound'].forEach(x=>$(x).disabled=!!s.custom);if(!s.custom)audFor(s);
+ $('#backing').disabled=!!s.custom;$('#file').disabled=!!s.custom;
+ renderLines();renderShelf();selectLine(0);$('#result').innerHTML='';
+ $('#status').textContent=s.custom?'Press Start and sing (or say) the lines. Without a melody, the score is for the words.':'Press Start, wait for the 4 clicks, then sing with the ball.';
+}
+function renderLines(){
+ $('#lines').innerHTML=song.lines.map((l,i)=>`<div class="ln" data-i="${i}" tabindex="0" role="button" aria-current="${i===cur}"><span class="n">${i+1}</span><span class="o">${esc(l.t)}</span><span class="p">${esc(l.pr)}</span><span class="t">${esc(l.tr)}</span><span class="gl">${(l.g||[]).map(([w,m])=>`<span><b>${esc(w)}</b> ${esc(m)}</span>`).join('')}</span></div>`).join('');
+}
+$('#lines').onclick=e=>{const r=e.target.closest('.ln');if(r){stopAll();selectLine(+r.dataset.i)}};
+$('#lines').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.ln')){e.preventDefault();stopAll();selectLine(+e.target.dataset.i)}};
+function selectLine(i){
+ cur=Math.max(0,Math.min(song.lines.length-1,i));const l=song.lines[cur];
+ [...$('#lines').children].forEach((r,k)=>r.setAttribute('aria-current',k===cur));
+ $('#nowO').textContent=l.t;$('#nowP').textContent='Say it: '+l.pr;$('#nowT').textContent='Means: '+l.tr;
+ drawStage();renderGuide();
+}
+function drawStage(){
+ const l=song.lines[cur],roll=$('#roll'),sy=$('#sylls');
+ if(song.custom){roll.innerHTML=`<div class="bigline">${esc(l.t)}</div>`;sy.innerHTML='';sy.style.width='';geo=[];return}
+ const avail=$('#stage').clientWidth-28,W=Math.max(avail,l.beats*72),H=150,pad=18;
+ const lo=song.lo-1,hi=song.hi+1,y=m=>pad+(hi-m)/(hi-lo)*(H-pad*2-14)+10,bw=W/l.beats;
+ let x=0,h='';geo=[];
+ for(let row=lo;row<=hi;row++)if([0,4,7].includes(row%12))h+=`<line x1="0" x2="${W}" y1="${y(row)+7}" y2="${y(row)+7}" stroke="var(--line)" stroke-dasharray="3 5"/>`;
+ l.toks.forEach((t,i)=>{const sub=t.b*bw/t.notes.length;const g={x:x,w:t.b*bw,ys:[]};t.notes.forEach((m,j)=>{const xx=x+j*sub,yy=y(m);g.ys.push(yy);h+=`<rect data-t="${i}" x="${xx+2}" y="${yy}" width="${Math.max(6,sub-4)}" height="14" rx="7" fill="var(--teal)"/>`;if(j===0)h+=`<text x="${xx+sub/2}" y="${yy-6}" text-anchor="middle" font-size="12" font-weight="800" fill="var(--soft)">${NAMES[m%12]}</text>`});geo.push(g);x+=t.b*bw});
+ h+=`<circle id="ball" r="9" cx="-20" cy="-20" fill="var(--sun)" stroke="#18181d" stroke-width="2"/>`;
+ roll.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Melody of line ${cur+1}">${h}</svg>`;
+ sy.style.width=W+'px';sy.style.gridTemplateColumns=`repeat(${l.beats*2},minmax(0,1fr))`;
+ sy.innerHTML=l.toks.map((t,i)=>`<span class="syl" data-t="${i}" style="grid-column:span ${t.b*2}" title="${esc(t.s)}">${esc(t.s)}</span>`).join('');
+}
+const stageRO=new ResizeObserver(()=>{if(!play)drawStage()});stageRO.observe($('#stage'));
+function renderGuide(){
+ const l=song.lines[cur];let items=[];
+ if(!song.custom){
+  const flat=l.toks.flatMap(t=>t.notes.map(m=>({m,s:t.s,b:t.b/t.notes.length})));
+  const top=flat.reduce((a,b)=>b.m>a.m?b:a),bot=flat.reduce((a,b)=>b.m<a.m?b:a),longT=l.toks.reduce((a,b)=>b.b>a.b?b:a);
+  const nm=m=>`${NAMES[m%12]} (${SOL[NAMES[m%12][0]]})`;
+  items.push(`Starts on ${nm(flat[0].m)} and ends on ${nm(flat[flat.length-1].m)}. Highest note: “${esc(top.s)}” on ${nm(top.m)}; lowest: “${esc(bot.s)}” on ${nm(bot.m)}.`);
+  if(longT.b>=2)items.push(`Hold “${esc(longT.s)}” for ${longT.b} beats; that is your chance to breathe after it.`);
+  const quick=l.toks.filter(t=>t.b<1).map(t=>t.s);if(quick.length)items.push(`Quick half-beat notes on “${esc(quick.slice(0,4).join(' '))}”: keep them light and short.`);
+  const sl=l.toks.filter(t=>t.notes.length>1).map(t=>t.s);if(sl.length)items.push(`Slide “${esc(sl.join('”, “'))}” across two notes without changing the vowel.`);
+  const rep=flat.every(f=>f.m===flat[0].m);if(rep)items.push('The whole line sits on one note.');
+ }else if(l.tip)items.push(esc(l.tip));
+ $('#guide').innerHTML=`<h3>How to sing line ${cur+1}</h3><ul>${items.map(x=>`<li>${x}</li>`).join('')}</ul><h3 style="margin-top:12px">Song tips</h3><ul>${(song.tips||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+}
+
+/* audio */
+function ensureAC(){if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}
+let nodes=[];
+function tone(m,t,d,g){const o=ac.createOscillator(),v=ac.createGain();o.type='triangle';o.frequency.value=440*2**((m-69)/12);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.02);v.gain.setTargetAtTime(g*.6,t+.06,.12);v.gain.setTargetAtTime(0,t+Math.max(.04,d-.06),.03);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d+.3);nodes.push(o)}
+function tick(t,acc){const o=ac.createOscillator(),v=ac.createGain();o.type='square';o.frequency.value=acc?1500:1000;v.gain.setValueAtTime(.12,t);v.gain.exponentialRampToValueAtTime(.001,t+.06);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+.08);nodes.push(o)}
+const auds={};
+function audFor(s,kind){kind=kind||($('#sound').value==='voice'?'':'n-');const k=kind+s.id;if(!auds[k]){const a=new Audio();a.preload='auto';a.src='audio/'+k+'.mp3';a.preservesPitch=true;a.webkitPreservesPitch=true;auds[k]=a}return auds[k]}
+const useVoice=()=>!song.custom&&$('#sound').value!=='notes';
+function stopAll(){nodes.forEach(o=>{try{o.stop()}catch(e){}});nodes=[];Object.values(auds).forEach(a=>{try{a.pause()}catch(e){}});if(play&&play.timer)clearTimeout(play.timer);if(play){cancelAnimationFrame(play.raf);play=null}document.querySelectorAll('.syl.on').forEach(s=>s.classList.remove('on'));const b=document.getElementById('ball');if(b){b.setAttribute('cx',-20)}if(tts)try{tts.stop()}catch(e){}if('speechSynthesis' in window)speechSynthesis.cancel()}
+const spb=()=>60/(song.bpm*tempo);
+function playRange(a,b,opt={}){
+ stopAll();try{player&&player.pauseVideo&&player.pauseVideo()}catch(e){}ensureAC();const sp=spb();let t0=ac.currentTime+.15;
+ if(opt.countIn){for(let k=0;k<4;k++)tick(t0+k*sp,k===0);t0+=4*sp}
+ const ev=[];let beat=0;const voice=!!opt.voice,g=voice?0:(opt.gain??.22);
+ for(let li=a;li<=b;li++)song.lines[li].toks.forEach((t,ti)=>{const st=t0+beat*sp,d=t.b*sp,sub=d/t.notes.length;if(g>0)t.notes.forEach((m,j)=>tone(m,st+j*sub,sub*.95,g));ev.push({li,ti,st,en:st+d});beat+=t.b});
+ const end=t0+beat*sp;play={ev,t0,end,raf:0,shown:-1,start:t0};
+ let aud=null,mStart=0,started=false;
+ if(voice){aud=audFor(song);aud.pause();let bb=0;for(let li=0;li<a;li++)bb+=song.lines[li].beats;mStart=.3+bb*60/song.bpm;aud.playbackRate=tempo;
+  const begin=()=>{if(!play||play.aud!==aud)return;try{aud.currentTime=mStart}catch(e){}aud.play().then(()=>{started=true}).catch(()=>{$('#status').textContent='The singing voice could not play. Switch Sound to "Notes only".';stopAll()})};
+  play.aud=aud;play.timer=setTimeout(begin,Math.max(0,(t0-ac.currentTime)*1000-40))}
+ const clock=()=>voice?(started?t0+(aud.currentTime-mStart)/tempo:Math.min(ac.currentTime,t0-.001)):ac.currentTime;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const step=()=>{if(!play)return;const now=clock();
+  if(now>=end){const cb=opt.onEnd;stopAll();cb&&cb();return}
+  const e=ev.find(x=>now>=x.st&&now<x.en);
+  if(e){if(e.li!==cur){selectLine(e.li)}if(play.shown!==e.li*1000+e.ti){play.shown=e.li*1000+e.ti;document.querySelectorAll('.syl').forEach(s=>s.classList.toggle('on',+s.dataset.t===e.ti));const el=document.querySelector(`.syl[data-t="${e.ti}"]`);if(el&&$('#stage').scrollWidth>$('#stage').clientWidth)el.scrollIntoView({block:'nearest',inline:'center'})}
+   const gg=geo[e.ti],ball=document.getElementById('ball');if(gg&&ball){const p=(now-e.st)/(e.en-e.st),k=Math.min(gg.ys.length-1,Math.floor(p*gg.ys.length));ball.setAttribute('cx',gg.x+gg.w*(gg.ys.length>1?(k+.5)/gg.ys.length:.5));ball.setAttribute('cy',gg.ys[k]-12-(reduce?0:Math.sin(Math.PI*p)*14))}}
+  play.raf=requestAnimationFrame(step)};
+ play.raf=requestAnimationFrame(step);return play;
+}
+$('#bLine').onclick=()=>playRange(cur,cur,{voice:useVoice()});
+$('#bSong').onclick=()=>playRange(0,song.lines.length-1,{voice:useVoice()});
+$('#bStop').onclick=()=>{stopAll();if(session)finishSing()};
+$('#bPrev').onclick=()=>{stopAll();selectLine(cur-1)};
+$('#bNext').onclick=()=>{stopAll();selectLine(cur+1)};
+$('#tempo').oninput=e=>{tempo=e.target.value/100;$('#tempoV').textContent=e.target.value+'%'};
+async function say(text,rate){stopAll();
+ if(tts){try{await tts.speak(text,{language:song.lang,rate:Math.max(.7,rate)});return}catch(e){if(e&&(e.code==='not_granted'))tts=null;if(e&&e.code==='viewer_stopped')return}}
+ if('speechSynthesis' in window){const u=new SpeechSynthesisUtterance(text);u.lang=LC[song.lang]||song.lang;u.rate=rate;const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith(song.lang));if(v)u.voice=v;speechSynthesis.speak(u)}
+ else $('#status').textContent='Speech is not available in this browser.';
+}
+$('#bSay').onclick=()=>say(song.lines[cur].t,1);
+$('#bSlow').onclick=()=>say(song.lines[cur].t,.7);
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight'){stopAll();selectLine(cur+1)}if(e.key==='ArrowLeft'){stopAll();selectLine(cur-1)}});
+
+/* pitch analysis */
+function toMono16k(chunks,sr){const len=chunks.reduce((a,c)=>a+c.length,0),r=sr/16000,out=new Float32Array(Math.floor(len/r));let all=new Float32Array(len),o=0;for(const c of chunks){all.set(c,o);o+=c.length}for(let i=0;i<out.length;i++){const s=Math.floor(i*r),e=Math.max(s+1,Math.floor((i+1)*r));let a=0;for(let k=s;k<e&&k<len;k++)a+=all[k];out[i]=a/(e-s)}return out}
+function pitchTrack(x){const sr=16000,N=1024,hop=1600,maxT=Math.floor(sr/70),minT=Math.floor(sr/1000),Wn=N-maxT,out=[],rmsA=[];
+ for(let off=0;off+N<x.length;off+=hop){let r=0;for(let i=0;i<N;i++)r+=x[off+i]**2;rmsA.push(Math.sqrt(r/N))}
+ const loud=Math.max(...rmsA,0),gate=Math.max(.008,loud*.1);const d=new Float32Array(maxT+1);
+ rmsA.forEach((r,fi)=>{if(r<gate){out.push(null);return}const off=fi*hop;let run=0;d[0]=1;
+  for(let t=1;t<=maxT;t++){let s=0;for(let i=0;i<Wn;i++){const q=x[off+i]-x[off+i+t];s+=q*q}run+=s;d[t]=run?s*t/run:1}
+  let tau=-1;for(let t=minT;t<=maxT;t++){if(d[t]<.15){while(t+1<=maxT&&d[t+1]<d[t])t++;tau=t;break}}
+  if(tau<0){out.push(null);return}
+  const a=d[tau-1]??d[tau],b=d[tau],c=d[tau+1]??d[tau],den=a-2*b+c,tt=tau+(den?(a-c)/(2*den):0);
+  out.push(69+12*Math.log2(sr/tt/440))});
+ return out.map((v,i)=>{if(v==null)return null;const w=[out[i-1],v,out[i+1]].filter(z=>z!=null).sort((p,q)=>p-q);return w[Math.floor(w.length/2)]})}
+const median=a=>{const s=[...a].sort((p,q)=>p-q);return s.length?s[Math.floor(s.length/2)]:0};
+function buildTarget(a,b){const sp=spb(),segs=[];let t=0;for(let li=a;li<=b;li++)for(const tk of song.lines[li].toks){const sub=tk.b*sp/tk.notes.length;tk.notes.forEach(m=>{segs.push({s:t,e:t+sub,m,li});t+=sub})}const fr=[];for(let k=0;k*.1<t;k++){const tm=k*.1+.05,s=segs.find(z=>tm>=z.s&&tm<z.e)||segs[segs.length-1];fr.push({m:s.m,li:s.li})}return{fr,dur:t}}
+function scorePitch(track,tgt){
+ const V=track.filter(v=>v!=null);if(V.length<5)return null;
+ const T=tgt.fr.map(f=>f.m),n=T.length,m=V.length,off=median(V)-median(T);
+ const fold=x=>x-12*Math.round(x/12),cost=(i,j)=>Math.abs(fold(V[j]-T[i]-off));
+ const C=new Float32Array((n+1)*(m+1)).fill(Infinity),W=m+1;C[0]=0;
+ const band=Math.max(3,Math.ceil(.12*Math.max(n,m)));
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){if(Math.abs(i/n-j/m)*Math.max(n,m)>band)continue;C[i*W+j]=cost(i-1,j-1)+Math.min(C[(i-1)*W+j-1],C[(i-1)*W+j],C[i*W+j-1])}
+ const errs=Array.from({length:n},()=>[]);let i=n,j=m;
+ while(i>0&&j>0){errs[i-1].push(fold(V[j-1]-T[i-1]-off));const a=C[(i-1)*W+j-1],b=C[(i-1)*W+j],c=C[i*W+j-1];if(a<=b&&a<=c){i--;j--}else if(b<=c)i--;else j--}
+ const mean=e=>e.reduce((p,q)=>p+q,0)/e.length,acc=x=>Math.max(0,Math.min(1,1-(Math.abs(x)-.35)/1.65));
+ const perF=errs.map(e=>e.length?mean(e.map(x=>acc(x))):0),signed=errs.map(e=>e.length?mean(e):0);
+ const lines={};tgt.fr.forEach((f,k)=>{(lines[f.li]??=({a:[],s:[]})).a.push(perF[k]);lines[f.li].s.push(signed[k])});
+ const first=track.findIndex(v=>v!=null),last=track.length-1-[...track].reverse().findIndex(v=>v!=null),span=(last-first+1)/10;
+ const coverage=Math.min(1,(V.length/10)/(.7*tgt.dur)),tempoS=Math.max(0,1-Math.abs(Math.log2(span/tgt.dur)));
+ return{pitch:mean(perF),timing:.5*coverage+.5*tempoS,span,lines:Object.entries(lines).map(([li,v])=>({li:+li,p:mean(v.a),bias:mean(v.s)})),plot:T.map((t,k)=>({t,s:errs[k].length?t+signed[k]:null}))};
+}
+/* words */
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+function scoreWords(lyr,heard){const A=norm(lyr).split(' ').filter(Boolean),B=norm(heard).split(' ').filter(Boolean);if(!A.length)return null;const sim=(x,y)=>1-lev(x,y)/Math.max(x.length,y.length);
+ const D=Array.from({length:A.length+1},()=>new Float32Array(B.length+1));for(let i=1;i<=A.length;i++)for(let j=1;j<=B.length;j++){const s=sim(A[i-1],B[j-1]);D[i][j]=Math.max(D[i-1][j],D[i][j-1],D[i-1][j-1]+(s>=.6?s:0))}
+ return{w:D[A.length][B.length]/A.length,n:A.length}}
+
+/* singing session */
+$('#bSing').onclick=()=>{
+ if(session)return;ensureAC();
+ const a=$('#range').value==='song'?0:cur,b=$('#range').value==='song'?song.lines.length-1:cur;
+ session={a,b,finals:[],partial:'',chunks:[],sr:ac.sampleRate,usingDict:false,stream:null};
+ if(!dict&&HOSTED&&(window.SpeechRecognition||window.webkitSpeechRecognition)){try{const R=new (window.SpeechRecognition||window.webkitSpeechRecognition)();R.lang=LC[song.lang]||song.lang;R.continuous=true;R.interimResults=true;R.onresult=e=>{if(!session)return;let part='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)session.finals.push(r[0].transcript);else part+=r[0].transcript}session.partial=part;$('#liveT').textContent='Heard: “'+(session.finals.join(' ')+' '+part).trim()+'”'};R.onend=()=>{if(session&&session.rec===R&&!session.finishing)try{R.start()}catch(e){}};R.start();session.rec=R;session.usingDict=true}catch(e){}}
+ if(dict){try{dict.start().catch(e=>{if(session)session.usingDict=false;if(e&&e.code==='not_granted')dict=null});session.usingDict=true}catch(e){}}
+ $('#bSing').disabled=true;$('#bDone').disabled=false;$('#result').innerHTML='';$('#liveT').textContent='';
+ $('#status').textContent='Getting the microphone ready…';
+ const go=()=>{if(!session)return;
+  if(!session.stream&&!session.usingDict){$('#status').textContent='This view blocks the microphone. Record yourself on your phone and upload the file below, or open this page in Chrome or the Claude desktop app.';endSession();return}
+  $('#status').textContent=song.custom?'Sing or say the lines now, then press Finish.':'Count-in: 1, 2, 3, 4… then sing!';
+  if(!song.custom)playRange(a,b,{countIn:true,voice:$('#backing').value==='voice',gain:$('#backing').value==='soft'?.12:0,onEnd:()=>setTimeout(finishSing,600)});
+ };
+ if(song.custom||!navigator.mediaDevices?.getUserMedia){go();return}
+ navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:false,autoGainControl:true}}).then(st=>{if(!session){st.getTracks().forEach(t=>t.stop());return}session.stream=st;const src=ac.createMediaStreamSource(st),pr=ac.createScriptProcessor(4096,1,1);pr.onaudioprocess=e=>{if(session)session.chunks.push(new Float32Array(e.inputBuffer.getChannelData(0)))};src.connect(pr);pr.connect(ac.destination);session.nodes=[src,pr];go()}).catch(()=>go());
+};
+$('#bDone').onclick=()=>finishSing();
+function endSession(){if(session){session.stream?.getTracks().forEach(t=>t.stop());session.nodes?.forEach(n=>{try{n.disconnect()}catch(e){}})}session=null;$('#bSing').disabled=false;$('#bDone').disabled=true}
+async function finishSing(){
+ if(!session||session.finishing)return;const s=session;s.finishing=true;stopAll();
+ if(s.rec){try{s.rec.stop()}catch(e){}await new Promise(r=>setTimeout(r,400))}else if(s.usingDict&&dict){try{await dict.stop()}catch(e){}}
+ const heard=(s.finals.join(' ')+' '+s.partial).trim();endSession();
+ const lyr=song.lines.slice(s.a,s.b+1).map(l=>l.t).join(' ');
+ let P=null;if(s.chunks.length&&!song.custom){$('#status').textContent='Listening back to your pitch…';await new Promise(r=>setTimeout(r,30));P=scorePitch(pitchTrack(toMono16k(s.chunks,s.sr)),buildTarget(s.a,s.b))}
+ const Wd=s.usingDict?scoreWords(lyr,heard):null;
+ showResult(P,Wd,heard,s);
+}
+async function scoreFile(f){
+ if(song.custom)return;$('#status').textContent='Reading your recording…';$('#result').innerHTML='';
+ try{const ab=await f.arrayBuffer();const oc=new OfflineAudioContext(1,16000,16000);const buf=await oc.decodeAudioData(ab);let x=buf.getChannelData(0);if(buf.numberOfChannels>1){const y=buf.getChannelData(1),m=new Float32Array(x.length);for(let i=0;i<x.length;i++)m[i]=(x[i]+y[i])/2;x=m}x=x.subarray(0,16000*240);
+  const a=$('#range').value==='song'?0:cur,b=$('#range').value==='song'?song.lines.length-1:cur;
+  $('#status').textContent='Analysing pitch…';await new Promise(r=>setTimeout(r,30));
+  showResult(scorePitch(pitchTrack(x),buildTarget(a,b)),null,'',{a,b,file:true})}
+ catch(e){$('#status').textContent='That file could not be read. Try an MP3, WAV, M4A or WebM recording.'}
+}
+$('#file').onchange=e=>{const f=e.target.files[0];if(f)scoreFile(f);e.target.value=''};
+
+function showResult(P,Wd,heard,s){
+ if(!P&&!Wd){$('#status').textContent=s.file?'I couldn’t hear a clear singing voice in that recording. Sing a little louder and closer to the mic.':'I couldn’t hear you. Check that the microphone is allowed and sing a little louder.';return}
+ let total,parts=[];
+ if(P&&Wd){total=.45*P.pitch+.35*Wd.w+.2*P.timing}else if(P){total=.7*P.pitch+.3*P.timing}else total=Wd.w;
+ if(P)parts.push(['Pitch',P.pitch]);if(Wd)parts.push(['Words',Wd.w]);if(P)parts.push(['Timing',P.timing]);
+ const sc=Math.round(total*100);const prev=best[song.id];if(prev==null||sc>prev){best[song.id]=sc;store.set('sing2learn.best',best)}
+ const fb=[];
+ if(P){const worst=[...P.lines].sort((x,y)=>x.p-y.p)[0];
+  if(P.pitch>.85)fb.push('Your pitch is right on the melody. Great ear!');else if(worst)fb.push(`Line ${worst.li+1} needs the most work on pitch: you were a bit ${worst.bias>0?'sharp (too high)':'flat (too low)'} there. Play it, then hum along before singing the words.`);
+  const r=P.span/buildTarget(s.a,s.b).dur;if(r<.8)fb.push('You finished early: slow down and hold the long notes for their full length.');else if(r>1.25)fb.push('You took longer than the song: try a lower tempo first, then speed up.')}
+ if(Wd){if(Wd.w>.85)fb.push('The words came through clearly.');else fb.push('Some words were hard to recognise. Practise the line with “Say slowly” and copy the pronunciation guide.')}
+ if(!Wd&&!s.file)fb.push('Words were not scored because dictation isn’t available here.');
+ if(!P&&!song.custom)fb.push('Pitch was not scored because the microphone recording is blocked in this view. Upload a recording to get a pitch score.');
+ $('#status').textContent=`Scored ${s.a===s.b?'line '+(s.a+1):'the whole song'}${s.file?' from your recording':''}.`;
+ $('#liveT').textContent=heard?'Heard: “'+heard+'”':'';
+ $('#result').innerHTML=`<div class="score"><div class="big" aria-label="Score">${sc}<small style="font-size:.35em">/100</small></div><div class="meters">${parts.map(([n,v])=>`<div class="m"><span>${n}</span><span class="tr"><span class="fl" style="width:${Math.round(v*100)}%"></span></span><span class="v">${Math.round(v*100)}%</span></div>`).join('')}</div></div>
+ ${P?`<div class="fig" id="pfig"><svg id="psvg" role="img" aria-label="Target melody and your pitch"></svg></div><div class="legend"><span><i style="background:var(--teal)"></i>Melody</span><span><i style="background:var(--red)"></i>Your voice (moved into the song’s key)</span></div>`:''}
+ <ul class="fb">${fb.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ ${P&&P.lines.length>1?`<table class="pl"><tbody>${P.lines.map(x=>`<tr><td>${x.li+1}. ${esc(song.lines[x.li].t)}</td><td>${Math.round(x.p*100)}%</td></tr>`).join('')}</tbody></table>`:''}
+ <p class="note">Best score for this song: ${best[song.id]}. Pitch is compared after moving your voice into the song’s key, so any voice range works.</p>`;
+ renderShelf();
+ if(P){const sv=$('#psvg');const draw=()=>{const W=sv.clientWidth,H=sv.clientHeight,pl=P.plot,lo=Math.min(...pl.map(p=>p.t))-3,hi=Math.max(...pl.map(p=>p.t))+3,x=k=>8+k*(W-16)/pl.length,y=m=>8+(hi-Math.max(lo,Math.min(hi,m)))/(hi-lo)*(H-16);let h='',k=0;
+  while(k<pl.length){let e=k;while(e+1<pl.length&&pl[e+1].t===pl[k].t)e++;h+=`<rect x="${x(k)}" y="${y(pl[k].t)-4}" width="${Math.max(2,x(e+1)-x(k)-2)}" height="8" rx="4" fill="var(--teal)" opacity=".85"/>`;k=e+1}
+  let d='';pl.forEach((p,i)=>{if(p.s==null){d+=' ';return}d+=(i&&pl[i-1].s!=null?'L':'M')+x(i+.5).toFixed(1)+' '+y(p.s).toFixed(1)});
+  h+=`<path d="${d}" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round"/>`;sv.innerHTML=h};
+  const pro=new ResizeObserver(draw);pro.observe(sv)}
+}
+
+/* Claude-built study guides */
+async function askSong(q){
+ if(!sample||!q)return;const box=$('#custom');box.classList.add('show');box.innerHTML=`<h2>Study guide: ${esc(q)}</h2><p class="status">Claude is looking up the song…</p>`;box.scrollIntoView({behavior:'smooth',block:'start'});
+ const prompt=`You help a language-learning website that teaches languages through songs. A learner typed this song name: ${JSON.stringify(q)}.
+Identify the most likely real song. Song lyrics are copyrighted: do NOT reproduce lyrics, except single words or phrases of at most 4 words used as vocabulary.
+Return only JSON with this shape:
+{"found":true,"title":"","artist":"","year":"","language":"English name of the song's main language","langCode":"two-letter ISO code","difficulty":"Beginner|Intermediate|Advanced","about":"2-3 sentences paraphrasing what the song is about","vocab":[{"word":"short word or phrase from the song","meaning":"English meaning","say":"English-speaker respelling, stressed syllable in CAPS"}],"tips":["3 or 4 short tips on singing it: tempo, tricky sounds, where to breathe, style"]}
+Up to 8 vocab items. If you don't recognise the song, return {"found":false}.`;
+ try{const r=await sample.json(prompt,{modelTier:'default'});
+  if(!r||!r.found){box.innerHTML=`<h2>Study guide: ${esc(q)}</h2><p>Claude didn’t recognise that song. Check the spelling, or add the artist’s name.</p>`;return}
+  renderInfo(r,false)}
+ catch(e){box.innerHTML=`<h2>Study guide: ${esc(q)}</h2><p>${e&&e.code==='rate_limited'?'Too many requests right now. Try again in a minute.':e&&e.code==='not_granted'?'Claude isn’t allowed in this view.':'Something went wrong building the guide. Try again.'}</p>`}
+}
+let lastInfo=null;
+function renderInfo(r,loaded){
+ lastInfo=r;const box=$('#custom');box.classList.add('show');
+ box.innerHTML=`<h2>${esc(r.title)}${r.artist?' · '+esc(r.artist):''}</h2><p>${esc(r.language)}${r.year?' · '+esc(r.year):''} · ${esc(r.difficulty)}</p><p>${esc(r.about)}</p>
+ <h3>Key words</h3><div class="vocab">${(r.vocab||[]).map(v=>`<div><b>${esc(v.word)}</b><br>${esc(v.meaning)}<br><span style="color:var(--teal);font-weight:700">${esc(v.say)}</span></div>`).join('')}</div>
+ <h3>Singing tips</h3><ul>${(r.tips||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+ <p class="note">Full lyrics of copyrighted songs can’t be shown here. If you have the lyrics (from the album booklet or a licensed lyrics site), paste them below for a line-by-line lesson you can practise and get scored on.</p>
+ ${loaded?'':`<label for="paste"><b>Paste lyrics you have</b></label><textarea id="paste" placeholder="One line per line, up to 40 lines"></textarea><div class="controls"><button class="btn go" id="mkLesson">Make line-by-line lesson</button></div><p class="status" id="mkStat"></p>`}`;
+ const mb=$('#mkLesson');if(mb)mb.onclick=makeLesson;
+}
+async function makeLesson(){
+ const txt=$('#paste').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,40),r=lastInfo;if(!txt.length){$('#mkStat').textContent='Paste some lyrics first.';return}
+ $('#mkStat').textContent='Claude is translating and adding pronunciation…';$('#mkLesson').disabled=true;
+ const prompt=`A language learner pasted these ${r.language} song lyrics, which they own, for private study. For every line, return only JSON:
+{"lines":[{"t":"the original line exactly","tr":"natural English translation","pr":"English-speaker pronunciation respelling with STRESSED syllables in caps","g":[["key word","meaning"]],"tip":"one short tip on singing or saying this line"}]}
+At most 3 items in g. Keep the lines in order.
+Lyrics:
+${txt.join('\n')}`;
+ try{const o=await sample.json(prompt,{modelTier:'default'});const lines=(o&&o.lines||[]).filter(l=>l&&l.t).map(l=>({t:String(l.t),tr:String(l.tr||''),pr:String(l.pr||''),g:Array.isArray(l.g)?l.g.slice(0,3).map(x=>[String(x[0]||''),String(x[1]||'')]):[],tip:String(l.tip||'')}));
+  if(!lines.length)throw 0;
+  const s={id:'c-'+Date.now(),custom:true,info:r,title:r.title,en:(r.artist||'Your lyrics'),lang:(r.langCode||'en').toLowerCase().slice(0,2),ln:r.language||'Other',diff:['Beginner','Intermediate','Advanced'].includes(r.difficulty)?r.difficulty:'Intermediate',src:'Your pasted lyrics with Claude’s notes',tips:r.tips||[],lines};
+  customSongs.unshift(s);saveCustom();loadSong(s);$('#stage').scrollIntoView({behavior:'smooth'})}
+ catch(e){$('#mkStat').textContent=e&&e.code==='rate_limited'?'Too many requests right now. Try again in a minute.':'Couldn’t build the lesson. Try again with fewer lines.';$('#mkLesson').disabled=false}
+}
+
+function ownForm(q){
+ const box=$('#custom');box.classList.add('show');
+ box.innerHTML=`<h2>Add your own song</h2><p>Paste the lyrics you have and, if you like, a YouTube link to the original recording. Translations and pronunciation notes need Claude, which only works on the claude.ai version of this page.</p>
+ <div class="own"><label>Song title <input id="oTitle" value="${esc(q)}"></label>
+ <label>Artist <input id="oArtist"></label>
+ <label>Language <select id="oLang">${[['es','Spanish'],['fr','French'],['de','German'],['it','Italian'],['pt','Portuguese'],['ja','Japanese'],['ko','Korean'],['en','English'],['other','Other']].map(([c,n])=>`<option value="${c}">${n}</option>`).join('')}</select></label>
+ <label>YouTube link (optional) <input id="oYt" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
+ <label for="paste"><b>Lyrics</b></label><textarea id="paste" placeholder="One line per line, up to 60 lines"></textarea>
+ <div class="controls"><button class="btn go" id="oMake">Make lesson</button></div><p class="status" id="mkStat"></p></div>`;
+ box.scrollIntoView({behavior:'smooth',block:'start'});
+ $('#oMake').onclick=()=>{const txt=$('#paste').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,60);if(!txt.length){$('#mkStat').textContent='Paste some lyrics first.';return}
+  const sel=$('#oLang'),code=sel.value,ln=sel.options[sel.selectedIndex].text;
+  const s={id:'c-'+Date.now(),custom:true,title:$('#oTitle').value.trim()||'My song',en:$('#oArtist').value.trim()||'Your lyrics',lang:code==='other'?'en':code,ln,diff:'Intermediate',src:'Your pasted lyrics',tips:[],lines:txt.map(t=>({t,tr:'',pr:'',g:[]}))};
+  const vid=ytId($('#oYt').value);if(vid)ytSet(s.id,{v:vid,marks:[]});
+  customSongs.unshift(s);saveCustom();box.classList.remove('show');loadSong(s);$('#stage').scrollIntoView({behavior:'smooth'})};
+}
+function saveCustom(){store.set('sing2learn.custom',customSongs.slice(0,20).map(s=>({...s,info:s.info||null})))}
+customSongs=store.get('sing2learn.custom',[]).filter(s=>s&&s.lines&&s.lines.length);
+
+/* original recordings on YouTube (hosted version only) */
+const HOSTED=/^https?:$/.test(location.protocol)&&!/claude|anthropic/i.test(location.hostname);
+const FULL_URL='https://alex-cj.github.io/sing-to-learn/';
+const ytId=u=>{u=String(u||'').trim();const m=/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/.exec(u);return m?m[1]:(/^[\w-]{11}$/.test(u)?u:null)};
+let ytAll=store.get('sing2learn.yt',{});const ytGet=id=>ytAll[id]||null;const ytSet=(id,v)=>{ytAll[id]=v;store.set('sing2learn.yt',ytAll)};
+let player=null,ytReady=null,ytRaf=0,syncing=null;
+function loadYTApi(){if(ytReady)return ytReady;ytReady=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>res(window.YT);const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>res(null);document.head.appendChild(s)});return ytReady}
+function renderYT(){
+ const box=$('#ytBox');if(!box)return;
+ if(!HOSTED){box.innerHTML=`<h3>Hear the original recording</h3><p class="note" style="margin-top:4px">Playing original recordings from YouTube isn’t possible inside claude.ai. Open the full site to listen to the original and sync the lyrics to it: <a href="${FULL_URL}">${FULL_URL}</a></p>`;return}
+ const d=ytGet(song.id),q=encodeURIComponent(song.title+' '+(song.custom?song.en:song.ln+' song'));
+ const synced=d&&d.marks&&d.marks.length===song.lines.length;
+ box.innerHTML=`<h3>Original recording</h3>
+ <div class="row"><input id="ytUrl" type="url" aria-label="YouTube link" placeholder="Paste a YouTube link to the recording" value="${d?'https://youtu.be/'+esc(d.v):''}"><button class="btn" id="ytLoad">Load</button><a class="btn" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Find it on YouTube ↗</a></div>
+ ${d?`<div class="ytp"><div id="ytp"></div></div>
+ <div class="row"><button class="btn main" id="ytSync">${synced?'Re-sync lyrics':'Sync lyrics to this recording'}</button>${synced?'<span class="note" style="margin:0">Lyrics are synced: press play and they follow the singer.</span>':'<span class="note" style="margin:0">Syncing takes one listen: tap a button as each line starts.</span>'}</div>
+ <div class="row" id="tapRow" hidden><button class="btn go tap" id="ytTap">Line 1 starts now</button><button class="btn" id="ytUndo">Undo</button><button class="btn" id="ytCancel">Cancel</button><span class="note" style="margin:0">Or press the space bar.</span></div>`:'<p class="note">Paste a link to hear the artist sing it, with the lyrics following along.</p>'}`;
+ $('#ytLoad').onclick=()=>{const v=ytId($('#ytUrl').value);if(!v){$('#ytUrl').setCustomValidity('That doesn’t look like a YouTube link');$('#ytUrl').reportValidity();return}$('#ytUrl').setCustomValidity('');const old=ytGet(song.id);ytSet(song.id,{v,marks:old&&old.v===v?old.marks:[]});renderYT()};
+ if(!d)return;
+ player=null;loadYTApi().then(YT=>{if(!YT||!document.getElementById('ytp'))return;player=new YT.Player('ytp',{videoId:d.v,playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onStateChange:e=>{if(e.data===1){stopAll();followYT()}}}})});
+ $('#ytSync').onclick=()=>{if(!player||!player.seekTo)return;syncing={marks:[]};$('#tapRow').hidden=false;$('#ytTap').textContent='Line 1 starts now';player.seekTo(0,true);player.playVideo();selectLine(0)};
+ $('#ytTap').onclick=tapLine;
+ $('#ytUndo').onclick=()=>{if(!syncing)return;syncing.marks.pop();const n=syncing.marks.length;$('#ytTap').textContent=`Line ${n+1} starts now`;if(n)player.seekTo(Math.max(0,syncing.marks[n-1]-1),true);else player.seekTo(0,true);selectLine(Math.max(0,n-1))};
+ $('#ytCancel').onclick=()=>{syncing=null;$('#tapRow').hidden=true};
+}
+function tapLine(){if(!syncing||!player)return;const t=player.getCurrentTime();syncing.marks.push(t);const n=syncing.marks.length;
+ if(n>=song.lines.length){const d=ytGet(song.id);ytSet(song.id,{v:d.v,marks:syncing.marks});syncing=null;renderYT();return}
+ selectLine(n);$('#ytTap').textContent=`Line ${n+1} starts now`}
+document.addEventListener('keydown',e=>{if(syncing&&e.code==='Space'&&!e.target.closest('input,textarea,select')){e.preventDefault();tapLine()}});
+function followYT(){cancelAnimationFrame(ytRaf);const d=ytGet(song.id);if(!d||!player||!d.marks||d.marks.length!==song.lines.length||syncing)return;
+ const m=d.marks,step=()=>{if(!player||!player.getPlayerState||player.getPlayerState()!==1)return;const t=player.getCurrentTime();let li=-1;for(let i=0;i<m.length;i++)if(t>=m[i])li=i;
+  if(li>=0){if(li!==cur)selectLine(li);const l=song.lines[li];
+   if(l.toks&&!song.custom){const end=li+1<m.length?m[li+1]:m[li]+l.beats*60/song.bpm,p=Math.min(.999,(t-m[li])/Math.max(.1,end-m[li]))*l.beats;let acc=0,ti=0;for(;ti<l.toks.length-1;ti++){if(acc+l.toks[ti].b>p)break;acc+=l.toks[ti].b}
+    document.querySelectorAll('.syl').forEach(s=>s.classList.toggle('on',+s.dataset.t===ti));const gg=geo[ti],ball=document.getElementById('ball');if(gg&&ball){const q=(p-acc)/l.toks[ti].b;ball.setAttribute('cx',gg.x+gg.w/2);ball.setAttribute('cy',gg.ys[0]-12-Math.sin(Math.PI*Math.min(1,q))*10)}}}
+  ytRaf=requestAnimationFrame(step)};ytRaf=requestAnimationFrame(step)}
+
+/* capabilities */
+const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+use('tts').then(t=>{tts=t});
+use('sample').then(s=>{sample=s;renderShelf()});
+use('dictation').then(d=>{dict=d;if(!d)return;d.onFinal(({text})=>{if(session){session.finals.push(text);session.partial='';$('#liveT').textContent='Heard: “'+session.finals.join(' ')+'”'}});d.onPartial(({text})=>{if(session){session.partial=text;$('#liveT').textContent='Heard: “'+(session.finals.join(' ')+' '+text).trim()+'”'}})});
+
+loadSong(SONGS[0]);
+}
+</script>
+</body>
+</html>
