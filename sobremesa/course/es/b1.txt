@@ -1,0 +1,410 @@
+% B1 | Telling | Contar | You stop surviving and start having opinions, stories and arguments. You can keep a table listening, give advice, apologise and disagree.
+
+# b1-01 | No me lo vas a creer | Tell a story people want to hear | elote
+can Open a story, set the scene, build to a surprise and land the ending
+scene You walk into La Sobremesa with a torn sleeve and a corn cob. Mateo puts down his knife.
+T: No me lo vas a creer. = You're not going to believe this.
+M: ¿Qué pasó? ¿Y esa manga? = What happened? And that sleeve?
+^T: Iba caminando por el parque cuando un perro me robó el elote. = I was walking through the park when a dog stole my corn.
+M: ¿Cómo que te robó el elote? = What do you mean, stole your corn?
+T: Estaba esperando el semáforo, tan tranquilo, y de repente saltó. = I was waiting at the lights, minding my own business, and suddenly he jumped.
+M: ¿Y qué hiciste? = And what did you do?
+T: Pues salí corriendo detrás de él. ¡Y el dueño detrás de mí! = Well, I ran after him. And the owner ran after me!
+M: No, no, no. ¿Y luego? = No, no, no. And then?
+T: Total, que el dueño me compró otro elote y acabamos platicando una hora. = Anyway, the owner bought me another corn and we ended up chatting for an hour.
+M: ¿Y la manga? = And the sleeve?
+^T: Ah, eso fue el segundo perro. = Oh, that was the second dog.
+? How did the story end? = Alex and the owner chatted for an hour / The owner got angry / Alex never got any corn
+? What happened to the sleeve? = A second dog tore it / The first dog tore it / Alex fell over
++ No me lo vas a creer. = You're not going to believe this. | Buys you everyone's attention for the next two minutes.
++ Iba caminando cuando… = I was walking when … | Background in motion, then "cuando" plus the event.
++ De repente… = Suddenly … | The hinge of any story. Pause just before you say it.
++ Total, que… = Anyway, in the end … | Skips the boring middle and lands the ending.
++ ¿Y luego? = And then? | What a good listener says. If you're the one listening, use it.
+! The shape of a story | Hook (no me lo vas a creer), background in the imperfect (iba, estaba), surprise in the preterite (saltó), ending with "total, que…". With those four parts a dog and a corn cob are enough.
+g {Estaba|Estuve|Estoy} cocinando cuando se fue la luz. = I was cooking when the power went out. | The interrupted background is imperfect: estaba cocinando.
+g Iba tarde y {de repente|de pronto que|mientras} me encontré a Carmen. = I was late and suddenly I ran into Carmen. | "De repente" brings the event. "Mientras" is "while".
+g Total, {que|de que|cual} perdimos el camión. = Anyway, we missed the bus. | "Total, que…" is the fixed form.
+s Start a story: you were sleeping when the phone rang. = Estaba durmiendo cuando sonó el teléfono / Yo estaba durmiendo cuando sonó el teléfono / Estaba dormido cuando sonó el teléfono / Estaba dormida cuando sonó el teléfono
+s Wrap up a long story: in the end, you arrived two hours late. = Total, que llegué dos horas tarde / Total, llegué dos horas tarde / Al final llegué dos horas tarde
+I: ¡Por fin llegas! ¿Dónde andabas? = You're here at last! Where were you?
+> (Hook her) Uy, no me lo vas a creer. ~ She's already sitting down to listen. / Ayer hubo un problema en el metro. ~ Fine as a report. For a story, make her curious first. / No lo creo. ~ "I don't think so". The hook is "no me lo vas a creer".
+I: A ver, cuenta, cuenta. = Go on, tell me.
+> (Set the scene) Venía en el metro, medio dormido, cuando se subió un señor con un gallo. ~ Background, detail, and a rooster. She's all yours. / Vine en el metro y un señor se subía con un gallo. ~ The film and the photo are swapped. "Venía" for background, "se subió" for the event. / En el metro hay señores y gallos. ~ This describes the metro in general. Tell the one time.
+I: ¿Un gallo? ¿Vivo? = A rooster? Alive?
+> (Build to the surprise) Vivísimo. Y de repente se cerraron las puertas y el gallo se soltó. ~ "De repente" exactly where the story turns. / Sí. Total, que llegué tarde. ~ You jumped to the ending and skipped the good bit. / Sí, los gallos son animales muy interesantes. ~ She wants the story, not the documentary.
+I: ¡No! ¿Y luego? = No! And then?
+> (Land it) Total, que acabamos todos persiguiendo al gallo hasta Pantitlán. ~ "Total, que acabamos…" is a perfect landing. / Y luego, y luego, y luego fui a casa. ~ An ending should land, not run out of steam. / Fin. ~ She'll throw a cushion at you.
+I: Parce, a ti te pasan unas cosas… = Friend, the things that happen to you…
+t You are Inés, Alex's flatmate and a very good listener. Alex arrives home late with a story. React, ask "¿y luego?", and then tell a short funny story of your own from Medellín. | Hook her / Set the scene and build a surprise / Finish the story / React to hers
+
+# b1-02 | ¡No me digas! | Listen like you mean it | cafe
+can Show interest, react to news and keep someone talking
+scene Valeria has had an unbelievable day at the newspaper. She doesn't need advice. She needs an audience.
+V: Hoy mi jefe se quedó encerrado en el elevador. = Today my boss got stuck in the lift.
+^T: ¡No me digas! ¿Cuánto tiempo? = No way! For how long?
+V: Dos horas. Con la directora del periódico. = Two hours. With the head of the newspaper.
+T: ¡Híjole! ¿Y se llevan bien? = Yikes! And do they get on?
+V: Para nada. Llevan un año sin hablarse. = Not at all. They haven't spoken for a year.
+T: ¡Qué fuerte! ¿Y qué pasó cuando salieron? = Wow! And what happened when they got out?
+V: Pues salieron muertos de la risa. = Well, they came out dying of laughter.
+^T: ¿En serio? ¿Y eso? = Seriously? How come?
+V: Nadie sabe. Y mañana comen juntos. = Nobody knows. And tomorrow they're having lunch together.
+T: Con razón me escribiste diez mensajes. = No wonder you sent me ten messages.
+? Why was the lift a problem? = The two people in it weren't speaking / It fell two floors / The boss is afraid of lifts
+? How did they come out? = Laughing / Shouting / In silence
++ ¡No me digas! = You don't say! | Literally "don't tell me", and it means "tell me more".
++ ¡Híjole! = Yikes! / Wow! | Pure Mexico. Bad news, big numbers, close calls.
++ ¿Y eso? = How come? | Two words that ask for the whole explanation.
++ ¿En serio? = Seriously? | Keep the tone curious. Flat, it sounds like you doubt them.
++ Con razón. = No wonder. | Shows you've joined the dots. Proof you were listening.
+! Listening out loud | In Spanish, silent listening can feel cold. Drop in "ajá", "claro", "no me digas", "¿y luego?" while they talk. It isn't interrupting. It's how people know you're still there.
+g ¿Te vas a Chile? ¿Y {eso|esto|ese}? = You're off to Chile? How come? | The fixed question is "¿y eso?".
+g Llevan un año {sin|no|nada} hablarse. = They haven't spoken for a year. | "Llevar" plus time plus "sin" plus verb.
+g No dormiste. {Con razón|Por razón|Tienes razón} estás así. = You didn't sleep. No wonder you're like this. | "Con razón" is no wonder. "Tienes razón" is you're right.
+s A friend says "Me ofrecieron trabajo en Japón". React with surprise and ask how come. = ¡No me digas! ¿Y eso? / ¿En serio? ¿Y eso? / ¡No me digas! / ¿En serio?
+s Someone tired tells you they've worked twelve days straight. Say: no wonder you're tired. = Con razón estás cansado / Con razón estás cansada / Con razón tienes sueño / Con razón
+M: Oye, ayer me escribió mi ex. = Hey, my ex wrote to me yesterday.
+> (Get him talking) ¡No me digas! ¿Y qué quería? ~ Reaction plus question. He'll talk for ten minutes. / No le contestes. ~ That's advice, and he hasn't told you the story yet. / Yo también tengo una ex. ~ This moves the spotlight to you before he's begun.
+M: Que nos viéramos. Después de tres años. = To meet up. After three years.
+> (React to the three years) ¿Tres años? ¡Qué fuerte! ~ You picked the detail that matters and handed it back. / ¡Qué padre! ~ Is it, though? Read his face first. / Tres años son treinta y seis meses. ~ Correct. Never do this again.
+M: Y resulta que se casa en marzo. = And it turns out she's getting married in March.
+> (Didn't see that coming) ¡Híjole! ¿Y tú cómo estás? ~ Shock, then care. That's friendship. / ¡Felicidades! ~ To him? Think about whose news this is. / Con razón. ~ "No wonder" only works if something has just been explained.
+M: Bien, creo. Quería invitarme a la boda. Por eso amanecí haciendo pan. = Fine, I think. She wanted to invite me to the wedding. That's why I was baking at dawn.
+> (Join the dots) Con razón hay veinte panes en la mesa. ~ You connected the story to what's in front of you. He laughs. / ¿Qué pan? ~ The twenty loaves right there. / Deberías dormir más. ~ Sensible, and it closes the door he just opened.
+M: Llévate cinco, por favor. = Please take five.
+t You are Mateo and you have big personal news to tell Alex: a TV cooking show has called you. Reveal it bit by bit, only giving more when Alex reacts or asks. | React to each piece of news / Ask follow-up questions / Link two things he said
+
+# b1-03 | Yo que tú | Give advice without bossing | dado
+can Offer advice gently, suggest options and ask what someone wants
+scene Inés has been offered a hospital placement in Monterrey. She has eaten half a cake thinking about it.
+I: No sé qué hacer. Si acepto, me voy seis meses. = I don't know what to do. If I accept, I'm gone for six months.
+T: ¿Y tú qué quieres? = And what do you want?
+I: Quiero ir, pero me da miedo empezar de cero otra vez. = I want to go, but I'm scared of starting from scratch again.
+^T: Te entiendo. Yo que tú, hablaba con alguien del hospital. = I get it. If I were you, I'd talk to someone from the hospital.
+I: ¿Para qué? = What for?
+T: Para saber cómo es el ambiente. Podrías ir un fin de semana antes. = To find out what it's like there. You could go for a weekend first.
+I: Eso no lo había pensado. = I hadn't thought of that.
+^T: ¿Y si les pides una semana para decidir? = What if you ask them for a week to decide?
+I: ¿Tú crees que me la den? = Do you think they'd give it to me?
+T: Claro. Lo peor que puede pasar es que te digan que no. = Of course. The worst that can happen is they say no.
+I: Ay, gracias. ¿Quieres pastel? Queda poco. = Oh, thank you. Do you want cake? There's not much left.
+? What scares Inés? = Starting from zero again / The work itself / Telling her family
+? What does Alex suggest she ask for? = A week to decide / More money / A shorter placement
++ Yo que tú… = If I were you … | Colloquial Spanish follows it with "hablaba" or "hablaría". Both are fine.
++ Podrías… = You could … | An option, not an order.
++ ¿Y si…? = What if …? | Lets the idea be theirs: ¿y si lo piensas mañana?
++ Te entiendo. = I get it. | Say this before any advice at all.
++ Lo peor que puede pasar es que… = The worst that can happen is … | Shrinks a fear to its real size. The verb after it is subjunctive: que te digan.
+! Ask before you fix | "¿Y tú qué quieres?" is often the best advice there is. "Tienes que…" and "debes…" can sound like a parent. "Podrías" and "yo que tú" leave the decision with them.
+g Yo que {tú|ti|te}, no lo compraba. = If I were you, I wouldn't buy it. | "Yo que tú": I, in place of you.
+g {Podrías|Debes|Tienes que} hablar con ella, si quieres. = You could talk to her, if you want. | "Podrías" matches the softness of "si quieres".
+g ¿Y {si|sí|que} vamos juntos? = What if we go together? | "Si" without an accent is "if".
+s Tell a friend: if I were you, I'd sleep on it (think about it tomorrow). = Yo que tú, lo pensaba mañana / Yo que tú, lo pensaría mañana / Yo que tú lo pensaría con calma / Yo que tú, lo pensaba con calma
+s Suggest, with "what if", that she calls her mum. = ¿Y si llamas a tu mamá? / ¿Y si le llamas a tu mamá? / ¿Y si hablas con tu mamá?
+V: Mi hermano me pidió dinero otra vez. Ya van tres. = My brother asked me for money again. That's three times now.
+> (Empathy first) Uf, qué difícil. ¿Y tú cómo te sientes con eso? ~ She'll now tell you the real problem. / No le prestes. ~ Maybe right, but you've given a verdict before hearing the case. / ¿Cuánto dinero? ~ She may tell you, but it's the least important part.
+V: Mal. No quiero pelear, pero tampoco quiero ser su banco. = Bad. I don't want to fight, but I don't want to be his bank either.
+> (Offer gentle advice) Yo que tú, le decía exactamente eso. ~ You gave her own words back to her. Brilliant. / Tienes que decirle que no. ~ "Tienes que" pushes. She needs to choose it. / Yo que ti, le decía eso. ~ Good idea, small slip: "yo que tú".
+V: ¿Que no quiero ser su banco? Se va a ofender. = That I don't want to be his bank? He'll be offended.
+> (Offer an option) ¿Y si le ofreces ayuda para buscar trabajo? ~ An alternative to money, offered as a question. / Pues que se ofenda. ~ Satisfying to say, hard to live with at Christmas. / Y sí le ofreces ayuda. ~ That accent turns "what if" into "and yes, you do offer".
+V: Mmm, eso puede funcionar. = Hmm, that could work.
+> (Shrink the fear) Lo peor que puede pasar es que te diga que no. ~ Subjunctive after "es que", and a calm ending. / Lo peor que puede pasar es que te deja de hablar para siempre. ~ Not helping! And it needs the subjunctive: "deje". / Seguro que funciona. ~ You can't promise that, and she knows it.
+V: Tienes razón. Le llamo mañana. = You're right. I'll call him tomorrow.
+t You are Valeria. You've been offered a better-paid job at a gossip magazine and you're torn. Share worries one by one. If Alex gives orders too soon, get a bit defensive. If Alex asks good questions, open up. | Ask what she wants / Give advice with "yo que tú" / Offer an option with "¿y si…?"
+
+# b1-04 | Espero que te vaya bien | Wish people well | flor
+can Express hopes, wishes and worries about other people
+scene Inés's suitcase is by the door. The taxi to the bus station is five minutes away.
+C: ¿Llevas suéter? En Monterrey hace frío en enero. = Have you got a jumper? It's cold in Monterrey in January.
+I: Llevo tres, doña Carmen. = I've got three, doña Carmen.
+^T: Espero que te vaya muy bien. = I hope it goes really well for you.
+I: Gracias. Ojalá que la gente sea buena onda. = Thanks. I hope the people are nice.
+C: Quiero que me llames cuando llegues. = I want you to call me when you arrive.
+I: Se lo prometo. = I promise.
+T: Y no te preocupes por tu planta. Yo la riego. = And don't worry about your plant. I'll water it.
+I: ¡Me alegra que alguien la quiera! = I'm glad somebody loves it!
+^C: Que te cuides mucho, hija. = Take good care of yourself, my girl.
+I: No lloren, que lloro yo. Son seis meses. = Don't cry or I'll cry. It's six months.
+C: Yo no estoy llorando. Es la cebolla. = I'm not crying. It's the onion.
+? What does Carmen want? = A call when Inés arrives / Three jumpers / For Inés to stay
+? Is there really an onion? = Probably not, she's crying / Yes, she's cooking / Yes, for the journey
++ Espero que te vaya bien. = I hope it goes well for you. | "Espero que" plus the subjunctive: vaya, sea, tenga.
++ Ojalá… = I really hope … | From Arabic "God willing". Always subjunctive: ojalá venga.
++ Que te cuides. = Take care. | "Que" plus subjunctive is a small gift: que descanses, que te mejores, que tengas buen viaje.
++ Quiero que me llames. = I want you to call me. | Two different people, so "que" plus subjunctive. Never "quiero te llamar".
++ Me alegra que… = I'm glad that … | Feelings about what others do also take the subjunctive.
+! One person or two? | "Quiero viajar": I want, I travel. One person, plain verb. "Quiero que viajes": I want, you travel. Two people, subjunctive. When your wish is about somebody else, the verb changes.
+g Ojalá {llegues|llegas|llegar} a tiempo. = I hope you arrive on time. | "Ojalá" always takes the subjunctive.
+g Quiero {que vengas|que vienes|te venir} a la fiesta. = I want you to come to the party. | Two people: que + subjunctive.
+g Espero {encontrar|que encuentre yo|que encontrar} trabajo pronto. = I hope to find work soon. | Same person hoping and finding: plain verb.
+s A friend is ill. Wish them a quick recovery with "que". = Que te mejores / Que te mejores pronto / ¡Que te mejores!
+s Tell Mateo you hope the restaurant does well. = Espero que le vaya bien al restaurante / Espero que te vaya bien con el restaurante / Ojalá le vaya bien al restaurante / Ojalá que le vaya bien al restaurante
+M: Mañana tengo la entrevista con el banco para el préstamo. Casi no dormí. = Tomorrow I have the interview with the bank about the loan. I hardly slept.
+> (Wish him luck) Espero que te vaya muy bien. ~ Warm and correct. / Espero que te va muy bien. ~ After "espero que" the verb changes: vaya. / Espero ir muy bien. ~ That's hoping things go well for you, not for him.
+M: Gracias. Ojalá me escuchen. = Thanks. I hope they listen to me.
+> (Encourage him, you're glad he's trying) Me alegra que lo intentes. ~ A feeling about what he does: subjunctive. / Me alegra que lo intentas. ~ Nearly. After "me alegra que": intentes. / Me alegro de escuchar. ~ That's about you. Point it at him.
+M: ¿Me acompañas? Aunque sea hasta la puerta. = Will you come with me? Even just to the door.
+> (Of course. What time does he want you to arrive?) Claro. ¿A qué hora quieres que llegue? ~ He wants, you arrive: two people. / Claro. ¿A qué hora quieres llegar yo? ~ The second person needs "que": quieres que llegue. / Claro. ¿A qué hora quieres llegar? ~ That only asks about him.
+M: A las nueve. Y dile a mi abuela que no me haga caldo de la suerte. = At nine. And tell my grandmother not to make me lucky broth.
+> (Send him to bed with a wish) Se lo digo. ¡Que descanses! ~ "Que descanses" is a tidy "sleep well". / Se lo digo. ¡Que descansas! ~ "Que descanses", with an -e. / Se lo digo. ¡Descansé! ~ That accent means you've already rested.
+M: Lo voy a intentar. Gracias, de verdad. = I'll try. Thanks, really.
+t You are Doña Carmen. Your grandson Mateo has an important bank meeting tomorrow and you're worried. You share hopes and fears with Alex. Alex uses "usted" with you. | Say what you hope will happen / Reassure her / Wish her a good night
+
+# b1-05 | No estoy tan de acuerdo | Disagree and stay friends | domino
+can Give an opinion, disagree politely and concede a point
+scene Ramiro has announced, over dominoes, that nobody knows how to talk any more because of phones.
+R: La gente ya no conversa. Puro celular. = People don't talk any more. It's all phones.
+^T: No estoy tan de acuerdo, don Ramiro. = I don't quite agree, don Ramiro.
+R: ¿Ah, no? Mira esa mesa. Cuatro personas, cuatro pantallas. = Oh, no? Look at that table. Four people, four screens.
+T: Es cierto, pero a lo mejor están hablando con alguien que vive lejos. = That's true, but maybe they're talking to someone who lives far away.
+R: Eso no es hablar. Eso es escribir con los pulgares. = That's not talking. That's writing with your thumbs.
+T: Yo hablo con mi hermano así. Si no, no sabría nada de él. = That's how I talk to my brother. Otherwise I wouldn't know anything about him.
+R: Mmm. En eso tienes razón. = Hmm. You're right about that.
+^T: Y usted también tiene razón en algo. = And you're right about something too.
+R: ¿En qué? = About what?
+T: En la comida sí deberíamos guardarlo. = At meals we really should put it away.
+R: ¡Mateo! ¡Un café para mi amigo, que ya aprendió a pensar! = Mateo! A coffee for my friend, who has learned to think!
+? What's Alex's best argument? = It's how Alex keeps up with a brother far away / Ramiro has a phone too / Phones are cheaper than coffee
+? Where do they agree? = No phones at the table / Phones are always bad / Writing isn't talking
++ No estoy tan de acuerdo. = I don't quite agree. | "Tan" turns the volume down. Without it, the sentence is flat and firm.
++ Es cierto, pero… = That's true, but … | Accept something real first. Then your "but" gets heard.
++ En eso tienes razón. = You're right about that. | Gives them one point without giving away the match.
++ A lo mejor… = Maybe … | More spoken than "quizás", and it takes a normal verb: a lo mejor viene.
++ Yo lo veo de otra manera. = I see it differently. | Disagrees with the idea and leaves the person alone.
+! Disagreement is affection | At a Mexican table, arguing about football, food or phones is a way of enjoying each other. What cools the room is "estás mal" (you're wrong). "Yo lo veo de otra manera" keeps the coffee coming.
+g {Es cierto|Está cierto|Eres cierto}, pero hay otra razón. = That's true, but there's another reason. | "Es cierto": it is true.
+g A lo mejor {tienes|tengas|tener} razón. = Maybe you're right. | "A lo mejor" goes with the ordinary present.
+g No creo que {sea|es|está} tan grave. = I don't think it's that serious. | "No creo que" takes the subjunctive. "Creo que" does not.
+s Say you don't quite agree. = No estoy tan de acuerdo / No estoy muy de acuerdo / No estoy del todo de acuerdo
+s Admit she's right about that. = En eso tienes razón / Tienes razón en eso / En eso sí tienes razón
+V: Yo digo que los turistas están arruinando el barrio. = I say tourists are ruining the neighbourhood.
+> (You see her point but don't fully agree) Es cierto que los precios subieron, pero no creo que sea solo por eso. ~ Concession, then doubt, with the subjunctive in place. / Estás mal. ~ In four syllables you've turned a chat into a fight. / Sí, tienes toda la razón. ~ Polite, but it isn't what you think, and the chat dies there.
+V: ¿Entonces por qué? = Then why?
+> (Offer another cause, tentatively) A lo mejor también es porque casi no construyen vivienda barata. ~ "A lo mejor también" adds an idea without cancelling hers. / Es obvio que es por la vivienda. ~ "Es obvio" tells her she should have known. / A lo mejor sea la vivienda. ~ "A lo mejor" takes the normal verb: "es".
+V: Bueno, eso influye. Pero cierran una fonda cada mes. = Well, that's a factor. But a little restaurant closes every month.
+> (Give her that point) En eso tienes razón. Es muy triste. ~ You gave ground honestly. Now she'll listen to the rest. / En eso tengo razón. ~ You've just congratulated yourself. / Pero hay fondas nuevas. ~ You skipped her point. Grant it first.
+V: ¿Y qué harías tú? = And what would you do?
+> (Say how you see it) Yo empezaría por hablar con los vecinos. ~ A conditional and a concrete first step. / Yo empezaba por hablé con los vecinos. ~ After "por" use the plain verb: "por hablar". / No es mi problema. ~ You live here now. It is, a bit.
+V: Mira, ese es un buen tema para un reportaje. = Look at that, there's a good subject for an article.
+t You are Don Ramiro, a retired teacher who loves arguing for sport. Pick a provocative everyday opinion (about music, football, food or young people) and defend it. Concede a point only when Alex makes a good argument. | Disagree politely / Concede something / Give a reason with an example
+
+# b1-06 | Cuénteme de usted | Do well in a job interview | maletin
+can Talk about your experience, strengths and gaps in a formal conversation
+scene Valeria's newspaper needs a photographer. Her editor, Lic. Ortega, has fifteen minutes.
+Y(Ortega): Siéntese, por favor. Cuénteme un poco de usted. = Sit down, please. Tell me a bit about yourself.
+T: Con gusto. Llevo seis años trabajando como fotógrafo. = With pleasure. I've been working as a photographer for six years.
+Y(Ortega): ¿Y en prensa? = And in the press?
+^T: En prensa, no tanto, pero he hecho muchos retratos. = In the press, not so much, but I've done a lot of portraits.
+Y(Ortega): ¿Por qué quiere trabajar con nosotros? = Why do you want to work with us?
+T: Porque ustedes cuentan historias de barrio, y es lo que más me interesa. = Because you tell neighbourhood stories, and that's what interests me most.
+Y(Ortega): ¿Y cuál diría que es su punto débil? = And what would you say is your weak point?
+^T: A veces me cuesta trabajo decir que no. = Sometimes I find it hard to say no.
+Y(Ortega): Aquí eso es peligroso. ¿Tiene alguna pregunta? = That's dangerous here. Do you have any questions?
+T: Sí. ¿Cómo es un día normal en el equipo? = Yes. What's a normal day like on the team?
+Y(Ortega): No hay días normales. ¿Puede empezar el lunes? = There are no normal days. Can you start on Monday?
+? What's Alex's experience? = Six years, mostly portraits / Six years in the press / None, but keen
+? Why does Alex want this job? = The paper tells neighbourhood stories / It pays well / Valeria insisted
++ Llevo seis años trabajando como… = I've been working as … for six years. | "Llevar" plus time plus -ando/-iendo. The tidiest way to state experience.
++ Me cuesta trabajo… = I find it hard to … | Honest without drama. Follow with a verb.
++ Es lo que más me interesa. = It's what interests me most. | "Lo que" is "the thing that". Very useful for opinions.
++ Cuénteme de usted. = Tell me about yourself. | To a friend: cuéntame de ti.
++ ¿Tiene alguna pregunta? = Do you have any questions? | Always have one ready. "No, ninguna" sounds uninterested.
+! Admit the gap, then build the bridge | "En prensa no tanto, pero he hecho muchos retratos." First the honest gap, then "pero" and what you do bring. Interviewers trust the second half more because you gave them the first.
+g {Llevo|Tengo|Estoy} tres años viviendo aquí. = I've been living here for three years. | "Llevar" plus time plus -iendo.
+g Me {cuesta|cuesto|cuestan} trabajo levantarme temprano. = I find it hard to get up early. | The activity is the subject: cuesta.
+g Eso es {lo que|que|lo cual que} más me gusta. = That's what I like most. | "Lo que" is "the thing that".
+s Say you've been studying Spanish for two years. = Llevo dos años estudiando español / Llevo estudiando español dos años / Hace dos años que estudio español
+s Say you find it hard to speak in public. = Me cuesta trabajo hablar en público / Me cuesta hablar en público
+X(Entrevistador): Buenas tardes. Hábleme de su experiencia. = Good afternoon. Tell me about your experience.
+> (Four years in restaurants) Llevo cuatro años trabajando en restaurantes. ~ One clean line with everything in it. / Tengo trabajando cuatro años restaurantes. ~ Mexicans do say "tengo cuatro años trabajando en…", but the order and the "en" matter. / Soy cuatro años en restaurantes. ~ Time spent takes "llevo".
+X(Entrevistador): Pero nunca ha sido gerente, ¿verdad? = But you've never been a manager, right?
+> (Admit it, build the bridge) Gerente como tal, no, pero he coordinado equipos de diez personas. ~ Honest, then strong. "Como tal" means "as such". / No, nunca. ~ True, but you stopped before the bridge. / Sí, claro. ~ He has your CV in his hand.
+X(Entrevistador): ¿Y qué hace cuando dos empleados se pelean? = And what do you do when two employees argue?
+> (Explain your approach) Primero escucho a cada uno por separado y luego los siento a hablar. ~ Two clear steps. Easy to picture you doing it. / Eso no pasa nunca. ~ He has met human beings before. / Me peleo también. ~ Memorable, but not hired.
+X(Entrevistador): Muy bien. ¿Alguna pregunta para mí? = Very good. Any questions for me?
+> (Ask something real) Sí. ¿Qué es lo que más le gusta de trabajar aquí? ~ He'll remember you as the one who asked him something. / No, ninguna, gracias. ~ It sounds like you've stopped being interested. / ¿Cuántas vacaciones dan? ~ Fair question, wrong moment. Save it for the offer.
+X(Entrevistador): Buena pregunta. Nadie me la había hecho. = Good question. Nobody's ever asked me that.
+t You are Licenciada Ortega, a brisk newspaper editor interviewing Alex. Use "usted". Ask about experience, motivation, a weak point, and how Alex handled a problem. Push once on a vague answer. | Describe your experience with "llevo…" / Admit a gap and build a bridge / Ask her a good question
+
+# b1-07 | Te debo una disculpa | Apologise and make it right | taza
+can Take responsibility, explain without excuses and repair things
+scene You forgot Mateo's tasting dinner. He cooked for eight. There were seven.
+T: Mateo, ¿tienes un minuto? = Mateo, do you have a minute?
+M: Estoy ocupado. = I'm busy.
+^T: Te debo una disculpa. Se me olvidó tu cena. = I owe you an apology. I forgot your dinner.
+M: Se te olvidó. = You forgot.
+T: Sí. No tengo excusa. Tenía que haberte llamado. = Yes. I have no excuse. I should have called you.
+M: No fue por la comida, ¿sabes? Fue porque quería tu opinión. = It wasn't about the food, you know? It was because I wanted your opinion.
+T: Lo sé, y me siento fatal. ¿Cómo lo puedo arreglar? = I know, and I feel terrible. How can I make it right?
+M: Bueno… sobró mole. = Well… there's mole left over.
+^T: Me lo como todo y te digo la verdad. = I'll eat it all and tell you the truth.
+M: ¿Toda la verdad? = The whole truth?
+T: Aunque duela. = Even if it hurts.
+M: Siéntate, pues. = Sit down, then.
+? What really hurt Mateo? = He wanted Alex's opinion / The food went to waste / Alex lied to him
+? How does Alex make up for it? = By trying the food and being honest / By paying for dinner / By cooking for him
++ Te debo una disculpa. = I owe you an apology. | Stronger than "perdón". You're saying it matters.
++ No tengo excusa. = I have no excuse. | Rare, disarming, and it ends most fights.
++ Tenía que haberte llamado. = I should have called you. | "Tenía que haber" plus the participle, for things you didn't do. "Debí llamarte" also works.
++ ¿Cómo lo puedo arreglar? = How can I make it right? | An offer to act, not only to feel bad.
++ No te preocupes, ya pasó. = Don't worry, it's over. | How you accept an apology.
+! The "but" that cancels it | "Perdón, pero tenía mucho trabajo" is an excuse in an apology's clothes. Say what you did, say you're sorry, offer to fix it. Explain only if they ask why.
+g Te {debo|doy|tengo} una disculpa. = I owe you an apology. | "Deber" is to owe.
+g Tenía que {haber|haberte|he} llegado antes. = I should have arrived earlier. | "Haber" plus participle: haber llegado.
+g Me siento {fatal|fatalmente|mala}. = I feel terrible. | "Sentirse" goes with an adjective.
+s Tell a friend you should have told them. = Tenía que haberte dicho / Debí decirte / Tenía que habértelo dicho / Debí habértelo dicho / Debí decírtelo
+s Ask how you can make it right. = ¿Cómo lo puedo arreglar? / ¿Cómo puedo arreglarlo? / ¿Qué puedo hacer para arreglarlo?
+V: Publicaste mi foto sin preguntarme. = You posted my photo without asking me.
+> (Own it) Tienes razón. Te debo una disculpa. ~ You agreed with the fact before anything else. / Perdón, pero salías muy bien. ~ That "pero" just erased the apology. / Perdón si te molestó. ~ "Sorry if" suggests the problem is her reaction.
+V: No es la foto. Es que no me preguntaste. = It's not the photo. It's that you didn't ask.
+> (Show you got the point) Lo sé. Tenía que haberte preguntado. ~ You named the exact thing she named. / Entonces, ¿te gustó la foto? ~ She just said it's not about the photo. / Tengo que preguntarte. ~ That's present. You need "tenía que haberte preguntado".
+V: Pues sí. = Well, yes.
+> (Offer to fix it) La borro ahorita. ¿Hay algo más que pueda hacer? ~ Action first, then an open door. / ¿Ya estás contenta? ~ That sounds like you're the one who's annoyed. / No lo vuelvo a hacer nunca, soy la peor persona. ~ Now she has to comfort you.
+V: Con eso está bien. Y no pongas esa cara. = That's fine. And don't make that face.
+> (Accept it lightly) Gracias por decírmelo. ~ Thanking someone for being honest makes the next hard talk easier. / Esta es mi cara. ~ Actually, she might laugh. But the thank-you lasts longer. / Ya pasó. ~ That's hers to say, not yours.
+V: Ya pasó. ¿Un café? = It's over. Coffee?
+t You are Inés. Alex killed your favourite plant while you were in Monterrey and hasn't told you yet. You're visiting this weekend. You're hurt less by the plant than by the silence. If Alex makes excuses, stay cool. | Admit what happened / Apologise without a "pero" / Offer to make it right
+
+# b1-08 | Me saca de quicio | Say how you feel, and why | chile
+can Name emotions precisely and say what causes them
+scene Half past eleven at night. The upstairs neighbour has started drilling. Again.
+^T: No aguanto más. Ese ruido me saca de quicio. = I can't take any more. That noise drives me crazy.
+C: A mí me pone nerviosa. Pero más me preocupa él. = It makes me nervous. But I'm more worried about him.
+T: ¿Le preocupa? ¿Por qué? = You're worried? Why?
+C: Se quedó viudo en octubre. Desde entonces arregla cosas de noche. = He was widowed in October. Since then he fixes things at night.
+T: Ay… No tenía idea. Ahora me da pena haberme quejado. = Oh… I had no idea. Now I feel bad for complaining.
+C: Es normal enojarse. No sabías. = It's normal to get angry. You didn't know.
+^T: Me da tristeza pensar que está solo. = It makes me sad to think he's alone.
+C: Mañana le voy a llevar caldo. ¿Me acompañas? = I'm going to take him some soup tomorrow. Will you come with me?
+T: Claro. Y le puedo pedir que me enseñe a usar el taladro. = Of course. And I can ask him to teach me to use the drill.
+C: De día, por favor. = In the daytime, please.
+? Why does the neighbour drill at night? = He's lonely since his wife died / He works during the day / He wants to annoy them
+? What's the plan? = Soup and company / A formal complaint / Calling the landlord
++ Me saca de quicio. = It drives me crazy. | Literally "it takes me off my hinges", like a door.
++ Me pone nervioso. = It makes me nervous. | "Me pone" plus an adjective: me pone triste, me pone de buenas.
++ Me da pena. = I feel embarrassed / I feel bad. | In Mexico mostly shyness or embarrassment. In Spain it's sadness or pity. A classic mix-up.
++ No aguanto más. = I can't take any more. | For noise, heat, pain or a very long meeting.
++ Me da tristeza que… = It makes me sad that … | "Me da" plus a noun: me da rabia, me da miedo, me da gusto. After "que", subjunctive.
+! It affects me | English says "I am annoyed". Spanish prefers "it annoys me": me molesta, me da rabia, me pone triste. The cause goes first and you receive it. That also makes it softer than accusing someone.
+g Me {pone|pongo|ponen} nervioso hablar por teléfono. = Talking on the phone makes me nervous. | The activity does it to you: pone.
+g Me da mucha {rabia|rabioso|enojada} que mientan. = It makes me furious when people lie. | "Me da" plus a noun.
+g Me molesta que {llegues|llegas|llegar} tarde. = It bothers me that you arrive late. | An emotion about another person: subjunctive.
+s Say that traffic drives you crazy. = El tráfico me saca de quicio / Me saca de quicio el tráfico
+s Say it makes you happy that they came. = Me da gusto que vinieran / Me da gusto que hayan venido / Me alegra que hayan venido / Me da mucho gusto que hayan venido / Me pone feliz que hayan venido
+I: ¿Qué te pasa? Llegaste con una cara… = What's wrong? You came in with such a face…
+> (Your boss drives you crazy) Mi jefa me saca de quicio. ~ Strong, idiomatic, and she'll want to know why. / Saco de quicio a mi jefa. ~ That says you drive your boss crazy. Possible! / Mi jefa es quicio. ~ The idiom needs the whole phrase: "me saca de quicio".
+I: Uy. ¿Qué hizo? = Oh dear. What did she do?
+> (She changes everything at the last minute, and it makes you furious) Me da rabia que cambie todo a última hora. ~ "Me da rabia que" plus the subjunctive. Textbook. / Me da rabia que cambia todo a última hora. ~ So close: after "me da rabia que", cambie. / Soy rabia por los cambios. ~ "I am rage". Metal, but no.
+I: ¿Y se lo has dicho? = And have you told her?
+> (No, you feel embarrassed) No, me da pena. ~ Mexican "pena": shyness. She's Colombian and says it all day too. / No, estoy embarazado. ~ The famous trap. "Embarazada" means pregnant. / No, me da igual. ~ "I don't care", but you clearly do.
+I: Podrías decírselo sin pelear. = You could tell her without a fight.
+> (Try it: "it's hard for me when plans change") Sí: "Se me complica mucho cuando cambian los planes". ~ You described the effect, not her character. She can hear that. / Sí: "Usted siempre cambia todo". ~ "Siempre" and "usted" together sound like a trial. / Sí: "Ya no aguanto a usted". ~ That's a resignation letter.
+I: ¡Eso! Perfecto. Ensáyalo conmigo. = That's it! Perfect. Practise it with me.
+t You are Mateo. You notice that Alex is upset today. Ask gentle questions to find out what's wrong and share something that stresses you too. | Say what's bothering you and why / Name two different emotions / Respond with sympathy to his problem
+
+# b1-09 | ¿Y si abrimos de noche? | Pitch an idea and improve it together | foco
+can Propose ideas, react to them, and build on someone else's
+scene Fewer customers every month. Mateo has called a meeting: four people, one notebook, a plate of churros.
+M: Necesitamos ideas. No hay ideas malas. = We need ideas. There are no bad ideas.
+R: ¿Y si quitamos la música? = What if we get rid of the music?
+M: Bueno, casi no hay ideas malas. = Well, there are almost no bad ideas.
+^T: Se me ocurre algo. ¿Y si abrimos los jueves de noche? = I've got an idea. What if we open on Thursday nights?
+V: Me gusta. ¿Para cenar? = I like it. For dinner?
+T: Para cenar y platicar. Una mesa larga, gente que no se conoce. = For dinner and talking. One long table, people who don't know each other.
+M: ¿Con desconocidos? No sé si la gente se anime. = With strangers? I don't know if people would go for it.
+V: Podríamos poner un tema cada semana. Así es más fácil. = We could have a topic each week. That makes it easier.
+^T: ¡Claro! Y que cada quien traiga una historia. = Of course! And everyone brings a story.
+R: Yo podría hacer las preguntas. = I could ask the questions.
+M: Don Ramiro, usted nació para eso. = Don Ramiro, you were born for that.
+? What's Alex's idea? = One long table for strangers to dine and talk / Live music on Thursdays / Cheaper dinners
+? What does Valeria add? = A topic each week / A guest list / Free drinks
++ Se me ocurre algo. = I've got an idea. | Literally "something occurs to me". You can say "se me ocurre que…" and carry on.
++ ¿Y si abrimos los jueves? = What if we open on Thursdays? | Present for a realistic idea. "¿Y si abriéramos…?" is dreamier.
++ Podríamos… = We could … | Puts the idea on the table for everyone.
++ No sé si la gente se anime. = I don't know if people would go for it. | "Animarse" is to get up the nerve or the enthusiasm.
++ Que cada quien traiga… = Let everyone bring … | "Que" plus subjunctive to assign something to others.
+! Yes, and | To build an idea, add before you subtract: "¡claro! Y además…", "me gusta, y podríamos…". If you have a doubt, voice it as a question: "¿y cómo haríamos con…?". An idea survives a question better than a "no".
+g Se me {ocurre|ocurro|ocurren} una idea. = I've got an idea. | The idea is the subject: ocurre.
+g {Podríamos|Podemos ya|Pudimos} pedirle ayuda a Lupe. = We could ask Lupe for help. | The conditional floats a possibility.
+g Que cada quien {pague|paga|pagar} lo suyo. = Let everyone pay for their own. | "Que" plus subjunctive to assign.
+s Suggest, with "what if", making a website. = ¿Y si hacemos una página? / ¿Y si hacemos una página web? / ¿Y si hacemos un sitio web? / ¿Y si hiciéramos una página web?
+s Say: we could invite the neighbours. = Podríamos invitar a los vecinos / Podemos invitar a los vecinos
+M: A ver, ¿qué cenamos el primer jueves? Yo pensaba en siete tiempos. = Right, what do we serve on the first Thursday? I was thinking seven courses.
+> (You love the energy but worry about time) Me gusta. ¿Y cómo haríamos para servir siete tiempos entre dos? ~ Your doubt came dressed as a question. He'll cut it to three by himself. / No, es demasiado. ~ Right, perhaps, but you've switched off his light. / Siete tiempos está perfecto. ~ You don't believe that, and you'll be the one washing up.
+M: Mmm… ¿y tres? = Hmm… and three?
+> (Yes, and add something) ¡Eso! Y el postre lo podría hacer doña Carmen. ~ "Yes, and". You gave the idea another pair of hands. / Bueno. ~ That's agreement with the energy of a wet towel. / Tres son menos que siete. ~ Correct.
+M: ¿Mi abuela? Va a querer mandar. = My grandmother? She'll want to be in charge.
+> (Have an idea about that) Se me ocurre algo: que ella escoja el tema. ~ Two structures from today in one line, and it solves the problem. / Me ocurro algo: ella escoge. ~ "Se me ocurre". The idea happens to you. / Que ella escoge el tema. ~ "Que" plus subjunctive: escoja.
+M: Va. ¿Y si no viene nadie? = OK. And what if nobody comes?
+> (Reassure him) Pues cenamos nosotros. Lo peor que puede pasar es que sobre mole. ~ You recycled "lo peor que puede pasar es que…" with a perfect subjunctive. / Va a venir todo el mundo. ~ Kind, but he'll be the one counting empty chairs. / Es verdad, a lo mejor nadie viene. ~ Honest to a fault.
+M: El mole nunca sobra. = There's never mole left over.
+t You are Mateo, planning the first Thursday dinner at La Sobremesa. You have wild, impractical ideas. Alex must build on the good parts and raise doubts kindly. | Pitch an idea with "¿y si…?" / Build on one of his ideas / Raise a doubt as a question
+
+# b1-10 | Me dijo que… | Pass on what someone said | globo
+can Report conversations, separate fact from rumour and keep a secret
+scene Something's going on in the building. Valeria heard it from the doorman, who heard it from the plumber.
+V: ¿Ya supiste? Dicen que van a vender el edificio. = Have you heard? They say the building's going to be sold.
+^T: ¿Quién te dijo eso? = Who told you that?
+V: El portero me contó que vino un señor de traje a medir todo. = The doorman told me a man in a suit came to measure everything.
+T: ¿Y qué le dijo? = And what did he say to him?
+V: Que era de una constructora, y que no dijera nada. = That he was from a construction company, and not to say anything.
+T: ¡Pues qué discreto el portero! = Well, how discreet of the doorman!
+V: ¿Doña Carmen sabe algo? = Does doña Carmen know anything?
+^T: Ayer me preguntó si había llegado una carta. = Yesterday she asked me if a letter had arrived.
+V: Uy. Entonces algo sabe. = Oh dear. Then she knows something.
+T: Mejor no digamos nada hasta saber bien. = We'd better not say anything until we know for sure.
+V: Mis labios están sellados. Bueno, se lo dije a Mateo. = My lips are sealed. Well, I told Mateo.
+? Who came to the building? = A man from a construction company / A buyer's family / A postman
+? What did Carmen ask about? = A letter / The doorman / The rent
++ ¿Ya supiste? = Have you heard? | The official opening of all gossip.
++ Dicen que… = They say that … | Reports a rumour and keeps your name off it.
++ Me contó que… = He told me that … | "Contar" for stories and news, "decir" for plain statements.
++ Me preguntó si… = She asked me if … | Yes/no questions become "si". Others keep their question word: me preguntó dónde.
++ No le digas a nadie. = Don't tell anyone. | Traditionally said to the fifth person.
+! Backing up one step | When you report, tenses step back: "Soy de una constructora" becomes "dijo que era de una constructora". "Va a llover" becomes "dijo que iba a llover". And an order becomes "que" plus past subjunctive: "no digas nada" turns into "que no dijera nada".
+g Inés dijo que {estaba|esté|estar} cansada. = Inés said she was tired. | "Estoy cansada" steps back to "estaba".
+g Me preguntó {si|que|sí} quería café. = He asked me if I wanted coffee. | A yes/no question is reported with "si".
+g Carmen me pidió que {comprara|compré|compraba} pan. = Carmen asked me to buy bread. | A reported request: past subjunctive.
+s Report this: Mateo said, "I'm busy". = Mateo dijo que estaba ocupado / Mateo me dijo que estaba ocupado / Me dijo que estaba ocupado / Dijo que estaba ocupado
+s Report this: Inés asked you, "Are you coming?" = Inés me preguntó si iba a ir / Inés me preguntó si venía / Me preguntó si iba / Inés me preguntó si iba / Me preguntó si venía
+M: Oye, ¿qué te dijo mi abuela en la mañana? = Hey, what did my grandmother tell you this morning?
+> (She asked if a letter had come) Me preguntó si había llegado una carta. ~ One step back in time, and "si" for the yes/no. / Me preguntó que llegó una carta. ~ A question is reported with "si": "si había llegado". / Me dijo: hola. ~ Technically a report.
+M: ¿Y estaba preocupada? = And was she worried?
+> (She said no, but she seemed it) Me dijo que no, pero se veía preocupada. ~ You separated what she said from what you saw. A journalist's habit. / Está muy preocupadísima por el edificio. ~ You're stating as fact something you only guessed. / Dicen que sí. ~ Who says? You were there.
+M: Valeria me contó lo del señor de traje. ¿Es verdad? = Valeria told me about the man in the suit. Is it true?
+> (Be careful: it's only a rumour) Es lo que dicen, pero no estoy seguro. ~ You passed it on with the right label. / Sí, van a vender el edificio. ~ Now it's "confirmed", and you started it. / No sé nada. ~ He knows you know. Trust drops a bit.
+M: ¿Y qué hacemos? = So what do we do?
+> (Suggest asking her directly) Yo que tú, le preguntaba a ella directamente. ~ The best cure for a rumour, and a B1 structure on top. / Mejor no le digamos nunca. ~ It's her building. She should hear it from you. / Pregúntale al plomero. ~ The plumber told the doorman. Let's break the chain.
+M: Tienes razón. Hoy en la noche hablo con ella. = You're right. I'll talk to her tonight.
+t You are Valeria, dying to share gossip from the newspaper but trying to be responsible. Tell Alex a juicy rumour about your boss in pieces, and ask what Alex has heard about the building. | Report what someone told you / Separate rumour from fact / Report a question somebody asked you
+
+# b1-cp | La carta | The rumour turns out to be true | sobre
+can Tell a story with a hook and an ending / Give advice and express hopes / Disagree and concede / Apologise properly / Report what others said
+scene Carmen puts an opened envelope in the middle of the table. She has known for two weeks. Everybody is there. Listen first.
+C: Bueno. Se los iba a decir el domingo. = Well. I was going to tell you on Sunday.
+M: Abuela, ¿desde cuándo lo sabes? = Grandma, how long have you known?
+C: Desde hace dos semanas. No quería que se preocuparan. = For two weeks. I didn't want you to worry.
+R: ¿Y qué dice, exactamente? = And what does it say, exactly?
+C: Que el dueño vendió el edificio y que tenemos seis meses. = That the owner sold the building and we have six months.
+V: ¿Seis meses para qué? = Six months to do what?
+C: Para irnos. O para pagar el doble. = To leave. Or to pay double.
+? What does the letter say? = The building's been sold, so leave or pay double / The rent goes up next week / Carmen has to sell the restaurant
+? Why did Carmen stay quiet? = She didn't want them to worry / She hadn't read it / She'd forgotten
+? How long do they have? = Six months / Two weeks / Until Sunday
+C: ¿Tú sabías algo, Alex? = Did you know anything, Alex?
+> (Yes, a rumour. You should have told her.) Había oído un rumor. Tenía que haberle dicho. Perdón. ~ Fact, responsibility, apology. No "pero" in sight. / No, nada. ~ Valeria is looking at her shoes. This won't hold. / Sí, pero Valeria me dijo que no dijera nada. ~ True, and you've just thrown a friend under the bus.
+C: No, corazón. Yo también me lo callé. = No, dear. I kept quiet about it too.
+> (Ask how she feels) ¿Y usted cómo se siente? ~ In a room full of plans, nobody else had asked. / ¿Y cuánto es el doble? ~ It'll matter, but not in this second. / No se preocupe. ~ You're asking her to do the impossible.
+C: Me da rabia. Cuarenta años aquí. = It makes me furious. Forty years here.
+> (React with sympathy) No es para menos. Me da mucha tristeza que la traten así. ~ "No es para menos": anyone would feel that. And "traten" is subjunctive. / Con razón tiene cuarenta años. ~ That came out as "no wonder you're forty". / Me da tristeza que la tratan así. ~ The feeling is right. The verb should be "traten".
+R: Yo digo que no hay nada que hacer. El dinero siempre gana. = I say there's nothing to be done. Money always wins.
+> (Disagree, politely) Yo lo veo de otra manera, don Ramiro. Todavía tenemos seis meses. ~ Respectful, with a fact to stand on. / Usted está mal. ~ He's scared, not wrong on purpose. Leave him room. / En eso tiene razón. ~ Then we can all go home. You don't really think so.
+M: ¿Y qué se te ocurre? = And what do you have in mind?
+> (Pitch: what if you talk to all the neighbours?) ¿Y si juntamos a todos los vecinos y pedimos ayuda legal? ~ Concrete, collective, doable. / ¿Y sí juntamos a los vecinos? ~ It's "si" without the accent for "what if". / Se me ocurre nada. ~ "No se me ocurre nada" would be "I can't think of anything". Either way, not the moment.
+V: Yo conozco a una abogada. Me dijo una vez que esto pasa mucho. = I know a lawyer. She once told me this happens a lot.
+> (Ask Valeria to find out more) ¿Le podrías preguntar si nos puede ayudar? ~ A polite request with a reported question inside. Lovely. / Pregúntale que nos ayuda. ~ To ask someone to do something: "que nos ayude". For if: "si nos ayuda". / ¿Y por qué no lo dijiste antes? ~ Blame costs time you don't have.
+C: No quiero que se peleen por mí. = I don't want you fighting because of me.
+> (Tell her what you hope) No nos vamos a pelear. Y ojalá podamos quedarnos todos. ~ "Ojalá podamos". The table goes quiet, in a good way. / Ojalá podemos quedarnos. ~ "Ojalá" needs "podamos". / Espero que quedo aquí. ~ It isn't only about you, and it should be "espero quedarme".
+C: Bueno. Entonces primero cenamos. = Well. Then first, dinner.
+t You are Doña Carmen on the evening after the letter. Everyone's gone to bed and only Alex is still at the table. You're proud, angry and a little scared, and you start remembering how you opened the restaurant. Alex uses "usted". | Ask about the early days / Give advice she can accept / Say what you hope will happen

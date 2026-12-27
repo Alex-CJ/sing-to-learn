@@ -1,0 +1,418 @@
+% A1 | Arriving | Llegar | You land in Mexico City with a suitcase and an address. By the end you can introduce yourself, order, ask, shop and make a simple plan.
+
+# a1-01 | Buenas tardes | Meet your landlady at the door | concha
+can Greet someone, say who you are and accept a drink
+scene You're Alex. You've just arrived in Mexico City and rented a room above a small restaurant. You ring the bell. Doña Carmen, the owner, answers.
+C: ¿Sí? ¿Quién es? = Yes? Who is it?
+T: Buenas tardes. Soy Alex. = Good afternoon. I'm Alex.
+C: ¡Ah, Alex! Yo soy Carmen. Mucho gusto. = Ah, Alex! I'm Carmen. Nice to meet you.
+^T: Mucho gusto, doña Carmen. = Nice to meet you, doña Carmen.
+C: Pasa, pasa. Estás en tu casa. = Come in, come in. Make yourself at home.
+T: Muchas gracias. = Thank you very much.
+C: ¿Quieres agua o café? = Do you want water or coffee?
+^T: Un café, por favor. = A coffee, please.
+C: ¿Con azúcar? = With sugar?
+T: No, gracias. Así está bien. = No, thanks. It's fine like this.
+? What does Carmen offer? = Water or coffee / Coffee or tea / Something to eat
+? "Estás en tu casa" literally means "you're in your house". What is she telling you? = Make yourself at home / This is the wrong house / Your room is upstairs
++ Buenas tardes. = Good afternoon. | From noon until dark. Before noon say "buenos días", after dark "buenas noches". A quick "¡buenas!" works all day.
++ Soy Alex. = I'm Alex. | The simplest introduction. You don't need "yo".
++ Mucho gusto. = Nice to meet you. | Say it back when someone says it to you. It never changes.
++ Un café, por favor. = A coffee, please. | Any item plus "por favor" is a complete, polite order.
++ Así está bien. = It's fine like this. | Turns down extras: sugar, a bag, more food.
+! Why "doña"? | "Doña" and "don" go before a first name to show warm respect to someone older: doña Carmen, don Ramiro. It's friendlier than "señora" and more respectful than the name alone.
+g {Soy|Estoy|Tengo} Alex. = I'm Alex. | Names use "ser": soy. "Estoy" is for how or where you are.
+g {Buenas|Buenos|Buena} tardes. = Good afternoon. | "Tarde" is feminine, so "buenas". "Día" is masculine: "buenos días".
+g Un café, {por favor|gracias|mucho gusto}. = A coffee, please. | You ask with "por favor" and answer with "gracias".
+s Carmen says "Mucho gusto". Say it back, using her name. = Mucho gusto, doña Carmen / Mucho gusto, Carmen / Igualmente
+s Turn down the sugar: it's fine like this. = No, gracias. Así está bien / No gracias, así está bien / Así está bien, gracias / No, gracias
+C: ¿Quién es? = Who is it?
+> (Say hello and who you are) Buenas tardes. Soy Alex. ~ A greeting first, then your name. Exactly what she needs. / Estoy Alex. ~ "Estoy" is for places and moods. For who you are, it's "soy". / Muchas gracias, Carmen. ~ That thanks her, but she still doesn't know who's at the door.
+C: ¡Mucho gusto! Yo soy Carmen. = Nice to meet you! I'm Carmen.
+> (Be polite back) Mucho gusto, doña Carmen. ~ Repeating it back is the natural reply, and "doña" is a lovely touch. / Por favor, doña Carmen. ~ "Por favor" is for asking. Here you return the greeting. / Buenas noches, Carmen. ~ It's still afternoon, and "buenas noches" sounds like you're leaving.
+C: Pasa, estás en tu casa. ¿Quieres algo de tomar? = Come in, make yourself at home. Do you want something to drink?
+> (Ask for water) Sí, gracias. Un vaso de agua, por favor. ~ Accept, thank, ask. A glass of water is "un vaso de agua". / Sí, soy agua. ~ That says "Yes, I am water". Just name the drink: "agua, por favor". / Así está bien. ~ This politely turns the drink down.
+C: Claro. ¿Fría? = Of course. Cold?
+> (Yes please) Sí, por favor. ~ Short and perfect. / Sí, mucho gusto. ~ "Mucho gusto" is only for meeting people. / Buenas tardes. ~ You've already said hello. She's asking if you want it cold.
+C: Aquí tienes. Bienvenido a México, corazón. = Here you go. Welcome to Mexico, dear.
+t You are Doña Carmen, a warm 68-year-old landlady in Mexico City. The learner, Alex, has just rung your doorbell to move into the room they rented. | Greet her and say who you are / Say where you're from / Accept or turn down something to drink
+
+# a1-02 | Un café, por favor | Order at the counter downstairs | cafe
+can Order food and drink, answer follow-up questions and ask for the bill
+scene The restaurant downstairs is called La Sobremesa. Carmen's grandson Mateo runs it. It's your first breakfast in the city.
+M: ¡Buenos días! ¿Qué te sirvo? = Good morning! What can I get you?
+T: Buenos días. Un café, por favor. = Good morning. A coffee, please.
+M: ¿Solo o con leche? = Black or with milk?
+T: Con leche. = With milk.
+M: ¿Algo de comer? = Anything to eat?
+^T: ¿Qué hay de desayuno? = What is there for breakfast?
+M: Hay huevos, chilaquiles y pan dulce. = There are eggs, chilaquiles and sweet bread.
+^T: Para mí, los chilaquiles. = For me, the chilaquiles.
+M: ¿Rojos o verdes? = Red or green?
+T: Verdes, por favor. ¿Pican mucho? = Green, please. Are they very spicy?
+M: No… bueno, un poquito. = No… well, a little bit.
+? What does Alex have? = Coffee with milk and green chilaquiles / Black coffee and red chilaquiles / Coffee with milk and sweet bread
+? Are they spicy? = A little, he admits / Not at all / He doesn't know
++ ¿Qué te sirvo? = What can I get you? | You'll hear this, or "¿qué te doy?" and "¿qué va a llevar?". Listen for "qué" and be ready to order.
++ ¿Qué hay de desayuno? = What is there for breakfast? | Swap the last word: ¿qué hay de comer?, ¿qué hay de postre?
++ Para mí, los chilaquiles. = For me, the chilaquiles. | The easiest way to order when you're with other people.
++ ¿Pica mucho? = Is it very spicy? | "Un poquito" from a Mexican cook deserves a careful first bite.
++ La cuenta, por favor. = The bill, please. | Nobody brings it until you ask. Bringing it early would feel like throwing you out.
+! "Hay" does a lot of work | "Hay" means both "there is" and "there are". Turn it into a question with your voice alone: ¿hay café? If they've run out, you'll hear "ya no hay".
+g ¿Qué {hay|es|está} de postre? = What is there for dessert? | "Hay" is "there is / there are".
+g Para {mí|yo|me}, un café con leche. = For me, a coffee with milk. | After "para" it's "mí".
+g Un café {con|de|en} leche, por favor. = A coffee with milk, please. | "Con" is with, "sin" is without: sin azúcar.
+s Ask for the bill. = La cuenta, por favor / ¿Me trae la cuenta, por favor? / Me trae la cuenta por favor / ¿Me das la cuenta, por favor?
+s Order the green chilaquiles for yourself. = Para mí, los chilaquiles verdes / Los chilaquiles verdes, por favor / Para mí los chilaquiles verdes, por favor
+M: ¡Buenas! ¿Qué te sirvo? = Hi there! What can I get you?
+> (Ask what there is to eat) Buenos días. ¿Qué hay de comer? ~ Greeting, then question. You sound like a regular. / ¿Qué es de comer? ~ Close, but "what is there" is "¿qué hay?". / Yo soy un café. ~ That's "I am a coffee". To order, just name it: "un café, por favor".
+M: Hay tacos de guisado y sopa. = There are stew tacos and soup.
+> (Choose the tacos) Para mí, los tacos. ~ Clear and natural. / Para yo, los tacos. ~ He'd understand, but after "para" you need "mí". / Los tacos, ¿pasa? ~ "Pasa" means "come in". Try "para mí, los tacos".
+M: ¿Con salsa? = With salsa?
+> (Check how spicy it is) ¿Pica mucho? ~ Wise question. / ¿Hay mucho gusto? ~ "Mucho gusto" only means "nice to meet you". / Sí, sin salsa. ~ "Yes, without salsa" will confuse him. "Sin" means without.
+M: Poquito, te lo juro. ¿Algo más? = Just a bit, I swear. Anything else?
+> (No, just the bill) No, gracias. La cuenta, por favor. ~ Perfect. He'll bring it now, not before. / No, gracias. El desayuno, por favor. ~ "Desayuno" is breakfast. The bill is "la cuenta". / Más, por favor. ~ This asks for more.
+M: Ahorita te la traigo. = I'll bring it in a moment.
+t You are Mateo, the cheerful 29-year-old cook who runs La Sobremesa, a small fonda in Mexico City. The learner, Alex, sits down at your counter to eat. Today: huevos, chilaquiles, sopa, tacos de guisado, café, agua de jamaica. | Ask what there is / Order something to eat and drink / Ask for the bill
+
+# a1-03 | Más despacio | Rescue a conversation you can't follow | domino
+can Say you don't understand and get people to help you
+scene Don Ramiro plays dominoes at the corner table every day. He speaks fast and he has questions.
+R: Oye, ¿tú eres el nuevo inquilino de Carmen? = Hey, are you Carmen's new tenant?
+^T: Perdón, no entiendo. = Sorry, I don't understand.
+R: Que si vives aquí arriba, con Carmen. = I'm asking if you live up here, with Carmen.
+T: Más despacio, por favor. Hablo poco español. = Slower, please. I speak little Spanish.
+R: Ah. ¿Vives… con… Carmen? = Ah. Do you live… with… Carmen?
+T: ¡Ah, sí! Vivo con Carmen. = Oh, yes! I live with Carmen.
+R: ¿Y juegas dominó? = And do you play dominoes?
+^T: ¿Qué significa "dominó"? = What does "dominó" mean?
+R: Esto. Las fichas. = This. The tiles.
+T: ¡Ah! No, no sé jugar. = Ah! No, I don't know how to play.
+R: Pues siéntate. Yo te enseño. = Well, sit down. I'll teach you.
+? What does Ramiro want to know first? = Whether you live with Carmen / Whether you speak Spanish / Whether you want a coffee
+? How does it end? = He offers to teach you / He goes back to his game alone / He asks you to leave
++ Perdón, no entiendo. = Sorry, I don't understand. | "Perdón" softens it. Say it early instead of nodding along.
++ Más despacio, por favor. = Slower, please. | People speed up again after a minute. It's fine to say it twice.
++ ¿Cómo? = Sorry, what? | The everyday way to ask someone to repeat. In Mexico you'll also hear the polite "¿mande?".
++ ¿Qué significa…? = What does … mean? | Repeat the word you caught, even if you say it badly.
++ ¿Cómo se dice "key" en español? = How do you say "key" in Spanish? | The English word goes in the middle. This one keeps you in Spanish.
+! Staying in is the skill | Beginners often switch to English when they get lost. These five phrases let you stay in Spanish and make the other person do the work. Most people enjoy helping.
+g Perdón, no {entiendo|entiende|entender}. = Sorry, I don't understand. | "I" verbs usually end in -o: entiendo, hablo, vivo.
+g ¿Cómo se {dice|habla|significa} "spoon" en español? = How do you say "spoon" in Spanish? | "Se dice" is "one says".
+g {Hablo|Habla|Hablas} poco español. = I speak little Spanish. | "Hablas" is you, "habla" is he, she or formal you.
+s You missed all of that. Say sorry, you don't understand. = Perdón, no entiendo / Perdón, no entendí / Lo siento, no entiendo / Disculpe, no entiendo
+s Ask how to say "dog" in Spanish. = ¿Cómo se dice "dog" en español? / ¿Cómo se dice dog?
+R: ¿Quihubo, cómo te va, ya te acomodaste allá arriba? = What's up, how's it going, have you settled in up there?
+> (You caught nothing) Perdón, no entiendo. Más despacio, por favor. ~ You told him the problem and how to fix it. / Sí, sí. ~ Nodding along feels safe, but the next question will be harder. / Mucho gusto. ~ That's for introductions, and he's waiting for an answer.
+R: Que… si te gusta… el cuarto. = I'm asking… if you like… the room.
+> (Ask what "cuarto" means) ¿Qué significa "cuarto"? ~ You picked out the key word and asked about it. / ¿Cómo se dice "cuarto" en español? ~ "Cuarto" already is Spanish. To get its meaning, use "¿qué significa?". / ¿Dónde significa "cuarto"? ~ "Dónde" is where. You want "qué".
+R: Donde duermes. La cama, la ventana… = Where you sleep. The bed, the window…
+> (Now you get it. You like it.) ¡Ah! Sí, me gusta mucho. ~ That "¡ah!" is the sound of a rescued conversation. / ¡Ah! Sí, no entiendo. ~ This says "yes, I don't understand". / ¡Ah! Más despacio. ~ You've got it now, so answer him.
+R: Bien. Entonces, ¿una partida? = Good. So, a game?
+> (Say yes, but you speak little Spanish) Sí, pero hablo poco español. ~ Honest and willing, a good mix. / Sí, pero habla poco español. ~ "Habla" is he or she speaks. For yourself: "hablo". / No, gracias, la cuenta. ~ That ends the visit. He just invited you to play.
+R: Para el dominó no hace falta hablar. = You don't need to talk to play dominoes.
+t You are Don Ramiro, a gruff but kind retired schoolteacher who plays dominoes at a fonda in Mexico City. You use one or two words Alex, a beginner, probably doesn't know, then explain them simply when asked. | Say you don't understand something / Ask what a word means / Ask how to say something in Spanish
+
+# a1-04 | ¿De dónde eres? | Small talk with someone new | mango
+can Say where you're from, what you do and why you're here, and ask back
+scene The only free seat at lunch is next to Valeria, a journalist who eats here every day.
+V: Hola. ¿Está libre? = Hi. Is this free?
+T: Sí, claro. Siéntate. = Yes, of course. Sit down.
+V: Gracias. Soy Valeria. ¿Y tú? = Thanks. I'm Valeria. And you?
+T: Alex. ¿Eres de aquí? = Alex. Are you from here?
+^V: No, soy de Guadalajara, pero vivo aquí. = No, I'm from Guadalajara, but I live here.
+V: ¿Y tú, de dónde eres? = And you, where are you from?
+T: Soy de Canadá, de Toronto. = I'm from Canada, from Toronto.
+V: ¡Qué padre! ¿Y a qué te dedicas? = Cool! And what do you do?
+T: Soy fotógrafo. ¿Y tú? = I'm a photographer. And you?
+V: Soy periodista. ¿Trabajas aquí? = I'm a journalist. Do you work here?
+^T: Sí, y también estudio español. = Yes, and I also study Spanish.
+V: Pues hablas muy bien. = Well, you speak very well.
+? Where is Valeria from? = Guadalajara / Mexico City / Toronto
+? What does Alex do besides work? = Studies Spanish / Writes articles / Teaches photography
++ ¿De dónde eres? = Where are you from? | Answer with "soy de…" plus the place.
++ ¿A qué te dedicas? = What do you do? | More natural than "¿cuál es tu trabajo?". Answer "soy…" with no "un" or "una".
++ ¿Y tú? = And you? | The smallest and most useful question there is. It hands the turn back.
++ ¡Qué padre! = Cool! | Very Mexican. In Spain they'd say "¡qué guay!" and in Colombia "¡qué chévere!".
++ Vivo aquí. = I live here. | Vivo en… for a place: vivo en la Roma, vivo en México.
+! Answer, add, ask | A flat answer kills small talk. Try three beats: answer the question, add one detail, ask back. "Soy de Canadá. De Toronto. ¿Y tú?" Now it's a conversation. (Alex says "fotógrafo". A woman would say "fotógrafa".)
+g Soy {periodista|una periodista|la periodista}. = I'm a journalist. | Jobs take no article after "ser".
+g ¿{De dónde|Dónde|A dónde} eres? = Where are you from? | The "de" (from) moves to the front of the question.
+g {Vivo|Soy|Estudio} en México, pero soy de Toronto. = I live in Mexico, but I'm from Toronto. | "Vivir en" for where you live, "ser de" for where you come from.
+s Ask Valeria what she does for a living. = ¿A qué te dedicas? / ¿En qué trabajas? / ¿Qué haces? / ¿Cuál es tu trabajo?
+s Say you live here but you're from Canada. = Vivo aquí, pero soy de Canadá / Soy de Canadá, pero vivo aquí / Vivo aquí pero yo soy de Canadá
+V: ¡Hola otra vez! Oye, ¿y de dónde eres exactamente? = Hello again! So where exactly are you from?
+> (Answer, add, ask) Soy de Canadá, de Toronto. ¿Y tú? ~ Answer, detail, question back. That's the rhythm. / Canadá. ~ Correct, but it's a closed door. Add something and ask back. / Vivo de Canadá. ~ "Vivir en" for home now. Origin is "soy de".
+V: De Guadalajara. ¿Y a qué te dedicas? = From Guadalajara. And what do you do?
+> (You take photos) Soy fotógrafo. ¿Y tú? ~ No article needed, and you returned the question. / Soy un fotógrafo de Toronto muy. ~ Two slips: jobs drop the "un", and "muy" can't end a sentence. / Me dedico Toronto. ~ That says where, not what. Use "soy" plus the job.
+V: Periodista. Escribo sobre la ciudad. = Journalist. I write about the city.
+> (React!) ¡Qué padre! ~ Two words, and she'll want to tell you more. / Así está bien. ~ That's for turning down extras, so here it sounds like you've heard enough. / Perdón. ~ Nothing to be sorry about.
+V: Sí, me encanta. ¿Y vives por aquí? = Yes, I love it. And do you live around here?
+> (Yes, upstairs with Carmen) Sí, vivo aquí arriba, con doña Carmen. ~ "Aquí arriba" is "up here". Very natural. / Sí, soy aquí arriba. ~ "Ser" is for origin. For living: "vivo aquí arriba". / Sí, vives con doña Carmen. ~ "Vives" is you live. For yourself it's "vivo".
+V: ¡Con Carmen! Entonces ya eres de la familia. = With Carmen! Then you're already family.
+t You are Valeria, a curious, friendly journalist from Guadalajara living in Mexico City. You share a lunch table with Alex and you've just met. | Say where you're from and what you do / Find out two things about her / React to something she tells you
+
+# a1-05 | ¿Dónde está el metro? | Ask for directions and follow them | cactus
+can Ask where something is and check you understood
+scene You're out for a walk and your phone is dead. You need the metro. A woman is waiting to cross the street.
+^T: Disculpe, ¿dónde está el metro? = Excuse me, where is the metro?
+Y(Señora): ¿El metro? Está cerca. = The metro? It's close.
+Y(Señora): Sigue derecho dos cuadras. = Go straight for two blocks.
+T: Dos cuadras. ¿Y luego? = Two blocks. And then?
+Y(Señora): Luego das vuelta a la izquierda. = Then you turn left.
+T: ¿A la izquierda? = Left?
+Y(Señora): Sí, en la farmacia. Está enfrente del parque. = Yes, at the pharmacy. It's across from the park.
+^T: Entonces, dos cuadras y a la izquierda. = So, two blocks and left.
+Y(Señora): Exacto. Son cinco minutos caminando. = Exactly. It's five minutes on foot.
+T: Muchas gracias. ¡Qué amable! = Thank you very much. How kind!
+Y(Señora): Para servirle. = At your service.
+? Where do you turn? = Left at the pharmacy / Right at the pharmacy / Left at the metro
+? What is across from the metro? = The park / The pharmacy / The restaurant
++ Disculpe, ¿dónde está…? = Excuse me, where is …? | "Disculpe" is polite, for strangers. With friends it's "oye".
++ Sigue derecho. = Go straight on. | Watch out: "derecho" is straight, "derecha" is right. One letter, different street.
++ A la izquierda. = To the left. | "Das vuelta a la izquierda" is how you turn left in Mexico. In Spain, "gira".
++ ¿Está lejos? = Is it far? | The opposite is "cerca". Places always use "está".
++ Entonces, dos cuadras y a la izquierda. = So, two blocks and left. | Repeating directions back catches mistakes and gives you practice.
+! Echo to check | Repeat the last important bit as a question: "¿a la izquierda?". They'll confirm or correct you, and you've bought yourself three seconds to think.
+g ¿Dónde {está|es|hay} el parque? = Where is the park? | Location uses "estar", even for things that never move.
+g Sigue {derecho|derecha|izquierda} tres cuadras. = Go straight for three blocks. | "Derecho" is straight ahead. "A la derecha" is to the right.
+g La farmacia está {enfrente del|enfrente el|en frente} parque. = The pharmacy is across from the park. | "Enfrente de" plus "el" becomes "enfrente del".
+s Ask a stranger, politely, where the bathroom is. = Disculpe, ¿dónde está el baño? / Perdón, ¿dónde está el baño? / Disculpe, ¿dónde está el baño, por favor?
+s Check you got it: two blocks and to the right? = ¿Dos cuadras y a la derecha? / Entonces, dos cuadras y a la derecha
+Y(Señora): ¿Le puedo ayudar? = Can I help you?
+> (You need a pharmacy) Sí, disculpe, ¿dónde hay una farmacia? ~ "Hay" fits because any pharmacy will do. For a specific one: "¿dónde está la farmacia?". / Sí, ¿quién es la farmacia? ~ "Quién" is who. / Sí, sigue derecho. ~ That gives her directions.
+Y(Señora): Hay una aquí cerca. Sigue derecho y das vuelta a la derecha. = There's one nearby. Go straight and turn right.
+> (Echo it back) ¿Derecho y a la derecha? ~ Great echo. Those two words are easy to mix up. / ¿Derecha y a la derecha? ~ Listen again: "derecho" (straight), then "derecha" (right). / ¡Qué padre! ~ Friendly, but check the directions first.
+Y(Señora): Eso es. = That's it.
+> (Is it far?) ¿Está lejos? ~ "Estar" for distance and location. Spot on. / ¿Es lejos? ~ You'll be understood, but standard Spanish uses "está". / ¿Hay lejos? ~ "Hay" is "there is". Ask with "está".
+Y(Señora): No, tres cuadras nada más. = No, just three blocks.
+> (Thank her warmly) Muchas gracias, ¡qué amable! ~ "Qué amable" is a gracious way to thank a stranger. / Mucho gusto, señora. ~ This introduces yourself just as you're leaving. / De nada. ~ That's "you're welcome". It's her line.
+Y(Señora): De nada. ¡Que le vaya bien! = You're welcome. Take care!
+t You are a friendly passer-by in Mexico City. Alex, a beginner in Spanish, stops you in the street to ask the way. Use simple directions: derecho, izquierda, derecha, cuadras, enfrente de. | Ask where a place is / Repeat the directions back / Ask if it's far
+
+# a1-06 | ¿Cuánto cuesta? | Buy fruit at the market | aguacate
+can Ask prices, say how much you want and pay
+scene Carmen has sent you to the market with a shopping list and a warning: ask the price before you choose.
+X(Vendedor): ¡Pásele, pásele! ¿Qué va a llevar? = Come on in! What will you have?
+^T: ¿Cuánto cuestan los aguacates? = How much are the avocados?
+X(Vendedor): Sesenta pesos el kilo. = Sixty pesos a kilo.
+T: Mmm. ¿Y los mangos? = Hmm. And the mangos?
+X(Vendedor): Treinta. Están muy dulces. Pruebe. = Thirty. They're very sweet. Try one.
+T: ¡Qué rico! Me llevo un kilo. = Delicious! I'll take a kilo.
+X(Vendedor): ¿Algo más? = Anything else?
+^T: Sí, medio kilo de aguacates. = Yes, half a kilo of avocados.
+X(Vendedor): Son sesenta pesos en total. = That's sixty pesos in total.
+T: Aquí tiene. ¿Tiene cambio de quinientos? = Here you are. Do you have change for five hundred?
+X(Vendedor): Uy, no, güerito. ¿No tiene más chico? = Oh no, friend. Don't you have anything smaller?
+? How much are the mangos per kilo? = 30 pesos / 60 pesos / 500 pesos
+? What's the problem at the end? = He has no change for a 500 note / The mangos are too expensive / Alex has no money
++ ¿Cuánto cuesta? = How much is it? | One thing: cuesta. Several things: cuestan.
++ Me llevo un kilo. = I'll take a kilo. | "Me llevo" is what shoppers say. "Quiero" is correct but blunter.
++ Medio kilo de… = Half a kilo of … | Never "un medio". Just "medio kilo".
++ ¡Qué rico! = Delicious! | "Qué" plus an adjective is a ready-made reaction: qué bonito, qué caro.
++ ¿Tiene cambio? = Do you have change? | Small shops can rarely break a big note. Ask before you order.
+! "Usted" at the market | The seller says "pruebe" and "tiene": the polite "usted" forms. Match them. In shops, with strangers and with older people, "usted" is a safe start in Mexico.
+g ¿Cuánto {cuestan|cuesta|cuesto} los mangos? = How much are the mangos? | Several mangos, so the verb is plural: cuestan.
+g Me {llevo|llevas|lleva} dos kilos. = I'll take two kilos. | You're speaking for yourself: llevo.
+g {Medio|Un medio|Media} kilo de tomates, por favor. = Half a kilo of tomatoes, please. | "Medio kilo", no "un". "Media" goes with feminine words: media hora.
+s Ask how much the avocados cost. = ¿Cuánto cuestan los aguacates? / ¿A cuánto están los aguacates? / ¿Cuánto cuestan los aguacates, por favor?
+s Say you'll take a kilo of mangos. = Me llevo un kilo de mangos / Un kilo de mangos, por favor / Quiero un kilo de mangos / Me da un kilo de mangos
+Y(Vendedora): ¡Buenos días! ¿Qué le doy? = Good morning! What can I give you?
+> (Ask the price of the tomatoes) Buenos días. ¿Cuánto cuestan los jitomates? ~ And you used "jitomate", the Mexico City word for a red tomato. / ¿Cuánto cuesta los jitomates? ~ Nearly. Several tomatoes need "cuestan". / Me llevo los jitomates. ~ Carmen said to ask the price first!
+Y(Vendedora): A veinticinco el kilo. = Twenty-five a kilo.
+> (Take half a kilo) Me llevo medio kilo, por favor. ~ Exactly what a local would say. / Me llevo un medio kilo de caro. ~ Drop the "un", and "caro" means expensive. / Me llevas medio kilo. ~ "Llevas" is you. For yourself: "me llevo".
+Y(Vendedora): Muy bien. Pruebe este mango. = Very good. Try this mango.
+> (It's delicious) ¡Mmm, qué rico! ~ That may earn you an extra mango. / ¡Mmm, qué mango! ~ She'd laugh, but "qué rico" says it tastes good. / ¿Pica mucho? ~ With mango and chile powder, a fair question, but she wants your verdict.
+Y(Vendedora): ¿Verdad? ¿Algo más? = Right? Anything else?
+> (That's all. Ask the total.) Es todo, gracias. ¿Cuánto es? ~ "Es todo" closes the order, "¿cuánto es?" asks the total. / Es todo. ¿Cuántos son? ~ "Cuántos" counts things: how many. Price is "cuánto". / Más, gracias. ~ This asks for more.
+Y(Vendedora): Son doce cincuenta. Y el mango, regalado. = That's twelve fifty. And the mango's a gift.
+t You are a chatty fruit seller at a Mexico City market. Use "usted". Avocados 60 pesos a kilo, mangos 30, tomatoes (jitomates) 25, limes 20. Alex wants to shop. | Ask the price of two things / Buy an amount of something / Ask for the total and pay
+
+# a1-07 | Mi familia | Talk about family over a photo | foto
+can Describe your family and ask about someone else's
+scene Inés, your flatmate from Medellín, is looking at photos on her phone in the kitchen.
+I: Mira, esta es mi familia. = Look, this is my family.
+T: ¡Qué bonita foto! ¿Quién es ella? = What a nice photo! Who is she?
+I: Es mi hermana, Laura. Tiene veinte años. = It's my sister, Laura. She's twenty.
+T: ¿Y él? = And him?
+I: Mi papá. Es muy serio, pero muy buena gente. = My dad. He's very serious, but a really good person.
+^I: ¿Tú tienes hermanos? = Do you have brothers or sisters?
+T: Sí, tengo un hermano mayor. Se llama Sam. = Yes, I have an older brother. His name is Sam.
+I: ¿Y está en Toronto? = And is he in Toronto?
+^T: Sí, vive con mis papás. = Yes, he lives with my parents.
+I: ¿Los extrañas? = Do you miss them?
+T: Un poco. ¿Y tú? = A little. And you?
+I: Todos los días, parce. = Every day, my friend.
+? Who is Laura? = Inés's sister / Inés's mother / Alex's sister
+? Who lives with Alex's parents? = Sam, the older brother / Laura / Nobody
++ Esta es mi familia. = This is my family. | "Esta" for a woman or a feminine word, "este" for a man: este es mi papá.
++ ¿Tienes hermanos? = Do you have brothers or sisters? | "Hermanos" covers both. No sisters-only question needed.
++ Tiene veinte años. = She's twenty years old. | Spanish "has" years. "Es veinte" would not work.
++ Se llama Sam. = His name is Sam. | Literally "he calls himself Sam".
++ Es muy buena gente. = He's a really good person. | High praise in Latin America. It works for one person even though "gente" is people.
+! Question marks in your voice | "Está en Toronto" and "¿Está en Toronto?" use the same words. Only your voice changes: let it rise at the end.
+g Mi hermano {tiene|es|está} treinta años. = My brother is thirty. | Age uses "tener".
+g {Mis|Mi|Mías} papás viven en Toronto. = My parents live in Toronto. | More than one: mis. "Papás" is mum and dad together.
+g Mi hermana {se llama|llama|es llama} Laura. = My sister is called Laura. | "Se llama". Without "se" it means she's phoning someone.
+s Ask Inés if she has brothers or sisters. = ¿Tienes hermanos? / ¿Tú tienes hermanos? / ¿Tienes hermanos o hermanas?
+s Say your brother is twenty-five. = Mi hermano tiene veinticinco años / Mi hermano tiene 25 años / Tiene veinticinco años
+I: ¿Y tú? ¿Tienes una foto de tu familia? = And you? Do you have a photo of your family?
+> (Show her) Sí, mira. Esta es mi familia. ~ "Mira" gets her to lean in. / Sí, mira. Estoy mi familia. ~ "Estoy" is "I am (somewhere)". To present people: "esta es". / Sí, tiene una foto. ~ "Tiene" is he or she has. For yourself: "tengo".
+I: ¡Ay, qué lindos! ¿Quién es él? = Oh, how lovely! Who is he?
+> (Your brother Sam, 30) Es mi hermano Sam. Tiene treinta años. ~ Name, relation and age, all correct. / Es mi hermano Sam. Es treinta años. ~ Age needs "tiene". A very common slip for English speakers. / Es mi hermana Sam. ~ "Hermana" is sister.
+I: ¿Y cómo es? = And what's he like?
+> (He's funny and a good person) Es muy divertido y muy buena gente. ~ "¿Cómo es?" asks what someone's like, and you answered just that. / Está bien, gracias. ~ That answers "how is he?". She asked "¿cómo es?": what's he like. / Es en Toronto. ~ Where he is would be "está en Toronto". She's asking about his personality.
+I: Se parece a ti. ¿Lo extrañas? = He looks like you. Do you miss him?
+> (Yes, a lot. Ask her back.) Sí, mucho. ¿Y tú a tu hermana? ~ You remembered her sister. That's how friendships start. / Sí, muy. ~ "Muy" needs a word after it. On its own, use "mucho". / No sé jugar. ~ That's "I don't know how to play".
+I: Muchísimo. La llamo todos los domingos. = So much. I call her every Sunday.
+t You are Inés, Alex's flatmate, a warm nursing student from Medellín, Colombia. You're chatting in the kitchen about family. | Describe two people in your family / Ask about her family / Say what someone is like
+
+# a1-08 | ¿Nos vemos a las ocho? | Make a plan and agree a time | reloj
+can Suggest something, agree on a time and place, and confirm it
+scene Valeria finds you at the counter. There's live music tonight.
+V: Oye, ¿qué haces hoy en la noche? = Hey, what are you doing tonight?
+T: Nada. ¿Por qué? = Nothing. Why?
+V: Hay música en vivo en un bar. ¿Quieres ir? = There's live music at a bar. Do you want to go?
+^T: ¡Sí, me encantaría! ¿A qué hora? = Yes, I'd love to! What time?
+V: Empieza a las nueve. = It starts at nine.
+T: ¿Nos vemos a las ocho y media? = Shall we meet at half past eight?
+V: Perfecto. ¿Dónde? = Perfect. Where?
+^T: ¿En la entrada del metro? = At the metro entrance?
+V: Va. Ocho y media en el metro. = OK. Half past eight at the metro.
+T: ¿Va a ir Mateo? = Is Mateo going to go?
+V: Sí, pero siempre llega tarde. = Yes, but he's always late.
+T: ¡Nos vemos! = See you!
+? What time does the music start? = Nine / Half past eight / Eight
+? What do we learn about Mateo? = He's always late / He isn't coming / He's playing tonight
++ ¿Quieres ir? = Do you want to go? | Add a place: ¿quieres ir al cine?
++ Me encantaría. = I'd love to. | A warm yes. It also starts a kind no: "me encantaría, pero no puedo".
++ ¿A qué hora? = What time? | Answer with "a las…", except one o'clock: "a la una".
++ ¿Nos vemos a las ocho? = Shall we meet at eight? | The present tense is enough to suggest a plan.
++ Va. = OK, deal. | The Mexican handshake of words. Also "sale" and "órale".
+! Say the plan back | Close every plan by repeating time and place: "ocho y media en el metro". It confirms the numbers, the hardest thing to catch by ear.
+g Nos vemos {a las|a la|en las} siete. = See you at seven. | Times take "a las", and only one o'clock takes "a la".
+g ¿{A qué|Qué|En qué} hora empieza? = What time does it start? | "At what time": a qué hora.
+g Son las ocho y {media|medio|mitad}. = It's half past eight. | Half an hour is "media" because "hora" is feminine.
+s Suggest meeting at seven. = ¿Nos vemos a las siete? / Nos vemos a las siete / ¿Nos vemos a las 7?
+s Ask Valeria if she wants to go to the cinema. = ¿Quieres ir al cine? / ¿Vamos al cine? / Oye, ¿quieres ir al cine?
+M: Oye, mañana hay partido. ¿Quieres venir? = Hey, there's a match tomorrow. Want to come?
+> (You'd love to. What time?) ¡Me encantaría! ¿A qué hora? ~ Enthusiasm plus the next practical question. / Me encanta. ¿Qué hora es? ~ That asks what time it is now. For the event: "¿a qué hora?". / Sí, soy mañana. ~ "I am tomorrow" is poetic, but no.
+M: Empieza a las cinco. = It starts at five.
+> (Suggest meeting at 4:30) ¿Nos vemos a las cuatro y media? ~ Well timed, and well said. / ¿Nos vemos a la cuatro y media? ~ Only one o'clock takes "a la". Four is "a las cuatro". / ¿Nos vemos en cuatro medias? ~ This one means "in four socks". Really.
+M: Va. ¿Dónde? = OK. Where?
+> (At the metro entrance) En la entrada del metro. ~ Clear and easy to find. / Está la entrada del metro. ~ You need "en" for the meeting place. / Derecho y a la izquierda. ~ Those are directions. He wants a meeting point.
+M: Perfecto. = Perfect.
+> (Say the plan back) Entonces, cuatro y media en el metro. ¡Nos vemos! ~ Now nobody can say they misheard. Though Mateo will still be late. / Entonces, cinco y media en el metro. ~ Check the time: the match starts at five. / Mucho gusto, Mateo. ~ You already know each other. To part: "¡nos vemos!".
+M: ¡Nos vemos! Llego puntual, te lo prometo. = See you! I'll be on time, I promise.
+t You are Valeria, a friendly journalist in Mexico City. You're free this weekend and open to plans. At first the time Alex suggests doesn't work for you, so propose another. | Suggest doing something / Agree on a time and place / Repeat the plan back
+
+# a1-09 | Me gusta el picante | Talk about what you like | chile
+can Say what you like and don't like, and find common ground
+scene Mateo is testing new salsas and needs honest opinions.
+M: Prueba esta. ¿Te gusta? = Try this one. Do you like it?
+T: ¡Sí! Me gusta mucho. = Yes! I like it a lot.
+M: ¿Y esta? = And this one?
+T: Uf… esta no me gusta. Pica demasiado. = Phew… I don't like this one. It's too spicy.
+M: ¿Qué comida te gusta? = What food do you like?
+^T: Me encantan los tacos. = I love tacos.
+M: ¿Y el mole? = And mole?
+T: No sé. ¿Qué es? = I don't know. What is it?
+M: Una salsa con chile y chocolate. = A sauce with chile and chocolate.
+T: ¿Chocolate? ¡A mí me encanta el chocolate! = Chocolate? I love chocolate!
+^M: A mí también. = Me too.
+T: Entonces, quiero probar el mole. = Then I want to try mole.
+? What's wrong with the second salsa? = It's too spicy / It's too sweet / It has chocolate
+? What is mole, according to Mateo? = A sauce with chile and chocolate / A chocolate dessert / A kind of taco
++ Me gusta. = I like it. | Literally "it pleases me", so the thing you like decides the verb.
++ Me encantan los tacos. = I love tacos. | Several things: encantan, gustan. Never "me encanta mucho", it's already strong.
++ A mí también. = Me too. | It answers "me gusta". To agree with "no me gusta", say "a mí tampoco".
++ ¿Te gusta? = Do you like it? | To someone you call "usted": ¿le gusta?
++ Prueba esto. = Try this. | "Probar" is to try food. You'll hear it a lot in this house.
+! Saying no to food, kindly | "No me gusta" is fine about a salsa in a test. To someone who cooked for you it can sting. Softer: "gracias, pero no como mucho picante".
+g Me {gustan|gusta|gusto} los mangos. = I like mangos. | Mangos are plural, so "gustan".
+g No {me|yo|mi} gusta el café con azúcar. = I don't like coffee with sugar. | "It doesn't please me": no me gusta.
+g A mí {también|tampoco|más} me gusta la música. = I like music too. | "También" agrees with a yes, "tampoco" with a no.
+s Mateo says "Me gusta el chocolate". Agree with him. = A mí también / A mí también me gusta / ¡A mí también!
+s Say you love tacos. = Me encantan los tacos / Me gustan mucho los tacos / A mí me encantan los tacos
+M: Prueba este taco. Es de nopales. = Try this taco. It's cactus.
+> (You like it a lot) ¡Mmm! Me gusta mucho. ~ He's been waiting for that all morning. / ¡Mmm! Yo gusto mucho. ~ This says people find you attractive. The taco pleases you: "me gusta". / Me gustan mucho. ~ One taco, so "me gusta".
+M: ¡Eso! ¿Y te gustan las quesadillas? = There we go! And do you like quesadillas?
+> (You love them) Sí, me encantan. ~ Plural quesadillas, plural verb. / Sí, me encanta mucho. ~ Two slips: quesadillas are plural, and "encantar" never takes "mucho". / Sí, las quesadillas gusta. ~ You need "me" and a plural: "me gustan".
+M: A mí no me gusta el queso. = I don't like cheese.
+> (Neither do you) A mí tampoco. ~ "Tampoco" agrees with a negative. Nice. / A mí también. ~ "También" only works with a positive. Here you need "tampoco". / Yo no soy. ~ That says "I'm not".
+M: ¡Por fin alguien normal! ¿Otra salsa? = Finally, someone normal! Another salsa?
+> (Say no, kindly) Gracias, pero no como mucho picante. ~ A reason instead of a verdict. No cook is offended by that. / No me gusta tu salsa. ~ Grammatically perfect. Socially, a small bomb. / Sí, no gracias. ~ Pick one, he's holding the spoon.
+M: Está bien, está bien. Te hago un café. = All right, all right. I'll make you a coffee.
+t You are Mateo, a playful cook at La Sobremesa in Mexico City. You want to know Alex's tastes in food and music, and you share your own strong opinions. | Say two things you like and one you don't / Ask what he likes / Agree with something he says
+
+# a1-10 | ¿Qué tal tu día? | Chat about an ordinary day | paleta
+can Describe your routine and keep an everyday chat going
+scene Evening. Carmen is peeling oranges at the kitchen table and wants company.
+C: Hola, mi vida. ¿Cómo te fue hoy? = Hello, my dear. How did it go today?
+T: Bien, gracias, pero tengo sueño. = Fine, thanks, but I'm sleepy.
+C: Es que te levantas muy temprano. = It's because you get up very early.
+^T: Sí, me levanto a las seis. = Yes, I get up at six.
+C: ¿A las seis? ¿Y a qué hora comes? = At six? And what time do you have lunch?
+T: Como a la una, en el trabajo. = I have lunch at one, at work.
+C: ¡Muy temprano! Aquí comemos a las tres. = Very early! Here we eat at three.
+^T: ¿Y usted qué hace en la mañana? = And what do you do in the morning?
+C: Voy al mercado y después cocino. = I go to the market and then I cook.
+T: ¿Todos los días? = Every day?
+C: Todos, menos el domingo. Ese día cocina Mateo. = Every day except Sunday. That day Mateo cooks.
+T: ¿Y cocina bien? = And does he cook well?
+C: Mejor que yo, pero no le digas. = Better than me, but don't tell him.
+? What time do people have lunch here, says Carmen? = At three / At one / At six
+? What's Carmen's secret? = Mateo cooks better than she does / She doesn't like cooking / She sleeps late on Sundays
++ ¿Cómo te fue? = How did it go? | You'll hear it after work, exams, dates. Answer "bien", "muy bien" or "más o menos".
++ Me levanto a las seis. = I get up at six. | "Me" because you do it to yourself: me levanto, me baño, me acuesto.
++ Tengo sueño. = I'm sleepy. | More "have" phrases: tengo hambre (hungry), tengo sed (thirsty), tengo frío (cold).
++ Todos los días. = Every day. | It goes at the end: voy al mercado todos los días.
++ ¿Y usted? = And you? (polite) | Carmen calls you "tú", you call her "usted". That's normal across generations.
+! Lunch is at three | "La comida" is the main meal, between two and four. What you eat at night is "la cena", and it's lighter. After eating, people stay and talk. That hour is la sobremesa.
+g {Me levanto|Levanto|Se levanto} a las siete. = I get up at seven. | "Me levanto". Without "me" you're lifting something else.
+g {Tengo|Soy|Estoy} hambre. = I'm hungry. | Hunger, thirst and sleep are things you "have" in Spanish.
+g Voy {al|a el|en} mercado los sábados. = I go to the market on Saturdays. | "A" plus "el" becomes "al".
+s Tell Carmen you're sleepy. = Tengo sueño / Tengo mucho sueño
+s Say you get up at seven every day. = Me levanto a las siete todos los días / Todos los días me levanto a las siete / Me levanto a las 7 todos los días
+C: ¿Cómo te fue hoy, mi vida? = How did it go today, dear?
+> (Well, but you're hungry) Bien, pero tengo mucha hambre. ~ In this kitchen, that sentence has consequences. / Bien, pero soy mucha hambre. ~ You "have" hunger: tengo hambre. / Bien, pero estoy un hombre. ~ "Hombre" is man. "Hambre" is hunger.
+C: ¡Siéntate! ¿A qué hora comes en el trabajo? = Sit down! What time do you have lunch at work?
+> (At one) Como a la una. ~ One o'clock is the only hour with "la". / Como a las una. ~ One is singular: "a la una". / Me levanto a la una. ~ That tells her you get up at one. She'd have opinions.
+C: Muy temprano. Por eso tienes hambre. = Very early. That's why you're hungry.
+> (Ask what time she eats) ¿Y usted a qué hora come? ~ "Usted" plus "come". Respectful and interested. / ¿Y usted a qué hora comes? ~ "Comes" goes with "tú". With "usted" it's "come". / ¿Y usted qué hora es? ~ This mixes up two questions: "at what time" and "what time is it".
+C: Yo, a las tres, como debe ser. ¿Quieres sopa? = At three, as it should be. Do you want some soup?
+> (Yes please, how delicious) Sí, por favor. ¡Qué rico! ~ You'll be served twice. / Sí, no me gusta. ~ "Yes, I don't like it". Mixed signals. / La cuenta, por favor. ~ She'd be offended. You're at home!
+C: Eso. Come, come, que se enfría. = That's it. Eat, eat, it's getting cold.
+t You are Doña Carmen, Alex's landlady. It's evening and you're chatting in the kitchen about the day, meals and routines. Alex calls you "usted". | Say how your day went / Describe your routine with times / Ask her about hers, using usted
+
+# a1-cp | La comida del domingo | Your first Sunday lunch | mesa
+can Introduce yourself to anyone / Order, shop and pay / Ask for help and directions / Talk about family, tastes and your day / Make a simple plan
+scene Sunday, three o'clock. Carmen has set the long table and everyone is here, plus her sister Lupe, who has never met you. No translations this time. Listen first, then hold your own.
+C: Alex, ven. Esta es mi hermana Lupe. Vive en Puebla. = Alex, come. This is my sister Lupe. She lives in Puebla.
+Y(Lupe): Mucho gusto. ¿Tú eres el fotógrafo? = Nice to meet you. Are you the photographer?
+T: Sí, mucho gusto. ¿Vive lejos? = Yes, nice to meet you. Do you live far away?
+Y(Lupe): No, son dos horas en autobús. Vengo todos los domingos. = No, it's two hours by bus. I come every Sunday.
+M: ¡La comida está lista! Hoy hay mole. = Lunch is ready! Today there's mole.
+R: Por fin. Son las tres y media, Mateo. = At last. It's half past three, Mateo.
+M: El mole no tiene prisa, don Ramiro. = Mole is never in a hurry, don Ramiro.
+? How does Lupe get here? = By bus, two hours / By metro, half an hour / On foot
+? How often does she come? = Every Sunday / Every day / Today is her first time
+? What is Ramiro complaining about? = Lunch is late / The food is spicy / There's no mole
+Y(Lupe): ¿Y de dónde eres, Alex? = And where are you from, Alex?
+> (Answer, add, ask) Soy de Canadá, de Toronto. ¿Y usted es de Puebla? ~ Answer, detail, question, and "usted" for someone her age. / Estoy de Canadá. ~ Origin is "soy de". / Vivo arriba, gracias. ~ True, but she asked where you're from.
+Y(Lupe): Sí, de Puebla. ¿Y tienes hermanos? = Yes, from Puebla. And do you have brothers or sisters?
+> (One brother, he's 30) Sí, tengo un hermano. Tiene treinta años. ~ "Tener" twice, right both times. / Sí, tengo un hermano. Es treinta años. ~ Age takes "tiene". / Sí, soy un hermano. ~ That says "I'm a brother".
+M: Alex, ¿qué te sirvo? Hay mole y hay arroz. = Alex, what can I get you? There's mole and there's rice.
+> (Ask for the mole) Para mí, el mole, por favor. ~ Smooth. / Para yo, el mole. ~ After "para": "mí". / Está el mole. ~ That's "the mole is here". Order with "para mí".
+R: Oye, ¿y ya te hallas acá con tanto relajo? = Hey, are you feeling at home here with all this commotion?
+> (You didn't catch it) Perdón, don Ramiro, no entiendo. ¿Qué significa "relajo"? ~ You stayed in Spanish and asked about the exact word. / Sí, mucho relax. ~ A brave guess. "Relajo" is noise and commotion, the opposite of relaxing. / No me gusta. ~ Careful, you've just said you don't like living here.
+R: Ruido, gente, fiesta. = Noise, people, partying.
+> (Ah! You love it) ¡Ah! Sí, me encanta. ~ The whole table just decided it likes you. / ¡Ah! Sí, me encanta mucho. ~ So close. "Encantar" already means a lot, so no "mucho". / ¡Ah! Yo encanto. ~ That's "I enchant". The noise enchants you: "me encanta".
+C: ¿Quieres más, Alex? = Do you want more, Alex?
+> (Politely stop) No, gracias, así está bien. ¡Qué rico! ~ A gentle no with a compliment on top. She'll still give you more. / No me gusta más. ~ She'd hear that you've stopped liking her food. / No, gracias, la cuenta. ~ It's a family table, not a restaurant.
+V: Alex, ¿qué haces mañana? ¿Quieres ir al mercado? = Alex, what are you doing tomorrow? Want to go to the market?
+> (Yes. What time?) Sí, me encantaría. ¿A qué hora? ~ Warm yes, useful question. / Sí, me encantaría. ¿Qué hora es? ~ That asks the time right now. / Sí, voy al mercado todos los días. ~ That's a statement about your routine. She's inviting you.
+V: ¿Nos vemos a las diez en la entrada? = Shall we meet at ten at the entrance?
+> (Confirm it) Va. A las diez en la entrada. ~ "Va", time, place. That's a plan. / Va. Son las diez. ~ "It's ten o'clock". You want "a las diez". / Va. A la diez. ~ Ten is plural: "a las diez".
+V: ¡Perfecto! = Perfect!
+t You are Lupe, Carmen's talkative sister from Puebla, meeting Alex for the first time at Sunday lunch in Mexico City. Ask about origins, family, work, tastes and routine, one question at a time. | Introduce yourself and answer her questions / Ask her at least three questions / Say something about the food / Make a plan to see each other again

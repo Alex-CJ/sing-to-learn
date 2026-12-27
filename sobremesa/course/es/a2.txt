@@ -1,0 +1,411 @@
+% A2 | Settling in | Quedarse | The city stops being new. You can talk about yesterday, sort out problems, ask favours and turn people down without hurting them.
+
+# a2-01 | ¿Qué hiciste el sábado? | Tell someone about your weekend | paleta
+can Say what you did and ask about someone else's weekend
+scene Monday morning at the counter. Valeria wants details.
+V: ¿Qué tal el fin de semana? ¿Qué hiciste? = How was your weekend? What did you do?
+T: El sábado fui a Coyoacán con Inés. = On Saturday I went to Coyoacán with Inés.
+V: ¡Qué bonito! ¿Y qué hicieron? = How lovely! And what did you two do?
+^T: Caminamos mucho y comimos helado. = We walked a lot and ate ice cream.
+V: ¿De qué sabor? = What flavour?
+T: Yo pedí uno de mamey. Me encantó. = I ordered mamey. I loved it.
+V: ¿Y fuiste a la casa de Frida? = And did you go to Frida's house?
+T: No, había muchísima gente. = No, there were so many people.
+V: Claro. Los sábados es imposible. = Of course. Saturdays are impossible.
+^T: ¿Y tú? ¿Saliste el viernes? = And you? Did you go out on Friday?
+V: No, trabajé hasta las once. = No, I worked until eleven.
+T: ¡Pobre! = Poor thing!
+? Why didn't they visit Frida's house? = It was too crowded / It was closed / They didn't like it
+? What did Valeria do on Friday? = Worked late / Went out dancing / Ate ice cream
++ ¿Qué hiciste? = What did you do? | From "hacer". You answer with another verb: fui, comí, salí.
++ Fui a Coyoacán. = I went to Coyoacán. | "Fui" is also "I was" (from ser). Context always tells you which.
++ Me encantó. = I loved it. | The past of "me encanta". For several things: me encantaron.
++ ¡Pobre! = Poor thing! | A quick bit of sympathy. Works for anyone, serious or teasing.
++ Había mucha gente. = There were a lot of people. | "Había" is the past of "hay". One form for singular and plural.
+! Give them one detail | "I went to Coyoacán" is information. "I had mamey ice cream" is a conversation. One odd, specific detail gives the other person something to ask about.
+g El domingo {fui|voy|iba} al cine con Mateo. = On Sunday I went to the cinema with Mateo. | One finished trip: fui.
+g Ayer {comimos|comemos|comíamos} tacos y luego fuimos al parque. = Yesterday we ate tacos and then we went to the park. | "Ayer" closes the event. "Fuimos" confirms you're in the past.
+g ¿A qué hora {llegaste|llegas|llegué}? = What time did you arrive? | "You" in the past ends in -aste or -iste.
+s Ask a friend what they did on Sunday. = ¿Qué hiciste el domingo? / Oye, ¿qué hiciste el domingo?
+s Say you went to the market and bought mangos. = Fui al mercado y compré mangos / Fui al mercado y compré unos mangos
+C: Buenos días, mi vida. ¿Saliste anoche? = Good morning, dear. Did you go out last night?
+> (Yes, to dinner with Valeria) Sí, fui a cenar con Valeria. ~ "Fui a" plus a verb: I went to do something. / Sí, voy a cenar con Valeria. ~ That's a plan: "I'm going to have dinner". / Sí, salió con Valeria. ~ "Salió" is he or she went out. You: "salí".
+C: ¡Qué bueno! ¿Y a dónde fueron? = How nice! And where did you go?
+> (A seafood place. You loved it.) A un lugar de mariscos. Me encantó. ~ Place plus reaction. She'll ask what you had. / A un lugar de mariscos. Me encanto. ~ The accent matters: "encantó". Without it you're saying "I enchant myself". / Fuimos ayer. ~ That's when. She asked where.
+C: Uy, qué rico. ¿Y qué pediste? = Ooh, delicious. And what did you order?
+> (Shrimp tacos. Add a detail.) Unos tacos de camarón. ¡Picaban muchísimo! ~ The detail makes the story. / Pido tacos de camarón. ~ That's what you usually order. Last night: "pedí". / Pediste tacos de camarón. ~ "Pediste" is what she did. For you: "pedí".
+C: Ay, ustedes los jóvenes. Yo anoche dormí como un tronco. = Oh, you young people. Last night I slept like a log.
+> (React warmly) ¡Qué bueno! ¿A qué hora se acostó? ~ You reacted, then kept it going with "usted". / ¡Pobre! ~ She slept wonderfully. "Pobre" is for bad news. / Yo no soy un tronco. ~ "Like a log" is the same idiom in both languages.
+C: A las nueve. A mi edad, eso es una fiesta. = At nine. At my age, that's a party.
+t You are Valeria, a journalist friend. It's Monday and you want to hear about Alex's weekend in detail. Ask follow-ups about places, people and food, and share your own weekend when asked. | Tell her three things you did / Give one surprising detail / Ask what she did
+
+# a2-02 | Me duele la garganta | Describe symptoms at the pharmacy | limon
+can Explain what's wrong and understand simple advice
+scene Three days of coughing. Carmen has ordered you to go to the pharmacy.
+Y(Farmacéutica): Buenas tardes. ¿En qué le ayudo? = Good afternoon. How can I help you?
+^T: Me duele mucho la garganta. = My throat hurts a lot.
+Y(Farmacéutica): ¿Desde cuándo? = Since when?
+T: Desde el lunes. Y también tengo tos. = Since Monday. And I also have a cough.
+Y(Farmacéutica): ¿Tiene fiebre? = Do you have a fever?
+T: Creo que no. Pero me siento muy cansado. = I don't think so. But I feel very tired.
+Y(Farmacéutica): ¿Es alérgico a algo? = Are you allergic to anything?
+T: Sí, a la penicilina. = Yes, to penicillin.
+Y(Farmacéutica): Bueno. Tome esto cada ocho horas. = OK. Take this every eight hours.
+^T: ¿Con comida o sin comida? = With food or without food?
+Y(Farmacéutica): Con comida. Y si no mejora, vaya al doctor. = With food. And if you don't get better, go to the doctor.
+? How often should Alex take the medicine? = Every eight hours, with food / Eight times a day / Every morning, without food
+? What must the pharmacist know? = Alex is allergic to penicillin / Alex has a high fever / Alex has already seen a doctor
++ Me duele la garganta. = My throat hurts. | It works like "me gusta": me duele la cabeza, me duelen los pies.
++ Desde el lunes. = Since Monday. | For an amount of time: "desde hace tres días".
++ Tengo tos. = I have a cough. | Also: tengo fiebre, tengo gripa (flu or a cold in Mexico).
++ Soy alérgico a… = I'm allergic to … | A woman says "alérgica". Learn this one before you need it.
++ Cada ocho horas. = Every eight hours. | "Cada" never changes: cada día, cada semana.
+! "Usted" commands | "Tome", "vaya", "descanse": professionals give advice with polite commands. When you hear that -e or -a ending, someone is telling you what to do.
+g Me {duelen|duele|duelo} los pies. = My feet hurt. | Two feet, plural verb.
+g Tengo fiebre {desde|cada|hasta} ayer. = I've had a fever since yesterday. | Spanish uses the present tense for something still going on.
+g Tome una pastilla {cada|cada una|todas} doce horas. = Take one pill every twelve hours. | "Cada" plus the interval.
+s Say your head hurts. = Me duele la cabeza / Me duele mucho la cabeza / Tengo dolor de cabeza
+s Say you've had a cough since Friday. = Tengo tos desde el viernes / Desde el viernes tengo tos
+X(Doctor): Buenas tardes, ¿qué le pasa? = Good afternoon, what's the matter?
+> (Your stomach hurts) Me duele mucho el estómago. ~ Body parts take "el" or "la", because "me" already says whose it is. / Me duele mi estómago. ~ Understandable, but Spanish says "el estómago" here. / Soy un dolor de estómago. ~ "I am a stomach ache". Try "me duele el estómago".
+X(Doctor): ¿Desde cuándo? = Since when?
+> (Since last night) Desde anoche. ~ Short and exact. / Anoche. ~ That's when it happened. "Since" is "desde". / Cada noche. ~ "Every night" would worry him more than it should.
+X(Doctor): ¿Qué comió ayer? = What did you eat yesterday?
+> (Street tacos, about eight) Tacos en la calle. Como ocho. ~ He's nodding. He's heard this before. / Como tacos en la calle. ~ "Como" at the start is "I eat". For yesterday: "comí tacos". / Tengo ocho tacos. ~ You have eight tacos? With you?
+X(Doctor): Ya veo. Tome mucha agua y esto cada seis horas. = I see. Drink lots of water and take this every six hours.
+> (Check: every six hours, with food?) ¿Cada seis horas, con comida? ~ Repeating the dose and adding the missing question. Ideal. / ¿A las seis, con comida? ~ That's "at six o'clock". The interval is "cada seis horas". / ¿Seis pastillas? ~ Careful! It's every six hours, not six pills.
+X(Doctor): Exacto. Y mañana, sopita. Nada de tacos. = Exactly. And tomorrow, some soup. No tacos.
+t You are a calm pharmacist in Mexico City. Use "usted". Alex comes in feeling ill. Ask about symptoms, how long, fever and allergies before giving simple advice. | Describe two symptoms / Say since when / Mention an allergy / Check how to take the medicine
+
+# a2-03 | ¿Me haces un favor? | Ask for favours politely | llave
+can Ask for help at the right level of politeness and respond to a request
+scene You're going away for the weekend and your plant won't water itself. Inés is on the sofa.
+T: Inés, ¿te puedo pedir un favor? = Inés, can I ask you a favour?
+I: Claro, dime. = Sure, tell me.
+^T: ¿Podrías regar mi planta este fin de semana? = Could you water my plant this weekend?
+I: Sí, sin problema. ¿Cuántas veces? = Yes, no problem. How many times?
+T: Una vez, el sábado. Muchas gracias. = Once, on Saturday. Thank you so much.
+I: No es nada. Oye, ¿y tú me prestas tu maleta? = It's nothing. Hey, and will you lend me your suitcase?
+T: Uy, es que la necesito este fin. = Oh, the thing is I need it this weekend.
+I: Ah, claro, qué tonta. ¿Y la próxima semana? = Oh, of course, silly me. And next week?
+^T: La próxima semana, con mucho gusto. = Next week, with pleasure.
+I: ¡Gracias! Eres un sol. = Thanks! You're a star.
+? What does Alex need? = Someone to water a plant / Someone to lend a suitcase / A lift on Saturday
+? Why not lend the suitcase now? = Alex needs it this weekend / It's broken / Inés already borrowed it
++ ¿Te puedo pedir un favor? = Can I ask you a favour? | Ask permission first, then ask. To "usted": ¿le puedo pedir un favor?
++ ¿Podrías…? = Could you …? | Softer than "¿puedes…?". Follow it with the plain verb: ¿podrías ayudarme?
++ ¿Me prestas tu…? = Will you lend me your …? | Between friends the present tense is friendly enough.
++ Es que… = The thing is … | The most useful two words for excuses. They announce a reason, so the "no" can stay unsaid.
++ Con mucho gusto. = With pleasure. | A generous yes.
+! Three levels of asking | "¿Me ayudas?" to a friend. "¿Me podrías ayudar?" for something bigger. "¿Sería tan amable de ayudarme?" for a stranger or in a letter. The bigger the favour, the longer the sentence.
+g ¿{Podrías|Puedo|Podría yo} cerrar la ventana? = Could you close the window? | "Podrías" is "you could".
+g ¿Me {prestas|presto|prestar} tu cargador? = Will you lend me your charger? | You're asking about "you": prestas.
+g No puedo hoy, {es que|es porque|por qué} tengo mucho trabajo. = I can't today, the thing is I have a lot of work. | "Es que" introduces your reason gently.
+s Ask Mateo if you can ask him a favour. = ¿Te puedo pedir un favor? / Mateo, ¿te puedo pedir un favor? / Oye, ¿te puedo pedir un favor? / ¿Puedo pedirte un favor?
+s Ask a friend if they could help you. = ¿Podrías ayudarme? / ¿Me podrías ayudar? / ¿Me puedes ayudar? / ¿Me ayudas?
+M: ¿Qué onda? Te veo preocupado. = What's up? You look worried.
+> (Open the subject) Oye, ¿te puedo pedir un favor? ~ He's now ready to listen. / Oye, dame tu coche. ~ "Give me your car" as a first line? Build up to it. / Oye, ¿me pides un favor? ~ Reversed: "will you ask me a favour?".
+M: Claro, dime. = Sure, tell me.
+> (Could he take you to the airport on Friday?) ¿Me podrías llevar al aeropuerto el viernes? ~ "Podrías" suits a favour this size. / Llévame al aeropuerto el viernes. ~ A direct order. Fine in an emergency, a bit much here. / ¿Te podría llevar al aeropuerto? ~ That offers to take him.
+M: Uy, el viernes… es que tengo una entrega a las ocho. = Oh, Friday… the thing is I have a delivery at eight.
+> (He said no without saying no. Let him off.) Ah, no te preocupes. Pido un taxi. ~ You heard the "no" inside "es que" and made it easy for him. / ¿Entonces sí o no? ~ He already said no. "Es que" was the answer. / Sí, a las ocho está bien. ~ Eight is precisely when he can't.
+M: Pero te llevo a las diez, si quieres. = But I can take you at ten, if you want.
+> (Perfect. You owe him one.) ¡Perfecto! Te debo una. ~ "Te debo una" works just like "I owe you one". / ¡Perfecto! Me debes una. ~ That says he owes you one. / Con mucho gusto. ~ That's for when you're the one helping.
+M: Me lo pagas en tacos. = You can pay me in tacos.
+t You are Inés, Alex's flatmate. You're helpful, but one of the favours Alex asks for is impossible for you, so refuse indirectly with "es que…". Also ask Alex for a favour. | Ask for two favours politely / Understand and accept an indirect no / Respond to a favour she asks
+
+# a2-04 | Se me perdió el celular | Report something you lost | celular
+can Explain what you lost, where, and what it looks like
+scene You got off the metro and your pocket was empty. The lost property office is a small window.
+^T: Buenas tardes. Se me perdió el celular. = Good afternoon. I've lost my phone.
+X(Encargado): ¿Dónde lo perdió? = Where did you lose it?
+T: Creo que lo dejé en el metro, en la línea dos. = I think I left it on the metro, on line two.
+X(Encargado): ¿A qué hora fue? = What time was it?
+T: Como a las cinco. Iba muy lleno. = Around five. It was very full.
+X(Encargado): ¿Cómo es? = What does it look like?
+T: Es negro, con una funda verde. = It's black, with a green case.
+X(Encargado): A ver… ¿Es este? = Let's see… Is it this one?
+T: No, ese es más grande. El mío es más chico. = No, that one's bigger. Mine is smaller.
+X(Encargado): ¿Y este? = And this one?
+^T: ¡Sí, es ese! ¡No lo puedo creer! = Yes, that's it! I can't believe it!
+X(Encargado): Una señora lo trajo hace diez minutos. = A lady brought it in ten minutes ago.
+? What does the phone look like? = Black with a green case / Green with a black case / Big and black
+? How did it get there? = A woman handed it in / The driver found it / It was under the seat
++ Se me perdió el celular. = I've lost my phone. | Literally "the phone lost itself on me". Spanish lets accidents be nobody's fault.
++ Lo dejé en el metro. = I left it on the metro. | "Lo" for masculine things, "la" for feminine: la dejé (la mochila).
++ ¿Cómo es? = What does it look like? | For things: colour, size, material.
++ El mío. = Mine. | It agrees with the thing: la mía, los míos, las mías.
++ ¡No lo puedo creer! = I can't believe it! | Good news or bad. Your voice decides.
+! Accidents happen to you | Se me cayó (I dropped it), se me olvidó (I forgot), se me rompió (it broke on me). It isn't an excuse, it's just how Spanish tells accidents. "Rompí el vaso" sounds almost deliberate.
+g Se me {olvidó|olvidé|olvido} la llave. = I forgot the key. | The key is the subject, so "olvidó", third person.
+g ¿Tu mochila? {La|Lo|Le} dejé en el taxi. = Your backpack? I left it in the taxi. | "Mochila" is feminine: la.
+g Tu teléfono es nuevo, pero {el mío|mi|mío el} es viejo. = Your phone is new, but mine is old. | "Mine" on its own: el mío.
+s Say you've lost your wallet. = Se me perdió la cartera / Perdí mi cartera / Perdí la cartera
+s Say you left it in the restaurant. = La dejé en el restaurante / Creo que la dejé en el restaurante / Lo dejé en el restaurante
+Y(Recepcionista): Hotel Regina, buenas noches. = Hotel Regina, good evening.
+> (You've lost your backpack) Buenas noches. Se me perdió una mochila. ~ Greeting, then the problem. / Buenas noches. Estoy perdido con mochila. ~ That says you're the one who's lost. / Se me perdió mochilas. ~ One backpack: "una mochila".
+Y(Recepcionista): ¿Dónde la dejó? = Where did you leave it?
+> (You think in the lobby) Creo que la dejé en la entrada. ~ "La" matches "mochila". / Creo que lo dejé en la entrada. ~ Close. "Mochila" is feminine: la dejé. / Creo que me dejó en la entrada. ~ "I think it left me at the entrance". Heartbreaking, but no.
+Y(Recepcionista): ¿Y cómo es? = And what does it look like?
+> (Blue, medium-sized, with a camera inside) Es azul, mediana, y tiene una cámara adentro. ~ Colour, size, contents. Textbook description. / Estoy azul y mediana. ~ Now you're describing yourself. / Es muy bonita. ~ Probably true, but it won't help her find it.
+Y(Recepcionista): Tengo dos mochilas azules. ¿Es la grande? = I have two blue backpacks. Is it the big one?
+> (No, yours is smaller) No, la mía es más chica. ~ "La mía" for mochila. / No, el mío es más chico. ~ Everything has to match "mochila": la mía, chica. / No, la mía es menos chica. ~ "Less small" means bigger.
+Y(Recepcionista): Entonces es esta. Aquí la tenemos. = Then it's this one. We have it here.
+t You are the clerk at a lost property office in Mexico City. Use "usted". Alex has lost something. Ask what, where, when and what it looks like. First offer the wrong object, then the right one. | Say what you lost and where / Describe it in detail / Say why the first one isn't yours
+
+# a2-05 | Qué pena, no puedo | Turn down an invitation gracefully | pastel
+can Refuse without saying a bare "no" and suggest something else
+scene Mateo's cousin has a baptism party on Saturday. Two hundred guests. You have a deadline.
+M: El sábado es el bautizo de mi primo. ¡Tienes que venir! = Saturday is my cousin's baptism. You have to come!
+T: ¡Ay, qué padre! ¿A qué hora es? = Oh, how cool! What time is it?
+M: Empieza a las dos y termina… el domingo. = It starts at two and ends… on Sunday.
+^T: Qué pena, me encantaría, pero no puedo. = What a shame, I'd love to, but I can't.
+M: ¿Cómo que no? = What do you mean, no?
+T: Es que tengo que entregar un trabajo el domingo. = The thing is I have to hand in some work on Sunday.
+M: Ándale, aunque sea un ratito. = Come on, just for a little while.
+T: De verdad no puedo. Pero ¿qué tal un café el lunes? = I really can't. But how about a coffee on Monday?
+M: Bueno… va. Te guardo pastel. = Well… OK. I'll save you some cake.
+^T: ¡Gracias! Y felicidades a tu primo. = Thanks! And congratulations to your cousin.
+? Why can't Alex go? = There's work due on Sunday / There's another party / Alex feels ill
+? How does Alex keep Mateo happy? = By suggesting coffee on Monday / By promising to come late / By sending a present
++ Me encantaría, pero no puedo. = I'd love to, but I can't. | The warm part comes first, always.
++ Qué pena. = What a shame. | In Colombia it means "how embarrassing" or "sorry". Inés says it ten times a day.
++ Tengo que trabajar. = I have to work. | "Tener que" plus a verb: tengo que irme, tengo que estudiar.
++ ¿Qué tal el lunes? = How about Monday? | The counter-offer proves you meant the "I'd love to".
++ Ándale. = Come on. | It can be "come on", "that's it" or "go on, then". You'll hear it all day.
+! A plain "no" is loud | In Mexico people often avoid a flat "no". "Ahorita veo", "a ver si puedo" and "yo te aviso" usually mean "probably not". To refuse kindly: warmth, reason, alternative.
+g Me {encantaría|encanta|encantó} ir, pero no puedo. = I'd love to go, but I can't. | "Would" lives in the ending -ía.
+g Tengo {que|de|a} terminar esto hoy. = I have to finish this today. | "Tener que" plus the verb.
+g ¿Qué {tal|como|es} el jueves? = How about Thursday? | "¿Qué tal…?" suggests an option.
+s A friend invites you to dinner. You'd love to but you can't. = Me encantaría, pero no puedo / Qué pena, me encantaría, pero no puedo / Ay, me encantaría pero no puedo
+s Suggest Friday instead. = ¿Qué tal el viernes? / ¿Y el viernes? / ¿Qué tal el viernes mejor? / ¿Puedes el viernes?
+I: ¡Alex! Esta noche vamos a bailar salsa. ¿Te apuntas? = Alex! We're going salsa dancing tonight. Are you in?
+> (Warmth first, then no) ¡Ay, me encantaría, pero hoy no puedo! ~ She heard "I'd love to" before she heard "can't". / No. ~ Clear, but it lands like a slammed door. / No me gusta tu salsa. ~ Now you've insulted the evening.
+I: ¿Por qué no? = Why not?
+> (You have to get up at five) Es que mañana tengo que levantarme a las cinco. ~ Specific reasons are the kindest. / Es que mañana tengo levantarme a las cinco. ~ "Tener que": don't lose the "que". / Porque no. ~ That's "just because". It closes the conversation.
+I: Ay, qué pena. Solo una hora, dale. = Oh, what a shame. Just one hour, come on.
+> (Hold firm, kindly) De verdad no puedo, pero ¿qué tal el sábado? ~ Firm, and you offered another day. / A ver si puedo. ~ In practice that's a soft "no", but she may take it as hope and wait for you. / Bueno, no sé, tal vez, quizás. ~ Three maybes. Now nobody knows.
+I: ¡El sábado, entonces! Pero sin excusas. = Saturday, then! But no excuses.
+> (Promise) ¡Te lo prometo! Diviértanse. ~ "Diviértanse": have fun, all of you. / ¡Te lo prometo! Me divierto. ~ That says "I'm having fun". To her group: "diviértanse". / Es que el sábado… ~ Oh no.
+I: ¡Chao, parce! = Bye, friend!
+t You are Mateo, inviting Alex to a big family party this weekend. You're persuasive and insist at least twice before accepting a no. You don't get offended. | Refuse warmly / Give a reason with "tengo que" / Offer another day
+
+# a2-06 | Cuando era niña | Ask an older person about the past | foto
+can Talk about how things used to be and ask about childhood
+scene Rain on the windows. Carmen has taken out a shoebox of photographs.
+T: ¿Esta es usted? ¡Qué guapa! = Is this you? How beautiful!
+C: Ahí tenía ocho años. Vivíamos en un pueblo cerca de Puebla. = I was eight there. We lived in a village near Puebla.
+^T: ¿Y cómo era el pueblo? = And what was the village like?
+C: Chiquito. No había luz ni coches. = Tiny. There was no electricity and no cars.
+T: ¿Y qué hacían en las noches? = And what did you do at night?
+C: Mi papá contaba historias y todos nos asustábamos. = My father told stories and we all got scared.
+^T: ¿Le gustaba vivir ahí? = Did you like living there?
+C: Mucho. Pero a los quince años me vine a la ciudad. = A lot. But at fifteen I came to the city.
+T: ¿Sola? = Alone?
+C: Sola, con una maleta. Como tú. = Alone, with one suitcase. Like you.
+? What was the village like? = Small, without electricity / Big and noisy / Full of cars
+? What does Carmen have in common with Alex? = She arrived alone with a suitcase / She was a photographer / She grew up in the city
++ Cuando era niño… = When I was a child … | A woman says "cuando era niña". Any story about the old days can start here.
++ ¿Cómo era? = What was it like? | The question that opens shoeboxes. Use it for people, places, schools.
++ Vivíamos en un pueblo. = We lived in a village. | "Vivíamos" and "contaba" describe how life used to be.
++ Antes no había luz. = There used to be no electricity. | "Antes" plus the imperfect is "used to".
++ A los quince años me vine a la ciudad. = At fifteen I came to the city. | One event that changed everything, so the verb switches: me vine.
+! Film or photo? | The imperfect (vivía, había, contaba) is film: the background that kept rolling. The preterite (me vine, llegué) is a photo: click, it happened. Carmen's story is film until she's fifteen, then a photo.
+g Cuando {era|fui|soy} niño, jugaba en la calle. = When I was a child, I used to play in the street. | A long background, so the imperfect.
+g Todos los veranos {íbamos|fuimos|vamos} a la playa. = Every summer we used to go to the beach. | A repeated habit in the past: íbamos.
+g En 1975 mi abuela {llegó|llegaba|llega} a la ciudad. = In 1975 my grandmother arrived in the city. | One moment with a date: preterite.
+s Ask Carmen what her school was like. = ¿Cómo era su escuela? / ¿Y cómo era su escuela? / ¿Cómo era la escuela?
+s Say you used to live near the sea. = Vivía cerca del mar / Antes vivía cerca del mar / Yo vivía cerca del mar
+C: Y tú, mi vida, ¿dónde vivías de niño? = And you, dear, where did you live as a child?
+> (In a small house near a lake) Vivía en una casa chica, cerca de un lago. ~ You painted the scene with the imperfect. / Viví en una casa chica. ~ "Viví" sounds finished and brief. For your childhood setting, "vivía". / Vivo en una casa chica. ~ That's now. And Carmen's house isn't that small.
+C: ¡Qué bonito! ¿Y qué hacías en el invierno? = How lovely! And what did you do in winter?
+> (You used to skate with your brother) Patinaba en el lago con mi hermano. ~ A habit, so "patinaba". She's trying to picture ice. / Patiné en el lago con mi hermano. ~ That's one single time. For every winter: "patinaba". / Había invierno. ~ "There was winter". She asked what you did.
+C: ¿En el lago? ¿Y no te daba miedo? = On the lake? And weren't you scared?
+> (A little, but it was very fun) Un poco, pero era muy divertido. ~ "Era" describes how it felt. / Un poco, pero fue muy divertida. ~ "Fue" sums up one occasion, and "divertida" would need something feminine. / Un poco, pero soy muy divertido. ~ "But I'm very funny". Also possible.
+C: Yo tampoco conocía el mar. Lo vi a los veinte años. = I didn't know the sea either. I saw it at twenty.
+> (Ask what it was like) ¿Y cómo fue? ¿Le gustó? ~ One event, so the question switches to "fue" and "gustó". Beautifully done. / ¿Y cómo está? ~ That asks how the sea is doing now. / ¿Y le gustaba veinte años? ~ Mixed up. Ask about that day: "¿le gustó?".
+C: Lloré. Era más grande que todo lo que yo conocía. = I cried. It was bigger than everything I knew.
+t You are Doña Carmen, 68, looking at old photos with Alex on a rainy afternoon. You grew up in a village near Puebla and came to Mexico City at 15. Tell short vivid memories and ask about Alex's childhood. | Ask three questions about her past / Describe where you grew up / Say what you used to do
+
+# a2-07 | ¿Qué me recomiendas? | Choose from a menu with the waiter | tacos
+can Ask for recommendations, compare options and change an order
+scene A tiny restaurant in Roma Norte. The menu has thirty dishes and no pictures.
+Y(Mesera): ¿Ya saben qué van a pedir? = Do you know what you're going to order?
+^T: Todavía no. ¿Qué nos recomienda? = Not yet. What do you recommend?
+Y(Mesera): El pescado está buenísimo. Y la tostada de atún es la más famosa. = The fish is excellent. And the tuna tostada is the most famous one.
+T: ¿Cuál es más grande? = Which one is bigger?
+Y(Mesera): El pescado. La tostada es más bien una entrada. = The fish. The tostada is more of a starter.
+T: ¿El pescado trae algo? = Does the fish come with anything?
+Y(Mesera): Trae arroz y ensalada. = It comes with rice and salad.
+T: ¿Se puede cambiar el arroz por frijoles? = Can I swap the rice for beans?
+Y(Mesera): Claro que sí. = Of course.
+^T: Entonces lo quiero con frijoles, por favor. = Then I'll have it with beans, please.
+Y(Mesera): ¿Y de tomar? = And to drink?
+T: Lo mismo que ella, un agua de jamaica. = The same as her, a hibiscus water.
+? What does Alex change? = Beans instead of rice / Salad instead of rice / Tuna instead of fish
+? What does Alex drink? = Hibiscus water / Beer / Nothing
++ ¿Qué me recomienda? = What do you recommend? | People love being asked. To a friend: ¿qué me recomiendas?
++ Todavía no. = Not yet. | Its partner is "ya": ya sé, I already know.
++ ¿Trae algo? = Does it come with anything? | "Traer" is to bring. The dish "brings" its sides.
++ ¿Se puede cambiar el arroz por…? = Can I swap the rice for …? | "¿Se puede…?" asks if something's possible or allowed, anywhere.
++ Lo mismo que ella. = The same as her. | Handy when you can't pronounce what she ordered.
+! Superlatives with flavour | "Buenísimo", "riquísimo", "carísimo": the ending -ísimo turns up the volume. More natural in a restaurant than "muy, muy bueno".
+g Esta sopa es {más|muy|mucho} rica que la otra. = This soup is tastier than the other one. | "Más… que" compares.
+g ¿Las tostadas? {Las|Los|Le} quiero con aguacate. = The tostadas? I'll have them with avocado. | "Las" replaces "las tostadas".
+g Es {el mejor|más mejor|el más bien} restaurante de la calle. = It's the best restaurant on the street. | "Mejor" is already "better", so never "más mejor".
+s Ask the waiter (usted) what he recommends. = ¿Qué me recomienda? / ¿Qué nos recomienda? / ¿Usted qué me recomienda?
+s Ask if you can swap the salad for soup. = ¿Se puede cambiar la ensalada por sopa? / ¿Puedo cambiar la ensalada por sopa? / ¿Me puede cambiar la ensalada por sopa?
+X(Mesero): Buenas noches. ¿Ya sabe qué va a pedir? = Good evening. Do you know what you'd like?
+> (Not yet. Ask his advice.) Todavía no. ¿Qué me recomienda? ~ Honest and flattering at once. / Ya no. ¿Qué me recomienda? ~ "Ya no" is "not any more". "Not yet" is "todavía no". / Todavía no. ¿Qué te recomiendo? ~ You're offering him a recommendation.
+X(Mesero): El mole está riquísimo. Y las enchiladas también. = The mole is wonderful. And the enchiladas too.
+> (Which is less spicy?) ¿Cuál pica menos? ~ "Cuál" chooses between options. "Menos" is less. / ¿Qué pica menos mal? ~ "Menos mal" is "thank goodness". / ¿Cuál es más picante menos? ~ Pick one: "más picante" or "menos picante".
+X(Mesero): El mole. Trae pollo y arroz. = The mole. It comes with chicken and rice.
+> (Take it, but without chicken) Perfecto, lo quiero sin pollo, por favor. ~ "Lo" for the mole, "sin" for without. / Perfecto, la quiero sin pollo. ~ "El mole" is masculine: lo. / Perfecto, lo quiero con pollo no. ~ "Without" is one word: sin.
+X(Mesero): ¿Sin pollo? Le puedo poner verduras. = Without chicken? I can put vegetables in it.
+> (Even better!) ¡Mejor todavía, gracias! ~ "Mejor todavía" is "even better". / ¡Más mejor, gracias! ~ "Mejor" doesn't need "más". / ¡Todavía no, gracias! ~ "Not yet"? He'll stand there waiting.
+X(Mesero): Enseguida. = Right away.
+t You are a waiter with opinions at a small restaurant in Mexico City. Use "usted". The menu tonight: mole, enchiladas verdes, pescado, tostadas de atún, sopa de tortilla. One dish has run out. | Ask for a recommendation / Compare two dishes / Change something about your order
+
+# a2-08 | ¿De parte de quién? | Survive a phone call | celular
+can Call, ask for someone, make an appointment and leave a message
+scene Your tooth hurts. The dentist only takes appointments by phone, and phones have no subtitles.
+Y(Recepcionista): Consultorio dental, buenos días. = Dental surgery, good morning.
+^T: Buenos días. Quisiera hacer una cita. = Good morning. I'd like to make an appointment.
+Y(Recepcionista): ¿De parte de quién? = Who's calling?
+T: De Alex Moreau. = Alex Moreau.
+Y(Recepcionista): ¿Me lo puede deletrear? = Can you spell that for me?
+T: Sí. M, O, R, E, A, U. = Yes. M, O, R, E, A, U.
+Y(Recepcionista): Gracias. Tengo el jueves a las diez o el viernes a las cuatro. = Thank you. I have Thursday at ten or Friday at four.
+T: Perdón, se corta un poco. ¿Me lo repite, por favor? = Sorry, you're breaking up a bit. Could you repeat that?
+Y(Recepcionista): Jueves a las diez o viernes a las cuatro. = Thursday at ten or Friday at four.
+^T: El viernes a las cuatro me queda perfecto. = Friday at four suits me perfectly.
+Y(Recepcionista): Listo, viernes a las cuatro. = Done, Friday at four.
+? When is the appointment? = Friday at four / Thursday at ten / Thursday at four
+? Why does Alex ask her to repeat? = The line is breaking up / She speaks too softly / Alex isn't sure of the day
++ Quisiera hacer una cita. = I'd like to make an appointment. | "Quisiera" is the polite "quiero". Good on the phone and in offices.
++ ¿De parte de quién? = Who's calling? | Literally "on whose behalf?". Answer "de Alex" or "soy Alex".
++ Se corta. = You're breaking up. | Also "no se oye bien", I can't hear well.
++ Me queda perfecto. = That suits me perfectly. | "Me queda bien" for times, places and clothes.
++ ¿Le puedo dejar un recado? = Can I leave a message? | For when the person you want "no se encuentra", isn't in.
+! Phone scripts are your friend | Calls follow a pattern: greeting, who you are, what you want, repeat the details, goodbye. Decide your first sentence before you dial. After that you'll mostly be confirming.
+g {Quisiera|Querré|Quise} hablar con la doctora. = I'd like to speak to the doctor. | "Quisiera" is the polite form.
+g El martes no me {queda|quedo|quedan} bien. = Tuesday doesn't suit me. | "El martes" is the subject: queda.
+g ¿De {parte|partida|quien} de quién? = Who's calling? | A fixed phrase: de parte de quién.
+s Call the doctor's. Say you'd like to make an appointment. = Quisiera hacer una cita / Buenos días, quisiera hacer una cita / Quisiera hacer una cita, por favor / Quiero hacer una cita
+s Ask if you can leave a message. = ¿Le puedo dejar un recado? / ¿Puedo dejar un recado? / ¿Le puedo dejar un mensaje? / ¿Puedo dejar un mensaje?
+X(Asistente): ¿Bueno? Oficina del ingeniero Salas. = Hello? Mr Salas's office.
+> (Ask to speak to him) Buenos días. ¿Se encuentra el ingeniero Salas? ~ "¿Se encuentra…?" is the classic phone formula: is he in? / Buenos días. ¿Es usted encontrado? ~ Not a phrase. "¿Se encuentra el ingeniero?" / ¿Bueno? ~ "¿Bueno?" is how Mexicans answer the phone. He's already said it.
+X(Asistente): ¿De parte de quién? = Who's calling?
+> (Say your name) De Alex Moreau. ~ He asked "de parte de…", so "de" plus your name. / De parte de Canadá. ~ That's on behalf of the whole country. / De nada. ~ He hasn't thanked you.
+X(Asistente): No se encuentra en este momento. ¿Gusta dejar un recado? = He's not in at the moment. Would you like to leave a message?
+> (Yes: could he call you back?) Sí, por favor. ¿Me podría llamar hoy en la tarde? ~ Clear request with a time. / Sí, por favor. Lo llamo ayer. ~ "I'm calling him yesterday". Time travel needs another form. / No, gracias, no me gusta. ~ "¿Gusta…?" here is a very polite "would you like to…?".
+X(Asistente): Claro. ¿A qué número? = Of course. At what number?
+> (The line cut out) Perdón, se cortó. ¿Me lo repite? ~ Blame the line and ask again. Works every time. / Sí, muy bien, gracias. ~ Guessing on the phone gets you into trouble. / Perdón, me corté. ~ "I cut myself". He'll offer you a bandage.
+X(Asistente): Que a qué número le llama. = At what number he should call you.
+t You are the receptionist at a busy clinic in Mexico City. This is a phone call. Answer with "¿Bueno?". Use "usted". The first time Alex wants is taken. Pretend the line cuts out once. | Ask for an appointment / Spell your name / Agree on a day and time / Confirm the details
+
+# a2-09 | No sirve el internet | Complain and get it fixed | foco
+can Describe a fault, insist politely and arrange a repair
+scene The internet has been dead for two days. You've been on hold for twenty minutes.
+Y(Agente): Gracias por esperar. ¿En qué le puedo ayudar? = Thank you for waiting. How can I help you?
+^T: No sirve el internet desde el martes. = The internet hasn't worked since Tuesday.
+Y(Agente): ¿Ya reinició el módem? = Have you restarted the modem?
+T: Sí, tres veces. Se prende, pero no funciona. = Yes, three times. It turns on, but it doesn't work.
+Y(Agente): Le puedo mandar un técnico el lunes. = I can send you a technician on Monday.
+T: ¿El lunes? Es demasiado tarde. Trabajo en casa. = Monday? That's too late. I work from home.
+Y(Agente): Entiendo, pero no hay antes. = I understand, but there's nothing sooner.
+^T: ¿No hay manera de venir antes? = Is there no way to come sooner?
+Y(Agente): A ver… mañana entre nueve y dos. = Let me see… tomorrow between nine and two.
+T: Perfecto. ¿Y me van a descontar esos días? = Perfect. And will you take those days off my bill?
+Y(Agente): Sí, se lo aplico en su recibo. = Yes, I'll apply it to your bill.
+? What did Alex get by insisting? = A visit tomorrow and a discount / A new modem / A visit on Monday
+? What has Alex already tried? = Restarting the modem / Changing the cables / Calling a neighbour
++ No sirve. = It doesn't work. | "No sirve" is more Mexican, "no funciona" works everywhere.
++ Ya lo reinicié tres veces. = I've already restarted it three times. | "Ya" shows you've done your part. Mexico uses the simple past here.
++ ¿No hay manera de…? = Is there no way to …? | Firm and still polite. It invites a solution instead of a fight.
++ Es demasiado tarde. = It's too late. | "Demasiado" is "too". "Muy tarde" is only "very late".
++ Entre nueve y dos. = Between nine and two. | A repair window. Buy snacks.
+! Insist without shouting | State the problem, say what you've tried, say what you need. Then ask "¿qué podemos hacer?". Anger gives the agent a reason to end the call. A calm question gives them a job.
+g El refrigerador no {sirve|sirvo|sirven}. = The fridge doesn't work. | One fridge: sirve.
+g {Ya|Todavía|Aún} llamé dos veces. = I've already called twice. | "Ya" is already.
+g Es {demasiado|mucho|tan} caro para mí. = It's too expensive for me. | "Demasiado" is more than you want.
+s Say the shower doesn't work. = No sirve la regadera / La regadera no sirve / No funciona la regadera / La regadera no funciona / La ducha no funciona / No sirve la ducha
+s Ask if there's no way to come today. = ¿No hay manera de venir hoy? / ¿No hay forma de venir hoy? / ¿No hay manera de que vengan hoy?
+X(Técnico): Buenas, vengo por lo del internet. ¿Qué pasa? = Hi, I'm here about the internet. What's going on?
+> (It turns on but doesn't work) El módem se prende, pero no funciona. ~ Precise. You just saved him ten minutes. / El módem se aprende, pero no funciona. ~ "Aprende" is learns. "Se prende" is turns on. / El módem no quiere. ~ Honestly, people do say this. But give him facts.
+X(Técnico): ¿Ya lo reiniciaron? = Have you restarted it?
+> (Yes, several times) Sí, ya lo reinicié varias veces. ~ "Ya" plus the past: job done. / Sí, todavía lo reinicio. ~ "I'm still restarting it". / Sí, lo voy a reiniciar. ~ That's a plan for later, so he'll wait for you to do it.
+X(Técnico): Mmm. Hay que cambiar el cable. Regreso el jueves. = Hmm. The cable needs changing. I'll be back on Thursday.
+> (Ask if there's no way to do it today) ¿No hay manera de hacerlo hoy? ~ A question that's hard to answer with a flat no. / ¡Hágalo hoy! ~ An order. He has the cable and you don't. / ¿Hay manera de no hacerlo? ~ You've asked if there's a way not to do it.
+X(Técnico): Pues… déjeme ver si traigo uno en la camioneta. = Well… let me see if I have one in the van.
+> (Thank him, offer something) Se lo agradezco mucho. ¿Quiere un café? ~ The coffee isn't a bribe. It's hospitality, and it works. / Me lo agradezco mucho. ~ "I thank myself". It's "se lo agradezco". / Ya era hora. ~ "About time". True, maybe, but he hasn't found the cable yet.
+X(Técnico): Ah, pues sí. Con dos de azúcar. = Ah, well, yes. With two sugars.
+t You are a customer service agent for an internet company in Mexico. Use "usted". You follow a script and first offer a visit in a week. If Alex insists politely with good reasons, find an earlier slot. | Describe the problem and since when / Say what you've already tried / Get an earlier appointment
+
+# a2-10 | ¿Qué vas a hacer? | Plan a trip together | maleta
+can Talk about plans, weigh options and divide up jobs
+scene A long weekend is coming. Inés has a map, Valeria has a car, and Mateo has opinions.
+V: Entonces, ¿a dónde vamos? = So, where are we going?
+^I: Yo quiero ir a Oaxaca. = I want to go to Oaxaca.
+M: Está lejos. ¿Por qué no vamos a Puebla? = It's far. Why don't we go to Puebla?
+T: Puebla está más cerca, pero Oaxaca tiene mejor comida, ¿no? = Puebla is closer, but Oaxaca has better food, right?
+M: Mejor comida que la mía, imposible. = Better food than mine, impossible.
+V: Vamos a votar. ¿Oaxaca? Uno, dos, tres. Listo. = Let's vote. Oaxaca? One, two, three. Done.
+T: ¿Cuándo vamos a salir? = When are we going to leave?
+V: El viernes a las seis de la mañana. = Friday at six in the morning.
+^T: Yo voy a buscar un hotel. = I'm going to look for a hotel.
+I: Yo llevo la música. = I'll bring the music.
+M: Y yo voy a hacer las tortas para el camino. = And I'm going to make sandwiches for the road.
+? Why Oaxaca and not Puebla? = Three people voted for it / It's closer / Mateo insisted
+? What's Alex's job? = Finding a hotel / Making the food / Driving
++ Voy a buscar un hotel. = I'm going to look for a hotel. | "Ir a" plus a verb is the everyday future. No new endings to learn.
++ ¿Por qué no vamos a…? = Why don't we go to …? | A suggestion, not a real "why".
++ Vamos a votar. = Let's vote. | "Vamos a" is also "let's": vamos a comer, vamos a ver.
++ Yo llevo la música. = I'll bring the music. | Spanish "takes" (llevar) things to where you're going. "Traer" brings them here.
++ Está más cerca. = It's closer. | Comparing with "más" and "menos" is how groups decide.
+! The present tense makes promises | "Yo llevo la música" and "te llamo mañana" are in the present, but talk about the future. For offers and quick promises, Spanish prefers it to "voy a…".
+g Mañana {voy a|voy|fui a} llamar a Carmen. = Tomorrow I'm going to call Carmen. | "Ir a" plus the verb. Keep the little "a".
+g Puebla está más cerca {que|de|como} Oaxaca. = Puebla is closer than Oaxaca. | "Más… que".
+g ¿Por qué no {vamos|vamos a|ir} al mercado antes? = Why don't we go to the market first? | "¿Por qué no" plus "we go".
+s Suggest going to the beach. = ¿Por qué no vamos a la playa? / ¿Vamos a la playa? / Vamos a la playa
+s Offer to bring the coffee. = Yo llevo el café / Llevo el café / Yo traigo el café / Yo voy a llevar el café
+I: Alex, ¿buscaste hotel? = Alex, did you look for a hotel?
+> (Not yet. You're going to do it tonight.) Todavía no. Lo voy a hacer hoy en la noche. ~ Honest, with a promise attached. / Todavía no. Lo hice hoy en la noche. ~ "Lo hice" is "I did it". Tonight hasn't happened. / Ya no. Lo voy a hacer. ~ "Ya no" is "not any more".
+I: Dale. ¿Uno en el centro o uno barato? = OK. One in the centre or a cheap one?
+> (Suggest central: nearer to everything) ¿Por qué no uno en el centro? Está más cerca de todo. ~ Suggestion plus reason. / Porque no en el centro. ~ "Porque" is because. To suggest: "¿por qué no…?". / Uno en el centro está más cerca que todo. ~ "Closer than everything". You want "cerca de todo".
+I: Va a ser más caro… = It's going to be more expensive…
+> (A bit, but we're four) Un poco, pero somos cuatro. ~ "Somos cuatro": we're four, so it splits nicely. / Un poco, pero hay cuatro años. ~ "Four years". Where did those come from? / Un poco, pero estamos caros. ~ This one says that you're the expensive ones.
+I: Tienes razón. ¿Y quién lleva las toallas? = You're right. And who's bringing the towels?
+> (Offer) Yo las llevo. ~ "Las" for las toallas, present tense for a promise. / Yo los llevo. ~ "Toallas" is feminine: las. / Yo me llevo. ~ "I take myself". Admirable, but the towels?
+I: ¡Listo! Nos vamos a divertir mucho. = Done! We're going to have a great time.
+t You are Valeria, planning a weekend trip with Alex. You'd like the mountains, Alex may prefer something else. Compare options, reach a decision, and split the jobs (hotel, food, music, route). | Suggest a place and defend it / Compare two options / Agree who does what
+
+# a2-cp | Un día en Oaxaca | Things go wrong on the road | camino
+can Tell people what happened / Handle problems by phone and in person / Ask for favours and turn things down / Compare options and make plans / Talk about how things used to be
+scene You made it to Oaxaca, almost. The car has stopped outside a village, Mateo's sandwiches are gone, and the hotel is on the phone. Listen first.
+V: No puede ser. El coche no prende. = I don't believe it. The car won't start.
+M: ¿Le pusiste gasolina? = Did you put petrol in it?
+V: Claro que le puse. Ayer. = Of course I did. Yesterday.
+I: Cuando era niña, mi papá siempre decía: "llama a un mecánico antes de llorar". = When I was a girl, my dad always said: "call a mechanic before you cry".
+M: Pasamos un taller hace dos kilómetros. = We passed a garage two kilometres ago.
+V: Pues vamos a caminar. Alex, ¿tú puedes hablar con el hotel? = Then we'll walk. Alex, can you talk to the hotel?
+? What's wrong? = The car won't start / They ran out of petrol / They're lost
+? Where's the garage? = Two kilometres back / In the next village / Next to the hotel
+? What is Alex asked to do? = Speak to the hotel / Walk to the garage / Buy petrol
+Y(Hotel): Hotel Las Flores, buenas tardes. = Hotel Las Flores, good afternoon.
+> (Say you have a reservation) Buenas tardes. Tengo una reservación para hoy, de parte de Alex Moreau. ~ Everything she needs, in one breath. / Buenas tardes. Soy una reservación. ~ You have one, you aren't one. / Buenas tardes. ¿De parte de quién? ~ That's her question to you.
+Y(Hotel): Ah, sí. ¿A qué hora van a llegar? = Ah, yes. What time are you going to arrive?
+> (Late. The car broke down.) Vamos a llegar tarde. Es que se nos descompuso el coche. ~ "Se nos descompuso": it broke down on us. No blame, all sympathy. / Llegamos tarde ayer. Es que descompusimos el coche. ~ That's "yesterday", and it sounds like you broke it on purpose. / Vamos a tarde. ~ The verb "llegar" got lost on the road.
+Y(Hotel): Uy, la recepción cierra a las diez. = Oh dear, reception closes at ten.
+> (Is there no way to wait for you?) ¿No hay manera de esperarnos un poco? ~ Polite pressure, just right. / Espérenos. ~ A bare order. You're the one who needs the favour. / Es demasiado temprano. ~ It may be, but that doesn't solve it.
+Y(Hotel): Bueno, los espero hasta las once. = All right, I'll wait for you until eleven.
+> (Thank her) ¡Muchísimas gracias! Es usted muy amable. ~ She'll leave the light on. / ¡Muchísimas gracias! Eres muy amables. ~ One person, polite: "es usted muy amable". / ¡Pobre! ~ That pities her.
+X(Mecánico): A ver, ¿qué le pasó al coche? = Let's see, what happened to the car?
+> (It was fine, then it stopped) Iba muy bien y de repente se paró. ~ Film, then photo: "iba", then "se paró". / Fue muy bien y de repente se paraba. ~ Reversed. Background is "iba", the sudden event is "se paró". / Va muy bien. ~ If it were going well you wouldn't be here.
+X(Mecánico): Es la batería. Nueva, ochocientos. Usada, cuatrocientos. = It's the battery. New, eight hundred. Used, four hundred.
+> (Ask which he recommends) ¿Usted cuál me recomienda? ~ Trust him with the choice and he'll usually be straight with you. / ¿Cuál es más mejor? ~ "Mejor" is enough by itself. / ¿Qué me recomendaste? ~ That's past and informal. "¿Qué me recomienda?"
+X(Mecánico): La nueva. ¿No quieren quedarse a comer? Mi mamá hizo tamales. = The new one. Won't you stay and eat? My mum made tamales.
+> (You'd love to, but the hotel is waiting) Nos encantaría, pero nos están esperando en el hotel. ~ Warmth, then the reason. / No, gracias. ~ To someone who fixed your car and offered his mother's tamales? Add some warmth. / Nos encantamos, pero no. ~ "We loved each other, but no". A film title.
+X(Mecánico): Pues llévense unos. Para el camino. = Then take some with you. For the road.
+> (React and thank) ¡No lo puedo creer! Muchísimas gracias. ~ And that's the story you'll tell on Monday. / ¡No lo puedo crear! ~ "Crear" is create. "Creer" is believe. / ¿Cuánto cuestan? ~ They're a gift. Asking the price takes the shine off it.
+t You are a village mechanic outside Oaxaca, relaxed and generous. Use "usted". Alex and friends have broken down and are late for their hotel. Ask what happened, offer options at different prices, and invite them to stay for food. | Explain what happened / Ask for a recommendation and choose / Turn down the invitation warmly / Tell him something about your trip

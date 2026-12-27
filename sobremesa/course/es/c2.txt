@@ -1,0 +1,413 @@
+% C2 | Belonging | Pertenecer | You play with the language: jokes, silences, toasts, other people's words. At the end someone new rings the bell, and you open the door.
+
+# c2-01 | Qué bonita letra | Hear and use irony | taza
+can Detect irony from context and tone, and reply in the same key
+scene Mateo has repainted the sign himself. The sign now reads LA SOBREMSA. Everyone gathers on the pavement.
+R: Qué bonita letra. = What lovely lettering.
+M: Gracias, don Ramiro. = Thank you, don Ramiro.
+V: Muy original. Le da un aire… de misterio. = Very original. It gives it an air… of mystery.
+^T: Se ahorró una letra. Con lo cara que está la pintura. = He saved a letter. With paint the price it is.
+M: ¿Qué letra? = What letter?
+C: Déjenlo, pobrecito. Si trabajó toda la mañana. = Leave him alone, poor thing. He worked all morning.
+M: Me están asustando. = You're scaring me.
+R: Nada, hijo. La ortografía está sobrevalorada. = Nothing, son. Spelling is overrated.
+M: ¡No! ¡Me comí la "e"! = No! I left out the "e"!
+^T: Bueno, para eso es un restaurante. = Well, that's what a restaurant's for.
+V: Yo la dejaría así. Ya es patrimonio cultural. = I'd leave it like that. It's cultural heritage now.
+? What does "comerse una letra" mean here? = To leave a letter out / To eat something odd / To paint badly
+? What does Ramiro really think? = The spelling is terrible / The sign is beautiful / Spelling doesn't matter
++ Con lo cara que está la pintura. = With paint the price it is. | "Con lo + adjective + que" for emphasis: con lo cansado que estoy.
++ Le da un aire de misterio. = It gives it an air of mystery. | Mock praise: elevated words for a small disaster.
++ Está sobrevalorado. = It's overrated. | A dry defence of anything that went wrong.
++ Para eso es… = That's what it's for. | Turns a mistake into logic.
++ No, si ya veo. = Oh yes, I can see that. | That opening "no, si…" is almost always ironic.
+! Irony needs a net | In Spanish, irony between friends often comes as exaggerated praise with a flat face. The more affection, the harsher it can be. With people you hardly know, or in writing, it breaks easily. If they don't laugh, own up fast: "es broma, eh".
+g Con lo {tarde|tardío|tarde que} que es, no va a venir nadie. = As late as it is, nobody's going to come. | "Con lo" plus adjective or adverb plus "que".
+g No, {si|sí|pues que} ya veo que te encanta lavar platos. = Oh yes, I can see how you love washing up. | The ironic "no, si…", with an unaccented "si".
+g Te {comiste|comes a|faltaste} un acento. = You left out an accent. | "Comerse" a letter, a word, an accent.
+s A friend shows up two hours late. Greet them with ironic praise of their punctuality. = Qué puntual / ¡Qué puntualidad! / Puntual como siempre / Tan puntual como siempre / Siempre tan puntual
+s Complain with "con lo… que…": as tired as I am, and there's no coffee! = Con lo cansado que estoy, y no hay café / Con lo cansada que estoy, y no hay café / ¡Con lo cansado que estoy y no hay café! / Con lo cansado que estoy y sin café
+M: Bueno, ya lo corregí. ¿Ahora sí? = Right, I've fixed it. Better now?
+> (The new "E" is twice the size of the others) Perfecto. La "E" se ve muy segura de sí misma. ~ Affectionate, flat, precise. He's already looking for the paint. / La "E" está muy grande. ~ A true report, and you missed the party. / No, si está horrible. ~ "No, si…" works with praise. With an insult it's just an insult.
+M: ¿Se nota mucho? = Is it very noticeable?
+> (Dry understatement) Desde el metro, casi nada. ~ The metro is three blocks away. That "casi" is what makes it work. / Sí, muchísimo. ~ Honest. Irony would hurt less. / No, para nada, está perfecta, te lo juro. ~ He'll believe you and never forgive you.
+M: Me tardé tres horas, ¿eh? = It took me three hours, you know.
+> (Tease with "con lo…") Y con lo bien que se te da la cocina. ~ An insult folded inside a compliment. The highest form of affection in this house. / Pues qué lento. ~ No wrapping. That one stings. / Tres horas son muchas horas. ~ Your irony has gone out for a walk.
+M: ¿Sabes qué? Agarra la brocha. = You know what? Grab the brush.
+> (Own up that it's affection) Es broma, eh. Me encanta. Se ve que lo hiciste tú. ~ You knew when to stop. That's the hardest part of irony. / Con mucho gusto lo arreglo, artista. ~ One joke too many. He's got wet paint in his hand. / La ortografía es importante. ~ Ramiro would give you a gold star. Mateo won't.
+M: Ese es el eslogan: "Se ve que lo hiciste tú". = That's the slogan: "You can tell you made it".
+t You are Valeria, at your driest. Comment ironically on something going badly today (the weather, a cake, a delivery, Alex's haircut). Escalate if Alex plays along. If Alex takes it literally, stay in character one more turn and then help. | Reply to irony with irony / Use "con lo… que…" / Signal affection at the end
+
+# c2-02 | Va un señor al doctor | Tell a joke and survive the silence | pez
+can Tell a joke with timing, rescue one that fails and explain wordplay
+scene Thursday dinner. The topic is "humour", because Ramiro picked it. Twenty strangers are looking at you.
+R: A ver, Alex. Cuéntanos uno. = Right, Alex. Tell us one.
+T: Está bien. Va un señor al doctor y le dice: "Doctor, nadie me hace caso". = All right. A man goes to the doctor and says, "Doctor, nobody pays attention to me."
+I: ¿Y luego? = And then?
+^T: Y el doctor: "Que pase el siguiente". = And the doctor says, "Next, please."
+C: Ay, pobre señor. = Oh, the poor man.
+M: Abuela, es un chiste. = Grandma, it's a joke.
+C: Pues a mí me dio tristeza. = Well, it made me sad.
+^T: Se los explico: con eso ya no da risa. = I'll explain it to you: that way it stops being funny.
+V: Va otro. ¿Qué le dice un pez a otro pez? = Here's another. What does one fish say to another fish?
+I: ¿Qué? = What?
+V: Nada. = "Nada."
+R: Clásico. Eso ya lo contaban en mi primaria. = A classic. They were telling that one at my primary school.
+? Why does the fish joke work? = "Nada" means both "nothing" and "swim" / Fish can't talk / "Pez" sounds like "pesado"
+? How does Carmen react to the first joke? = She feels sorry for the man / She laughs loudest / She already knew it
++ Va un señor al doctor y le dice… = A man goes to the doctor and says … | Jokes in Spanish live in the present tense, verb first: va, llega, están.
++ No le veo la gracia. = I don't see what's funny. | "Tener gracia" is to be funny.
++ Es un juego de palabras. = It's a play on words. | A useful label when the joke doesn't translate.
++ Se me fue el chiste. = I've forgotten how the joke goes. | The honest rescue. Often funnier than the joke.
++ Nadie me hace caso. = Nobody pays attention to me. | "Hacer caso" is to pay attention, or to do as you're told.
+! Setup, pause, one line | Strip the setup down to who, where, problem. Say the last line without announcing it and don't laugh first. If it falls flat, name the silence: "bueno, en mi pueblo se rieron". The rescue is part of the act.
+g {Llega|Llegó siendo|Llegando} un pato a un bar y pide pan. = A duck walks into a bar and asks for bread. | Jokes open with a present-tense verb.
+g Le dije que no, pero no me {hizo caso|hizo casa|dio caso}. = I told him no, but he didn't listen to me. | "Hacer caso".
+g A eso no le veo {la gracia|lo gracioso que|gracias}. = I don't see what's funny about that. | "Verle la gracia a algo".
+s Say nobody ever pays attention to you. = Nadie me hace caso / Nunca nadie me hace caso / Nadie me hace caso nunca
+s You've forgotten how your joke ends. Admit it. = Se me fue el chiste / Se me olvidó el chiste / Se me olvidó el final / Se me fue el final
+X(Invitado): Cuéntame uno bueno, que tuve una semana horrible. = Tell me a good one, I've had a horrible week.
+> (Open the classic way) Llega un caballo a un bar… ~ Verb, animal, bar. He's in. / Este es un chiste muy gracioso sobre un caballo. ~ Never promise that it's funny. / Hubo una vez un caballo que había llegado a un bar. ~ That's a fairy tale. Jokes use the present.
+X(Invitado): Ajá, ¿y? = Uh-huh, and?
+> (The barman's line. "Cara larga" is a long face, a sad face.) Y el cantinero le dice: "¿Y esa cara tan larga?" ~ One line, no explanation. The wordplay happens to survive in both languages. / Y el cantinero le dice que tiene la cara larga, porque los caballos… ~ You explained it before it landed. / Y pide una cerveza. ~ Where's the joke?
+X(Invitado): … = …
+> (Silence. Rescue it.) Bueno, el caballo se rió. ~ You laughed at yourself first, and now he's laughing. / ¿No lo entendiste? ~ You blamed the audience. / Es que "cara larga" también quiere decir triste. ~ Accurate, and that was the joke's funeral.
+X(Invitado): ¡Ja! Está bien, está bien. Va el mío: ¿qué hace una abeja en el gimnasio? = Ha! OK, OK. Here's mine: what does a bee do at the gym?
+> (Play your part) No sé. ¿Qué hace? ~ You gave him the pause he needed. A good audience is half the joke. / ¡Zum-ba! ~ Never steal the punchline. / Las abejas no van al gimnasio. ~ You must be fun at parties.
+X(Invitado): ¡Zum-ba! = Zum-ba!
+t You are Inés and you collect terrible jokes. Trade jokes with Alex. React honestly (groan, laugh, "no le veo la gracia"), and tell a pun in Spanish that you then have to explain. | Tell a joke in the present tense / Rescue one that falls flat / Explain a pun
+
+# c2-03 | Los dos tienen razón | Mediate between two people who've stopped listening | balanza
+can Rephrase each side fairly, lower the heat and lead people to an agreement
+scene Carmen and Mateo haven't spoken for two days. The reason is a pot. Or a menu. Or forty years.
+C: Dile a Mateo que en mi cocina no se tira nada. = Tell Mateo that nothing gets thrown away in my kitchen.
+M: Dile a mi abuela que la oigo perfectamente. = Tell my grandmother I can hear her perfectly well.
+^T: No voy a ser el correo. ¿Me dejan decirles lo que oigo yo? = I'm not going to be the postman. Will you let me tell you what I hear?
+C: A ver. = Go on.
+T: Doña Carmen, lo que oigo es que tirar la olla fue como tirar algo suyo. = Doña Carmen, what I hear is that throwing out the pot was like throwing out something of yours.
+C: Cuarenta años, Alex. Cuarenta. = Forty years, Alex. Forty.
+^T: Y Mateo, lo que oigo es que nadie te preguntó si querías heredar también la olla. = And Mateo, what I hear is that nobody asked you whether you wanted to inherit the pot as well.
+M: …Está rota, abuela. Me quemé tres veces. = …It's broken, Grandma. I've burned myself three times.
+C: ¿Tres? ¿Y por qué no me dijiste? = Three? And why didn't you tell me?
+M: Porque es la olla. = Because it's THE pot.
+T: ¿Y si la olla se jubila, en lugar de morirse? = What if the pot retires, instead of dying?
+? What does the pot stand for, for Carmen? = Her whole life's work / Its price / Ramiro's friendship
+? What had Mateo kept quiet about? = He'd burned himself three times / He'd already sold it / He wants to leave
++ Lo que oigo es que… = What I hear is that … | Reflects without accusing. If you're wrong, they'll correct you, and that helps too.
++ No voy a ser el correo. = I'm not going to be the postman. | Refuses to carry messages between people in the same room.
++ En lugar de… = Instead of … | "En vez de" is the same and a bit more colloquial.
++ Póngase en su lugar. = Put yourself in his shoes. | Literally "in his place". To a friend: ponte en su lugar.
++ Ceder en algo. = To give way on something. | "¿En qué podría ceder cada uno?" is the mediator's question.
+! Translate the anger | Behind "aquí no se tira nada" there's "tell me my life counted". Your job isn't to decide who's right, but to say each person's sentence so the other can finally hear it. Keep the facts, take out the poison, and leave the feeling in.
+g ¿Y si hablamos, {en lugar de|en lugar|al lugar de} gritar? = What if we talk instead of shouting? | "En lugar de" plus infinitive.
+g Lo que oigo es que te {dolió|duela|dolería}. = What I hear is that it hurt you. | Reporting what you perceive: indicative.
+g Los dos tendrían que {ceder|cedan|cediendo} un poco. = You'd both have to give way a little. | "Tener que" plus infinitive.
+s Ask someone (usted) to put themselves in his shoes. = Póngase en su lugar / Póngase usted en su lugar / Póngase en el lugar de él
+s Reflect back: "what I hear is that you feel alone" (to a friend). = Lo que oigo es que te sientes solo / Lo que oigo es que te sientes sola
+V: Inés usó una frase mía en su discurso y ni me avisó. = Inés used a line of mine in her speech and didn't even tell me.
+I: ¡Era un homenaje! = It was a tribute!
+> (Slow it down) Un momento. Valeria, ¿qué fue lo que más te molestó? ~ You gave one of them the floor and asked for the core, not the list. / Las dos tienen razón, ya. ~ That "ya" says "I'm tired of you", not "I heard you". / Inés, eso estuvo mal. ~ You arrived as mediator and left as judge.
+V: Que me enteré al oírla. Delante de todos. = That I found out when I heard it. In front of everyone.
+> (Reflect it to Inés, without the poison) Lo que oigo es que no fue la frase, fue la sorpresa. ~ You found the exact centre. Inés' face has changed. / Dice que se la robaste. ~ She didn't say that. You've added fuel. / Valeria exagera un poco, pero entiéndela. ~ You lost Valeria in the first three words.
+I: Yo pensé que te iba a dar gusto. = I thought it would make you happy.
+> (Reflect that to Valeria) O sea que quería que fuera un regalo, y salió como un golpe. ~ Intention and effect side by side, both true. / ¿Ves? Lo hizo con buena intención. ~ "¿Ves?" tells Valeria she was wrong to feel hurt. / Pues no le dio gusto. ~ Inés knows that by now.
+V: Bueno… era buena, la frase. = Well… it was a good line.
+> (Lead to an agreement) ¿Qué necesitarían las dos para dejarlo atrás? ~ You didn't bring the solution. They'll build one that lasts. / Entonces ya, dense un abrazo. ~ They're not five. Although it might happen on its own. / Yo digo que Inés pague la cena. ~ A sentence, handed down by the court.
+I: Que la firme ella. "Frase de Valeria." Con letra grande. = Let her sign it. "Line by Valeria." In big letters.
+t You are both Carmen and Mateo, who are arguing about opening on Sundays. Label who's speaking. Each exaggerates the other's position. Calm down only when Alex reflects each side fairly. | Refuse to take sides / Reflect each person's concern with "lo que oigo es…" / Lead them to a concession each
+
+# c2-04 | No hay palabras | Offer condolences and sit with grief | flor
+can Say the right small thing when there's nothing to say
+scene Don Ramiro's brother died on Tuesday. On Wednesday Ramiro comes in at his usual time and sits at his usual table.
+C: Lo acompaño en su dolor, Ramiro. = I'm with you in your grief, Ramiro.
+R: Gracias, Carmen. = Thank you, Carmen.
+^T: Lo siento mucho, don Ramiro. No sé qué decirle. = I'm so sorry, don Ramiro. I don't know what to say to you.
+R: No diga nada. Siéntese. = Don't say anything. Sit down.
+T: … = …
+R: Se llamaba Ernesto. Hacía trampa en el dominó. = His name was Ernesto. He cheated at dominoes.
+T: ¿Bien o mal? = Well or badly?
+R: Pésimo. Se le notaba todo en las orejas. = Terribly. It all showed in his ears.
+^T: Me habría gustado conocerlo. = I would have liked to meet him.
+R: Le habría ganado a usted. Haciendo trampa. = He'd have beaten you. By cheating.
+T: ¿Jugamos una por él? = Shall we play one for him?
+R: Reparta. = Deal.
+? What does Ramiro need? = Company and ordinary things / Advice / To be left alone
+? What does Alex get right about the cheating? = Asking a light question that lets him remember / Changing the subject / Saying it doesn't matter
++ Lo acompaño en su dolor. = I'm with you in your grief. | Traditional, dignified, never wrong. "Mi más sentido pésame" is the formal formula.
++ Lo siento mucho. = I'm so sorry. | Enough. Truly.
++ No sé qué decirle. = I don't know what to say. | Honest, and better than any theory about time healing.
++ Me habría gustado conocerlo. = I would have liked to meet him. | Turns the talk towards who he was, and people need that.
++ Aquí estoy para lo que necesite. = I'm here for anything you need. | Better still, offer something concrete: "mañana le traigo de comer".
+! What not to say | "Ya está en un lugar mejor", "tienes que ser fuerte", "yo sé lo que se siente". They comfort the person speaking. Use the name of whoever died, ask what he was like, and put up with the silence. In Mexico the dead stay in the conversation, and in November they come to dinner.
+g {Lo acompaño|Le acompaño a|Acompáñolo} en su dolor. = I'm with you in your grief. | Fixed phrase, with "lo" or "la" for usted.
+g Me {habría|hubiese sido|había} gustado conocerla. = I would have liked to meet her. | "Habría gustado" for what didn't happen.
+g Mi más {sentido|sentida|sentimiento} pésame. = My deepest condolences. | "Pésame" is masculine: sentido.
+s Offer an older woman (usted) your condolences, traditionally. = La acompaño en su dolor / La acompaño en su dolor, señora / Mi más sentido pésame / La acompaño en el sentimiento
+s Tell a friend you would have liked to meet her (his mother). = Me habría gustado conocerla / Me hubiera gustado conocerla / Me habría encantado conocerla
+Y(Hija): Usted es Alex, ¿verdad? Mi papá hablaba de esta mesa. = You're Alex, aren't you? My father used to talk about this table.
+> (Condolences to Ernesto's daughter) Sí. Siento mucho lo de don Ernesto. ~ You used his name. She noticed. / Sí. No esté triste. ~ Today she's allowed to be. / Sí, ¿y de qué murió? ~ That's for her to offer, not for you to ask.
+Y(Hija): Gracias. Fue muy rápido. No me dio tiempo de despedirme. = Thank you. It was very quick. I didn't have time to say goodbye.
+> (Stay there with her) Qué difícil. ~ Two words that don't try to fix anything. That's all there is to do. / Por lo menos no sufrió. ~ Any sentence that starts "at least" can wait. / Todo pasa por algo. ~ Not today. Perhaps not ever.
+Y(Hija): No sé qué hacer con sus cosas. Dejó una caja llena de fichas. = I don't know what to do with his things. He left a box full of dominoes.
+> (Ask about him) ¿Y es cierto que hacía trampa? ~ You took a risk and it's a gift: she's laughing and crying at once. / Puede donarlas. ~ Useful in three months' time. / Cuánto lo siento. ~ Always right, though you've just been handed a door to his memory.
+Y(Hija): ¡Siempre! ¿Cómo supo? = Always! How did you know?
+> (Tell her, and offer something concrete) Su tío nos contó. El jueves jugamos en su honor. Venga, si tiene ganas. ~ A name kept alive, a day, a chair, and "si tiene ganas" so she's free to say no. / Todo el mundo lo sabía. ~ That suddenly sounds like gossip. / Aquí estoy para lo que necesite. ~ Kind but abstract. "Thursday" is easier to accept.
+Y(Hija): Me van a ver las orejas. = You'll be able to tell by my ears.
+t You are Don Ramiro, a few weeks after your brother Ernesto died. You're not one to talk about feelings. You drift between memories, dominoes and silence ("…"). If Alex offers clichés, go quiet. If Alex asks about Ernesto, tell stories. Use "usted". | Say something simple and true / Ask what Ernesto was like / Offer something concrete
+
+# c2-05 | Unas palabras | Improvise a toast | copa
+can Build a short speech with an opening, one story, a turn and a toast
+scene Signing day. The building is yours: twelve families, one boiler. Somebody taps a glass, and they're all looking at you.
+M: ¡Que hable! ¡Que hable! = Speech! Speech!
+T: No preparé nada, así que voy a ser breve, que es lo que dicen todos los que no lo son. = I haven't prepared anything, so I'll be brief, which is what everyone says who isn't.
+R: Reloj en mano, Alex. = I'm timing you, Alex.
+^T: Cuando llegué a esta puerta, sabía decir tres cosas: buenas tardes, soy Alex y un café, por favor. = When I came to this door, I knew how to say three things: good afternoon, I'm Alex and a coffee, please.
+C: Y "así está bien". = And "it's fine like this".
+T: Y "así está bien". Lo dije del café sin azúcar, y mire usted: así está bien. = And "it's fine like this". I said it about coffee without sugar, and look: it's fine like this.
+V: Ay, no, ya voy a llorar. = Oh no, I'm going to cry.
+^T: Dicen que una casa son cuatro paredes. No es cierto: es quien te guarda un plato. = They say a house is four walls. It isn't true: it's whoever saves you a plate.
+I: ¡Eso, parce! = That's it, my friend!
+T: Así que levanten lo que tengan. Por los que están, por los que faltan y por la olla. = So raise whatever you've got. To those who are here, to those who are missing, and to the pot.
+R: Dos minutos con diez. ¡Salud! = Two minutes ten. Cheers!
+? What does Alex bring back from the first day? = "It's fine like this" / The suitcase / Mateo's name
+? Who is the toast to? = Those present, those missing, and the pot / The bank and the lawyer / Doña Carmen only
++ Quisiera decir unas palabras. = I'd like to say a few words. | The formal way in. Or stand up and wait. It works too.
++ No preparé nada, así que… = I haven't prepared anything, so … | Lowers expectations. Never say it while unfolding three pages.
++ Por los que están y por los que faltan. = To those who are here and those who are missing. | A classic Mexican toast, because there's always someone missing.
++ Levanten lo que tengan. = Raise whatever you've got. | "Lo que tengan": water, beer, a baby.
++ ¡Que hable! = Speech! | "Que" plus subjunctive shouted by a table. Also ¡que baile!, ¡que se besen!
+! Three beats | One concrete moment ("cuando llegué a esta puerta…"), what it taught you, and the glass. Bring back a small detail from the beginning at the end and the room will feel it was all planned. And name the people who are missing.
+g Quiero brindar {por|para|a} los vecinos. = I want to drink to the neighbours. | "Brindar por".
+g Levanten lo que {tengan|tienen que|tener}. = Raise whatever you've got. | Unspecified thing: subjunctive.
+g Dicen que el tiempo lo cura todo. {No es cierto|No está cierto|No cierto}: lo cura la gente. = They say time heals everything. It isn't true: people do. | "Es cierto". Quoting a cliché and turning it is a speechmaker's favourite move.
+s Propose a toast to those who are here and those who are missing. = Por los que están y por los que faltan / ¡Por los que están y por los que faltan! / Brindo por los que están y por los que faltan / Quiero brindar por los que están y por los que faltan
+s Open a speech: you'd like to say a few words. = Quisiera decir unas palabras / Me gustaría decir unas palabras / Quiero decir unas palabras
+I: Alex, es la boda de la hija de don Lalo y el padrino perdió la voz. Te toca. = Alex, it's don Lalo's daughter's wedding and the best man has lost his voice. You're up.
+> (Open) Buenas noches. No preparé nada, así que no me tengan piedad, pero ténganme paciencia. ~ Warm, brief, with a rhythm people lean into. / Buenas noches. Primero quisiera agradecer a la empresa del sonido… ~ You've lost table nine. / Hola. Eh… no sé qué decir. ~ They like you, but help them out.
+X(Lalo): ¡Eso! ¡Que hable! = That's it! Speech!
+> (One concrete moment) A don Lalo lo conocí peleando por un foco. ~ The whole staircase is howling. One detail and they've all arrived. / Don Lalo es una excelente persona, trabajadora, honesta y puntual. ~ It could be about anyone, or for a visa application. / Don Lalo aceptó dinero de la constructora. ~ Oh no. Not that story.
+X(Lalo): ¡Y todavía no aparece! = And it still hasn't turned up!
+> (Turn it into meaning) Tardé en entender que no peleaba por la luz, sino por que nadie subiera a oscuras. ~ The turn. His daughter has just taken her father's hand. / Tardé en entender que estaba loco. ~ A laugh, and no speech. You need the turn. / La luz es una metáfora de la vida. ~ Show us, don't label it.
+Y(Novia): Ay, papá. = Oh, Dad.
+> (Glass up) Que nunca les falte quien les prenda la luz. ¡Por los novios! ~ You brought back the bulb, wished with "que" plus subjunctive, and got out in time. / Y bueno, eso es todo, gracias, perdón. ~ So close! One line and a glass was all you needed. / Que nunca les falta quien les prende la luz. ~ The image is perfect. The wish needs "falte" and "prenda".
+X(Lalo): ¡Por los novios! ¡Y por el foco! = To the bride and groom! And to the bulb!
+t You are the guests at a celebration (ask Alex what it is: wedding, birthday, farewell). Ask Alex to improvise a toast, react as an audience with short shouts, and afterwards don Ramiro comments on what worked and what to cut. | Open the toast / Tell one concrete moment and its meaning / Close by bringing a detail back
+
+# c2-06 | ¿Vos sos de acá? | Follow accents and avoid regional traps | mapa
+can Adapt to other varieties of Spanish and clear up misunderstandings
+scene Thursday's topic is "home". At the long table: Inés from Medellín, Julián from Buenos Aires and Marta from Seville. And Mateo, who thought he spoke Spanish.
+X(Julián): ¿Vos sos Alex, el de las fotos? = Are you Alex, the one with the photos?
+T: Soy yo. ¿Y vos, de qué parte de Argentina sos? = That's me. And you, what part of Argentina are you from?
+X(Julián): ¡Mirá vos! Te salió perfecto. = Well, look at you! That came out perfectly.
+Y(Marta): Oye, ¿dónde puedo coger un taxi luego? = Hey, where can I get a taxi later?
+^M: Aquí mejor "tomar" un taxi, Marta. Créeme. = Here you'd better "take" a taxi, Marta. Trust me.
+Y(Marta): ¡Ay, madre! ¿Qué he dicho? = Oh my goodness! What did I say?
+I: Nada grave. Yo dije que me daba pena y me dieron el pésame. = Nothing serious. I said I was "apenada" and got condolences.
+^T: Lo bonito es que todos hablamos español y nadie habla el mismo. = The lovely thing is that we all speak Spanish and nobody speaks the same one.
+X(Julián): Y la torta esta está bárbara, che. ¿Es de cumpleaños? = And this torta is amazing. Is it for a birthday?
+M: Es un sándwich. = It's a sandwich.
+Y(Marta): Vale, pues yo me rindo. ¿Me pones otra? = OK, I give up. Will you get me another?
+? Why does Mateo correct Marta? = "Coger" is vulgar in Mexico / Taxis are expensive / She pronounced it badly
+? What's a "torta" in Mexico? = A sandwich / A birthday cake / A taxi
++ ¿De qué parte sos? = What part are you from? | "Vos sos, vos tenés, vos querés": Argentina, Uruguay and much of Central America. Reply with "tú" and nobody minds.
++ Tomar un taxi. = To take a taxi. | In Spain, "coger un taxi" is innocent. In Mexico and Argentina "coger" is sexual. Use "tomar" and you're safe everywhere.
++ ¿Qué quiere decir eso aquí? = What does that mean here? | That "aquí" admits the word has several lives.
++ Vale. = OK. | Spain. In Mexico "va" or "sale", in Colombia "listo" or "dale", in Argentina "dale".
++ Lo decimos distinto. = We say it differently. | Not better, not worse. Useful for peace between nations.
+! Same word, other country | Torta: sandwich (Mexico), cake (Argentina), slap (Spain). Ahorita: any time between now and never (Mexico), later on or a little while ago (Colombia). Pena: embarrassment (Mexico, Colombia), sadness (Spain). When a sentence sounds strange, suspect the map before the person.
+g ¿Vos {tenés|tienes que|tenéis} hermanos? = Do you have brothers or sisters? (Buenos Aires) | "Vos tenés". "Tenéis" is Spain's "vosotros".
+g ¿Vosotros {queréis|quieren|querés} postre? = Do you all want dessert? (Seville) | "Vosotros queréis". In Latin America: ustedes quieren.
+g ¿Qué {quiere decir|quiere hablar|dice querer} "guagua"? = What does "guagua" mean? | It's a bus in Cuba and the Canaries, and a baby in Chile. Always ask.
+s Ask Julián, using "vos", where he's from. = ¿De dónde sos? / ¿Vos de dónde sos? / ¿De dónde sos vos?
+s Ask what a word means here. = ¿Qué quiere decir eso aquí? / ¿Qué significa eso aquí? / ¿Aquí qué quiere decir eso?
+Y(Marta): Ayer le dije a tu abuela que la comida estaba de muerte y se asustó. = Yesterday I told your grandmother the food was "to die for" and she got a fright.
+> (Explain the misunderstanding) Es que aquí "de muerte" no suena a elogio. Lo decimos distinto: "de rechupete". ~ You gave her the cause and the local version, with no scolding. / Pues dijiste algo horrible. ~ She said something lovely in another accent. / En España hablan mal. ~ Half a billion people just put down their forks.
+X(Julián): Che, ¿y "ahorita" qué es? Mateo me dijo "ahorita voy" hace una hora. = Hey, and what's "ahorita"? Mateo said "ahorita voy" an hour ago.
+> (Define the undefinable) "Ahorita" es una intención, no una hora. ~ That should be carved above the door. / Es "ahora" en chiquito, o sea, muy pronto. ~ That's the grammar. Julián has been waiting for an hour. / Es que Mateo es impuntual. ~ Also true, but the word was the question.
+I: En Medellín "ahorita" puede ser más tarde o hace un rato. = In Medellín "ahorita" can be later on or a little while ago.
+> (Point out the irony of it) Misma palabra, dos relojes. ~ C2 is sometimes just four words. / Entonces los colombianos lo usan mal. ~ Nobody uses it "wrong". That's the whole evening's point. / Qué interesante diferencia dialectal. ~ Accurate, and the table's temperature fell two degrees.
+X(Julián): ¿Y vos cómo hablás, al final? Tenés acento de todos lados. = And how do you speak, in the end? You've got an accent from everywhere.
+> (Answer with grace, using a bit of everyone) Pues hablo de esta mesa, che. Con eso me alcanza, parce. ~ You took one word from each and gave it back. They're toasting you. / Hablo español neutro. ~ Nobody does, and Julián has just raised an eyebrow. / Mal, muy mal, perdón. ~ After sixty lessons? Absolutely not.
+Y(Marta): ¡Olé! O como se diga aquí. = Olé! Or however you say it here.
+t You are Julián from Buenos Aires. Speak real rioplatense: vos sos, tenés, che, dale, laburo, bondi. You've just arrived in Mexico City and keep stumbling over local words (ahorita, torta, camión, popote). Alex helps you. | Understand him and reply naturally / Explain two Mexican words / Clear up a misunderstanding without mocking anyone
+
+# c2-07 | La palabra justa | Choose between near-synonyms | diccionario
+can Pick the exact word, notice shades of meaning and defend your choice
+scene Valeria's article comes out tomorrow. One word is missing from the headline, and it's one in the morning.
+V: "Los vecinos que ____ su casa." ¿Salvaron? = "The neighbours who ____ their home." Saved?
+^T: "Salvaron" suena a bomberos. = "Saved" sounds like firefighters.
+V: ¿Defendieron? = Defended?
+T: Más cerca. Aunque "defender" supone un enemigo, y al final Arizmendi pidió la receta. = Closer. Although "defend" implies an enemy, and in the end Arizmendi asked for the recipe.
+V: ¿Conservaron? = Preserved?
+T: Eso se hace con duraznos. = You do that with peaches.
+V: Estás insoportable. A ver, dime tú. = You're unbearable. Go on, you tell me.
+^T: "Se quedaron". Los vecinos que se quedaron. = "Stayed". The neighbours who stayed.
+V: Eso no es ni heroico. = That isn't even heroic.
+T: Por eso. No hicieron una hazaña. Hicieron de cenar. = Exactly. They didn't perform a feat. They made dinner.
+V: "Los vecinos que se quedaron." Ay. Sí. = "The neighbours who stayed." Oh. Yes.
+? Why reject "defendieron"? = It suggests an enemy / It's too long / It's grammatically wrong
+? What makes "se quedaron" right? = It's plain, like what they really did / It sounds heroic / It rhymes
++ Suena a… = It sounds like … | For associations: "suena a excusa", "suena a bomberos".
++ Supone un enemigo. = It implies an enemy. | "Suponer" is also "to imply", good for discussing what a word carries with it.
++ La palabra justa. = The right word. | "Justa" as in fair, and as in fitting perfectly.
++ No es lo mismo X que Y. = X isn't the same as Y. | Opens a distinction: no es lo mismo oír que escuchar.
++ Tiene otro matiz. = It has a different shade. | "Matiz" is a painter's word, which is why it works so well.
+! Synonyms don't exist | Terminar, acabar, concluir. Bonito, hermoso, lindo, precioso. They mean the same until you put them in a sentence. Test each one: who would say it, where, and what does it bring along? A plain word in the right place beats an impressive one nearby.
+g No es lo mismo {ser listo que estar|estar listo que estar|ser listo que ser} listo. = Being clever isn't the same as being ready. | "Ser listo" is clever, "estar listo" is ready.
+g Eso {suena a|suena de|sueña a} excusa. = That sounds like an excuse. | "Sonar a". "Sueña" comes from dreaming.
+g No me {oyes|oigas|escuchabas}: hay mucho ruido. = You can't hear me: there's a lot of noise. | "Oír" is to perceive, "escuchar" is to pay attention.
+s Say: hearing isn't the same as listening. = No es lo mismo oír que escuchar / Oír no es lo mismo que escuchar / No es lo mismo escuchar que oír
+s Say that word sounds like an insult. = Esa palabra suena a insulto / Suena a insulto / Esa palabra me suena a insulto
+M: Ayúdame con el menú. ¿"Mole casero" o "mole de la casa"? = Help me with the menu. "Homemade mole" or "mole of the house"?
+> (Draw the distinction) "Casero" es cómo se hace. "De la casa" es de quién es. ~ Two short sentences and he can now choose for himself. / Es lo mismo. ~ Two hours ago you rejected "conservaron" because of peaches. / "Casero" es más bonito. ~ Why? He needs the reason, not the taste.
+M: Entonces "de la casa". Y abajo: "receta antigua". = Then "of the house". And underneath: "ancient recipe".
+> ("Antigua" isn't quite right) "Antigua" suena a museo. ¿Qué tal "receta de siempre"? ~ You named the association and offered something better. / "Antigua" está mal escrita. ~ It isn't. / Mejor "receta vieja". ~ And that sounds like leftovers.
+M: Mi abuela va a decir que "de siempre" no, que de su vecina. = My grandmother will say not "same as ever", but from her neighbour.
+> (Play with the secret you know) Entonces "receta prestada". Como la olla. ~ You put the whole story into two words. Mateo has stopped writing. / Entonces "receta robada". ~ Funny, but it accuses her, and "prestada" says so much more. / Entonces no pongas nada. ~ You were a step away from something beautiful.
+M: "Mole de la casa. Receta prestada." Me gusta más que el mole. = "Mole of the house. Borrowed recipe." I like it better than the mole.
+> (Leave it well alone) No le muevas. Así está bien. ~ Your very first refusal, now the best editing advice there is. / ¿Y si le ponemos "exquisita"? ~ Every good line dies of one adjective too many. / Es perfecto, sublime, magistral, insuperable. ~ Choose one! That was the lesson.
+M: Así está bien. = It's fine like this.
+t You are Valeria, a perfectionist editor at 1 a.m. You need a title or a sentence for something Alex describes (a photo, a place, a person). Propose words that aren't quite right and argue about shades. | Reject a word and say why ("suena a…", "supone…") / Distinguish two near-synonyms / Settle on the right word and defend it
+
+# c2-08 | Preguntas de sobremesa | Discuss an abstract idea without losing people | copa
+can Explore a big question with examples, definitions and honest doubt
+scene Half past eleven. The guests have gone. Tonight's question is still on the board: "Can you be from two places?"
+R: Uno es de donde tiene a sus muertos. = You're from where your dead are.
+I: Entonces yo soy de Medellín y punto. Pero sueño con este barrio. = Then I'm from Medellín, full stop. But I dream about this neighbourhood.
+^T: Depende de qué entendamos por "ser de un lugar". = It depends on what we mean by "being from a place".
+R: Ya empezó con las definiciones. Bien. = Here come the definitions. Good.
+T: Si es donde naciste, no se elige. Si es donde te esperan, se puede ser de varios. = If it's where you were born, you don't choose. If it's where someone's waiting for you, you can be from several.
+C: ¿Y si ya no te espera nadie en ninguno? = And if there's nobody waiting for you in any of them?
+^T: Pues ahí me quedo sin respuesta, doña Carmen. = Well, that's where I run out of answers, doña Carmen.
+C: Yo sí tengo. Se abre un restaurante. = I have one. You open a restaurant.
+R: Eso no es filosofía. = That's not philosophy.
+C: No. Es arroz para veinte. = No. It's rice for twenty.
+R: …Me retracto. = …I take it back.
+? What are Alex's two definitions? = Where you're born, or where someone's waiting for you / Where you work, or where you sleep / Where your dead are, or where you eat
+? What does Carmen's answer mean? = You make the place where people wait for each other / Restaurants make money / Philosophy is useless
++ Depende de qué entendamos por… = It depends on what we mean by … | Subjunctive, because the meaning is still open. The first move of any serious discussion.
++ Ahí me quedo sin respuesta. = That's where I run out of answers. | At this level, saying you don't know is a sign of confidence.
++ Llevado al extremo… = Taken to the extreme … | Tests an idea by pushing it.
++ Me retracto. = I take it back. | Rare, elegant, unforgettable when said by a stubborn person.
++ …y punto. = …full stop. | Closes a discussion, or tries to.
+! Up and down the ladder | Ideas climb ("pertenecer", "identidad") and the listener gets dizzy. Come down to an example ("quien te guarda un plato") and then climb again. If you haven't touched a plate, a street or a person for three sentences, come down.
+g Depende de qué {entiendas|entiendes|entender} por "libre". = It depends on what you mean by "free". | Open meaning: subjunctive.
+g {Llevado|Llevando|Llevar} al extremo, eso es absurdo. = Taken to the extreme, that's absurd. | The participle agrees with the idea being pushed.
+g Uno {es|está|son} de donde lo esperan. = You're from where someone's waiting for you. | Origin: "ser de". "Uno" is the thoughtful "you".
+s Start a discussion on happiness: it depends on what we mean by "happy". = Depende de qué entendamos por "feliz" / Depende de qué entendamos por feliz / Depende de lo que entendamos por "feliz" / Depende de lo que entendamos por feliz
+s You were wrong. Take it back in style. = Me retracto / Me retracto de lo que dije / Me retracto de lo dicho
+V: Mi pregunta para el jueves: ¿hay que decir siempre la verdad? = My question for Thursday: should you always tell the truth?
+> (Define before answering) Depende de qué entendamos por "decir". Callarse, ¿cuenta? ~ You found the word the question was hiding behind. / Sí, siempre. ~ And the fish that said "nada" had more to add. / Es muy relativo todo. ~ It is, and nobody ever learned anything from hearing that.
+V: Callarse cuenta. Tu ejemplo, por favor. = Keeping quiet counts. Your example, please.
+> (Come down the ladder to something real) Doña Carmen calló dos semanas lo de la carta. ¿Nos mintió o nos cuidó? ~ A case you both lived through, and a real dilemma. The idea has a face. / Por ejemplo, en la ética kantiana… ~ Kant's welcome, but not before the coffee. / Por ejemplo, cuando la gente no dice la verdad. ~ That isn't an example. It's the question wearing a hat.
+V: Las dos cosas. Entonces, ¿se vale mentir para cuidar? = Both. So is it all right to lie to protect someone?
+> (Push it to the extreme) Llevado al extremo, nadie sabría nunca nada, y todos estarían muy cuidados. ~ You showed the limits of the idea without attacking whoever proposed it. / Sí se vale. ~ Is that it? You were getting going. / Mentir es malo, y punto. ~ "Y punto" is for tired parents.
+V: ¿Entonces dónde está la línea? = Then where's the line?
+> (Honest doubt) Ahí me quedo sin respuesta. Pero sé que ella la cruzó con dos semanas de retraso. ~ You admitted doubt and still left something on the table to think about. / La línea está en el medio. ~ In the middle of what? / No sé, qué pregunta tan difícil. ~ You don't have to solve it, but give her something to take away.
+V: Eso va en el pizarrón. = That's going on the board.
+t You are Don Ramiro, hosting Thursday's debate. Pose an abstract question (Can one be free without money? Is forgetting useful? Does a language change who you are?). Demand definitions and examples, and never accept "todo es relativo". | Define a key term / Give a concrete example / Test the idea at its extreme / Admit where you have doubts
+
+# c2-09 | No tiene traducción | Interpret between two worlds | puente
+can Convey meaning, tone and culture for people who don't share a language
+scene Sam, your brother, has come from Toronto. He speaks no Spanish. Carmen speaks no English. They've decided to become friends, and you're in the middle.
+C: Dile que está en su casa. = Tell him he's at home here.
+^T: Ya se lo dije. Me preguntó de qué casa habla. = I've told him. He asked me which house you mean.
+C: ¡Ay, qué lindo! Dile que lo veo muy flaquito. = Oh, how sweet! Tell him he looks very skinny to me.
+T: Le voy a decir que usted quiere que coma bien. Es lo que quiso decir, ¿no? = I'm going to tell him you want him to eat well. That's what you meant, isn't it?
+C: Es lo mismo. = It's the same thing.
+T: En su idioma no, créame. = Not in his language, believe me.
+C: ¿Y él qué dice? = And what does he say?
+^T: Dice que gracias por cuidarme. Y se le quebró la voz, eso también se lo traduzco. = He says thank you for looking after me. And his voice broke. I'm translating that for you too.
+C: Dile… no le digas nada. Pásame su plato. = Tell him… don't tell him anything. Pass me his plate.
+T: Eso no hace falta traducirlo. = That doesn't need translating.
+? Why does Alex change "flaquito"? = Because of how it would sound in English / Because it's an insult in Mexico / Because Alex didn't hear it
+? What does Alex translate besides words? = That Sam's voice broke / The price of dinner / A joke
++ Es lo que quiso decir, ¿no? = That's what you meant, isn't it? | "Querer decir" in the past, for intention.
++ No tiene traducción. = It doesn't translate. | Then explain it with a scene: "sobremesa es cuando nadie se levanta".
++ Viene a ser como… = It's more or less like … | Introduces an approximate equivalent.
++ Se le quebró la voz. = His voice broke. | It broke on him. The same structure as "se me perdió el celular".
++ No hace falta traducirlo. = It doesn't need translating. | "No hace falta" is there's no need.
+! Carry the intention across | "Flaquito" is affection in Mexico and criticism in English. A good interpreter asks "what does she want to happen when he hears this?" and looks for the sentence that does it. And says so when choosing: "le voy a decir que…". Trust lives in that transparency.
+g Eso no {hace falta|falta hacer|haz falta} explicarlo. = There's no need to explain that. | "Hace falta" plus infinitive.
+g "Sobremesa" {viene a ser|viene ser|viene siendo de} la plática después de comer. = "Sobremesa" is more or less the chat after a meal. | "Venir a ser".
+g ¿Qué {quiso|quería que|querría} decir con eso? = What did he mean by that? | About one past remark: quiso decir.
+s Check with an older person (usted): is that what you meant? = ¿Es lo que quiso decir? / ¿Eso es lo que quiso decir? / ¿Eso quiso decir? / Es lo que quiso decir, ¿no?
+s Say there's no need to translate it. = No hace falta traducirlo / No hace falta traducir eso / Eso no hace falta traducirlo
+R: Tu hermano me dijo "interesting" cuando le expliqué la apertura siciliana del dominó. ¿Eso es bueno? = Your brother said "interesting" to me when I explained the Sicilian opening in dominoes. Is that good?
+> (Interpret "interesting") Viene a ser como el "habría que ver" de Regina. ~ You found a shared reference. He understood at once, and a little too well. / Sí, quiere decir "interesante". ~ The word crossed the border. The meaning didn't. / No, le aburrió. ~ You translated the intention and left out the kindness.
+R: Ya veo. Pues dile que juega como un poste. = I see. Well, tell him he plays like a lamp post.
+> (Carry the affection across) Le voy a decir que mañana quiere la revancha. Es lo que quiso decir, ¿no? ~ And that is what he meant. You know him well. / Se lo digo tal cual. ~ Sam hasn't had sixty lessons of Ramiro. / Eso no se dice, don Ramiro. ~ You're his friend, not his teacher. He's the teacher.
+R: Mmm. Sí. Eso mismo. ¿Y cómo se dice "sobremesa" en inglés? = Hmm. Yes. Exactly that. And how do you say "sobremesa" in English?
+> (Explain the untranslatable) No tiene traducción. Le dije que es cuando ya no hay comida y nadie se levanta. ~ You explained it with a scene and nobody needed the dictionary. / "Table talk", o algo así. ~ Near, but that leaves out the time, the crumbs and the not wanting to go. / "Dessert". ~ Carmen has just dropped a spoon.
+R: ¿Y qué contestó? = And what did he say?
+> (Tell him) Nada. Se sirvió otro café y no se levantó. ~ Sam understood. You translated a whole culture by letting it happen. / Dijo "interesting". ~ Ha! And Ramiro's shuffling the tiles with extra force. / Que en Canadá también comen. ~ There goes the magic.
+R: Entonces ya entendió. = Then he's understood.
+t You are Doña Carmen, meeting someone from Alex's life who speaks no Spanish. Ask Alex to pass on affectionate, blunt or untranslatable things (flaquito, provecho, mi vida, ahorita, estás en tu casa), and ask how they'll sound. Alex uses "usted". | Explain how something would sound in another culture / Check her intention / Explain a word that doesn't translate
+
+# c2-10 | ¿Quién es? | This time, you open the door | llave
+can Welcome a beginner: simplify, encourage and pass it on
+scene Five in the afternoon. Carmen's at the market. The doorbell rings. There's somebody outside with a suitcase and an address.
+^T: ¿Sí? ¿Quién es? = Yes? Who is it?
+Y(Noor): Buenas… tardes. Yo es Noor. = Good… afternoon. I is Noor.
+T: ¡Noor! Te estábamos esperando. Yo soy Alex. Mucho gusto. = Noor! We've been expecting you. I'm Alex. Nice to meet you.
+Y(Noor): Mucho… gusto. Perdón. Mi español es malo. = Nice… to meet you. Sorry. My Spanish is bad.
+T: Tu español tocó el timbre. Es lo más difícil. = Your Spanish rang the doorbell. That's the hardest part.
+Y(Noor): ¿Más… despacio? = More… slowly?
+T: Claro. Perdón. Pasa. Dame la maleta. = Of course. Sorry. Come in. Give me the suitcase.
+Y(Noor): Gracias. Bonita… casa. = Thank you. Nice… house.
+^T: Estás en tu casa. ¿Quieres agua o café? = Make yourself at home. Do you want water or coffee?
+Y(Noor): Un café, por favor. = A coffee, please.
+T: ¿Con azúcar? = With sugar?
+Y(Noor): No, gracias. Así… ¿está bien? = No, thanks. Like this… is fine?
+T: Así está perfecto. = Like this is perfect.
+? How does Alex handle Noor's mistakes? = By answering warmly without correcting / By correcting every one / By switching to English
+? What does Alex adjust after "más despacio"? = Shorter, simpler sentences / Speaking louder / Using "usted"
++ Te estábamos esperando. = We've been expecting you. | After sixty lessons you know what this sentence is worth.
++ Vas muy bien. = You're doing really well. | Short, specific, sincere. The best thing a learner can hear.
++ Tómate tu tiempo. = Take your time. | Say it and then truly wait.
++ ¿Me explico? = Am I making sense? | Better than "¿entiendes?": if something isn't clear, it's down to you.
++ Estás en tu casa. = Make yourself at home. | It was said to you in the first lesson. Now it's yours to give.
+! Speaking to a beginner is an art | Short sentences, common words, one idea at a time, normal volume. Correct by echoing: "Yo es Noor". "¡Noor! Yo soy Alex." They heard the right form and you never interrupted. That's how they did it with you.
+g ¿Me {explico|entiendo|explicas}? = Am I making sense? | "Do I explain myself?" puts the weight on the speaker.
+g Te {estábamos esperando|estuvimos esperar|estamos esperado}. = We've been expecting you. | "Estar" plus -ando, with the imperfect as background.
+g Vas {muy bien|muy bueno|mucho bien}. = You're doing really well. | "Bien" goes with verbs.
+s Tell a beginner they're doing very well. = Vas muy bien / Vas muy bien, de verdad / Lo estás haciendo muy bien
+s Welcome someone, the way Carmen welcomed you. = Pasa, estás en tu casa / Pasa, pasa. Estás en tu casa / Estás en tu casa / Bienvenida, estás en tu casa / Bienvenido, estás en tu casa
+Y(Noor): Yo tiene… veinte y tres años. = I has… twenty and three years.
+> (Echo it correctly, and keep going) ¿Tienes veintitrés años? ¡Yo tenía veintiocho cuando llegué! ~ She got the right form and a story, and nobody felt corrected. / Se dice "yo tengo", "veintitrés", junto. ~ All correct, and she's just swallowed her next sentence. / ¡Muy bien! ~ Kind, but she'll go on saying "yo tiene".
+Y(Noor): ¿Tú… no eres de México? = You… aren't from Mexico?
+> (Simple, true) No. Soy de Toronto. Pero vivo aquí. ~ Three short sentences she can hold on to. The first one you ever learned to say about yourself. / Pues depende de qué entendamos por "ser de". ~ Wonderful on Thursday. Terrible on the doorstep. / Digamos que hasta cierto punto. ~ Poor Noor!
+Y(Noor): Hablas muy bien. Yo… no entiendo todo. = You speak very well. I… don't understand everything.
+> (Tell her what you wish you'd known) Yo tampoco entendía. Di "más despacio". Aquí todos ayudan. ~ One tool, one promise, small words. You've just given her A1. / Con el tiempo irás adquiriendo soltura. ~ Good Spanish, and she caught "tiempo". / Yo sí entiendo todo. ~ Good for you!
+Y(Noor): ¿Quién toca? = Who's that ringing?
+> (It's Carmen, her hands full of shopping. Go and open.) Es Carmen. Ven, te la presento. ~ "Ven": there's a chair waiting for her. / Es doña Carmen, propietaria del inmueble. ~ Arizmendi has left his mark on you. / No sé. ¿Quién es? ~ Oh, you know exactly who it is.
+C: ¿Y tú quién eres, corazón? Pasa, pasa. Estás en tu casa. = And who are you, dear? Come in, come in. Make yourself at home.
+t You are Noor, 23, newly arrived in Mexico City with very little Spanish. Make typical beginner mistakes (yo es, yo tiene), use few words, and get lost if Alex speaks in long or complex sentences. Alex is now the experienced one. | Welcome her in simple Spanish / Correct her only by echoing / Teach her one phrase that will help
+
+# c2-cp | La sobremesa | The last cup of coffee | mesa
+can Play with irony and humour / Mediate, console and toast / Move between accents and registers / Find the exact word / Welcome someone else into the language
+scene Thursday, late. The plates are empty and nobody's getting up: Carmen, Mateo, Ramiro, Valeria, Inés, Sam with his third coffee, Noor with her dictionary. Listen first.
+R: Se nos fue el año, señores. = The year's got away from us, ladies and gentlemen.
+C: Se fue porque estuvo bueno. Los malos se quedan. = It went because it was good. The bad ones stay.
+M: Eso va en el pizarrón, abuela. = That's going on the board, Grandma.
+V: El pizarrón ya no tiene lugar. Con lo que hablan ustedes. = There's no room left on the board. With how much you lot talk.
+I: Pues que alguien borre algo. = Then somebody rub something out.
+R: En esta casa no se tira nada. Ya me lo advirtieron. = Nothing gets thrown away in this house. I've been warned.
+C: Una olla se jubiló y mírela, ahí, con flores. = One pot retired, and look at it, over there, with flowers in it.
+? What does Carmen mean about the year? = Good times feel short / It was a bad year / Time doesn't matter
+? What happened to the old pot? = It's now a vase / It was thrown out / Ramiro took it home
+? What's Ramiro doing when he says "en esta casa no se tira nada"? = Teasing Carmen with her own words / Complaining about the mess / Asking for leftovers
+R: A ver, Alex. Después de todo este tiempo: ¿qué es lo más difícil del español? = Right, Alex. After all this time: what's the hardest thing about Spanish?
+> (Answer with humour and truth) El subjuntivo no: es lo que ya hacían ustedes cada vez que deseaban algo. Lo difícil es levantarse de la mesa. ~ You defined a mood of the verb as the grammar of wishing, and then came down the ladder to the table. / El subjuntivo, porque tiene muchas irregularidades. ~ True, and somewhere a chair scraped back. / Nada, es facilísimo. ~ Ramiro would like a word.
+Y(Noor): ¿Qué es… "subjuntivo"? = What is… "subjunctive"?
+> (For Noor, simply) Es para los deseos. "Que te vaya bien." Tú ya lo conoces. ~ From philosophy to beginner Spanish in one breath, and she does know that one. / Un modo verbal que expresa irrealidad o subordinación. ~ She's reaching for the dictionary, then for her coat. / Luego te explico. ~ Don't leave her outside the conversation.
+M: Oigan, hablando de deseos… me aceptaron en lo de la tele. Son tres meses en Oaxaca. = Hey, speaking of wishes… I got the TV thing. It's three months in Oaxaca.
+> (Everyone looks at Carmen. Read the silence.) Doña Carmen, ¿quiere que lo diga yo o lo dice usted? ~ You heard what nobody was saying and handed her the floor, lightly. / ¡Felicidades! ¿Y quién va a cocinar? ~ You said aloud exactly what she was trying not to. / Tres meses no son nada. ~ To you.
+C: Que se vaya. Yo ya cocinaba antes de que él naciera. = Let him go. I was cooking before he was born.
+> (Mediate: reflect what she means to Mateo) Lo que oigo, Mateo, es que te va a extrañar y que el mole está cubierto. ~ You translated Carmen into Mateo. They're both looking at the ceiling. / Tu abuela está enojada. ~ She isn't, and you've sent him off feeling guilty. / ¿Ves? No te necesita. ~ That's the literal reading. You left that behind in B1.
+X(Julián): Che, ¿y esto cómo se llama? Esto de quedarse acá sin hacer nada. = Hey, what's this called? This business of staying here doing nothing.
+> (The exact word) Sobremesa. Y no es no hacer nada: es lo que hicimos todo el año. ~ You gave him the word, corrected the definition and told him the whole story. / No tiene traducción. ~ He speaks Spanish! He says it with "vos", that's all. / Perder el tiempo. ~ Said with a grin it could work, but tonight deserves the right word.
+C: Bueno, alguien tiene que decir algo, que ya es tarde. = Well, somebody has to say something, it's late.
+> (The last toast) Por los que están, por los que faltan, y por el que toque el timbre mañana. ~ You took a borrowed toast and added a door. "Toque": we don't know who it'll be. That's what it's for. / Por los que están, por los que faltan, y por el que toca el timbre mañana. ~ Almost nothing separates them. But with "toque", it can be anyone. / Salud, buenas noches. ~ After all this? Sit back down.
+C: Así está bien. = It's fine like this.
+t You are the whole table at La Sobremesa on a late Thursday: Carmen, Ramiro, Mateo, Valeria and Inés (label who's speaking, two at most per turn). The conversation wanders between jokes, memories and one serious question. Alex is one of you. | Make them laugh / Console or reconcile someone / Defend an idea with an example / Close the evening with a toast

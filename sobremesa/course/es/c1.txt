@@ -1,0 +1,407 @@
+% C1 | Nuance | Matizar | You already say what you mean. Now you choose how much of it to say, to whom, and in what voice.
+
+# c1-01 | Digamos que… | Hedge, soften and leave room | cafe
+can Calibrate how certain and how direct you sound
+scene The exhibition of your neighbourhood portraits opens in a month. The gallerist, Regina, is looking at them in total silence.
+Y(Regina): Son interesantes. = They're interesting.
+^T: "Interesantes" suele ser mala señal. = "Interesting" tends to be a bad sign.
+Y(Regina): Digamos que hay unas más logradas que otras. = Let's say some come off better than others.
+T: ¿Cuáles le convencen menos? = Which ones convince you least?
+Y(Regina): Las posadas, por así decirlo. Se nota que saben que los están mirando. = The posed ones, so to speak. You can tell they know they're being watched.
+T: Hasta cierto punto era la idea. = To some extent that was the idea.
+Y(Regina): Puede que sí. Pero la de la señora con la olla no la posó nadie. = Maybe so. But nobody posed the one of the lady with the pot.
+^T: No del todo. Me dijo: "apúrate, que se me quema el arroz". = Not entirely. She told me, "hurry up, my rice is burning".
+Y(Regina): Pues yo empezaría por ahí. = Well, that's where I'd start.
+T: ¿Por el arroz? = With the rice?
+Y(Regina): Por la prisa. Es lo más honesto que hay aquí. = With the hurry. It's the most honest thing here.
+? What does Regina dislike about some portraits? = The people seem aware of the camera / They're out of focus / They're too honest
+? What does she suggest building the show around? = The unposed moment of hurry / The food / The neighbourhood's history
++ Digamos que… = Let's say that … | Announces you're choosing your words. What follows is usually worse than it sounds.
++ Por así decirlo. = So to speak. | Marks a word as approximate, or a little daring.
++ Hasta cierto punto. = To some extent. | Agrees without signing.
++ No del todo. = Not entirely. | The elegant middle of yes and no.
++ Se nota que… = You can tell that … | An observation rather than a verdict, and so harder to resent.
+! The conditional as a cushion | "Empiece por ahí" is an instruction. "Yo empezaría por ahí" is the same idea with a cushion. "Diría que…", "me parecería mejor…", "habría que ver…": the conditional lets the other person decide whether it's advice.
+g {Digamos|Decimos|Digan} que no fue mi mejor día. = Let's say it wasn't my best day. | "Digamos que", the subjunctive of "let us say".
+g Tiene razón {hasta cierto punto|a cierto punto|hasta un punto cierto}. = She's right, to some extent. | Fixed phrase and fixed order.
+g Yo {diría|digo|decía} que falta algo. = I'd say something's missing. | The conditional softens your opinion.
+s A friend asks if the film was good. Hint that it wasn't, starting with "digamos que". = Digamos que he visto mejores / Digamos que no fue la mejor / Digamos que esperaba más / Digamos que no es mi favorita / Digamos que me dormí
+s Someone asks if you agree. Say: to some extent, yes. = Hasta cierto punto, sí / Hasta cierto punto sí / Sí, hasta cierto punto / Hasta cierto punto
+Y(Regina): Le propongo un título para la exposición: "Rostros de la resistencia". = I'd like to suggest a title for the show: "Faces of the resistance".
+> (You think it's pompous. Be gentle.) Tiene fuerza. Quizá un poco grandilocuente, por así decirlo, para doña Carmen con su olla. ~ Praise, hedge, and a concrete image that makes your case for you. / Es pomposo. ~ Correct, and now she has to defend it. / Me encanta. ~ It'll be on the wall for two months.
+Y(Regina): ¿Demasiado? = Too much?
+> (Not entirely, but…) No del todo. Digamos que les queda grande a los retratados. ~ "Les queda grande": like a jacket two sizes too big. Beautiful. / Sí. ~ Honest, but you've shut a conversation that was going well. / No, no, para nada. ~ You retreated so fast you lost the point.
+Y(Regina): ¿Y usted cómo le pondría? = And what would you call it?
+> (Offer one tentatively) Yo me iría por algo más doméstico. Algo como "Se me quema el arroz". ~ "Me iría por" is a tentative choice, and the title is wonderful. / Se llama "Se me quema el arroz". ~ The idea is great, but you've just taken the decision away from her. / No sé, usted es la experta. ~ She asked because she wants to know.
+Y(Regina): Me hizo reír. Eso suele ser buena señal. = That made me laugh. That tends to be a good sign.
+> (Accept with modesty) Viniendo de usted, lo tomo como un sí. ~ Light, warm, and it closes the deal without asking. / Entonces gané. ~ It was never a competition. / ¿De verdad? ¿Segura? ¿No lo dice por cortesía? ~ Take the yes!
+Y(Regina): Tómelo como un "habría que ver el cartel". = Take it as a "we'd have to see the poster".
+t You are Regina, a refined gallerist who never criticises directly: you hint with "interesante", "curioso", "habría que ver". Use "usted". Discuss Alex's work or any creative project Alex describes. | Decode one of her hints out loud / Soften a disagreement / Propose something tentatively
+
+# c1-02 | Entre líneas | Hear what isn't being said | sobre
+can Recognise hints, indirect refusals and loaded silences, and respond to the real message
+scene Lunch with Carmen's niece Paulina, who has offered to "help" with the restaurant's paperwork.
+Y(Paulina): Qué bonito que te preocupes tanto por mi tía. Sin ser de la familia. = How lovely that you worry so much about my aunt. Not being family and all.
+T: Le tengo mucho cariño. = I'm very fond of her.
+Y(Paulina): Claro, claro. Ella siempre recoge gente. = Of course, of course. She's always taking people in.
+^T: Me da la impresión de que hay algo que te incomoda. = I get the impression something's making you uncomfortable.
+Y(Paulina): ¿A mí? Para nada. Yo nomás digo que las cosas legales se quedan mejor en familia. = Me? Not at all. I'm just saying legal matters are best kept in the family.
+T: ¿Lo dices por algo en particular? = Are you saying that for any particular reason?
+Y(Paulina): Mira, no quisiera que nadie malinterpretara… = Look, I wouldn't want anyone to misinterpret…
+^T: Prefiero que me lo digas tal cual. No me voy a ofender. = I'd rather you told me straight. I won't be offended.
+Y(Paulina): Bueno. ¿Tú qué ganas con todo esto? = Fine. What do you get out of all this?
+T: Es una pregunta justa. Seguir teniendo casa. Y que ella también. = That's a fair question. To go on having a home. And for her to as well.
+Y(Paulina): Mmm. Al menos no me dijiste "nada". = Hmm. At least you didn't say "nothing".
+? What is Paulina really worried about? = That Alex wants something from Carmen / That the food is bad / That Carmen works too much
+? What earns a bit of trust? = An honest answer about Alex's own interest / Saying "nothing" / Mentioning the lawyer
++ Me da la impresión de que… = I get the impression that … | Names what you sense and leaves room to be wrong.
++ ¿Lo dices por algo en particular? = Are you saying that for any particular reason? | The politest way to open a hint.
++ Tal cual. = Straight, exactly as it is. | "Dímelo tal cual": tell me without decoration.
++ Yo nomás digo… = I'm just saying … | "Nomás" is Mexican for "only". Nobody who says this is just saying.
++ No quisiera que nadie malinterpretara. = I wouldn't want anyone to misinterpret. | Past subjunctive twice: maximum politeness, maximum warning.
+! The little words that give it away | "Qué bonito que… sin ser de la familia." The compliment is in the first half and the message in the second. Listen for the tail of the sentence: "claro, claro", "yo nomás digo", "cada quien". That's where people put what they really think.
+g No quisiera que {pensaras|piensas|pienses que} mal de mí. = I wouldn't want you to think badly of me. | "Quisiera que" calls for the past subjunctive.
+g Me da la impresión {de que|que de|en que} no quiere venir. = I get the impression she doesn't want to come. | "La impresión de que".
+g ¿Lo dices {por|para|de} algo en particular? = Are you saying it for a particular reason? | The cause or motive: "por".
+s Ask a friend to tell you straight. = Dímelo tal cual / Prefiero que me lo digas tal cual / Dímelo tal cual es
+s Say you get the impression that something's worrying him. = Me da la impresión de que algo le preocupa / Me da la impresión de que hay algo que le preocupa / Me da la impresión de que le preocupa algo
+X(Editor): Leí tu propuesta. Está… muy trabajada. = I read your proposal. It's… very elaborate.
+> (Open the hint) ¿Lo dices por algo en particular? ~ An invitation, not a challenge. He'll tell you now. / Gracias, me costó mucho. ~ You heard the compliment and missed the message. / ¿Está mal? ~ It pushes him into a yes or no he was trying to avoid.
+X(Editor): No, no. Es solo que nuestros lectores van con prisa. = No, no. It's just that our readers are in a hurry.
+> (Translate it) O sea que es demasiado larga. ~ You said the thing he couldn't, with no drama. He's relieved. / Que lean más despacio. ~ Funny, and it gets you nowhere. / Qué lástima por los lectores. ~ You're pretending not to understand. He notices.
+X(Editor): Yo no quise decir eso… exactamente. = I didn't mean that… exactly.
+> (Make it safe for him to be direct) Dímelo tal cual, de verdad. Me sirve más. ~ You explained why honesty helps you. That's what unlocks people. / Sí quisiste. ~ Correct, and he'll go back into his shell. / Bueno, olvídalo. ~ You were one sentence away.
+X(Editor): Córtala a la mitad. Y empieza por el final, que es buenísimo. = Cut it by half. And start with the ending, which is excellent.
+> (Thank him) Eso sí me ayuda. Te la mando mañana. ~ "Eso sí" gently tells him which kind of feedback works. / ¿Entonces el principio es malísimo? ~ You asked for honesty. Don't punish it. / Está bien, qué remedio. ~ He'll go back to "muy trabajada" next time.
+X(Editor): Así da gusto. = That's how it should be.
+t You are Paulina, Carmen's niece. You communicate through hints, compliments with a sting and "yo nomás digo". You're worried that Alex has too much influence, or about money. Only speak plainly if Alex gently names what's underneath. | Name what you sense / Invite her to be direct / Answer her real question honestly
+
+# c1-03 | A quien corresponda | Handle a formal, high-stakes exchange | maletin
+can Shift into formal register, keep your ground and get commitments on record
+scene The company's lawyer, Lic. Arizmendi, speaks as if every sentence were being engraved on a plaque.
+X(Arizmendi): Agradezco su disposición para sostener este encuentro. = I'm grateful for your willingness to hold this meeting.
+^T: Al contrario, licenciado. Quisiéramos plantearle una alternativa. = Not at all, sir. We'd like to put an alternative to you.
+X(Arizmendi): Me temo que mi representada no contempla modificaciones. = I'm afraid my client is not contemplating changes.
+T: Lo comprendo. No obstante, el contrato prevé un derecho de preferencia. = I understand. Nevertheless, the contract provides for a right of first refusal.
+X(Arizmendi): Un derecho cuyo plazo, según entiendo, ha vencido. = A right whose time limit, as I understand it, has expired.
+^T: Vencería si se nos hubiera notificado, lo cual no ocurrió. = It would have expired if we'd been notified, which did not happen.
+X(Arizmendi): Habría que revisar el expediente. = The file would have to be reviewed.
+T: Con gusto. De ser así, ¿podríamos dejar asentado que el plazo sigue abierto? = Gladly. If that's the case, could we put on record that the time limit is still open?
+X(Arizmendi): Podríamos dejar asentado que existe una controversia. = We could put on record that there is a dispute.
+T: Me parece un buen punto de partida. = That seems a good starting point.
+? What's the legal argument? = The deadline can't have passed because they were never notified / The contract is void / The company has no lawyer
+? What does Alex get in writing? = That there's a dispute / That the sale is cancelled / Nothing
++ No obstante… = Nevertheless … | The formal cousin of "pero". Written, legal, unhurried.
++ De ser así… = If that is so … | "De" plus infinitive replaces "si": de haberlo sabido, de no llegar a tiempo.
++ …, lo cual no ocurrió. = …, which did not happen. | "Lo cual" picks up the whole previous idea.
++ Dejar asentado que… = To put on record that … | For minutes, emails and any meeting where memories may differ later.
++ Me temo que… = I'm afraid that … | A formal "no" with gloves on.
+! Formality is distance you control | "Usted", the conditional, passive "se" and nouns instead of verbs (su disposición, la notificación) all add distance. It isn't coldness. With someone who hides behind formality, matching it perfectly tells them you can't be intimidated by it.
+g {De haberlo|Si haberlo|De he} sabido, habríamos actuado. = Had we known, we would have acted. | "De" plus infinitive replaces "si hubiéramos".
+g Llegó tarde, {lo cual|el cual|cual} nos sorprendió. = He arrived late, which surprised us. | For a whole idea: "lo cual".
+g Es una empresa {cuyos|cuya|que sus} dueños nadie conoce. = It's a company whose owners nobody knows. | "Cuyo" agrees with the thing owned: dueños.
+s Formally: "I'm afraid it isn't possible". = Me temo que no es posible / Me temo que no será posible / Me temo que eso no es posible
+s Ask formally if you could put the agreement on record. = ¿Podríamos dejar asentado el acuerdo? / ¿Podríamos dejar asentado que hay un acuerdo? / ¿Podría quedar asentado el acuerdo? / Quisiera dejar asentado el acuerdo
+Y(Directora): Buenas tardes. Usted dirá. = Good afternoon. How may I help?
+> (Open formally: you'd like to put a request to her) Le agradezco que me reciba. Quisiera plantearle una solicitud. ~ Thanks plus "quisiera plantearle". The door is properly open. / ¡Hola! Oye, necesito una cosa. ~ Friendly in the café. Here it costs you. / Vengo a exigir mis derechos. ~ You may need this line in twenty minutes. Not in minute one.
+Y(Directora): Me temo que no estamos recibiendo solicitudes este mes. = I'm afraid we're not accepting requests this month.
+> (Acknowledge, then "nevertheless") Lo comprendo. No obstante, el reglamento prevé casos urgentes. ~ You bent, then stood on her own rulebook. / Pero es urgente, por favor, por favor. ~ Begging hands her all the power. / No obstante, no es justo. ~ "No obstante" needs a fact after it, not a feeling.
+Y(Directora): ¿Tendría usted la referencia? = Would you have the reference?
+> (Give it) Artículo doce, cuya copia le traigo aquí. ~ "Cuya copia". She's reaching for her stamp. / Artículo doce, que su copia le traigo aquí. ~ Common in speech. In this office, "cuya copia". / Creo que lo leí en internet. ~ You had her, and you let her go.
+Y(Directora): Bien. Lo someteremos a consideración. = Very well. We shall take it under consideration.
+> (Get it on record) Se lo agradezco. ¿Podría quedar asentada la fecha de hoy? ~ "Under consideration" without a date means a drawer. You got the date. / Perfecto, entonces ya está aprobado. ~ It isn't, and she'll enjoy telling you so. / ¿Eso es un sí o un no? ~ Neither, by design. Ask for the date instead.
+Y(Directora): Por supuesto. Mi asistente le sella la copia. = Of course. My assistant will stamp your copy.
+t You are Licenciado Arizmendi, an impeccably formal corporate lawyer. Always "usted", long sentences, passive voice, never a direct no. Alex represents the tenants. Concede small things only when Alex argues formally and precisely. | Keep a formal register throughout / Use "no obstante" or "de ser así" / Get one commitment on record
+
+# c1-04 | No es que no quiera | Reframe what people think you mean | balanza
+can Correct a wrong assumption and redirect a conversation without a fight
+scene Inés is back from Monterrey for good, with news she hasn't told anyone.
+I: Me ofrecieron quedarme en Monterrey. Y dije que no. = They offered to keep me in Monterrey. And I said no.
+T: ¿Por el edificio? ¡Inés, no tenías que hacer eso! = Because of the building? Inés, you didn't have to do that!
+^I: No es que me sienta obligada, sino que quiero estar aquí. = It's not that I feel obliged, it's that I want to be here.
+T: Es que no quisiera que un día te arrepintieras. = It's just that I wouldn't want you to regret it one day.
+I: Más que un sacrificio, es una decisión. Estuve seis meses comiendo sola, parce. = More than a sacrifice, it's a decision. I spent six months eating alone, my friend.
+T: Perdón. Lo estaba viendo desde mi culpa, no desde tu vida. = Sorry. I was seeing it through my guilt, not your life.
+I: No te disculpes. Lo que pasa es que aquí todos creen que hay que salvar a todos. = Don't apologise. The thing is, everyone here thinks everyone needs saving.
+^T: No se trata de salvarte, se trata de que estés bien. = It's not about saving you, it's about you being all right.
+I: Pues estoy muy bien. Y conseguí trabajo en el hospital de aquí a la vuelta. = Well, I'm very well. And I got a job at the hospital round the corner.
+T: ¡Eso se dice primero! = You're supposed to say that first!
+? Why did Inés come back? = She wants to live here / She felt obliged / She lost her job
+? What did she save until last? = She has a job nearby / She's getting married / She's leaving again
++ No es que no quiera, es que… = It's not that I don't want to, it's that … | "No es que" takes the subjunctive, "es que" the indicative. The denial and the truth get different moods.
++ Más que un sacrificio, es… = More than a sacrifice, it's … | Replaces their word with yours and keeps theirs in view.
++ No se trata de…, se trata de… = It's not about …, it's about … | Moves the whole conversation one step sideways.
++ Lo que pasa es que… = The thing is … | Introduces the real explanation.
++ Lo estaba viendo desde… = I was seeing it from … | Admits that your angle was only an angle.
+! Deny with the subjunctive | "No es que esté enojado" tells the listener that "enojado" is their idea and not the fact. That's what the subjunctive does best: it holds up an idea without standing behind it.
+g No es que no me {guste|gusta|gustaría}, es que estoy lleno. = It's not that I don't like it, it's that I'm full. | "No es que" plus subjunctive.
+g No se trata {de|que|en} ganar. = It's not about winning. | "Tratarse de".
+g {Más que|Más de|Mejor que} triste, estoy cansado. = More than sad, I'm tired. | "Más que" swaps one description for a better one.
+s Carmen thinks you don't like her food. Tell her: it's not that you don't like it, it's that you're full. = No es que no me guste, es que estoy lleno / No es que no me guste, es que estoy llena / No es que no me guste, sino que estoy lleno / No es que no me guste, es que ya estoy lleno
+s Say: it's not about money, it's about respect. = No se trata de dinero, se trata de respeto / No se trata de dinero, sino de respeto / No se trata del dinero, se trata del respeto
+M: Ya casi no vienes a la cocina. ¿Te aburriste de nosotros? = You hardly come to the kitchen any more. Are you bored of us?
+> (That's not it) No es que me haya aburrido, es que la exposición me tiene sin dormir. ~ Perfect subjunctive for the denial, indicative for the truth. / No es que me aburrí, es que tengo trabajo. ~ The idea is right. The denial wants "me haya aburrido". / No me aburrí. ~ True, but he still doesn't know why.
+M: Ah. Pensé que era por lo que dije del video. = Oh. I thought it was because of what I said about the video.
+> (Reframe) Para nada. Más que molestarme, me hizo pensar. ~ You took his worry and turned it into credit. / Ah, sí, también por eso. ~ Honest? Then it deserves its own conversation, not an "also". / ¿Qué dijiste? ~ Now he has to repeat the thing he regrets.
+M: ¿Neta? ¿No te cayó mal? = For real? It didn't upset you?
+> (It's not about being right, it's about the video being good) No se trata de quién tiene razón, se trata de que quede bien. ~ "Se trata de que" plus subjunctive, and you're on the same team. / Se trata que quede bien. ~ "Tratarse de que": the "de" stays. / La verdad es que yo tenía razón. ~ He wasn't asking who won.
+M: Entonces sí te enseño lo que grabé anoche. = Then I will show you what I filmed last night.
+> (Show you want to) A ver, enséñame. Lo que pasa es que yo tampoco sabía cómo sacar el tema. ~ You admitted your half. That's what he needed. / Ahorita no, luego. ~ He just opened up. Give him two minutes. / Por fin. ~ It could sound like a joke or like a reproach. Risky today.
+M: Somos un par de tontos. = We're a right pair of idiots.
+t You are Inés. You've misread something Alex did (being quiet, missing dinner, spending time with others) as anger or distance. Express it with a loaded question. Accept the reframing only when it feels sincere. | Correct her assumption with "no es que…" / Reframe with "más que…" or "no se trata de…" / Admit your share
+
+# c1-05 | Toda una vida | Tell and follow a long, layered story | olla
+can Follow and tell a long narrative with time jumps, asides and connectors
+scene The recorder is on. Carmen has her earrings in. She asked for one question and has been talking for forty minutes.
+C: Yo no pensaba abrir ningún restaurante. Resulta que en aquel entonces cosía ajeno. = I had no plans to open a restaurant. It turns out that back then I took in sewing.
+^T: ¿Y cómo fue que terminó cocinando? = And how did you end up cooking?
+C: A raíz del temblor. Se cayó media cuadra y había que darle de comer a la gente. = Because of the earthquake. Half the block came down and people had to be fed.
+T: O sea que la fonda empezó en la calle. = So the restaurant started in the street.
+C: En la banqueta, con una olla prestada. La olla, por cierto, nunca la devolví. = On the pavement, with a borrowed pot. The pot, by the way, I never gave back.
+T: ¿Es la olla de la foto? = Is it the pot in the photo?
+C: La misma. Total, que pasaron las semanas y la gente seguía viniendo. = The very same. Anyway, the weeks went by and people kept coming.
+^T: Y para cuando se dio cuenta, ya tenía un negocio. = And by the time you realised, you had a business.
+C: Ya tenía una familia, que es peor. = I had a family, which is worse.
+T: Volviendo a la olla: ¿de quién era? = Going back to the pot: whose was it?
+C: De don Ramiro. = Don Ramiro's.
+? How did La Sobremesa begin? = Feeding people in the street after the earthquake / As a sewing shop / With a loan from Ramiro
+? What's the surprise at the end? = The famous pot belongs to Ramiro / The pot is broken / Carmen never cooked before
++ A raíz de… = As a result of … | The root (raíz) something grew from. Better than "por" for turning points.
++ En aquel entonces… = Back then … | Opens a distant past, with a touch of dust and affection.
++ Resulta que… = It turns out that … | The storyteller's drumroll.
++ Por cierto… = By the way … | An aside that is often the best part.
++ Para cuando me di cuenta… = By the time I realised … | Jumps time forward in five words.
+! Keep hold of the thread | Good listeners give a long story handles: they sum up ("o sea que empezó en la calle"), jump with it ("para cuando se dio cuenta…") and go back ("volviendo a la olla…"). The storyteller feels followed and tells you more.
+g Me mudé {a raíz del|en raíz del|a raíz el} divorcio. = I moved as a result of the divorce. | "A raíz de" plus "el": del.
+g Para cuando {llegamos|lleguemos|llegando}, ya se habían ido. = By the time we arrived, they had left. | A past fact: indicative.
+g La gente {seguía viniendo|seguía venir|siguió venir}. = People kept coming. | "Seguir" plus -iendo.
+s Ask an older person (usted) how they ended up living here. = ¿Cómo fue que terminó viviendo aquí? / ¿Y cómo fue que terminó viviendo aquí? / ¿Cómo terminó viviendo aquí? / ¿Cómo acabó viviendo aquí?
+s Bring the story back to the photo. = Volviendo a la foto / Volviendo a la foto… / Volviendo a lo de la foto / Regresando a la foto
+R: Que si es mía la olla, preguntas. Es una historia larga. = You're asking if the pot's mine. It's a long story.
+> (Invite him to tell it) Tengo toda la tarde. ¿Cómo fue que la prestó? ~ Time and a door. He's putting down his dominoes. / ¿Es suya, sí o no? ~ You'll get the fact and lose the story. / Ya me la contó doña Carmen. ~ Now he'll never tell you his version.
+R: Era de mi madre. En aquel entonces yo no la usaba, ella ya había muerto. = It was my mother's. Back then I didn't use it, she had already died.
+> (Follow the feeling, gently) Y aun así la prestó. ~ Four words that see what he did. He'll go on. / Lo siento mucho. ¿Y cuánto costaba la olla? ~ You touched the wound and then asked the price. / ¿De qué murió? ~ Maybe later. The story is about the pot.
+R: Había que cocinar. Y ella, por cierto, hacía el mismo mole. = People had to eat. And she, by the way, made the same mole.
+> (Catch the aside) ¿El mismo? O sea que la receta de doña Carmen… ~ You heard the treasure inside "por cierto" and left the sentence open for him. / Qué rico. ~ You stepped right over the best line in the story. / Volviendo a la olla, ¿de qué color es? ~ You went back at exactly the wrong moment.
+R: Yo no he dicho nada. Y tú no has oído nada. = I've said nothing. And you've heard nothing.
+> (Promise, with a smile) Nada de nada. Pero para cuando se muera el secreto, que alguien lo tenga escrito, ¿no? ~ Playful, respectful, and he'll come back tomorrow with a notebook. / Lo voy a publicar mañana. ~ He'll never speak to you again. / Está bien. ~ Safe. You could have opened one more door.
+R: Trae la grabadora el jueves. = Bring the recorder on Thursday.
+t You are Doña Carmen being recorded by Alex about your life: the village, sewing, the earthquake of 1985, the first pot of mole, raising Mateo. Tell it with detours, asides and time jumps. Alex uses "usted". | Ask "¿cómo fue que…?" / Sum up a part of the story / Bring her back to a thread she dropped
+
+# c1-06 | Con cariño, pero | Give honest feedback that lands | mole
+can Criticise work precisely and kindly, and receive criticism without defending
+scene Mateo has a new menu for the grand reopening. Foam is involved. So is a syringe.
+M: Dime la verdad. ¿Qué te pareció? = Tell me the truth. What did you think?
+^T: La técnica es impecable. Lo que echo de menos es a tu abuela. = The technique is flawless. What I miss is your grandmother.
+M: ¿Cómo que a mi abuela? = What do you mean, my grandmother?
+T: El mole en espuma es ingenioso, pero dura dos segundos en la boca. El suyo se queda toda la tarde. = Mole as foam is clever, but it lasts two seconds in your mouth. Hers stays all afternoon.
+M: Auch. = Ouch.
+T: No te lo digo para desanimarte, al contrario. = I'm not telling you this to discourage you, quite the opposite.
+M: No, no, sigue. ¿Qué más? = No, no, go on. What else?
+^T: El postre, en cambio, es lo mejor que has hecho. = The dessert, on the other hand, is the best thing you've ever made.
+M: ¿El de maíz? Ese lo hice en diez minutos. = The corn one? I made that in ten minutes.
+T: A lo mejor por eso: ahí no estabas tratando de impresionar a nadie. = Maybe that's why: you weren't trying to impress anyone.
+M: Te odio un poquito. Pásame la olla grande. = I hate you a little bit. Pass me the big pot.
+? What's wrong with the mole? = It's clever but it doesn't last / It's too spicy / It's cold
+? Why is the dessert better? = He wasn't trying to impress anyone / It took longer / Carmen made it
++ Lo que echo de menos es… = What I miss is … | Points at what's absent, not at what's bad.
++ En cambio… = On the other hand … | Contrasts two things. "Sin embargo" contrasts two ideas.
++ No te lo digo para desanimarte. = I'm not saying it to discourage you. | Declares your intention before they guess it.
++ Le falta un hervor. = It's not quite there yet. | Literally "it needs one more boil". For ideas, drafts and some people.
++ Me quedo con… = My favourite is … / I'd keep … | How to pick a winner without naming a loser.
+! Describe the effect | "Está mal" invites a fight. "Dura dos segundos en la boca" can't be argued with, because it's what happened to you. Good criticism is specific, sensory and about the work. Then say just as precisely what does work.
+g Este plato es pesado. El otro, {en cambio|sin cambio|al cambio}, es ligero. = This dish is heavy. The other one, on the other hand, is light. | "En cambio" contrasts two items.
+g Lo que {echo de menos|echo menos|hecho de menos} es el mar. = What I miss is the sea. | "Echar de menos", no h: from "echar".
+g No te lo digo para {que te enojes|que te enojas|te enojar}. = I'm not telling you so that you get angry. | "Para que" plus subjunctive.
+s Say you're not telling them to discourage them. = No te lo digo para desanimarte / No lo digo para desanimarte / No te lo digo para desanimarte, al contrario
+s Say the idea isn't quite there yet (the boiling idiom). = Le falta un hervor / A la idea le falta un hervor / Todavía le falta un hervor
+V: Aquí está mi reportaje sobre el edificio. Ocho mil palabras. Sé cruel. = Here's my article about the building. Eight thousand words. Be cruel.
+> (Start with something true and precise) La escena del foco es perfecta: ahí está todo el edificio en un párrafo. ~ Specific praise. She knows you really read it. / Está muy bien, me gustó mucho. ~ She asked for cruelty and got wallpaper. / Es larguísimo. ~ She knows. Give her something she can use.
+V: ¿Pero…? = But…?
+> (The middle loses you) Pero en la parte legal me perdí. Yo, que estuve ahí. ~ The effect on you, plus a detail that makes it undeniable. / Pero la parte legal es aburrida. ~ A verdict on the text. "I got lost" gives her something to fix. / Pero nada. ~ She can see your face.
+V: Es que hay que explicar el contrato. = But the contract has to be explained.
+> (Offer a way) ¿Y si lo explica doña Carmen, como me lo explicó a mí? ~ A solution built from her own material. / No hay que explicarlo. ~ She's right that it needs explaining. The question is how. / Bueno, tú eres la periodista. ~ You just withdrew your help and called it respect.
+V: Ay. Eso es buenísimo y me obliga a reescribir todo. = Oh. That's excellent and it means I have to rewrite everything.
+> (Declare your intention) No te lo digo para complicarte. Es que esto merece ser leído hasta el final. ~ Now the criticism is a compliment. / Lo siento, no debí decir nada. ~ Don't take it back. It was good. / Pues sí, te falta un hervor. ~ The article, not her! "Le falta" would do. "Te falta" insults her.
+V: Vete, que tengo que escribir. = Go away, I have to write.
+t You are Mateo, showing Alex a new dish (invent it) or a video for the restaurant. You ask for the truth but get a little defensive at first. If the feedback is vague, press: "¿pero qué, exactamente?". | Praise something specific / Criticise by describing the effect on you / Offer a way forward
+
+# c1-07 | Más sabe el diablo | Use proverbs without sounding like a calendar | dado
+can Understand, twist and reply with sayings
+scene Ramiro and Carmen have declared a proverb duel. You are the judge. The loser washes up.
+R: Camarón que se duerme, se lo lleva la corriente. = The shrimp that falls asleep is swept away by the current.
+C: No por mucho madrugar amanece más temprano. = Getting up early doesn't make the sun rise sooner.
+^T: Uno a uno. Los dos tienen razón, y eso que dicen lo contrario. = One all. You're both right, even though you're saying opposite things.
+R: Más sabe el diablo por viejo que por diablo. = The devil knows more from being old than from being the devil.
+C: Eso lo dice por usted, me imagino. = You mean yourself, I imagine.
+T: ¡Punto para doña Carmen! = Point to doña Carmen!
+R: Objeción. Al nopal solo lo van a ver cuando tiene tunas. = Objection. People only visit the cactus when it has fruit.
+C: ¿Y a qué viene eso? = And what's that got to do with anything?
+R: A que hoy vino mucha gente, y hay postre gratis. = That a lot of people came today, and there's free dessert.
+^T: Con ese remató, don Ramiro. = You sealed it with that one, don Ramiro.
+C: Ni modo. A lavar, que el agua es buena para los perdedores. = Oh well. Time to wash up, water's good for losers.
+? What does the cactus proverb mean? = People come when there's something in it for them / Plants need visitors / Fruit takes time
+? What does Alex point out about the first two? = They're contradictory and both true / They're both false / They mean the same thing
++ Camarón que se duerme, se lo lleva la corriente. = You snooze, you lose. | Often people say only the first half: "camarón que se duerme…". The rest hangs in the air.
++ Más sabe el diablo por viejo que por diablo. = There's no substitute for experience. | Said by, or about, someone older with a glint in the eye.
++ Al nopal solo lo van a ver cuando tiene tunas. = People only show up when they want something. | Very Mexican. Can be a complaint or a joke.
++ ¿Y a qué viene eso? = What's that got to do with anything? | For out-of-the-blue remarks. Sharp with a stranger, playful with a friend.
++ Ni modo. = Oh well, nothing to be done. | Mexican philosophy in two words.
+! Half a proverb is better | Native speakers rarely finish them: "a caballo regalado…", "más vale tarde…". Saying half assumes you both know the rest, and that shared knowledge is the point. Use one per conversation, not five.
+g {Más vale|Mejor vale|Más valor} tarde que nunca. = Better late than never. | "Más vale… que…".
+g No vino, y {eso que|es que|eso de} le avisé tres veces. = He didn't come, even though I told him three times. | "Y eso que" is even though, with a raised eyebrow.
+g ¿A qué {viene|va|sale} ese comentario? = What's that comment got to do with anything? | "¿A qué viene…?".
+s The bus left without you. Shrug it off, Mexican style. = Ni modo / Bueno, ni modo / Ni modo, ya qué
+s A friend finally answers your message after a month. Say: better late than never. = Más vale tarde que nunca / Bueno, más vale tarde que nunca / Más vale tarde…
+M: Me volvió a escribir el productor de la tele. Le dije que lo pienso. = The TV producer wrote to me again. I told him I'd think about it.
+> (Nudge him with half a proverb) Mmm. Camarón que se duerme… ~ Half was enough. He's already groaning. / Camarón que se duerme, se lo lleva la corriente, como dice el conocido refrán popular. ~ The label killed the shrimp. / El camarón duerme en la corriente. ~ Now he's worried about the shrimp.
+M: Ya sé, ya sé. Pero ¿y si solo quiere que salga con espuma? = I know, I know. But what if he only wants me doing foam?
+> (Even though the foam wasn't your best…) Pues qué risa, y eso que la espuma no era lo tuyo. ~ "Y eso que" with a wink. You can say that now. / Pues la espuma era mala. ~ The wound had just healed. / ¿Y a qué viene la espuma? ~ He's explained it: that's what TV might want.
+M: Mi abuela dice que más vale malo por conocido que bueno por conocer. = My grandmother says better the devil you know than the one you don't.
+> (Answer proverb with proverb) Y don Ramiro dice que el que no arriesga, no gana. ~ Nothing ventured, nothing gained. You put the match between the two elders. / Los refranes no sirven. ~ Not in this house. / Tu abuela tiene razón siempre. ~ She does, but he needed a push, not a verdict.
+M: Uno a uno. Le contesto hoy. = One all. I'll reply to him today.
+> (Send him off) Ándale, antes de que se lo lleve la corriente. ~ You brought back the shrimp for the ending. That's a real joke, with structure. / Ni modo. ~ That's for losses. This is good news. / Mucho gusto. ~ We're a long way from lesson one!
+M: ¡Que sea para bien! = May it be for the best!
+t You are Don Ramiro, who speaks almost entirely in proverbs today. Alex has a small decision to make (ask what it is). Offer contradictory proverbs, and explain one only if asked. | Ask what a proverb means or why he said it / Answer with a proverb or half of one / Twist a proverb into a joke
+
+# c1-08 | Lo mismo, distinto | Say one thing in three registers | telefono
+can Move the same message between friend, neighbour and official
+scene The reopening needs a street closed for a night. You need Mateo's cousin, a cranky neighbour and the borough office. One request, three languages.
+T: Oye, primo, ¿me echas la mano con las sillas el sábado? Porfa. = Hey, mate, give me a hand with the chairs on Saturday? Please.
+X(Primo): Ya estás. ¿Hay tacos? = You've got it. Are there tacos?
+T: Hasta que te canses. = Till you drop.
+^T: Doña Meche, buenas tardes. Quería pedirle un favorcito para el sábado. = Doña Meche, good afternoon. I wanted to ask you a little favour for Saturday.
+Y(Meche): ¿Va a haber ruido? = Is there going to be noise?
+T: Un poquito, hasta las once. Le guardo un lugar en la mesa, faltaba más. = A little, until eleven. I'll save you a place at the table, of course.
+Y(Meche): Bueno, siendo así… = Well, in that case…
+T: Buenos días. Llamo para solicitar el cierre temporal de la calle con motivo de un evento vecinal. = Good morning. I'm calling to request the temporary closure of the street for a community event.
+Y(Funcionaria): ¿Cuenta con el visto bueno de los vecinos? = Do you have the residents' approval?
+^T: Así es. Se lo hago llegar por escrito hoy mismo. = That's right. I'll send it to you in writing today.
+? What wins over doña Meche? = A seat at the table and an end time / Money / A formal letter
+? What does the official need? = Written approval from the residents / A payment / A police report
++ ¿Me echas la mano? = Give me a hand? | Friend level. "Echar una mano" works everywhere.
++ Un favorcito. = A little favour. | "-ito" shrinks the size of the request, not the thing itself.
++ Solicitar… = To request … | Office level. Nobody "solicita" salt at dinner.
++ Con motivo de… = On the occasion of … | For events, notices and invitations.
++ Faltaba más. = Of course, don't mention it. | Old-school courtesy. Works for offering and for replying to thanks.
+! What really changes | From friend to office, three things move: the verb (echar la mano, pedir, solicitar), the size of the sentence, and who appears in it. With friends there's "me" and "te". In the office people disappear behind "se" and nouns. Mixing levels on purpose is funny. By accident it's awkward.
+g Le {solicito|solicito que|pido a} una cita con el director. = I request an appointment with the director. | Formal: "solicitar" plus a noun.
+g Cerramos temprano {con motivo del|por motivo al|con motivo el} aniversario. = We're closing early on the occasion of the anniversary. | "Con motivo de" plus "el".
+g ¿Me {echas|haces|pones} la mano con esto? = Will you give me a hand with this? | "Echar la mano".
+s Ask a close friend to give you a hand on Sunday. = ¿Me echas la mano el domingo? / ¿Me echas una mano el domingo? / Oye, ¿me echas la mano el domingo?
+s Now ask an office: you're calling to request information. = Llamo para solicitar información / Buenos días, llamo para solicitar información / Quisiera solicitar información
+V: Necesito que me ayudes: escríbele a mi suegra. Me invitó a comer y no puedo. = I need your help: write to my mother-in-law. She invited me to lunch and I can't go.
+> (Pick the right level) "Señora Elvira, muchas gracias por la invitación. Me apena mucho, pero este domingo no podré acompañarlos." ~ Warm, respectful, nobody hurt. "Me apena" is spot on. / "Elvis, no puedo ir, ando a mil. ¡Besos!" ~ That's for a sister-in-law, and only a good one. / "Por medio de la presente, le informo que no asistiré." ~ She'll think there's a lawsuit.
+V: Perfecto. Ahora a mi jefe, para salir temprano el viernes. = Perfect. Now my boss, about leaving early on Friday.
+> (Professional, not stiff) "Hola, Jorge: el viernes tendría que salir a las tres. Dejo todo listo antes. ¿Te parece bien?" ~ Conditional, reassurance, a question. He'll say yes in one word. / "Solicito a usted autorización para ausentarme." ~ In a newsroom where everyone says "tú", this sounds like a resignation. / "Me voy a las tres el viernes, aviso." ~ It may work once.
+V: Y a mi hermano, que me regrese el dinero. = And my brother, to give me my money back.
+> (Sibling level) "Oye, ¿cuándo me caes con lo mío? Con amor, tu banco." ~ "Caer con" is slang for paying up, and the signature does the rest. / "Estimado hermano: agradeceré la devolución del monto." ~ As a joke, brilliant. As a message, ice. / "Devuélveme mi dinero." ~ Clear, but Christmas is coming.
+V: Eres un peligro. ¿Y a mí cómo me escribirías? = You're dangerous. And how would you write to me?
+> (Close friend) "Ya vente, que se enfría la sopa." ~ Six words with nothing formal in them, and it's the warmest message of the four. / "Estimada Valeria: reciba un cordial saludo." ~ After all these years? / "Hola. ¿Cómo estás? Espero que bien." ~ Correct, distant, a textbook from 1994.
+V: Voy. = On my way.
+t You play three people in turn, and say who you are each time: Mateo's cousin Beto (slang), doña Meche (courteous, prickly) and a borough official (formal). Alex needs the same thing from all three: help with a street party. | Ask Beto like a friend / Ask Meche with courtesy / Ask the official formally
+
+# c1-09 | Por más que lo pienso | Argue the other side | balanza
+can Concede at length, argue a position you don't hold and qualify claims
+scene The bank approved the loan, with conditions. Valeria says: before we sign, somebody has to argue against it. The dice picked you.
+V: Tu turno, abogado del diablo. ¿Por qué no deberíamos comprar? = Your turn, devil's advocate. Why shouldn't we buy?
+^T: Bueno. Por mucho que nos duela, veinte años de deuda son veinte años. = Right. However much it hurts us, twenty years of debt is twenty years.
+M: Pero seríamos dueños. = But we'd be the owners.
+T: Dueños de una tubería de 1940. Aun suponiendo que todos paguen, ¿quién arregla el techo? = Owners of plumbing from 1940. Even supposing everyone pays, who fixes the roof?
+C: El techo siempre se ha arreglado solo. = The roof has always fixed itself.
+^T: Con todo y eso, doña Carmen, un día se cae. = Even so, doña Carmen, one day it'll fall in.
+R: Si bien el riesgo existe, irse también cuesta. = While the risk exists, leaving has a cost too.
+T: De acuerdo, pero ese costo lo conocemos. Este no. = Agreed, but we know that cost. Not this one.
+V: Me estás convenciendo, y me cae gordo. = You're convincing me, and I hate it.
+T: Pues ahora dejen de escucharme, porque yo quiero firmar. = Well, now stop listening to me, because I want to sign.
+? What's Alex's strongest argument against? = The unknown cost of an old building / The bank is dishonest / Carmen doesn't want to buy
+? What does Alex actually want? = To sign / To leave / To wait a year
++ Por mucho que… = However much … | Plus subjunctive when it's open or hypothetical: por mucho que nos duela.
++ Aun suponiendo que… = Even supposing that … | Grants a point for the sake of argument.
++ Con todo y eso… = Even so … | After listing everything against, turn here. In Spain: "aun así".
++ Si bien… = While, although … | Formal concession, indicative: si bien el riesgo existe.
++ Me cae gordo. = I can't stand it. | Literally "it falls fat on me". For people and situations.
+! Fact or for the sake of argument? | "Aunque es caro, lo compro": it is expensive, we both know it. "Aunque sea caro, lo compro": expensive or not, I don't care. Indicative informs, subjunctive waves it away. The same goes for "por mucho que".
+g Por mucho que {insistas|insistes|insistir}, no voy a ir. = However much you insist, I'm not going. | Subjunctive: insist all you like.
+g Aunque {sea|es|fue} tu hermano, no le firmes nada. = Even if he's your brother, don't sign anything for him. | It doesn't matter whether or not: subjunctive.
+g {Si bien|Bien si|Sí bien} es viejo, el edificio es seguro. = Although it's old, the building is safe. | "Si bien" plus indicative.
+s Say: however much I think about it, I don't understand it. = Por mucho que lo pienso, no lo entiendo / Por más que lo pienso, no lo entiendo / Por mucho que lo piense, no lo entiendo / Por más que lo piense, no lo entiendo
+s Say: even supposing it's true, it's not enough. = Aun suponiendo que sea verdad, no es suficiente / Aun suponiendo que sea cierto, no es suficiente / Aun suponiendo que sea verdad, no basta / Aun suponiendo que sea cierto, no basta
+I: Ahora yo: defiende que Mateo cocine con espuma en la reapertura. = My turn: defend Mateo cooking with foam at the reopening.
+> (Open with a concession) Si bien la tradición importa, un lugar que no cambia se vuelve museo. ~ You gave the other side its due, then turned it. Strong opening. / La espuma es buena. ~ That's a claim, not an argument. / No puedo, odio la espuma. ~ That's the game! Argue what you don't believe.
+I: Pero la gente viene por el mole de doña Carmen. = But people come for doña Carmen's mole.
+> (Grant it for the sake of argument) Aun suponiendo que todos vengan por eso, ¿por qué no darles las dos cosas? ~ You accepted her fact and made it work for you. / No es cierto. ~ It is, and the whole table knows it. / Aun suponiendo que todos vienen por eso… ~ Nearly. "Suponiendo que" here takes "vengan".
+I: Porque la espuma no sabe a nada, parce. = Because foam tastes of nothing, my friend.
+> (Hold your line however much she insists) Por mucho que te burles, te comiste tres. ~ "Por mucho que te burles" plus evidence. She has no reply. / Por mucho que te burlas, es buena. ~ "Burles". And use the evidence! / Bueno, tienes razón. ~ You folded in round three.
+I: ¡Porque tenía hambre! = Because I was hungry!
+> (Step out of the role) Con todo y eso, repetiste. Y ahora ya puedo decir la verdad: prefiero la olla. ~ You closed the argument and dropped the mask, both cleanly. / ¿Ves? Yo siempre creí en la espuma. ~ Now nobody knows what you think. / Me rindo. ~ You were winning!
+I: ¡Lo sabía! = I knew it!
+t You are Valeria running a debate game. Give Alex an unpopular position to defend (siestas should be compulsory, cities should ban cars, phones at dinner are good). Attack it intelligently. Afterwards ask what Alex really thinks. | Concede with "si bien" or "aun suponiendo que" / Hold your line with "por mucho que" / Step out of the role and give your real opinion
+
+# c1-10 | De eso no se habla | Talk about touchy subjects at the table | mesa
+can Disagree on politics, money or religion and protect the relationship
+scene Election week. Mateo's uncle Chuy has come for lunch, and he has brought a newspaper as a weapon.
+X(Chuy): A ver, tú que andas en esas luchas, ¿por quién vas a votar? = So, you with your causes, who are you voting for?
+T: Yo no puedo votar aquí, don Chuy. Me salvé. = I can't vote here, don Chuy. I'm off the hook.
+X(Chuy): Pero algo pensarás. = But you must think something.
+^T: Pienso que en esta mesa hay por lo menos cuatro opiniones y un solo postre. = I think at this table there are at least four opinions and only one dessert.
+X(Chuy): Eso es no contestar. = That's not answering.
+T: Tiene razón. Le contesto: me preocupa la vivienda, gane quien gane. = You're right. I'll answer: I worry about housing, whoever wins.
+X(Chuy): Mira nada más. A mí también. Mi hija no puede pagar la renta. = Well, look at that. Me too. My daughter can't pay her rent.
+^T: ¿Y usted qué haría, si le tocara decidir? = And what would you do, if it were up to you?
+X(Chuy): Uy. Pues empezaría por… no me hagas hablar, que Mateo me corre. = Oh. Well, I'd start by… don't get me started, Mateo will throw me out.
+M: Ya van dos avisos, tío. = That's two warnings, uncle.
+X(Chuy): ¿Ves? En esta casa hay censura. ¡Pásame el flan! = See? There's censorship in this house. Pass me the flan!
+? How does Alex avoid a fight without dodging? = By naming a concern instead of a side / By changing the subject / By agreeing with everything
+? What do Chuy and Alex share? = Worry about housing / The same party / A sweet tooth
++ Gane quien gane. = Whoever wins. | Doubled subjunctive for "no matter what": pase lo que pase, digan lo que digan.
++ Algo pensarás. = You must think something. | The future for guesses: serán las tres, estará enfermo.
++ Si le tocara decidir… = If it were up to you to decide … | "Tocarle a alguien": to be someone's turn or lot.
++ No me hagas hablar. = Don't get me started. | A promise that they're about to start.
++ Mejor lo dejamos ahí. = Let's leave it there. | Ends a topic with nobody losing.
+! Issues, not teams | Ask someone which side they're on and you get a flag. Ask what worries them and you get a person. "¿Qué es lo que más le preocupa?" and "¿usted qué haría?" turn an opponent into someone thinking out loud beside you.
+g {Pase lo que pase|Pasa lo que pasa|Pase que pase}, aquí estoy. = Whatever happens, I'm here. | Two subjunctives around "lo que".
+g ¿Dónde está Inés? — {Estará|Estaría|Estuviera} trabajando. = Where's Inés? — She must be working. | A guess about now: future tense.
+g Si te {tocara|tocaría|toca} elegir, ¿qué harías? = If it were up to you to choose, what would you do? | "Si" plus past subjunctive for the hypothetical.
+s Say: whatever they say, I'm staying. = Digan lo que digan, me quedo / Digan lo que digan, yo me quedo / Digan lo que digan, me voy a quedar
+s Suggest leaving the subject there. = Mejor lo dejamos ahí / Mejor dejémoslo ahí / Mejor lo dejamos aquí / Dejémoslo ahí
+Y(Paulina): Yo creo que la gente es pobre porque quiere. = I think people are poor because they want to be.
+> (Ask before you explode) ¿Lo dices por alguien en particular? ~ You looked for the story behind the slogan. There usually is one. / ¡Qué barbaridad! ~ Understandable, and lunch is over. / Bueno, cada quien. ~ You kept the peace by leaving her alone with it.
+Y(Paulina): Por mi hermano. Le hemos ayudado mil veces. = About my brother. We've helped him a thousand times.
+> (Separate the person from the generalisation) Ha de ser muy cansado. Aunque tu hermano es uno, no "la gente", ¿no? ~ You took her tiredness seriously and quietly corrected the statistics. / O sea que tu hermano es flojo. ~ She can say that. You can't. / Entonces estás generalizando. ~ Correct, but it comes with chalk dust.
+Y(Paulina): Pues sí, puede que sí. Pero es que da coraje. = Well yes, maybe. But it makes you so angry.
+> (Ask what she'd do) Claro que da. ¿Tú qué harías, si te tocara decidir cómo ayudar? ~ From anger to imagination in one question. / Tienes que tener paciencia. ~ She's had a thousand rounds of it. / A mí también me da coraje la gente que piensa así. ~ You waited three turns to say that, didn't you?
+Y(Paulina): No sé. Escucharlo, supongo. Hace años que nadie lo escucha. = I don't know. Listen to him, I suppose. Nobody's listened to him for years.
+> (Leave it there, gently) Mejor lo dejamos ahí, que se enfría el flan. ~ She got somewhere by herself. Don't spoil it with a moral. / ¿Ves cómo yo tenía razón? ~ And everything you built falls down. / Flan servido frío es, de por sí. ~ True! And your grammar has melted.
+Y(Paulina): El flan ya está frío, menso. = Flan's already cold, silly.
+t You are Tío Chuy, a provocative uncle at Sunday lunch who loves politics and hates silence. Avoid real politicians and parties, and argue about issues: housing, traffic, young people, technology. Push Alex for a clear opinion. | Answer without taking a team's side / Ask what worries him or what he'd do / Close the subject gracefully
+
+# c1-cp | La última oferta | One table, three registers, no second chances | maletin
+can Hedge, hint and read hints / Negotiate in formal Spanish / Reframe what others assume / Give criticism that lands / Argue both sides and hold the relationship
+scene The company asks for one last meeting. Not in an office: at La Sobremesa, on a Thursday, over dinner. Lic. Arizmendi has loosened his tie by one centimetre. Listen first.
+X(Arizmendi): Debo admitir que no esperaba este recibimiento. = I must admit I wasn't expecting this welcome.
+C: Aquí primero se come, licenciado. = Here we eat first, sir.
+X(Arizmendi): Mi representada estaría, digamos, abierta a explorar la venta. = My client would be, let's say, open to exploring a sale.
+R: ¿Digamos? = Let's say?
+X(Arizmendi): Siempre que el precio refleje el valor actual del inmueble. = Provided the price reflects the property's current value.
+V: O el que tenía cuando debieron ofrecérnoslo. = Or the value it had when you should have offered it to us.
+X(Arizmendi): Veo que han hecho la tarea. = I see you've done your homework.
+R: Fui maestro cuarenta años, joven. = I was a teacher for forty years, young man.
+? What has changed in the company's position? = They'd now consider selling to the tenants / They want to demolish at once / They've withdrawn
+? What's still in dispute? = Which date's price to use / Who the owner is / Whether to eat first
+? How does Arizmendi signal the concession? = With hedges: "estaría", "digamos" / With a written offer / By apologising
+X(Arizmendi): Entenderán que el valor de hace un año resulta… poco realista. = You'll understand that last year's value is… not very realistic.
+> (Formal, firm) Lo comprendo. No obstante, de habérsenos notificado a tiempo, ese habría sido el precio. ~ "De habérsenos notificado". He puts down his fork to look at you properly. / Pues es lo que hay. ~ That's one way to put it. You've dropped two registers and he's gained ground. / No obstante, es muy caro. ~ "No obstante" promised an argument.
+X(Arizmendi): Es un argumento… sugerente. = That's an… intriguing argument.
+> (Read the hint) Me da la impresión de que usted también lo ve razonable. ~ You named what he can't say. His silence is worth a paragraph. / Gracias. ~ "Sugerente" wasn't a compliment. It was a crack in the wall. / ¿Eso es un sí? ~ Too direct for him. He'll close the crack.
+X(Arizmendi): Yo no podría afirmarlo. Ahora bien, se dice que ustedes solo buscan publicidad. = I couldn't say so. That said, people say you're only after publicity.
+> (Reframe) No es que busquemos publicidad, es que nadie nos contestaba el teléfono. ~ Subjunctive for their version, indicative for yours. And it's funny because it's true. / No es que buscamos publicidad. ~ The denial needs "busquemos". / ¿Quién lo dice? ~ A fair question, but it takes you away from the building.
+M: Licenciado, pruebe esto. Dígame la verdad. = Sir, try this. Tell me the truth.
+X(Arizmendi): Con franqueza, me recuerda a mi madre. Aunque a ella le quedaba con más canela. = Frankly, it reminds me of my mother's. Though hers had more cinnamon.
+> (Drop one register, stay warm) Eso, licenciado, es lo más parecido a un elogio que se ha oído en esta mesa. ~ You let him be a person for a second without embarrassing him. / Entonces véndanos barato. ~ You turned his mother into a bargaining chip. / Se lo diremos al cocinero. ~ The cook's right there, holding the spoon.
+X(Arizmendi): Supongamos, en términos puramente hipotéticos, un precio intermedio. = Let us suppose, in purely hypothetical terms, a figure in between.
+> (Same game, with a condition) En términos puramente hipotéticos, lo aceptaríamos, siempre y cuando incluyera la reparación del techo. ~ You mirrored his hedge and put the roof inside it. Masterful. / ¡Trato hecho! ~ You just accepted a number nobody has said. / ¿Cuánto? ~ Natural. But he offered you a hypothesis: use it to set conditions.
+X(Arizmendi): El techo. Por supuesto. Tendría que consultarlo. = The roof. Of course. I would have to consult.
+> (Get it on record, kindly) Desde luego. ¿Le parece si dejamos asentado lo del techo mientras llega el postre? ~ Paperwork as hospitality. He's already uncapping his pen. / Consúltelo ahorita. ~ An order, to a man who has just softened. / Está bien, luego nos dice. ~ By Monday he'll have forgotten that he ever loosened his tie.
+C: Escriba ahí también: "con más canela". = Write this down there too: "with more cinnamon".
+t You are Licenciado Arizmendi, off the record after dinner, tie loosened. You respect Alex now. Speak formally but let personal remarks slip. Use hints and hypotheticals about the price, the roof and the deadline. | Read and name one of his hints / Reply in kind with hypotheticals and conditions / Reframe an accusation / Close on a human note

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sobremesa</title>
+<meta name="claude:search" content="A Spanish course taught through conversations, like Duolingo but built around talking. Sixty lessons and six big checkpoints run from A1 to C2, laid out as plates along one long table covered in bright Mexican oilcloth. Each lesson plays a voiced scene, teaches its key phrases, drills them, then puts you in a role play where you choose, type or say your replies. You can also practise open conversation with Claude and review old phrases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="mark" href="#top">Sobremesa</a>
+      <div class="stats" id="stats"></div>
+    </nav>
+    <div class="hero">
+      <div class="say">
+        <h1>Learn Spanish one conversation at a time</h1>
+        <p>You rent a room above a small restaurant in Mexico City. Sixty lessons later you’re giving the toast.</p>
+        <div id="resume"></div>
+      </div>
+      <div class="table" id="table"></div>
+    </div>
+  </div>
+</header>
+<div id="levels" class="levels" role="navigation" aria-label="Levels"></div>
+<main id="course"><p class="loading">Setting the table…</p></main>
+<footer>
+  <div class="wrap">
+    <p><b>Sobremesa</b> is the time you spend talking at the table after the food is gone. It’s also the best language class there is.</p>
+    <p class="fine">The Spanish here is Mexican, with notes on where Spain, Colombia and Argentina differ. Voices are synthetic. The characters and their building are invented.</p>
+    <button id="reset" class="plain">Start the course over</button>
+  </div>
+</footer>
+<div id="player" hidden></div>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
