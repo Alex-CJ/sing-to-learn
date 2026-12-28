@@ -372,3 +372,227 @@
 ? Что думали об Эрне́сте на работе? = What did people at work think about Ernest? | Что он потерял все деньги. | Что он стал актёром. | Что он влюбился.
 ? Почему он пошёл в театр? = Why did he go to the theatre? | Прежде всего потому, что был возмущён. | Потому что обожал танцы. | Потому что тень его пригласила.
 ? О чём они договорились в конце? = What did they agree on in the end? | Они ведут по очереди, через день. | Тень слушается его, как раньше. | Они расстаются навсегда.
+
+# cat | A1 | F1 .84 | Кот в восемь часов = The eight o'clock cat | A cat comes to a café every morning, and pays.
+=== 1
+У Марты = Marta has / есть маленькое кафе. = a small café
+> Marta has a small café.
+Каждое утро = every morning / в восемь часов = at eight o'clock / приходит серый кот. = a grey cat comes
+> Every morning at eight o'clock a grey cat comes in.
+Он всегда сидит = he always sits / за третьим столом. = at table three
+> He always sits at table three.
+— Доброе утро! = good morning / — говорит Марта. = says Marta
+> “Good morning!” says Marta.
+=== 2
+Кот = the cat / пьёт молоко. = drinks milk
+> The cat drinks some milk.
+Потом = then / он кладёт на стол = he puts on the table / пуговицу. = a button
+> Then he puts a button on the table.
+Сегодня = today / пуговица красная. = the button is red / Вчера = yesterday / была синяя. = it was blue
+> Today the button is red. Yesterday it was blue.
+Пуговицы = the buttons / лежат в чашке. = are lying in a cup
+> The buttons are in a cup.
+=== 3
+Но сегодня = but today / уже девять часов, = it's already nine o'clock / а кота нет. = and the cat isn't here
+> But today it's already nine o'clock and the cat isn't here.
+Десять часов. = ten o'clock / Одиннадцать часов. = eleven o'clock
+> Ten o'clock. Eleven o'clock.
+За третьим столом = at table three / никого нет. = there's nobody
+> There's nobody at table three.
+Марта закрывает кафе = Marta closes the café / и идёт на улицу. = and goes outside
+> Marta closes the café and goes outside.
+=== 4
+Марта ищет кота = Marta looks for the cat / в парке = in the park / и на рынке. = and at the market
+> Marta looks for the cat in the park and at the market.
+И вот = and there / она видит кота = she sees the cat / в окне. = in a window
+> And then she sees the cat in a window.
+Это старый дом. = it's an old house / Дверь зелёная. = the door is green
+> It's an old house with a green door.
+Марта стучит в дверь. = Marta knocks on the door
+> Marta knocks on the door.
+=== 5
+В доме = in the house / живёт старый человек. = lives an old man
+> An old man lives in the house.
+Его зовут Лев Иванович. = his name is Lev Ivanovich / Он болеет. = he's ill
+> His name is Lev Ivanovich. He's ill.
+Его пальто = his coat / висит на стуле. = is hanging on a chair
+> His coat is hanging on a chair.
+На пальто = on the coat / нет пуговиц! = there are no buttons
+> There are no buttons on the coat!
+— Теперь = now / я понимаю, = I understand / — говорит Марта. = says Marta
+> “Now I understand,” says Marta.
+=== 6
+Через неделю = a week later / Лев Иванович здоров. = Lev Ivanovich is well
+> A week later, Lev Ivanovich is well.
+В восемь часов = at eight o'clock / приходят два гостя: = two guests come / человек и кот. = a man and a cat
+> At eight o'clock two guests arrive: a man and a cat.
+На пальто = on the coat / новые пуговицы: = there are new buttons / красная, синяя, жёлтая. = a red one, a blue one, a yellow one
+> The coat has new buttons: a red one, a blue one, a yellow one.
+— Третий стол? = table three? / — спрашивает Марта. = asks Marta
+> “Table three?” asks Marta.
+? Когда приходит кот? = When does the cat come? | В восемь часов. | В девять часов. | В одиннадцать часов.
+? Что кот кладёт на стол? = What does the cat put on the table? | Пуговицу. | Деньги. | Цветок.
+? Где кот, когда его нет в кафе? = Where is the cat when he isn't at the café? | В доме Льва Ивановича. | На рынке. | В парке.
+? Почему Лев Иванович дома? = Why is Lev Ivanovich at home? | Он болеет. | Он работает. | Он не любит кафе.
+
+# piano | A2 | M2 .9 | Пианино на седьмом этаже = The piano on the seventh floor | Someone plays the piano at night, but nobody lives up there.
+=== 1
+В нашем доме = in our building / была тайна. = there was a mystery
+> There was a mystery in our building.
+Иногда ночью = sometimes at night / играло пианино. = a piano played
+> Sometimes, at night, a piano played.
+Никто не знал эту музыку, = nobody knew this music / но она была красивая. = but it was beautiful
+> Nobody knew the music, but it was beautiful.
+Я открывал окно = I used to open the window / и слушал её в кровати. = and listen to it in bed
+> I used to open the window and listen to it in bed.
+=== 2
+Однажды = one day / я спросил соседей. = I asked the neighbours
+> One day I asked the neighbours.
+— Пианино? = a piano? / Я думала, это вы, = I thought it was you / — сказала соседка со второго этажа. = said the neighbour from the second floor
+> “A piano? I thought it was you,” said the neighbour from the second floor.
+Зубной врач с четвёртого = the dentist from the fourth floor / думал, что это она. = thought it was her
+> The dentist from the fourth floor thought it was her.
+Пианино = a piano / ни у кого не было. = nobody had
+> Nobody had a piano.
+=== 3
+В ту ночь = that night / шёл сильный дождь, = it was raining hard / и музыка началась опять. = and the music started again
+> It was raining hard that night, and the music started again.
+Мы вместе пошли наверх, = we went upstairs together / с фонариками = with torches / и в пижамах. = and in pyjamas
+> We went upstairs together, with torches and in our pyjamas.
+Музыка была слышна = the music could be heard / с седьмого этажа, = from the seventh floor / где никто не жил. = where nobody lived
+> The music was coming from the seventh floor, where nobody lived.
+=== 4
+Дверь была открыта. = the door was open
+> The door was open.
+Посреди комнаты = in the middle of the room / стояло старое пианино, = stood an old piano / а за ним никого не было. = and there was nobody at it
+> In the middle of the room stood an old piano, with nobody playing it.
+В потолке = in the ceiling / бы́ли дырки, = there were holes / и дождь падал = and the rain was falling / на клавиши. = on the keys
+> There were holes in the ceiling, and the rain was falling on the keys.
+Каждая капля = every drop / играла свою ноту. = played its own note
+> Every drop played its own note.
+=== 5
+Весной = in the spring / крышу починили. = they repaired the roof
+> In the spring the roof was repaired.
+Сначала = at first / мы были рады, = we were glad / потому что в доме = because in the building / стало сухо. = it became dry
+> At first we were glad, because the building was dry at last.
+Но теперь = but now / в дождь = when it rained / было слишком тихо, = it was too quiet / и все плохо спали. = and everyone slept badly
+> But now, when it rained, it was too quiet, and everyone slept badly.
+=== 6
+В воскресенье = on Sunday / зубной врач = the dentist / поднялся́ на крышу = went up to the roof / с инструментами. = with his tools
+> On Sunday the dentist went up to the roof with his tools.
+Он сделал = he made / семь маленьких дырок, = seven small holes / по одной для каждой ноты. = one for each note
+> He made seven small holes, one for each note.
+Вокруг пианино = around the piano / мы поставили цветы. = we put plants / Им нужна вода. = they need water
+> We put plants around the piano. They need the water.
+Теперь, когда идёт дождь, = now, when it rains / мы не закрываем две́ри. = we don't close our doors
+> Now, when it rains, we don't close our doors.
+? Кто жил на седьмом этаже? = Who lived on the seventh floor? | Никто. | Зубной врач. | Пианистка.
+? Когда играло пианино? = When did the piano play? | Когда шёл дождь. | Каждое воскресенье. | Когда приходили соседи.
+? Почему весной все плохо спали? = Why did everyone sleep badly in the spring? | Потому что не было музыки. | Потому что было шумно. | Потому что в доме была вода.
+? Зачем врач сделал дырки? = Why did the dentist make holes? | Чтобы опять слышать пианино. | Чтобы видеть звёзды. | Чтобы поставить антенну.
+
+# light | B1 | M1 .93 | Влюблённый светофор = The traffic light in love | A traffic light falls for a window and forgets to turn green.
+=== 1
+Светофор на Вязовой улице = the traffic light on Vyazovaya street / работал двадцать лет = had worked for twenty years / без единой ошибки. = without a single mistake
+> The traffic light on Vyazovaya Street had worked for twenty years without a single mistake.
+Красный, зелёный, жёлтый. = red, green, yellow / Ему не было скучно, = he wasn't bored / потому что другой жизни = because another life / он не знал. = he didn't know
+> Red, green, yellow. He was never bored, because he knew no other life.
+Но однажды вечером = but one evening / на другой стороне улицы = on the other side of the street / зажглось окно. = a window lit up
+> But one evening a window lit up on the other side of the street.
+=== 2
+Свет был тёплый, = the light was warm / такого цвета = a colour like that / у него не было. = he didn't have
+> The light was warm, a colour he didn't have.
+За занавеской = behind the curtain / девушка = a girl / занималась до утра. = studied until morning
+> Behind the curtain, a girl studied until morning.
+Каждый раз, когда окно загоралось, = every time the window lit up / светофор краснел = the traffic light turned red / и забывал переключиться. = and forgot to change
+> Every time the window lit up, the traffic light turned red and forgot to change.
+=== 3
+В первую ночь = on the first night / ждали три машины. = three cars waited
+> On the first night, three cars waited.
+На пятую ночь = on the fifth night / пробка доходила до моста. = the traffic jam reached the bridge
+> By the fifth night, the jam reached the bridge.
+Люди сигналили, = people honked / выходили из машин = got out of their cars / и от нечего делать = and for want of anything to do / начинали разговаривать. = started talking
+> People honked, got out of their cars and, with nothing better to do, started talking.
+Один таксист встретил там = one taxi driver met there / свою будущую жену. = his future wife
+> One taxi driver met his future wife there.
+=== 4
+Город прислал мастера: = the city sent a technician / Ольгу, = Olga / с лестницей = with a ladder / и большим опытом. = and plenty of experience
+> The city sent a technician: Olga, with a ladder and plenty of experience.
+Она проверила провода, = she checked the wires / но всё было в порядке. = but everything was in order
+> She checked the wires, but everything was fine.
+Тогда она села наверху, = then she sat at the top / посмотрела туда, = looked to the place / куда смотрел он, = where he was looking / и увидела окно. = and saw the window
+> Then she sat at the top, looked where he was looking, and saw the window.
+— А, = oh / — сказала она. = she said / — Отвёрткой = with a screwdriver / это не починишь. = you can't fix this
+> “Oh,” she said. “You can't fix that with a screwdriver.”
+=== 5
+Ольга могла поставить новый, = Olga could have put in a new one / но ей стало его жалко. = but she felt sorry for him
+> Olga could have put in a new one, but she felt sorry for him.
+— Послушай, = listen / — прошептала она. = she whispered / — Если ты всегда красный, = if you're always red / она никогда не сможет = she'll never be able / перейти улицу. = to cross the street
+> “Listen,” she whispered. “If you're always red, she'll never be able to cross the street.”
+Светофор думал об этом = the traffic light thought about it / всю ночь = all night / и мигал жёлтым. = and blinked yellow
+> The traffic light thought about it all night, blinking yellow.
+=== 6
+На следующее утро = the next morning / девушка выбежала из дома = the girl ran out of the house / с книгами в руках, = with books in her hands / совсем сонная. = completely sleepy
+> The next morning the girl ran out of the house with books in her hands, still half asleep.
+У неё был экзамен, = she had an exam / и она опаздывала. = and she was running late
+> She had an exam, and she was running late.
+Светофор стал зелёным = the traffic light turned green / ещё до того, = even before / как она подошла. = she came up
+> The traffic light turned green before she even got there.
+С тех пор = since then / она ни разу не ждала = she hasn't waited once / и до сих пор думает, = and still thinks / что ей просто везёт. = that she's just lucky
+> She hasn't had to wait once since then, and she still thinks she's just lucky.
+? Почему светофор оставался красным? = Why did the traffic light stay red? | Он смотрел на окно и забывал обо всём. | У него сломался провод. | Ольга его выключила.
+? Что хорошего случилось в пробке? = What good thing happened in the traffic jam? | Таксист встретил будущую жену. | Построили мост. | Девушка нашла работу.
+? Что объяснила ему Ольга? = What did Olga explain to him? | Что на красный девушка не может перейти улицу. | Что девушка скоро уедет. | Что его скоро заменят.
+? Что думает девушка? = What does the girl think? | Что ей везёт. | Что светофор сломан. | Что за ней кто-то следит.
+
+# jars | B2 | M3 .95 | Коллекционер тишины = The collector of silences | A man keeps silences in jars. One is missing.
+=== 1
+Кто-то собирает марки, = some people collect stamps / а Павел Горин = and Pavel Gorin / собирал тишину. = collected silence
+> Some people collect stamps; Pavel Gorin collected silence.
+Он хранил её = he kept it / в стеклянных банках = in glass jars / с надписями от руки: = with handwritten labels / «После снегопада», = after a snowfall / «Перед аплодисментами», = before the applause / «Библиотека, вторник». = library, Tuesday
+> He kept it in glass jars with handwritten labels: “After a snowfall”, “Before the applause”, “Library, Tuesday”.
+Он говорил, = he used to say / что двух одинаковых = that two identical ones / не бывает. = don't exist
+> He used to say that no two were alike.
+=== 2
+Ради неё = for its sake / он вставал до рассвета, = he got up before dawn / забирался на колокольни = climbed bell towers / и часами ждал, = and waited for hours / не шевелясь. = without moving
+> For its sake he got up before dawn, climbed bell towers and waited for hours without moving.
+Больше всего = most of all / он любил тишину супругов, = he loved the silence of a married couple / которые прожили вместе = who had lived together / пятьдесят лет = for fifty years / и уже понимали друг друга = and already understood each other / без слов. = without words
+> Most of all he loved the silence of a couple who had lived together for fifty years and understood each other without words.
+=== 3
+Однажды в пятницу, = one Friday / в час пик, = at rush hour / он уронил банку = he dropped a jar / прямо посреди проспекта. = right in the middle of the avenue
+> One Friday, at rush hour, he dropped a jar right in the middle of the avenue.
+Ровно минуту = for exactly a minute / не было слышно ничего: = nothing could be heard / ни моторов, = neither engines / ни криков, = nor shouting / ни телефонов. = nor phones
+> For exactly a minute nothing could be heard: no engines, no shouting, no phones.
+Люди замерли, = people froze / словно = as if / с их плеч = from their shoulders / сняли тяжёлый груз. = a heavy load had been lifted
+> People stood still, as if a heavy load had been lifted from their shoulders.
+=== 4
+На следующий день = the next day / у его две́ри = at his door / стояла очередь. = there was a queue
+> The next day there was a queue at his door.
+Ему предлагали деньги, = they offered him money / контракты = contracts / и даже передачу на телевидении, = and even a television show / что, = which / учитывая тему, = considering the subject / его рассмешило. = made him laugh
+> They offered him money, contracts and even a television show, which, considering the subject, made him laugh.
+Он не продал ни одной банки. = he didn't sell a single jar
+> He didn't sell a single jar.
+Зато́ = but instead / самую мягкую тишину = the softest silence / он подарил = he gave / соседней больнице. = to the nearby hospital
+> But he gave the softest silence to the hospital nearby.
+=== 5
+Только Эльвира, = only Elvira / соседка напротив, = the neighbour opposite / заметила пустое место = noticed the empty space / на полке. = on the shelf
+> Only Elvira, the neighbour opposite, noticed the empty space on the shelf.
+— А здесь = and here / чего не хватает? = what's missing / — спросила она. = she asked
+> “And what's missing here?” she asked.
+— Той тишины, = that silence / которую я так и не решился искать, = which I never dared to look for / — признался Павел. = Pavel admitted / — Той, что наступает после вопроса, = the one that comes after a question / когда́ важен ответ. = when the answer matters
+> “A silence I never dared to look for,” Pavel admitted. “The one that comes after a question, when the answer matters.”
+=== 6
+Павел взял банку, = Pavel took a jar / снял крышку = took off the lid / и глубоко вздохнул. = and took a deep breath
+> Pavel took a jar, removed the lid and took a deep breath.
+— Не хотите ли = wouldn't you like / поужинать со мной? = to have dinner with me
+> “Would you like to have dinner with me?”
+Эльвира ответила = Elvira answered / не сразу. = not immediately
+> Elvira didn't answer at once.
+Это была великолепная тишина, = it was a magnificent silence / возможно, лучшая = perhaps the best / во всей коллекции. = in the whole collection
+> It was a magnificent silence, perhaps the best in the whole collection.
+Но когда она сказала «да», = but when she said yes / Павел понял, = Pavel realised / что забыл закрыть банку. = that he had forgotten to close the jar
+> But when she said yes, Pavel realised he had forgotten to close the jar.
+? Что случилось, когда банка разбилась? = What happened when the jar broke? | На минуту всё затихло. | Произошла авария. | Люди начали кричать.
+? Что Павел сделал с самой мягкой тишиной? = What did Pavel do with the softest silence? | Подарил больнице. | Продал телевидению. | Выбросил на улицу.
+? Какой тишины ему не хватало? = Which silence was he missing? | Той, что бывает после важного вопроса. | Той, что бывает в пустой библиотеке. | Той, что бывает после ссоры.
+? Почему он не сохранил последнюю тишину? = Why didn't he keep the last silence? | Он забыл про банку. | Эльвира сказала «нет». | Банка была разбита.

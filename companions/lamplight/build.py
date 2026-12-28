@@ -12,12 +12,13 @@ def parse(lang):
         try:
             if s[0] == '#':
                 i, lv, v, t, blurb = [x.strip() for x in s[1:].split('|')]; t, en = two(t); v, sp = v.split()
-                out.append(dict(id=i, lv=lv, t=t, en=en, blurb=blurb, pages=[], ask=[], v=v, sp=float(sp)))
+                out.append(dict(id=i, lv=lv, t=t, en=en.replace("'", '’'), blurb=blurb.replace("'", '’'), pages=[], ask=[], v=v, sp=float(sp)))
             elif s[:3] == '===': assert int(s[3:]) == len(out[-1]['pages']) + 1; out[-1]['pages'].append([])
             elif s[0] == '>': assert 'en' not in out[-1]['pages'][-1][-1]; out[-1]['pages'][-1][-1]['en'] = s[1:].strip().replace("'", '’')
             elif s[0] == '?': q, *o = [x.strip() for x in s[1:].split('|')]; q, en = two(q); assert len(o) == 3; out[-1]['ask'].append(dict(t=q, en=en.replace("'", '’'), o=o))
             else: out[-1]['pages'][-1].append(dict(c=[[x.replace("'", '’') if k else x for k, x in enumerate(two(c))] for c in s.split(' / ')]))
         except Exception as e: sys.exit(f'{lang}.txt line {n}: {e}: {s}')
+    out.sort(key=lambda r: r['lv'])
     for r in out: assert len(r['pages']) == 6 and len(r['ask']) == 4 and all('en' in x for p in r['pages'] for x in p), r['id']
     return out
 

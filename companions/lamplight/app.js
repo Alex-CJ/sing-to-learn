@@ -1,8 +1,8 @@
 'use strict';
-/* Lamplight. Six stories per language: read or listen to them, look up phrases, then retell them. */
+/* Lamplight. Ten stories per language: read or listen to them, look up phrases, then retell them. */
 const PAGE = $('#app'), data = {}, NAMES = { es: 'Spanish', ru: 'Russian' }, BOX = [1, 3, 7, 16, 35, 80];
-const LOOK = { moon: ['#143c66', '#e9f1f9', '#d8432f', '#ffd98a88'], hat: ['#1d5f49', '#f1f8e4', '#d22a24', '#ffe48f77'], bear: ['#6a2f2c', '#fbeee4', '#c2502a', '#ffb07a88'], bus: ['#311b52', '#f6eefb', '#d04527', '#e57ab088'], whale: ['#114552', '#e6f5f3', '#c43f3f', '#8fe0d888'], shadow: ['#571634', '#fdeee6', '#b8263a', '#ff9a6a88'] };
-const COVER = { moon: 4, hat: 3, bear: 6, bus: 2, whale: 3, shadow: 4 };
+const LOOK = { moon: ['#143c66', '#e9f1f9', '#d8432f', '#ffd98a88'], hat: ['#1d5f49', '#f1f8e4', '#d22a24', '#ffe48f77'], bear: ['#6a2f2c', '#fbeee4', '#c2502a', '#ffb07a88'], cat: ['#1f5f5c', '#fdf0ea', '#cf4a3c', '#ffb8a088'], piano: ['#322c66', '#f0eefb', '#c2503c', '#b0a4f088'], light: ['#23505a', '#eef7ee', '#c8402e', '#9fe0c088'], jars: ['#2c5a42', '#f6f8e6', '#b5522a', '#e8e08a77'], bus: ['#311b52', '#f6eefb', '#d04527', '#e57ab088'], whale: ['#114552', '#e6f5f3', '#c43f3f', '#8fe0d888'], shadow: ['#571634', '#fdeee6', '#b8263a', '#ff9a6a88'] };
+const COVER = { moon: 4, hat: 3, bear: 6, cat: 2, piano: 4, light: 2, jars: 1, bus: 2, whale: 3, shadow: 4 };
 const blank = () => ({ lang: '', at: {}, read: {}, keep: {}, en: false, hide: false, slow: false });
 const later = (a, b) => { const o = { ...a }; for (const [k, v] of Object.entries(b || {})) if (!o[k] || (v.w || 0) > (o[k].w || 0)) o[k] = v; return o; };
 const merge = (a, b) => ({ ...a, ...b, lang: a.lang || b.lang, at: { ...b.at, ...a.at }, read: { ...a.read, ...b.read }, keep: later(a.keep, b.keep) });
@@ -21,7 +21,7 @@ const due = () => Object.entries(S().keep).filter(([k, v]) => k.startsWith(L() +
 async function shelf() {
   const all = await load(L()), nx = all.find(r => !S().read[key(r.id)]) || all[0], page = S().at[key(nx.id)], n = due().length; wear();
   const glow = r => `style="--g:${LOOK[r.id][3]}"`;
-  PAGE.innerHTML = `<section class="shelf"><div class="in"><div class="top"><div><h1>One more page, then bed</h1><p>Six short stories in ${NAMES[L()]}, read aloud a line at a time. Tap any phrase to see what it means. When a story ends, you tell it back.</p><a class="btn" href="#${nx.id}">${page ? 'Carry on reading' : S().read[key(nx.id)] ? 'Read it again' : 'Read the first page'}</a></div>
+  PAGE.innerHTML = `<section class="shelf"><div class="in"><div class="top"><div><h1>One more page, then bed</h1><p>Ten short stories in ${NAMES[L()]}, read aloud a line at a time. Tap any phrase to see what it means. When a story ends, you tell it back.</p><a class="btn" href="#${nx.id}">${page ? 'Carry on reading' : S().read[key(nx.id)] ? 'Read it again' : 'Read the first page'}</a></div>
 <a class="tag" href="#${nx.id}"><span class="box" ${glow(nx)}>${scene(nx.id, page || COVER[nx.id])}</span><b lang="${L()}" style="margin-top:16px">${esc(bare(nx.t))}</b><small>${esc(nx.en)}, ${nx.lv}. ${esc(nx.blurb)}</small></a></div>
 <div class="row">${all.filter(r => r !== nx).map(r => `<a href="#${r.id}"><span class="box" ${glow(r)}>${scene(r.id, COVER[r.id])}</span><div class="ledge"></div><span class="tag"><b lang="${L()}">${esc(bare(r.t))}</b><small>${esc(r.en)}, ${r.lv}${S().read[key(r.id)] ? '. Read' : ''}</small></span></a>`).join('')}</div>
 ${n ? `<div class="keep"><p>${n === 1 ? 'One phrase you looked up is' : `${n} phrases you looked up are`} ready to come back.</p><a class="btn" href="#phrases">Go over ${n === 1 ? 'it' : 'them'}</a></div>` : ''}</div></section>`;

@@ -26,7 +26,7 @@ svg .ly{filter:drop-shadow(0 4px 5px #0006)}
 .top .box{aspect-ratio:900/560;box-shadow:0 0 90px 6px var(--g)}
 .top .tag{display:block;margin-top:14px;color:inherit;text-decoration:none}
 .tag b{font:400 23px/1.2 'Yeseva One',serif;display:block}.tag small{font-size:16px;display:block}
-.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;align-items:start}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:44px 22px;align-items:start}
 .row a{color:inherit;text-decoration:none;display:block}
 .row .box{aspect-ratio:4/5;box-shadow:0 0 34px -2px var(--g);transition:box-shadow .25s,translate .25s}
 .row a:hover .box{box-shadow:0 0 58px 6px var(--g);translate:0 -5px}

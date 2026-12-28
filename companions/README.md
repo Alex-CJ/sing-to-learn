@@ -7,7 +7,7 @@ Four small sites for Spanish and Russian. Each one trains something the [Sobreme
 | `alibi` | Alibi | Listen to suspects, pin down their stories and accuse the one who lied. 8 cases per language, A1 to C1. |
 | `terminus` | Terminus | Flip words through their endings on a split-flap board, then ride 12 lines of practice sentences per language. |
 | `moving` | Moving In | Furnish a drawn house by following spoken instructions, then say where everything is. 4 rooms, A1 to B1. |
-| `lamplight` | Lamplight | Read or listen to 6 illustrated stories, look up any phrase, then tell the story back. A1 to C1. |
+| `lamplight` | Lamplight | Read or listen to 10 illustrated stories, look up any phrase, then tell the story back. A1 to C1. |
 
 They are plain HTML, CSS and JavaScript, with no build tools in the browser. Serve this folder with any web server to try them.
 

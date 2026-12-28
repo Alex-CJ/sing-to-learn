@@ -372,3 +372,227 @@ En la oficina = at the office / siguen sin explicarse = they still can't explain
 ? ¿Qué se pensaba de Ernesto en la oficina? = What did people at the office think about Ernesto? | Que había perdido su dinero. | Que se dedicaba al teatro. | Que estaba enamorado.
 ? ¿Por qué entró al teatro? = Why did he go into the theatre? | Sobre todo porque estaba indignado. | Porque le encantaba la danza. | Porque su sombra lo invitó.
 ? ¿A qué arreglo llegan al final? = What arrangement do they reach in the end? | Cada uno manda en días alternos. | La sombra obedece como antes. | Se separan para siempre.
+
+# cat | A1 | F1 .86 | El gato de las ocho = The eight o'clock cat | A cat comes to a café every morning, and pays.
+=== 1
+Marta tiene = Marta has / un café pequeño. = a small café
+> Marta has a small café.
+Cada mañana, = every morning / a las ocho, = at eight o'clock / entra un gato gris. = a grey cat comes in
+> Every morning, at eight, a grey cat comes in.
+Siempre se sienta = he always sits / en la mesa tres. = at table three
+> He always sits at table three.
+—Buenos días, señor = good morning, sir / —dice Marta. = says Marta
+> “Good morning, sir,” says Marta.
+=== 2
+El gato = the cat / toma un vaso de leche. = drinks a glass of milk
+> The cat drinks a glass of milk.
+Después = afterwards / deja algo en la mesa: = he leaves something on the table / un botón. = a button
+> Then he leaves something on the table: a button.
+Hoy el botón es rojo. = today the button is red / Ayer era azul. = yesterday it was blue
+> Today the button is red. Yesterday it was blue.
+Marta guarda los botones = Marta keeps the buttons / en una taza. = in a cup
+> Marta keeps the buttons in a cup.
+=== 3
+Pero hoy = but today / son las nueve = it's nine o'clock / y el gato no está. = and the cat isn't here
+> But today it's nine o'clock and the cat isn't here.
+Son las diez. = it's ten o'clock / Son las once. = it's eleven o'clock
+> It's ten o'clock. It's eleven o'clock.
+La mesa tres = table three / está vacía. = is empty
+> Table three is empty.
+Marta cierra el café = Marta closes the café / y sale a la calle. = and goes out into the street
+> Marta closes the café and goes out into the street.
+=== 4
+Marta busca = Marta looks / en el parque = in the park / y en el mercado. = and in the market
+> Marta looks in the park and in the market.
+Al final, = in the end / ve al gato = she sees the cat / en una ventana. = in a window
+> In the end, she sees the cat in a window.
+Es una casa vieja, = it's an old house / con la puerta verde. = with a green door
+> It's an old house with a green door.
+Marta toca la puerta. = Marta knocks on the door
+> Marta knocks on the door.
+=== 5
+En la casa = in the house / vive un señor mayor. = lives an elderly man
+> An elderly man lives in the house.
+Se llama don Luis = his name is don Luis / y está enfermo. = and he's ill
+> His name is don Luis and he's ill.
+Su abrigo = his coat / está en una silla. = is on a chair
+> His coat is on a chair.
+¡El abrigo = the coat / no tiene botones! = has no buttons
+> The coat has no buttons!
+—Ahora entiendo = now I understand / —dice Marta. = says Marta
+> “Now I understand,” says Marta.
+=== 6
+Una semana después, = one week later / don Luis está bien. = don Luis is well
+> One week later, don Luis is well.
+A las ocho, = at eight o'clock / entran dos clientes: = two customers come in / un señor y un gato. = a man and a cat
+> At eight o'clock, two customers come in: a man and a cat.
+Don Luis lleva su abrigo. = don Luis is wearing his coat / Tiene botones = it has buttons / de todos los colores. = of every colour
+> Don Luis is wearing his coat. It has buttons of every colour.
+—¿Mesa tres? = table three? / —pregunta Marta. = asks Marta
+> “Table three?” asks Marta.
+? ¿A qué hora llega el gato? = What time does the cat arrive? | A las ocho. | A las nueve. | A las once.
+? ¿Con qué paga el gato? = What does the cat pay with? | Con botones. | Con dinero. | Con flores.
+? ¿Dónde está el gato cuando no va al café? = Where is the cat when he doesn't go to the café? | En casa de don Luis. | En el mercado. | En el parque.
+? ¿Por qué no sale don Luis? = Why doesn't don Luis go out? | Porque está enfermo. | Porque no tiene casa. | Porque no le gusta el café.
+
+# piano | A2 | M2 .92 | El piano del séptimo piso = The piano on the seventh floor | Someone plays the piano at night, but nobody lives up there.
+=== 1
+En nuestro edificio = in our building / había un misterio. = there was a mystery
+> There was a mystery in our building.
+Algunas noches = some nights / se oía un piano. = you could hear a piano
+> Some nights you could hear a piano.
+No era una canción conocida, = it wasn't a well-known song / pero era muy bonita. = but it was very pretty
+> It wasn't a song anyone knew, but it was very pretty.
+Yo abría la ventana = I used to open the window / y la escuchaba en la cama. = and listen to it in bed
+> I used to open the window and listen to it in bed.
+=== 2
+Un día = one day / les pregunté a los vecinos. = I asked the neighbours
+> One day I asked the neighbours.
+—¿Un piano? = a piano? / Pensaba que era usted = I thought it was you / —dijo la señora del segundo piso. = said the lady from the second floor
+> “A piano? I thought it was you,” said the lady from the second floor.
+El dentista del cuarto = the dentist from the fourth floor / pensaba que era la señora. = thought it was the lady
+> The dentist from the fourth floor thought it was the lady.
+Nadie tenía piano. = nobody had a piano
+> Nobody had a piano.
+=== 3
+Esa noche llovía mucho = it was raining hard that night / y la música empezó otra vez. = and the music started again
+> It was raining hard that night, and the music started again.
+Subimos la escalera juntos, = we climbed the stairs together / con linternas = with torches / y en pijama. = and in pyjamas
+> We climbed the stairs together, with torches and in our pyjamas.
+La música venía = the music came / del séptimo piso, = from the seventh floor / donde no vivía nadie. = where nobody lived
+> The music was coming from the seventh floor, where nobody lived.
+=== 4
+La puerta estaba abierta. = the door was open
+> The door was open.
+En medio de la sala = in the middle of the living room / había un piano viejo, = there was an old piano / sin pianista. = without a pianist
+> In the middle of the room there was an old piano, with no pianist.
+El techo = the ceiling / tenía muchos agujeros, = had many holes / y la lluvia caía = and the rain was falling / sobre las teclas. = on the keys
+> The ceiling was full of holes, and the rain was falling on the keys.
+Cada gota = each drop / tocaba una nota. = played a note
+> Each drop played a note.
+=== 5
+En la primavera = in the spring / arreglaron el techo. = they repaired the roof
+> In the spring they repaired the roof.
+Al principio = at first / estábamos contentos, = we were happy / porque el edificio = because the building / ya no estaba húmedo. = was no longer damp
+> At first we were happy, because the building wasn't damp any more.
+Pero las noches de lluvia = but the rainy nights / eran muy silenciosas, = were very quiet / y nadie dormía bien. = and nobody slept well
+> But rainy nights were very quiet, and nobody slept well.
+=== 6
+Un domingo = one Sunday / el dentista subió al techo = the dentist went up to the roof / con una herramienta. = with a tool
+> One Sunday the dentist went up to the roof with a tool.
+Hizo siete agujeros pequeños, = he made seven small holes / uno para cada nota. = one for each note
+> He made seven small holes, one for each note.
+Pusimos plantas = we put plants / alrededor del piano, = around the piano / para el agua. = for the water
+> We put plants around the piano, for the water.
+Ahora, cuando llueve, = now, when it rains / dejamos las puertas abiertas. = we leave the doors open
+> Now, when it rains, we leave our doors open.
+? ¿Quién vivía en el séptimo piso? = Who lived on the seventh floor? | Nadie. | El dentista. | Una pianista.
+? ¿Cuándo sonaba el piano? = When did the piano play? | Cuando llovía. | Todos los domingos. | Cuando subían los vecinos.
+? ¿Por qué nadie dormía bien en la primavera? = Why did nobody sleep well in the spring? | Porque faltaba la música. | Porque había mucho ruido. | Porque entraba agua.
+? ¿Para qué hizo agujeros el dentista? = What did the dentist make holes for? | Para oír el piano otra vez. | Para ver las estrellas. | Para poner una antena.
+
+# light | B1 | M1 .95 | El semáforo enamorado = The traffic light in love | A traffic light falls for a window and forgets to turn green.
+=== 1
+El semáforo de la calle Olmo = the traffic light on Olmo street / llevaba veinte años trabajando = had been working for twenty years / sin un solo error. = without a single mistake
+> The traffic light on Olmo Street had been working for twenty years without a single mistake.
+Rojo, verde, amarillo. = red, green, yellow / Nunca se aburría, = it never got bored / porque no conocía otra cosa. = because it knew nothing else
+> Red, green, yellow. It never got bored, because it knew nothing else.
+Hasta que una noche = until one night / se encendió una ventana = a window lit up / al otro lado de la calle. = across the street
+> Until one night a window lit up on the other side of the street.
+=== 2
+Era una luz cálida, = it was a warm light / de un color = of a colour / que él no tenía. = that he didn't have
+> It was a warm light, of a colour he didn't have.
+Detrás de la cortina, = behind the curtain / una chica = a girl / estudiaba hasta la madrugada. = studied until the early hours
+> Behind the curtain, a girl studied until the early hours.
+Cada vez que la ventana se encendía, = every time the window lit up / el semáforo se ponía rojo = the traffic light turned red / y se le olvidaba cambiar. = and forgot to change
+> Every time the window lit up, the traffic light turned red and forgot to change.
+=== 3
+La primera noche = the first night / esperaron tres coches. = three cars waited
+> The first night, three cars waited.
+La quinta noche, = the fifth night / la fila llegaba hasta el puente. = the queue reached the bridge
+> By the fifth night, the queue reached the bridge.
+La gente tocaba el claxon, = people honked / salía de sus coches = got out of their cars / y, como no había nada que hacer, = and, since there was nothing to do / empezaba a platicar. = started to chat
+> People honked, got out of their cars and, since there was nothing to do, started to chat.
+Un taxista conoció allí = a taxi driver met there / a su futura esposa. = his future wife
+> A taxi driver met his future wife there.
+=== 4
+El ayuntamiento mandó = the city council sent / a una técnica, Olga, = a technician, Olga / que llevaba una escalera = who carried a ladder / y mucha experiencia. = and plenty of experience
+> The city council sent a technician, Olga, who came with a ladder and plenty of experience.
+Revisó los cables = she checked the wires / y no encontró = and didn't find / ningún problema. = any problem
+> She checked the wires and found nothing wrong.
+Entonces se sentó arriba, = then she sat at the top / miró hacia donde miraba él = looked where he was looking / y vio la ventana. = and saw the window
+> Then she sat at the top, looked where he was looking, and saw the window.
+—Ah = oh / —dijo—. = she said / Eso no se arregla = that can't be fixed / con un destornillador. = with a screwdriver
+> “Oh,” she said. “You can't fix that with a screwdriver.”
+=== 5
+Olga podía cambiarlo = Olga could replace him / por uno nuevo, = with a new one / pero le dio pena. = but she felt sorry
+> Olga could have replaced him with a new one, but she felt sorry for him.
+—Escúchame = listen to me / —le susurró—. = she whispered to him / Si te quedas en rojo, = if you stay red / ella nunca podrá cruzar. = she'll never be able to cross
+> “Listen to me,” she whispered. “If you stay red, she'll never be able to cross.”
+El semáforo = the traffic light / lo pensó toda la noche, = thought about it all night / parpadeando en amarillo. = blinking yellow
+> The traffic light thought about it all night, blinking yellow.
+=== 6
+A la mañana siguiente, = the next morning / la chica salió corriendo, = the girl ran out / con los libros en la mano = with her books in her hand / y cara de sueño. = and a sleepy face
+> The next morning, the girl ran out with her books in her hand, looking half asleep.
+Tenía un examen = she had an exam / y llegaba tarde. = and she was running late
+> She had an exam and she was running late.
+El semáforo se puso verde = the traffic light turned green / antes de que ella llegara = before she reached / a la esquina. = the corner
+> The traffic light turned green before she reached the corner.
+Desde entonces = since then / nunca ha tenido que esperar, = she has never had to wait / y todavía cree = and she still believes / que es buena suerte. = that it's good luck
+> She has never had to wait since, and she still thinks it's good luck.
+? ¿Por qué se quedaba en rojo el semáforo? = Why did the traffic light stay red? | Porque se distraía mirando la ventana. | Porque tenía un cable roto. | Porque Olga lo había apagado.
+? ¿Qué cosa buena salió del tráfico? = What good thing came of the traffic jam? | Un taxista conoció a su esposa. | Construyeron un puente. | La chica encontró trabajo.
+? ¿Qué le explicó Olga? = What did Olga explain to him? | Que en rojo la chica no podía cruzar. | Que la chica se iba a mudar. | Que lo iban a cambiar por otro.
+? ¿Qué piensa la chica? = What does the girl think? | Que tiene suerte con el semáforo. | Que el semáforo está roto. | Que alguien la sigue.
+
+# jars | B2 | M3 .97 | El coleccionista de silencios = The collector of silences | A man keeps silences in jars. One is missing.
+=== 1
+Hay quien colecciona sellos; = there are people who collect stamps / Abel Montes = Abel Montes / coleccionaba silencios. = collected silences
+> Some people collect stamps; Abel Montes collected silences.
+Los guardaba en frascos de vidrio, = he kept them in glass jars / con etiquetas escritas a mano: = with handwritten labels / «Después de la nieve», = after the snow / «Antes del aplauso», = before the applause / «Biblioteca, un martes». = library, a Tuesday
+> He kept them in glass jars with handwritten labels: “After the snow”, “Before the applause”, “Library, a Tuesday”.
+Decía que no había = he used to say that there weren't / dos iguales. = two alike
+> He used to say that no two were alike.
+=== 2
+Para conseguirlos = to get them / se levantaba de madrugada, = he got up before dawn / subía a los campanarios = climbed bell towers / y esperaba horas enteras = and waited for hours on end / sin mover un dedo. = without moving a finger
+> To get them he got up before dawn, climbed bell towers and waited for hours on end without moving a finger.
+Su favorito era el de una pareja = his favourite was that of a couple / que llevaba cincuenta años casada = who had been married for fifty years / y ya no necesitaba hablar. = and no longer needed to speak
+> His favourite came from a couple who had been married for fifty years and no longer needed to speak.
+=== 3
+Un viernes, = one Friday / a la hora de más tráfico, = at the busiest time / se le cayó un frasco = he dropped a jar / en plena avenida. = right in the middle of the avenue
+> One Friday, at rush hour, he dropped a jar right in the middle of the avenue.
+Durante un minuto exacto = for exactly one minute / no se oyó nada: = nothing was heard / ni motores, = neither engines / ni gritos, = nor shouting / ni teléfonos. = nor phones
+> For exactly one minute nothing could be heard: no engines, no shouting, no phones.
+La gente se quedó quieta, = people stood still / como si alguien = as if someone / les hubiera quitado = had taken off them / un peso de encima. = a weight
+> People stood still, as if someone had lifted a weight off them.
+=== 4
+Al día siguiente = the next day / había una fila = there was a queue / frente a su puerta. = outside his door
+> The next day there was a queue outside his door.
+Le ofrecieron dinero, = they offered him money / contratos = contracts / y hasta un programa de televisión, = and even a television show / lo cual, = which / tratándose de silencios, = considering it was about silences / le pareció gracioso. = struck him as funny
+> They offered him money, contracts and even a television show, which, considering the subject was silence, struck him as funny.
+No vendió ninguno. = he didn't sell any
+> He didn't sell a single one.
+Regaló, eso sí, = he did give away / los más suaves = the softest ones / al hospital de la esquina. = to the hospital on the corner
+> He did, however, give the softest ones to the hospital on the corner.
+=== 5
+Solo Elvira, = only Elvira / la vecina de enfrente, = the neighbour across the hall / se fijó en el estante vacío. = noticed the empty shelf
+> Only Elvira, the neighbour across the hall, noticed the empty shelf.
+—¿Y ese hueco? = and that gap? / —preguntó. = she asked
+> “And that gap?” she asked.
+—Es para uno = it's for one / que nunca me he atrevido a buscar = that I've never dared to look for / —confesó Abel—: = Abel confessed / el que viene después de una pregunta = the one that comes after a question / cuando la respuesta importa. = when the answer matters
+> “It's for one I've never dared to look for,” Abel confessed: “the one that comes after a question, when the answer matters.”
+=== 6
+Abel tomó un frasco, = Abel took a jar / lo destapó = took the lid off / y respiró hondo. = and took a deep breath
+> Abel took a jar, opened it and took a deep breath.
+—¿Le gustaría = would you like / cenar conmigo? = to have dinner with me
+> “Would you like to have dinner with me?”
+Elvira tardó en contestar. = Elvira took a while to answer
+> Elvira took her time to answer.
+Fue un silencio magnífico, = it was a magnificent silence / quizá el mejor = perhaps the best / de toda la colección. = in the whole collection
+> It was a magnificent silence, perhaps the best in the whole collection.
+Pero cuando ella dijo que sí, = but when she said yes / Abel se dio cuenta de que = Abel realised that / había olvidado cerrar el frasco. = he had forgotten to close the jar
+> But when she said yes, Abel realised he had forgotten to close the jar.
+? ¿Qué pasó cuando se rompió el frasco? = What happened when the jar broke? | Todo quedó en silencio un minuto. | Hubo un accidente. | La gente empezó a gritar.
+? ¿Qué hizo Abel con los silencios más suaves? = What did Abel do with the softest silences? | Se los dio al hospital. | Los vendió a la televisión. | Los tiró a la calle.
+? ¿Qué silencio le faltaba? = Which silence was he missing? | El que sigue a una pregunta importante. | El de una biblioteca vacía. | El de una pareja que discute.
+? ¿Por qué no guardó el último silencio? = Why didn't he keep the last silence? | Porque se olvidó del frasco. | Porque Elvira dijo que no. | Porque el frasco estaba roto.
