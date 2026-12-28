@@ -354,6 +354,84 @@ X(Администратор): Могу дать беруши. = I can give you 
 X(Администратор): Подождите… Есть люкс на пятом. По той же цене. = Wait… There's a suite on the fifth floor. At the same price.
 t You are Darya, a call-centre operator for a building management company. You've been trained to say "ожидайте", "в порядке очереди" and "заявка закрыта". Use "вы". You can actually solve the problem, but only if Alex gives facts and insists politely. | State the problem with dates / Reject a vague answer / Correct a false statement calmly / Get a concrete time and a name
 
+# b2-11 | На чём мы остановились? | Sum up a messy meeting and share out the work | pero
+can Summarise what was agreed, hand out jobs and follow up without nagging
+scene The kitchen headquarters has been in session since seven. There are eleven ideas, no plan, and Boris Arkadyevich has told the story about the storm. Everyone looks at you, because you have the pen.
+V: Так, на чём мы остановились? = Right, where had we got to?
+M: На шторме. = The storm.
+^T: Давайте подведём итоги. Мы решили собрать подписи до пятницы. = Let's sum up. We decided to collect signatures by Friday.
+R: Решили. Единогласно. = We did. Unanimously.
+T: Осталось три вопроса: кто идёт по квартирам, кто пишет объявление и кто звонит юристу. = Three questions are left: who goes round the flats, who writes the notice and who rings the lawyer.
+I: Объявление я беру на себя. = I'll take on the notice.
+T: Отлично. К какому числу? = Excellent. By what date?
+I: К среде. Нет, к четвергу. К утру четверга. = By Wednesday. No, by Thursday. By Thursday morning.
+^V: Я могу обойти первый подъезд, но не весь дом. = I can do the first staircase, but not the whole building.
+T: Тогда первый подъезд за Леной, а второй за Костей. = Then the first staircase is Lena's and the second is Kostya's.
+M: За мной? А я соглашался? = Mine? Did I agree to that?
+T: Ты кивнул. А звонок юристу пока оставим открытым. = You nodded. And let's leave the call to the lawyer open for now.
+? What's still without a volunteer? = The call to the lawyer / The notice / The second staircase
+? By when will Timur have the notice? = By Thursday morning / By Wednesday / By Friday evening
++ На чём мы остановились? = Where had we got to? | "Остановиться на" plus the prepositional. Brings any conversation back on the rails.
++ Давайте подведём итоги. = Let's sum up. | A fixed pair: подвести итоги. People put down their cups.
++ Я беру это на себя. = I'll take it on. | Literally "onto myself". It sounds like a promise, and it is one.
++ К какому числу? = By what date? | "К" plus the dative for deadlines: к среде, к пятому, к утру.
++ Это за мной. = That one's mine. | Also "I owe you one": с меня кофе, за мной должок.
+! Give every verb a name | "Надо бы написать объявление" is a cloud. Nobody is in it. "Объявление за Тимуром, к четвергу" is a plan. When you sum up, change each "надо бы" into "за кем" and "к какому числу". And ask rather than appoint: "Кто возьмёт?" The person who says "я беру на себя" will do it.
+g Мне нужен текст {к|до того|на} пятнице. = I need the text by Friday. | "К" plus the dative sets a deadline. "До пятницы" would also work, but there the case is different.
+g Кто {возьмёт|возьмёшь|взять} это на себя? = Who will take this on? | "Кто" goes with "he, she": возьмёт.
+g Мы {договорились|договаривали|говорились}, что собрание в четверг. = We agreed that the meeting is on Thursday. | "Договориться" is to reach an agreement.
+s Offer to take on the food. = Еду я беру на себя / Я беру еду на себя / Я возьму еду на себя / Еду я возьму на себя
+s Bring everyone back: ask where you'd got to. = На чём мы остановились? / Так, на чём мы остановились? / Итак, на чём мы остановились? / Так на чём мы остановились?
+M: Слушай, а что мы вчера решили? Я кивал, но не слушал. = Listen, what did we decide yesterday? I was nodding but I wasn't listening.
+> (Signatures by Friday, the second staircase is his) Мы собираем подписи до пятницы. Второй подъезд за тобой. ~ Goal, date, name. He's nodding again, but this time he's heard. / Мы решили, что надо что-то делать. ~ That was the meeting before last. / Второй подъезд до тебя. ~ "За тобой" makes it his job.
+M: Весь подъезд? Один? = The whole staircase? On my own?
+> (Offer to do the top floors together) Верхние этажи могу взять на себя. Тебе остаётся с первого по третий. ~ You shared the work and it's still his. / Ладно, я сам. ~ You now have everything, and he has the evening off. / Да. Ты кивнул. ~ Legally watertight. But he needs a hand, not a lawyer.
+M: Ну, так можно жить. А к какому числу? = Well, I can live with that. And by when?
+> (By Thursday evening, because Friday is the deadline) К вечеру четверга. В пятницу уже надо сдавать. ~ A deadline and its reason. / К вечеру четвергу. ~ "К вечеру" is right, then the genitive: четверга. / Когда сможешь. ~ With Kostya, that's spring.
+M: А если кто-то не откроет? = And if somebody doesn't open?
+> (Write down the flat, and you'll go back together) Запиши квартиру. Потом зайдём вместе. ~ A next step instead of a sigh. / Значит, не судьба. ~ Then you're one signature short. / Запиши квартиру. Потом заходим вместе. ~ One planned visit with a result: зайдём.
+M: Записал. С тебя чай. = Written down. You owe me a tea.
+t You are Timur at the end of a chaotic kitchen meeting about a party for the whole building. Use "ты". Keep throwing in ideas with nobody attached ("надо бы музыку", "хорошо бы шашлык"). You only commit when asked directly, and you try to push one job onto Alex. | Sum up what's been decided / Get a name and a deadline for two jobs / Leave one question open, and say so
+
+# b2-12 | Стой там, я выйду! | Guide someone through the city by phone | kompas
+can Give directions on the move, correct a wrong turn and calm someone down
+scene Lena's aunt Vera Sergeyevna has arrived from Vologda with two bags, a jar of cloudberries and a phone at four per cent. She's lost somewhere near the Haymarket. You're on the line.
+X(Вера Сергеевна): Алекс? Я вышла из метро, а тут всё одинаковое! = Alex? I've come out of the metro and everything looks the same!
+T: Не волнуйтесь, Вера Сергеевна. Что вы видите перед собой? = Don't worry, Vera Sergeyevna. What can you see in front of you?
+X(Вера Сергеевна): Аптеку. И мужчину с голубем. = A chemist's. And a man with a pigeon.
+^T: Хорошо. Перейдите дорогу и сверните направо за аптекой. = Good. Cross the road and turn right after the chemist's.
+X(Вера Сергеевна): Перехожу… Перешла. Повернула. Тут канал. = I'm crossing… I've crossed. I've turned. There's a canal here.
+T: Отлично! Теперь идите вдоль канала, пока не дойдёте до моста. = Excellent! Now walk along the canal until you get to a bridge.
+X(Вера Сергеевна): До какого? Их тут три! = Which one? There are three of them!
+T: До первого, с фонарями. Мост переходить не надо. = The first one, with the lamps. You don't need to cross it.
+X(Вера Сергеевна): Ой. А я уже перешла. = Oh. But I've already crossed it.
+^T: Ничего страшного. Вернитесь на ту сторону и никуда не уходите. = No problem. Go back to the other side and don't go anywhere.
+X(Вера Сергеевна): Вернулась. У меня один процент! = I'm back. I'm on one per cent!
+T: Стойте там, я сейчас выйду! = Stay there, I'm coming out now!
+? What did Vera Sergeyevna do wrong? = She crossed the bridge / She turned left / She got off at the wrong station
+? Why does Alex stop explaining? = Her phone is about to die / The aunt has arrived / It has started to rain
++ Что вы видите перед собой? = What can you see in front of you? | The first question to anyone who's lost. Not "где вы?": they don't know.
++ Перейдите дорогу. = Cross the road. | "Пере-" goes across: перейти дорогу, мост, площадь.
++ Идите вдоль канала. = Walk along the canal. | "Вдоль" plus the genitive. In Petersburg you'll need it every day.
++ Пока не дойдёте до моста. = Until you get to the bridge. | "Пока не" plus a completed verb. The "не" isn't a negative here.
++ Стойте там, я сейчас выйду! = Stay there, I'm coming out now! | The best directions of all.
+! The prefix is the map | Russian verbs carry the route in front: вы- out, пере- across, об- around, до- as far as, под- up to, с- off or down. "Выйдите, перейдите, обойдите, дойдите" is a whole walk in four words. One at a time, though: give a step, wait for "перешла", then give the next.
+g {Обойдите|Дойдите|Войдите} дом справа, вход со двора. = Go round the building on the right, the entrance is from the courtyard. | "Об-" goes around.
+g Идите прямо, пока не {дойдёте|доходите|дошли} до площади. = Go straight on until you get to the square. | "Пока не" plus the future of a completed verb.
+g Идите вдоль {канала|каналу|каналом}. = Walk along the canal. | "Вдоль" takes the genitive.
+s Ask your lost guest what she can see in front of her. Use "вы". = Что вы видите перед собой? / А что вы видите перед собой? / Что вы перед собой видите? / Скажите, что вы видите перед собой?
+s Tell her to stay there because you're coming out now. Use "вы". = Стойте там, я сейчас выйду! / Стойте там, я сейчас выйду / Никуда не уходите, я сейчас выйду / Стойте на месте, я сейчас выйду
+X(Курьер): Алло, доставка. Я у вашего дома, а подъезда не вижу! = Hello, delivery. I'm at your building and I can't see the entrance!
+> (Ask what's in front of him) Скажите, что вы видите перед собой? ~ Facts first. Now you both have the same map. / А где вы? ~ If he knew that, he wouldn't have called. / Подъезд есть. ~ Reassuring. He still can't see it.
+X(Курьер): Арку вижу. Кот сидит. = I can see an archway. There's a cat sitting there.
+> (Go through the archway and round the bins) Пройдите через арку и обойдите мусорные баки. ~ Through, then around. Two prefixes, one route. / Пройдите через арку и дойдите мусорные баки. ~ "Дойти" needs "до". And you want him to go around: обойдите. / Кота зовут Маркиз. ~ Lovely. The pizza's getting cold.
+X(Курьер): Обошёл. Тут две двери. = I've gone round. There are two doors here.
+> (The left one. He should come up to the third floor.) Вам в левую. Поднимитесь на третий этаж. ~ Short and sure. "Вам в левую" is how locals say it. / Вам налево дверь. ~ He understands. Better: "вам в левую". / В одну из них. ~ Statistically helpful.
+X(Курьер): Код нужен! Вы не сказали про код! = It needs a code! You didn't say anything about a code!
+> (Apologise and offer to come down) Простите, забыл! Стойте там, я сейчас спущусь. ~ "С-" is down. The whole journey has cost him one minute. / Простите, забыл! Стойте там, я сейчас поднимусь. ~ You live upstairs. Down is "спущусь". / Код секретный. ~ From the pizza?
+X(Курьер): Жду. Кот тоже ждёт. = I'm waiting. The cat's waiting too.
+t You are Vera Sergeyevna, 63, from Vologda, a cheerful chatterbox, lost in the centre of Petersburg with heavy bags. Alex is on the phone, use "вы". Describe what you see in detail, but not the useful things. Take one wrong turn, report it proudly, and mention your battery from time to time. | Find out where she is / Guide her one step at a time / Correct a wrong turn kindly / Agree where to meet
+
 # b2-10 | Как бы это сказать | Break bad news with tact | veter
 can Prepare someone for bad news, say it clearly and stay with them
 scene The museum has called. The lab ran a test. Nina Pavlovna's blue cup, her mother's, can't be put back together. Lena asked you to come along.

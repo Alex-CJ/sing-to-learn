@@ -349,6 +349,84 @@ Y(Ведущая): У нас две минуты. = We have two minutes.
 X(Глеб): Браво! Но про надпись я не забыл. = Bravo! But I haven't forgotten about the graffiti.
 t You are the audience at a public talk by Alex about an old communal flat. Play three different people in turn: a friendly pensioner, a sceptical accountant and a woman whose mother suffered in a kommunalka. Use "вы". Ask one question at a time. | Open with something concrete / Announce your points / Answer a hostile question with respect / Close in one memorable sentence
 
+# c1-11 | Если совсем просто | Explain your work to people who'd rather be outside | foto
+can Explain a technical matter with images, check understanding and not talk down
+scene Restoration day for class 4B. Twenty-three children on the main staircase, one teacher with a headache, and you with a scalpel and a patch of wall the size of a book.
+X(Вова): А почему вы стенку портите? = Why are you spoiling the wall?
+T: Я не порчу, я её читаю. Если совсем просто, стена — это торт. = I'm not spoiling it, I'm reading it. To put it very simply, a wall is a cake.
+X(Вова): С кремом? = With cream?
+^T: С краской. Каждые двадцать лет её красили заново, и слой ложился на слой. = With paint. Every twenty years it was painted again, and one layer went on top of another.
+X(Соня): А сколько тут слоёв? = And how many layers are there?
+T: Одиннадцать. Вот этот зелёный помнит вашего прадедушку. = Eleven. This green one remembers your great-grandfather.
+X(Вова): А как вы узнали, что он помнит? = And how do you know that it remembers?
+^T: По краске. Такую зелёную делали только до войны. Это как мода на кроссовки. = From the paint. They only made that green before the war. It's like trainers going in and out of fashion.
+X(Соня): А самый первый слой какой? = And what's the very first layer like?
+T: Вот тут сравнение с тортом уже не работает: снизу оказалась не краска, а роза. = And this is where the cake stops working: at the bottom it wasn't paint, it was a rose.
+X(Вова): Настоящая?! = A real one?!
+T: Нарисованная. Сто сорок лет ждала, пока вы придёте. = A painted one. It's been waiting a hundred and forty years for you to come.
+? What does Alex compare the layers of paint with? = A cake / A book of maps / A school
+? How can Alex date the green layer? = That paint was only made before the war / A child wrote the year on it / The great-grandfather painted it
++ Если совсем просто… = To put it very simply … | A promise. After it, no word longer than a tram.
++ Представьте себе… = Imagine … | Opens the picture. To a friend: представь себе.
++ Это как… = It's like … | The shortest bridge from your world to theirs.
++ Проще говоря… = Put more simply … | For the second attempt, when the first has gone over their heads.
++ Я понятно объясняю? = Am I explaining this clearly? | Takes the blame in advance. "Вы понимаете?" gives it to them.
+! Take the picture away again | Explain the unknown through something they've eaten, lost or played with. Then say aloud where the comparison stops working: "вот тут торт уже не работает". Specialists forget that second half, and their listeners go home believing in cream. And for experts, keep the terms. For everyone else, name the thing and then the term: "верхний слой, он называется лицевой".
+g Стена — это {как|так|какой} дневник дома. = A wall is like the diary of a building. | "Это как" makes the comparison.
+g Я {понятно|понятный|понятен} объясняю? = Am I explaining this clearly? | How? An adverb: понятно.
+g Снизу оказалась {не краска, а|не краска, но|краска, а} роза. = At the bottom there turned out to be not paint but a rose. | To replace one thing with another: "не…, а…".
+s Begin an explanation for a beginner: to put it very simply, a house is a person. = Если совсем просто, дом — это человек / Если совсем просто, то дом — это человек / Если говорить совсем просто, дом — это человек / Если совсем просто, дом это человек
+s Check, without blaming them, that you're being clear. = Я понятно объясняю? / Я понятно объяснил(а)? / Понятно объясняю? / Я понятно говорю?
+X(Соня): А что такое реставратор? Это как маляр? = And what's a restorer? Is it like a house painter?
+> (Almost the other way round: a painter covers, a restorer uncovers) Почти наоборот. Маляр закрывает, а реставратор открывает. ~ Two verbs, and she'll remember them until she's ninety. / Реставратор осуществляет консервацию лицевого слоя. ~ Twenty-three pairs of eyes have gone to the window. / Да, как маляр. ~ Gleb has just sat down on the stairs.
+X(Соня): А вы как доктор или как детектив? = Are you like a doctor or like a detective?
+> (First a detective, then a doctor) Сначала как детектив, а потом как доктор: ищу, что случилось, и лечу. ~ You took her picture and made it better than yours. / Ни то ни другое. ~ She offered you two lovely comparisons, and you've binned both. / Сначала как детектив, но потом как доктором. ~ After "как" the case stays: как доктор.
+X(Вова): А можно я соскребу? Чуть-чуть! = Can I scrape a bit? Just a little!
+> (Explain why not, so that it makes sense, and give him another job) Скальпелем нельзя: роза одна на весь мир. А вот фонарь держать можешь? ~ Reason, image, job. He's holding that lamp like a sword. / Нельзя! ~ He'll be back when you turn round. / Можно. ~ A hundred and forty years, and then Vova.
+X(Вова): Держу! А когда розу всю откроете? = I'm holding it! And when will you uncover the whole rose?
+> (Be honest: in a day you uncover a piece as big as his palm) За день открываю кусочек с твою ладонь. К лету успею. ~ He's looking at his palm and then at the wall. Now he really understands. / Скоро. ~ To a ten-year-old "soon" is this afternoon. / Реставрация рассчитана на три квартала. ~ He thinks three quarters is most of a pie.
+X(Вова): Тогда я летом приду. Проверю. = Then I'll come in the summer. I'll check.
+t You are Sonya, ten, serious and curious, with a notebook. Alex is visiting your class to explain a job, a hobby or something they know well. Use "вы". Ask "а почему?" and "а это как что?", offer your own comparisons, some good and some wrong, and write down only what you've truly understood. | Say it in one simple sentence / Use a comparison from a child's world / Say where the comparison stops working / Answer an awkward question honestly
+
+# c1-12 | Если мне не изменяет память | Remember the same night differently | valenki
+can Compare memories, mark how sure you are and correct someone without a fight
+scene You're writing the captions for the exhibition. Under one photo it must say what happened on New Year's Eve 1987. You have two eyewitnesses, and they were both there. In a sense.
+T: Так что же случилось на Новый год? = So what happened on New Year's Eve?
+R: Если мне не изменяет память, прорвало трубу. И я её перекрыл. = If my memory doesn't deceive me, a pipe burst. And I shut it off.
+C: Борис Аркадьевич, голубчик, вы тогда были в море. = Boris Arkadyevich, my dear, you were at sea at the time.
+R: Как в море? Я отлично помню: вода по колено, и я в валенках. = At sea? What do you mean? I remember it perfectly: water up to my knees, and me in felt boots.
+C: В валенках был Гриша. А вода была по щиколотку. = It was Grisha in the felt boots. And the water was ankle-deep.
+^T: Может быть, вам об этом рассказывали? = Perhaps somebody told you about it?
+R: Хм. Гриша мне писал… Я то письмо раз двадцать перечитал. = Hm. Grisha wrote to me… I must have reread that letter twenty times.
+C: Вот видите. А ёлку-то помните? = There you are. And do you remember the tree?
+^R: Готов поклясться, что ёлка плавала. = I'm ready to swear that the tree was floating.
+C: Плавала! Это чистая правда. С мандаринами. = It was floating! That's the honest truth. With mandarins on it.
+T: Тогда так и напишу: «По воспоминаниям жильцов, ёлка плавала». = Then that's what I'll write: "As residents recall, the tree was floating."
+R: И добавьте: «По некоторым данным, трубу перекрыл капитан». = And add: "According to some sources, the pipe was shut off by a captain."
+? Why does Boris Arkadyevich remember a night he missed? = He read Grisha's letter again and again / He saw a film about it / He came home the next day
+? What do both of them agree on? = The tree was floating / The water came up to the knees / Boris shut off the pipe
++ Если мне не изменяет память… = If my memory serves me right … | Literally "if my memory isn't unfaithful to me". A gentleman's insurance.
++ Насколько я помню… = As far as I remember … | The everyday version. Насколько я знаю works the same way.
++ Готов поклясться, что… = I could swear that … | Of oneself, a woman says "готова". Usually followed by a mistake.
++ А мне помнится иначе. = I remember it differently. | Two memories side by side. Nobody's a liar.
++ По некоторым данным… = According to some sources … | Newspaper language. In a kitchen it's a wink.
+! Memory is a second person | In Russian, memory acts on its own: "память изменяет", "мне помнится", "мне запомнилось". Use that. "Вы ошибаетесь" accuses a person. "А мне помнится иначе" only introduces another witness. For the gap between them there's a generous phrase: "может быть, вам об этом рассказывали?"
+g Насколько я {помню|помнить|помнил бы}, было холодно. = As far as I remember, it was cold. | A fixed phrase in the present: насколько я помню.
+g А мне {помнится|помню|помнит} иначе. = I remember it differently. | With "мне", the memory comes by itself: помнится.
+g Он рассказывал так, {будто|хотя|чтобы} сам там был. = He told it as if he'd been there himself. | "Будто" or "как будто" is "as if".
+s Say that, as far as you remember, nobody was at home. = Насколько я помню, никого не было дома / Насколько я помню, дома никого не было / Насколько помню, дома никого не было / Насколько я помню, никого дома не было
+s Two people have their stories. Offer yours gently: you remember it differently. = А мне помнится иначе / Мне помнится иначе / А я помню иначе / А мне помнится по-другому / А я помню по-другому
+V: Помнишь, как ты к нам приехал? Был такой ливень! = Do you remember arriving here? It was pouring!
+> (You remember it differently: snow) А мне помнится иначе: шёл снег, и я искал звонок. ~ Your witness beside hers, with a detail only you could have. / Нет, ты ошибаешься. ~ Maybe. But she was starting a story, not an exam. / А меня помнится иначе. ~ Memory comes to you: "мне помнится".
+V: Снег? В сентябре? = Snow? In September?
+> (Laugh and give in: then your memory deceives you) Значит, память мне изменяет. Но звонок я помню точно! ~ You lost the weather and won the scene. / Готов поклясться! ~ In September? The calendar's against you. / Значит, я изменяю памяти. ~ That way round, you're the unfaithful one.
+V: А Маркиз сидел у тебя на чемодане. = And Marquis was sitting on your suitcase.
+> (As far as you remember, that was the second day) Насколько я помню, это было на второй день. В первый он меня презирал. ~ A soft correction, and everybody who knows the cat believes you. / Неправда, на второй день. ~ The day is right. The tone has cooled. / Не помню. ~ How could you? He certainly does.
+V: Точно! Он только через день простил. Напишем это на табличке? = That's right! He only forgave you the next day. Shall we put that on a sign?
+> (Suggest a caption: according to some sources, the cat was against it) Напишем: «По некоторым данным, кот был против». ~ The language of newspapers, about a cat. It'll be the most photographed caption in the exhibition. / Напишем: «Кот был злой». ~ True. And Nina Pavlovna will take it down. / Не надо. ~ But it was going so well!
+V: Гениально. Маркиз подпишет лапой. = Brilliant. Marquis will sign it with his paw.
+t You are Boris Arkadyevich, a retired captain. You and Alex are remembering the general meeting in the stairwell. Use "вы". In your version there were more people, a worse microphone and a decisive speech by you. Hold on to it if you're contradicted bluntly, but give way with charm if Alex compares memories politely. | Say how sure you are / Offer a different version politely / Give one convincing detail / Agree on a wording for the caption
+
 # c1-10 | Как говорится… | Proverbs, quotes and shared memory | libro
 can Recognise and use sayings, finish them halfway and twist them
 scene The 8th of March. The men have cooked. Everyone is quoting something, and nobody finishes a sentence.

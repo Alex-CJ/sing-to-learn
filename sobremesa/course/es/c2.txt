@@ -426,16 +426,16 @@ t You are Noor, 23, newly arrived in Mexico City with very little Spanish. Make 
 # c2-12 | Ahorita | Hear what small endings really say | cafe
 can Use diminutives for warmth, distance and irony, and decode "ahorita"
 scene Noor has a notebook full of words that end in -ito. According to her, Mexicans live in a very small country. Carmen and Mateo have offered to help.
-X(Noor): El plomero me dijo "ahorita llego". Eso fue el martes. = The plumber told me "I'll be there in a minute". That was on Tuesday.
+Y(Noor): El plomero me dijo "ahorita llego". Eso fue el martes. = The plumber told me "I'll be there in a minute". That was on Tuesday.
 M: Es que "ahorita" no es una hora. Es un estado de ánimo. = The thing is, "ahorita" isn't a time. It's a state of mind.
 C: "Ahora" es ahora. "Ahorita" es pronto, tarde o nunca. Y "ahoritita" es corriendo. = "Ahora" is now. "Ahorita" is soon, late or never. And "ahoritita" is on the run.
 ^T: ¿Y cómo se distingue? = And how do you tell which one it is?
 C: Por la cara, corazón. = By the face, dear.
-X(Noor): ¿Y un "cafecito"? ¿Es más chico? = And a "cafecito"? Is it smaller?
+Y(Noor): ¿Y un "cafecito"? ¿Es más chico? = And a "cafecito"? Is it smaller?
 M: Al contrario. Un café te lo tomas solo. Un cafecito dura dos horas. = On the contrary. A coffee you drink alone. A "cafecito" lasts two hours.
 T: En cambio, si me dicen "hay un problemita", me siento. = Whereas if someone tells me "there's a little problem", I sit down.
 C: Y si te dicen "está carito", ya ni preguntes. = And if they tell you "it's a tiny bit expensive", don't even ask.
-^X(Noor): O sea que lo pequeño es lo que se dice, no lo que es. = So what's small is the way you say it, not the thing.
+^Y(Noor): O sea que lo pequeño es lo que se dice, no lo que es. = So what's small is the way you say it, not the thing.
 M: Oye, qué bonito. ¿Me lo apuntas en una servilletita? = Hey, that's lovely. Would you write it on a little napkin for me?
 ? What makes a "cafecito" different from a "café"? = The company and the time / The size of the cup / The price
 ? What does "hay un problemita" usually announce? = A big problem / Something easy to solve / A joke

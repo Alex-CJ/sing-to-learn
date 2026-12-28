@@ -353,6 +353,83 @@ V: Спасибо! Она что-нибудь просила? = Thank you! Did s
 V: Перезвоню. Только сначала поем, а то она почувствует. = I will. But I'll eat first, or she'll sense it.
 t You are Kostya, who missed the whole kitchen meeting because of his shift and wants every detail. Use "ты". Ask Alex who said what, who asked what, and what everyone wants from you. Get a few things comically wrong and let Alex correct you. | Report what two people said / Report a question someone asked / Pass on a request
 
+# b1-11 | Как лепить пельмени | Explain how something is done | borsch
+can Explain a process step by step, warn someone and check they've followed
+scene Sunday. Four hundred pelmeni have to be made before the guests arrive. Nina Pavlovna puts a glass, a rolling pin and a kilo of flour in front of you. School has begun.
+C: Садитесь, Алекс. Смотрите внимательно: показываю один раз. = Sit down, Alex. Watch carefully, I'm only showing you once.
+T: Смотрю. С чего начать? = I'm watching. What do I start with?
+^C: Сначала надо раскатать тесто. Тонко, но не слишком. = First you have to roll out the dough. Thin, but not too thin.
+T: А как понять, что уже хватит? = And how do I know when it's enough?
+C: Когда сквозь тесто видно стол, хватит. = When you can see the table through the dough, that's enough.
+T: Понятно. А потом? = I see. And then?
+C: Потом берём стакан и вырезаем кружочки. В каждый кладём немного мяса. = Then we take the glass and cut out little circles. We put a little meat in each one.
+^T: То есть сначала раскатать, а потом вырезать. = So first roll it out, and then cut.
+C: Верно. И главное, не кладите много мяса, а то порвётся. = Right. And the main thing is, don't put in too much meat, or it'll tear.
+T: А этот какой-то кривой. = This one's come out a bit crooked.
+C: Не кривой, а с характером. Ещё триста девяносто девять. = Not crooked, it has character. Three hundred and ninety-nine to go.
+? How do you know the dough is thin enough? = You can see the table through it / It's one centimetre thick / It starts to tear
+? What's the main warning? = Not too much meat / Not too much salt / Don't use a glass
++ С чего начать? = What do I start with? | "Начать с" plus the genitive: с теста, с начала.
++ Сначала надо раскатать тесто. = First you have to roll out the dough. | One step with a result, so a completed verb: раскатать.
++ А как понять, что уже хватит? = And how do I know when it's enough? | "Хватит" means "that's enough". It works for dough, tea and arguments.
++ То есть… = So, in other words … | Say each step back with it. Teachers relax when they hear "то есть".
++ А то порвётся. = Or else it'll tear. | "А то" plus the future is the shortest warning in Russian.
+! We do it like this | Russians teach with "мы": "берём стакан, вырезаем, кладём". Those are ongoing verbs in the present, because this is how it's always done. With "надо" for one step, the completed verb comes: надо раскатать, вырезать, сварить. And after "не" it goes back: не кладите, не солите.
+g Сначала надо {нарезать|нарезал|нарежу} лук. = First you have to chop the onion. | After "надо", the infinitive.
+g Не {кладите|положить|кладёте} так много соли! = Don't put in so much salt! | A warning with "не": the ongoing verb, кладите.
+g Выключи газ, {а то|а потом то|чтобы} сгорит. = Turn off the gas or it'll burn. | "А то" means "or else".
+s You've watched the first step. Ask: And what next? = А потом? / А что потом? / А дальше? / А что дальше?
+s Ask how you know when it's ready. = А как понять, что готово? / Как понять, что уже готово? / Как понять, что готово? / А как понять, что уже готово?
+I: Алекс, научи меня! Что сначала? = Alex, teach me! What comes first?
+> (First the dough has to be rolled out, thin) Сначала надо раскатать тесто. Тонко, но не слишком. ~ "Сначала надо" and a completed verb. You even have her voice. / Сначала надо раскатал тесто. ~ After "надо" the infinitive: раскатать. / Сначала помой руки. ~ Wise. But he asked about pelmeni.
+I: А как понять, что хватит? = And how do I know when it's enough?
+> (When you can see the table through it) Когда сквозь тесто видно стол. ~ Her test, word for word. / Когда тесто видит стол. ~ That dough has eyes. "Видно" is "can be seen". / Десять минут. ~ Dough doesn't read clocks.
+I: Готово! Теперь мясо. Кладу побольше! = Done! Now the meat. I'll put in lots!
+> (Not so much, or it'll tear) Не клади много, а то порвётся! ~ "Не клади" and "а то". You saved a pelmen. / Не положи много, а то порвётся! ~ After "не", the ongoing verb: не клади. / Молодец! ~ It has just torn.
+I: Ой. А это как исправить? = Oops. How do I fix this?
+> (That one's fine: it's not crooked, it has character) Ничего страшного. Он не кривой, а с характером. ~ Now it's a tradition. / Никак. ~ Four hundred minus one, and a sad student. / Он кривой, а с характером. ~ To swap one for the other you need "не": не кривой, а с характером.
+I: Как и я! Дай ещё кружочек. = Just like me! Give me another circle.
+t You are Kostya, who can't cook at all. Ask Alex to explain how to make one simple dish or drink from home. Use "ты". Ask practical questions (сколько? как понять, что готово?), jump ahead, and suggest one terrible idea so that Alex has to warn you. | Explain at least three steps in order / Say how to know when it's ready / Give a warning with "а то"
+
+# b1-12 | Оно само! | Say what broke when nobody did it | rozetka
+can Explain an accident, say how it happened and suggest what to do
+scene A bang, then darkness. The kettle, the lamp and the radio have all died in the same second. Timur is standing by the socket with his hands behind his back.
+V: Что случилось? Почему темно? = What happened? Why is it dark?
+I: Ничего! Оно само! = Nothing! It did it by itself!
+T: Свет погас. И чайник выключился. = The light went out. And the kettle switched itself off.
+V: Тимур, что ты сделал? = Timur, what did you do?
+^I: Я только включил обогреватель, и всё сломалось. = I only turned on the heater and everything broke.
+T: А что ещё было включено? = And what else was on?
+I: Чайник. И утюг. И стиральная машина. И немножко гирлянда. = The kettle. And the iron. And the washing machine. And the fairy lights, a little bit.
+^T: Тогда понятно. Наверное, выбило пробки. = That explains it. The fuse has probably blown.
+V: А почему тут осколки? = And why is there broken glass here?
+I: Банка упала. От страха. = A jar fell. Out of fear.
+T: Главное, что никто не порезался. Где у нас щиток? = The main thing is that nobody got cut. Where's our fuse box?
+V: В коридоре, за велосипедом Кости. = In the hall, behind Kostya's bicycle.
+? What did Timur do just before it went dark? = He turned on the heater / He dropped a jar / He ironed his shirt
+? Why did the power go? = Too many things were on at once / The heater was broken / The whole street was dark
++ Что случилось? = What happened? | Asks about the event. "Что ты сделал?" already asks about the culprit.
++ Свет погас. = The light went out. | No culprit in this sentence. The light did it.
++ Всё сломалось. = Everything broke. | "Сломать" is what a person does. With -ся the thing does it alone: сломалось.
++ Оно само! = It did it by itself! | The first excuse every Russian child learns. Adults use it with a smile.
++ Главное, что никто не порезался. = The main thing is that nobody got cut. | People before things. It ends the hunt for the culprit.
+! Nobody did it | Russian has a whole grammar for accidents. "Я разбил чашку" is a confession. "Чашка разбилась" is news. The ending -ся lets things break, close and switch off by themselves: дверь закрылась, телефон выключился. Use it to report, and use "я" when it really was you. People notice.
+g Чашка {разбилась|разбила|разбился}. = The cup broke. | It broke by itself: -ся after a vowel is -сь. "Чашка" is feminine.
+g Телефон упал и {сломался|сломал|сломалась}. = The phone fell and broke. | The phone is masculine and nobody else did it: сломался.
+g Дверь {закрылась|закрыла|закрыл}, а ключ внутри! = The door closed and the key's inside! | The door closed by itself: закрылась.
+s Come into the dark kitchen and ask what happened. = Что случилось? / А что случилось? / Что тут случилось? / Что произошло?
+s Tell the landlady that the light went out and the kettle switched itself off. = Свет погас, и чайник выключился / Свет погас и чайник выключился / Погас свет, и чайник выключился / У нас погас свет, и чайник выключился
+C: Алекс! Я в темноте сижу. Что там у вас случилось? = Alex! I'm sitting in the dark. What's happened over there?
+> (The light went out, probably the fuse) Свет погас. Наверное, выбило пробки. ~ Event, likely cause, and nobody on trial. / Тимур всё сломал! ~ True or not, the boy's standing right there. / Свет погасила. ~ That says some woman put out the light. It went out by itself: погас.
+C: А что вы включили? = And what did you turn on?
+> (Too many things at once: heater, kettle and iron) Мы включили всё сразу: обогреватель, чайник и утюг. ~ "Мы". Timur will bring you tea for a week. / Всё включилось. ~ By itself? Even the iron? / Ничего. ~ The heater's still ticking.
+C: В этом доме такое нельзя! Проводка старая, как я. = You can't do that in this house! The wiring's as old as I am.
+> (You know now. Nobody got hurt, that's the main thing) Теперь знаем. Главное, что никто не порезался. ~ You accepted it and gave her the good news. / Вы не старая, проводка старая. ~ Sweet. Now find the fuse box. / Мы не знали! ~ She's told you every winter.
+C: Порезался?! Чем? = Cut?! On what?
+> (A jar fell and broke. You'll clean it up) Банка упала и разбилась. Не ходите сюда босиком, я уберу. ~ What, a warning and a plan, in one breath. / Банка упала и разбила. ~ And what did it break? The jar itself: разбилась. / Оно само. ~ From Timur it's charming. From you it's a second jar.
+C: Ладно. Банка — это к счастью. Щиток за велосипедом. = All right. A broken jar brings luck. The fuse box is behind the bicycle.
+t You are Lena. You've come home to a wet kitchen floor, a cat on top of the cupboard and a broken plate. Alex is the only one home. Use "ты". Ask what happened in small steps, suspect the cat, and only calm down when you hear that nobody is hurt and there's a plan. | Say what happened / Say what broke without blaming anyone / Admit your part / Say what you'll do now
+
 # b1-10 | Не обижайся | Clear up a misunderstanding | nitka
 can Say what hurt you, explain what you meant and make peace
 scene Yesterday, in front of everyone, you called Kostya's singing "интересное". He hasn't sung since. The tram has never been so quiet.

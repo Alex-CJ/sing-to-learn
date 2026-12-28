@@ -350,6 +350,85 @@ I: Вот зачем ты… Ладно. Ты мне тоже. = What did you ha
 I: Ставь. И достань пирог. Он сегодня, кстати, не сырой. = Put it on. And get the pie out. It isn't raw today, by the way.
 t You are Lena, 29, at four in the morning on a windowsill in the white nights. Use "ты". You're afraid that Alex will leave. You don't say it directly at first. When Alex is honest, so are you. No drama, much silence, a little humour. | Name a fear in a simple sentence / Ask what lies beneath the question / Say what the other person means to you / Leave something open without running away from it
 
+# c2-11 | Жили-были | Make up a story for a child who interrupts | kot
+can Improvise a fairy tale, keep its music and let a listener change the plot
+scene Kostya's niece Dasha, six, is spending the night in the flat. She's had water twice, checked under the bed twice and is wide awake. Everyone else has run out of stories.
+X(Даша): Расскажи сказку. Только новую! = Tell me a fairy tale. But a new one!
+T: Жил-был чайник. И был он очень одинокий. = Once upon a time there was a kettle. And he was very lonely.
+X(Даша): Почему? = Why?
+^T: Потому что стоило ему закипеть, как все от него отходили. = Because no sooner did he come to the boil than everybody moved away from him.
+X(Даша): Он же горячий! = But he was hot!
+T: Вот именно. И отправился чайник за тридевять земель искать того, кто не боится. = Exactly. And the kettle set out for faraway lands to look for someone who wasn't afraid.
+X(Даша): И встретил снеговика! = And he met a snowman!
+^T: Откуда ты знаешь? Встретил он снеговика. А тот ему и говорит человеческим голосом… = How do you know? He did meet a snowman. And the snowman says to him in a human voice…
+X(Даша): «Чайник, обними меня!» = "Kettle, give me a hug!"
+T: Ох. Долго ли, коротко ли, думал чайник. Нельзя им обниматься. = Oh dear. For a long time, or perhaps a short one, the kettle thought. They mustn't hug.
+X(Даша): А они через варежку! = They can do it through a mitten!
+T: Через варежку. И стали они жить-поживать. А кто слушал… = Through a mitten. And they lived happily ever after. And whoever was listening…
+X(Даша): …тот не спит! = …isn't asleep!
+? Why is the kettle lonely? = Everyone moves away when he boils / He's broken / He lives in the forest
+? How is the problem solved? = Dasha thinks of a mitten / The snowman melts / The kettle cools down
++ Жил-был чайник. = Once upon a time there was a kettle. | Two verbs for one life. She: жила-была. They: жили-были.
++ За тридевять земель. = To faraway lands. | "Beyond three times nine lands". Also used about a friend who's moved to a distant suburb.
++ Долго ли, коротко ли… = For a long time, or perhaps a short one … | The fairy tale's way of skipping the boring part.
++ И говорит человеческим голосом… = And says in a human voice … | For pike, wolves and kettles. Adults say it about a printer that finally works.
++ И стали они жить-поживать. = And they lived happily ever after. | Continue, if you like: "и добра наживать".
+! The verb goes first, and everything comes in threes | A Russian tale turns the sentence round: "отправился чайник", "встретил он снеговика". It walks in threes: three roads, three nights, three tries. And it has ready-made doors: "жил-был" to come in, "долго ли, коротко ли" to jump, "стали жить-поживать" to leave. Between the doors anything may happen, even a mitten.
+g {Жила-была|Жил-был|Жило-было} старая лодка. = Once upon a time there was an old boat. | The boat is feminine: жила-была.
+g Стоило ему {закипеть|закипит|закипев}, как все уходили. = No sooner did he boil than everyone left. | "Стоило" plus infinitive, then "как".
+g И говорит кот {человеческим голосом|человеческий голос|человеческому голосу}… = And the cat says in a human voice… | How? In the instrumental.
+s Begin a tale: once upon a time there was a cat who was afraid of mice. = Жил-был кот, который боялся мышей / Жил-был кот, и боялся он мышей / Жил-был кот, и боялся этот кот мышей / Жил-был один кот, который боялся мышей
+s End it: and they lived happily ever after. = И стали они жить-поживать / И стали они жить-поживать да добра наживать / И стали они жить-поживать и добра наживать / И жили они долго и счастливо
+X(Даша): Ещё одну! Про лифт. = Another one! About a lift.
+> (Open: once upon a time there was a lift who was afraid of heights) Жил-был лифт. И боялся он высоты. ~ Two short sentences and a whole tragedy. She's stopped wriggling. / Был лифт, который имел страх высоты. ~ That's a medical record. "Жил-был", and "боялся он". / Лифты не бывают в сказках. ~ They are now. She's waiting.
+X(Даша): А как же он работал? = So how did he do his job?
+> (Every time someone pressed "nine", he closed his eyes) Стоило кому-нибудь нажать на девятый, как он закрывал глаза. ~ "Стоило…, как…", and she's just closed hers. For a second. / Он не работал. ~ And that's the end of it. Poor ninth floor. / Стоит кому-нибудь нажать на девятый, как он закрыл глаза. ~ Keep the past going: стоило, закрывал.
+X(Даша): А один раз пришла бабушка с собакой! = And once a granny came with a dog!
+> (Take it in: and the dog says to him in a human voice…) И говорит ему собака человеческим голосом: «Не бойся, я тоже боюсь». ~ You took her dog and made him the hero. Dasha's holding your sleeve. / Нет, собаки там не было. ~ There was. She saw it. / Хорошо, бабушка с собакой. ~ You let her in, and then you left her standing in the hall.
+X(Даша): И они поехали вместе… = And they went up together…
+> (Land it softly: up they went, and at the top there were stars) Долго ли, коротко ли, доехали они до крыши. А там звёзды. Тихо-тихо. ~ The leap, the arrival, and a whisper. She's breathing slowly. / На девятый этаж. Всё, спи! ~ "Спи!" wakes children up. It's been proved. / И жили они долго и счастливо! Ура! ~ She's sitting up again.
+X(Даша): …звёзды… = …stars…
+t You are Dasha, 6, not at all sleepy. Ask Alex for a fairy tale about something you choose. Use "ты" and short sentences. Interrupt with "а почему?", bring in new characters without asking, protest if anything scary isn't put right, and grow slowly sleepier as the tale gets calmer. | Open like a fairy tale / Accept two of her ideas / Use the rule of three or a leap in time / End so quietly that she falls asleep
+
+# c2-12 | Чайку? | Hear what small endings really say | stakan
+can Use diminutives for warmth, distance and irony, and hear them in others
+scene You've noticed that in this flat nobody drinks "чай". They drink "чаёк". They cut "хлебушек", put on "тапочки" and discuss "делишки". You ask, and it's a mistake: now everyone's explaining.
+T: Почему вы говорите «чаёк»? Он же не маленький. = Why do you say "chayok"? It isn't small.
+^C: Чай пьют, Алекс. А чайком угощают. = Tea is something you drink, Alex. "Chayok" is something you offer.
+M: Вот пришёл контролёр: «Билетик ваш?» И уже почти не страшно. = Say an inspector comes up: "Your little ticket?" And it's almost not frightening.
+V: Мне страшнее. Врач мне однажды сказал: «Сделаем укольчик». Там была вот такая игла! = It frightens me more. A doctor once told me, "We'll just do a little injection." The needle was this big!
+C: Это чтобы пожалеть заранее. = That's so as to comfort you in advance.
+^T: А «денежки»? Они тоже хорошие? = And "denezhki"? Are they nice as well?
+R: Денежки — это свои, любимые. А «деньжата» — чужие и подозрительные. = "Denezhki" are your own, dearly loved. "Den'zhata" are somebody else's, and suspicious.
+M: А если скажут «умненький какой», обижайся. = And if anyone says "what a clever little thing", be offended.
+T: Почему? Я же умный! = Why? I am clever!
+V: Умный — да. А умненький — это которого погладили по голове. = Clever, yes. But "umnen'kiy" is someone who's just been patted on the head.
+C: Ну хватит мучить человека. Алекс, вам чайку? = Oh, stop tormenting the poor soul. Alex, some tea?
+T: Чайку. С лимончиком. = Yes please. With a bit of lemon.
+? What's the difference between "чай" and "чаёк" for Nina Pavlovna? = One you drink, the other you offer / One is stronger / One is for children
+? Why does Lena distrust "укольчик"? = A small word came with a big needle / She doesn't like doctors / It's a grammatical mistake
++ Чайку? = Some tea? | The shortest invitation in Russian. This little -у means "some". It sounds the same as an accusative seagull, only the stress differs.
++ Минуточку! = Just a moment! | A minute that asks for patience. On the phone it can last ten.
++ Как делишки? = How are things? | Light, for good friends. Never to someone who's in trouble.
++ Умненький какой. = What a clever little thing. | About a child, praise. About a colleague, a slap with a velvet glove.
++ Вам пакетик нужен? = Do you need a bag? | Shop language. The bag is normal size. The politeness is what's small.
+! Size is the last thing it means | A diminutive tells you about the speaker: caring ("покушай супчику"), asking ("подпишите бумажечку"), softening ("небольшая проблемка") or looking down ("статейка", "умненький"). Notice the endings: -очка and -енька usually stroke, -ишка can go either way, -онка may scratch: "книжонка", "собачонка". On another person's work, say the full word.
+g Подождите {минуточку|минуточка|минуточкой}, пожалуйста. = Wait just a moment, please. | Wait how long? Accusative: минуточку.
+g Хорошая у вас {статья|статейка|статеечка}! Я прочитал два раза. = That's a good article of yours! I read it twice. | For real respect, the full word. "Статейка" makes it small.
+g Налить вам {супчику|супчиком|супчика к}? = Shall I pour you some soup? | "Some" can take -у with these small, tasty words: супчику, чайку.
+s Offer Nina Pavlovna some tea, the way she'd do it. = Чайку? / Нина Павловна, чайку? / Вам чайку? / Нина Павловна, вам чайку? / Чайку, Нина Павловна?
+s Ask someone on the phone to hold on for just a moment. Use "вы". = Минуточку! / Минуточку, пожалуйста / Подождите минуточку / Подождите минуточку, пожалуйста / Одну минуточку
+X(Сантехник): Ну что, хозяева. Трубочка ваша потекла. = Well now. Your little pipe has sprung a leak.
+> (You know this music. Little pipe, or a big problem?) Трубочка или вся труба? ~ One question and he knows you've lived here a while. / Как хорошо, что маленькая! ~ It's the main pipe. Only the word was small. / Какая трубочка? Для коктейля? ~ A drinking straw is also "трубочка". He'll tell this one all week.
+X(Сантехник): Ну… вся. Но ничего, заменим. Копеечка, конечно, нужна. = Well… all of it. But never mind, we'll replace it. It'll take a bit of small change, of course.
+> (Ask gently how many zeros his "kopeck" has) А сколько нулей в вашей копеечке? ~ He's laughing, and now he has to say a number. / Вот вам копейка. ~ Quick! But he's holding the only spanner. / Сколько?! ~ You asked before he'd dared to say it. He'll add something for the nerves.
+X(Сантехник): Четыре. Но с меня гарантия и бумажечка. = Four. But you'll get a guarantee and a little piece of paper from me.
+> (Good. Ask for a proper document with a stamp) Лучше бумагу. С печатью, пожалуйста. ~ You turned "бумажечка" back into a document. Boris Arkadyevich salutes. / Бумажечка — это мило. ~ Cute, and it doesn't hold water. Neither does the pipe. / Не надо бумажечку. ~ In spring you'll wish you had it.
+X(Сантехник): Серьёзный человек! Сделаю бумагу. Руки где помыть? = A serious person! I'll do you a proper one. Where can I wash my hands?
+> (Show him, and offer some tea) Вот там, направо. А потом чайку? ~ Now it's not business any more. He'll look at the kitchen tap as well, for nothing. / Там. ~ And he'll leave at five on the dot. / Направо. А потом чайка? ~ You've offered him a seagull. Some tea is "чайку", with the stress at the end.
+X(Сантехник): От чайку ещё никто не отказывался. = Nobody's ever said no to a bit of tea.
+t You are Nina Pavlovna. Play a game with Alex, use "вы": say everyday sentences with diminutives (укольчик, умненький, проблемка, чаёк, статейка), and let Alex say what's meant: warmth, a request, softening or a scratch. Then have Alex offer you something and ask you a favour using them. Say honestly when one sounds sugary or insulting. | Explain two diminutives / Offer something with one / Ask a favour with one / Repair one that offended someone
+
 # c2-10 | Присядем на дорожку | Say goodbye the Russian way | maleta
 can Say goodbye with warmth, ritual and the right last sentence
 scene Alex's flight is at noon: three weeks in Canada, and then back. The suitcase is by the door. Everyone sits down. Nobody says why.
