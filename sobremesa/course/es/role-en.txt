@@ -394,3 +394,27 @@ Yes, it was rather a long minute. Come in, please.
 A slight problem or a huge one?
 And “a bit pricey” would be about how much?
 That’s kind of you. Will you have a coffee while you’re at it?
+
+a1-11
+Is there any coffee?
+Thanks. And where are the cups?
+That’s fine. Without milk, then.
+Yes, but I need a lamp.
+
+a1-12
+It’s cold and it rains a lot.
+Cool! And is it sunny?
+Take a jumper and an umbrella.
+Yes, every day.
+
+a2-11
+Yes, I’m looking for some black shoes for a party.
+Twenty-seven. Can I try them on?
+They’re a bit tight on me.
+Much better. I’ll take them.
+
+a2-12
+He’s tall and thin, and he has a beard.
+Brown and a bit long.
+A bit, but he’s more serious.
+A green jacket and a red backpack.

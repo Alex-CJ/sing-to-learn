@@ -245,6 +245,8 @@ dialog .plain{margin-top:20px;text-align:left}
 .find{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;background:var(--paper);padding:16px 0}
 .find input[type=search]{flex:1 1 280px;min-height:54px;border:2px solid var(--line);border-radius:999px;background:var(--paper);padding:10px 22px;font-size:18px}
 .find input[type=search]:focus{outline:0;border-color:var(--pink)}
+.defs{list-style:none;margin:8px 0 22px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.defs li{background:var(--tray);border-radius:14px;padding:12px 18px}.defs b{font-size:20px;display:block}.defs small{display:block;color:var(--soft);font-size:15px}
 .tick{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600}
 .tick input{width:20px;height:20px;accent-color:var(--pink)}
 details{margin:14px 0}

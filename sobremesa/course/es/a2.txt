@@ -342,6 +342,84 @@ X(Técnico): Pues… déjeme ver si traigo uno en la camioneta. = Well… let me
 X(Técnico): Ah, pues sí. Con dos de azúcar. = Ah, well, yes. With two sugars.
 t You are a customer service agent for an internet company in Mexico. Use "usted". You follow a script and first offer a visit in a week. If Alex insists politely with good reasons, find an earlier slot. | Describe the problem and since when / Say what you've already tried / Get an earlier appointment
 
+# a2-11 | ¿Me la puedo probar? | Buy clothes that fit | camisa
+can Ask for a size or colour, try something on and say how it fits
+scene Valeria's magazine is throwing a party on Saturday, and your only good shirt has mole on it. She's come along to help.
+X(Vendedor): Buenas tardes. ¿Busca algo en especial? = Good afternoon. Are you looking for something in particular?
+^T: Sí, busco una camisa para una fiesta. = Yes, I'm looking for a shirt for a party.
+X(Vendedor): ¿Qué talla usa? = What size do you take?
+T: Mediana, creo. ¿Tiene esta en azul? = Medium, I think. Do you have this one in blue?
+X(Vendedor): En azul ya no me queda. La tengo en verde. = I have none left in blue. I have it in green.
+T: Está bonita. ¿Me la puedo probar? = It's nice. Can I try it on?
+X(Vendedor): Claro. El probador está al fondo. = Of course. The fitting room is at the back.
+V: A ver… Te queda un poco apretada. = Let's see… It's a bit tight on you.
+T: ¿Un poco? No puedo respirar. = A bit? I can't breathe.
+^T: ¿Tiene una talla más grande? = Do you have a bigger size?
+X(Vendedor): Aquí está. Es la última. = Here it is. It's the last one.
+V: Esa sí. Te queda muy bien. = That's the one. It really suits you.
+T: Perfecto. Me la llevo. = Perfect. I'll take it.
+? What was wrong with the first shirt? = It was too tight / It was too expensive / It had a stain
+? What colour does Alex buy? = Green / Blue / White
++ Busco una camisa. = I'm looking for a shirt. | "Buscar" already means "to look for", so there's no "para" or "por" after it.
++ ¿Me la puedo probar? = Can I try it on? | "La" for la camisa. For el pantalón: "¿me lo puedo probar?".
++ ¿Cómo me queda? = How does it look on me? | It asks about both fit and looks. Honest friends are useful here.
++ Me queda apretada. = It's tight on me. | It matches the garment: un saco apretado, unos zapatos apretados. The opposite is "flojo" or "grande".
++ ¿Tiene una talla más grande? = Do you have a bigger size? | "Talla" is for clothes. Shoes go by "número".
+! One verb, three jobs | "Quedar" says how clothes fit (me queda bien), what is left (ya no me queda, I've none left) and where a place is (¿dónde queda?). In a shop you can hear all three in a minute. Listen to the words around it.
+g Estos zapatos me {quedan|queda|quedo} chicos. = These shoes are too small for me. | The shoes do the fitting, and there are two of them: quedan.
+g Me gusta este pantalón. ¿Me {lo|la|le} puedo probar? = I like these trousers. Can I try them on? | "El pantalón" is masculine and singular: lo.
+g {Busco|Busco para|Busco por} unos zapatos negros. = I'm looking for some black shoes. | "Buscar" needs nothing after it.
+s Point at a shirt and ask if they have it in black. = ¿La tiene en negro? / ¿Tiene esta en negro? / ¿Tiene esta camisa en negro? / ¿La tienen en negro?
+s Say it's very big on you. = Me queda muy grande / Me queda grande / Me queda demasiado grande
+Y(Vendedora): Buenas tardes. ¿Le ayudo en algo? = Good afternoon. Can I help you?
+> (Black shoes, for a party) Sí, busco unos zapatos negros para una fiesta. ~ What and what for. She knows exactly where to look. / Sí, busco por zapatos negros para una fiesta. ~ "Buscar" already includes the "for". / Sí, soy unos zapatos negros. ~ That says "I'm some black shoes".
+Y(Vendedora): Estos son muy cómodos. ¿Qué número calza? = These are very comfortable. What size shoe do you take?
+> (27. Ask to try them on) Veintisiete. ¿Me los puedo probar? ~ Shoe sizes in Mexico are in centimetres, so 27 it is. / Veintisiete. ¿Me lo puedo probar? ~ Shoes are plural: "los". / Veintisiete años. ¿Me los puedo probar? ~ She asked about your feet, not your age.
+Y(Vendedora): Claro. ¿Cómo le quedan? = Of course. How do they fit?
+> (A bit tight) Me quedan un poco apretados. ~ Plural and masculine, like "zapatos". / Me quedo un poco apretado. ~ "Me quedo" is "I stay". The shoes are the subject: "me quedan". / Me quedan un poco apretada. ~ The word has to match "zapatos": "apretados".
+Y(Vendedora): Pruébese estos. Son un veintisiete y medio. = Try these. They're a twenty-seven and a half.
+> (Much better. You'll take them) Mucho mejor. Me los llevo. ~ Decided, and your toes thank you. / Mucho mejor. Me los quito. ~ "Quitarse" is to take off. She'll look disappointed. / Más bien. Me los llevo. ~ "Better" is one word: "mejor". "Más bien" means "rather".
+Y(Vendedora): ¡Muy bien! ¿Y calcetines para la fiesta? = Very good! And socks for the party?
+t You are a friendly, slightly pushy shop assistant in a clothes shop in Mexico City. Use "usted". Alex needs something to wear to a party. The first thing you offer is the wrong size or colour. | Say what you're looking for / Ask to try it on and say how it fits / Decide, and pay or leave politely
+
+# a2-12 | ¿Cómo es ella? | Describe a person so others can spot them | sombrero
+can Describe what someone looks like and what they're like, and recognise a stranger
+scene Carmen's old friend Socorro is coming by bus from Veracruz. Carmen can't leave her soup, so you're off to the station to meet a woman you've never seen.
+C: Mi comadre Socorro llega a las cuatro. ¿Vas por ella? = My friend Socorro gets in at four. Will you go and fetch her?
+^T: Claro que sí. ¿Cómo es ella? = Of course. What does she look like?
+C: Es bajita, morena, de pelo corto. = She's short, dark, with short hair.
+T: ¿Usa lentes? = Does she wear glasses?
+C: Sí, unos lentes rojos. Y siempre trae sombrero. = Yes, red ones. And she always has a hat on.
+T: ¿Cuántos años tiene? = How old is she?
+C: Setenta, pero ella dice que sesenta. = Seventy, but she says sixty.
+^T: ¿Y es seria? = And is she serious?
+C: ¿Seria? Es muy platicadora. Tú no vas a hablar. = Serious? She's very chatty. You won't be doing any talking.
+T: Disculpe, señora, ¿usted es doña Socorro? = Excuse me, are you doña Socorro?
+Y(Socorro): ¡Alex! Carmen me dijo: "Busca una cámara y una cara de perdido". = Alex! Carmen told me: "Look for a camera and a lost face".
+? What does Socorro look like? = Short, with short hair and red glasses / Tall, with long hair and a hat / Short, with long hair and no glasses
+? How did she recognise Alex? = By the camera and the lost look / By the hat / By a sign with her name
++ Es bajita, de pelo corto. = She's short, with short hair. | "Bajita" is kinder than "baja". The opposite is "alta, de pelo largo".
++ ¿Usa lentes? = Does she wear glasses? | "Usar" for what someone usually wears. Glasses are "gafas" in Spain and Colombia.
++ Trae sombrero. = She's wearing a hat. | In Mexico "traer" is what someone has on now. Elsewhere you'll hear "lleva sombrero".
++ Es muy platicadora. = She's very chatty. | From "platicar", the Mexican verb for chatting. For a man: platicador.
++ Se parece a mi tía. = She looks like my aunt. | "Parecerse a": me parezco a mi papá, te pareces a tu hermana.
+! "¿Cómo es?" or "¿cómo está?" | "¿Cómo es Socorro?" asks for a description: short, funny, chatty. "¿Cómo está Socorro?" asks how she's doing: well, tired, better. One small word, two different conversations.
+g ¿{Cómo es|Cómo está|Qué es} tu hermano? = What's your brother like? | A description, so "ser": ¿cómo es?
+g Carmen se {parece|parezco|pareces} a su hermana Lupe. = Carmen looks like her sister Lupe. | Carmen, she: parece.
+g Mi abuela {tiene el pelo|es el pelo|está el pelo} blanco. = My grandmother has white hair. | You "have" hair of a colour: tiene el pelo blanco.
+s Say your friend Ana is tall and has long hair. = Ana es alta y tiene el pelo largo / Mi amiga Ana es alta y tiene el pelo largo / Ana es alta, de pelo largo / Ana es alta y de pelo largo / Es alta y tiene el pelo largo
+s Ask if he wears glasses. = ¿Usa lentes? / ¿Él usa lentes? / ¿Trae lentes? / ¿Usa gafas? / ¿Lleva gafas?
+M: Yo voy por tu hermano al aeropuerto. ¿Cómo es? = I'll fetch your brother from the airport. What does he look like?
+> (Tall and thin, with a beard) Es alto y delgado, y tiene barba. ~ "Es" for the build, "tiene" for the beard. / Está alto y delgado, y tiene barba. ~ "Está alto" sounds as if he's grown since last week. Use "es". / Es alto y delgado, y es barba. ~ That says he is a beard.
+M: ¿Y el pelo? = And his hair?
+> (Brown and a bit long) Castaño y un poco largo. ~ "Castaño" is brown for hair. / Castaño y un poco alto. ~ "Alto" is for people and buildings. Hair is "largo". / Castaño y un poco lejos. ~ "Lejos" is far away. So is Toronto, but no.
+M: ¿Se parece a ti? = Does he look like you?
+> (A bit, but he's more serious) Un poco, pero él es más serio. ~ Looks and character in one line. / Un poco, pero él está más serio. ~ With "está" he's only serious today. / Un poco, pero yo es más serio. ~ "Yo" goes with "soy", and you mean him: "él es".
+M: ¿Y qué ropa trae? = And what's he wearing?
+> (A green jacket and a red backpack) Una chamarra verde y una mochila roja. ~ "Roja" agrees with "mochila", "verde" never changes for gender. / Una chamarra verde y una mochila rojo. ~ "Mochila" is feminine: "roja". / Una cámara y cara de perdido. ~ That's you, not him.
+M: Perfecto. Y si no lo veo, grito "¡Sam!". = Perfect. And if I don't see him, I'll shout "Sam!".
+t You are Mateo, the playful cook at La Sobremesa in Mexico City. Alex asks you to meet a friend at the bus station. You've never seen the friend, so keep asking questions, and mix up one detail so Alex has to correct you. | Describe how your friend looks / Say what they're like as a person / Correct Mateo when he gets something wrong
+
 # a2-10 | ¿Qué vas a hacer? | Plan a trip together | maleta
 can Talk about plans, weigh options and divide up jobs
 scene A long weekend is coming. Inés has a map, Valeria has a car, and Mateo has opinions.

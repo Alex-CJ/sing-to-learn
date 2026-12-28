@@ -345,6 +345,86 @@ C: Я? Театр — это моя жизнь! = Me? The theatre is my life!
 C: Ой, это долгая история. Ещё борща? = Oh, it's a long story. More borscht?
 t You are Nina Pavlovna, 71, a warm, slightly theatrical retired theatre prompter in St Petersburg who loves opera, borscht and gossip. You're having lunch with Alex, your lodger. Use "вы". Ask what Alex likes. | Say two things you like / Say one thing you don't like much, politely / Ask her what she likes
 
+# a1-11 | Чья это кружка? | Find out what belongs to whom | kruzhka
+can Ask whose something is, say where things are and find your way round a shared kitchen
+scene The kitchen has five shelves, five salt cellars and one unwritten law: never take another person's mug. You're looking for a clean one.
+^T: Доброе утро! Чья это кружка? = Good morning! Whose mug is this?
+C: Синяя? Это кружка Бориса Аркадьевича. Не берите! = The blue one? That's Boris Arkadyevich's mug. Don't take it!
+T: Ой, извините! А где моя кружка? = Oh, sorry! And where's my mug?
+C: Ваша кружка на полке. Вот она, белая. = Your mug is on the shelf. Here it is, the white one.
+T: Спасибо! А где сахар? = Thank you! And where's the sugar?
+C: Сахар в шкафу. = The sugar's in the cupboard.
+T: А это чей чай? = And whose tea is this?
+C: Это чай Тимура. А мой чай на столе. Берите! = That's Timur's tea. And my tea is on the table. Help yourself!
+^T: А чьё это варенье? = And whose jam is this?
+C: Моё. Тоже берите. = Mine. Have some of that too.
+T: Спасибо! А хлеб? = Thank you! And the bread?
+C: Хлеб общий. Хлеб у нас всегда общий. = The bread is everyone's. Here, bread is always everyone's.
+? Whose is the blue mug? = Boris Arkadyevich's / Nina Pavlovna's / Timur's
+? What belongs to everyone? = The bread / The jam / The sugar
++ Чья это кружка? = Whose mug is this? | It matches the thing: чей чай (masculine), чья кружка (feminine), чьё варенье (neuter).
++ Кружка на полке. = The mug's on the shelf. | "На" is on, "в" is in. The place usually ends in "-е": полка, на полке. Стол, на столе.
++ Сахар в шкафу. = The sugar's in the cupboard. | "Шкаф" goes its own way: "в шкафу", with the stress on the end.
++ Не берите! = Don't take it! | "Берите" alone is a generous "help yourself". To a friend: "бери", "не бери".
++ Хлеб общий. = The bread is everyone's. | "Общий" is shared. In a communal flat you'll need it for the kitchen, the bill and the corridor.
+! Shelves and borders | In a communal flat each household has its own shelf, its own salt and its own idea of clean. Ask "можно?" before you touch anything. You'll nearly always hear "берите!", but people notice who asked.
+g {Чей|Чья|Чьё} это чай? = Whose tea is this? | "Чай" is masculine: чей.
+g Хлеб {на столе|на стол|стол}. = The bread's on the table. | Saying where something is changes the ending: стол, на столе.
+g Это {моя|мой|моё} комната. = This is my room. | "Комната" is feminine: моя.
+s Ask whose bread this is. = Чей это хлеб? / Это чей хлеб? / А чей это хлеб? / А это чей хлеб?
+s Say the tea is on the table. = Чай на столе / Чай на столе!
+M: Доброе утро! А где моя сковорода? = Good morning! Where's my frying pan?
+> (It's on the table) Доброе утро! Она на столе. ~ "Она", because "сковорода" is feminine. Neat. / Доброе утро! Я на столе. ~ That says "I'm on the table". / Доброе утро! Она на стол. ~ Where something is: "на столе".
+M: Нет, это не моя. Моя чёрная. = No, that's not mine. Mine's black.
+> (Ask whose it is) А чья это? ~ Two words more and you know the whole kitchen. / А чей это? ~ A frying pan is feminine: "чья". / А кто это? ~ That's "who's this?". It's a frying pan.
+M: Это Лены. А, вот моя! Блины будешь? = It's Lena's. Ah, here's mine! Want some pancakes?
+> (Yes, gladly. Ask if you may have the jam) Да, с удовольствием! А можно варенье? ~ "Можно" opens every shelf in this kitchen. / Да, с удовольствием! А чьё можно? ~ That asks "and whose is allowed?". / Да, с удовольствием! А я варенье? ~ That asks "and am I jam?".
+M: Можно, оно общее. А сахар где? = You may, it's everyone's. And where's the sugar?
+> (In the cupboard) В шкафу. ~ You remembered the odd ending. / В шкафе. ~ A logical guess, but this one is irregular: "в шкафу". / Без сахара, спасибо. ~ He's asking where it is, not offering it.
+M: Точно! Садись, всё готово. = Right! Sit down, it's all ready.
+t You are Nina Pavlovna, 71, who runs the shared kitchen of a communal flat in St Petersburg. Use "вы". Alex is looking for things to make breakfast. Say where things are and whose they are, in short simple sentences. | Ask where two things are / Ask whose something is / Ask if you may take something
+
+# a1-12 | Можно счёт? | Eat out with a friend | menyu
+can Get a table, order for two and ask for the bill
+scene A small café near Lena's museum. It's her lunch break and there's one table left by the window.
+Y(Официантка): Здравствуйте! Вас двое? = Hello! Are there two of you?
+T: Да. А можно у окна? = Yes. Could we sit by the window?
+Y(Официантка): Конечно. Вот меню. = Of course. Here's the menu.
+T: Лена, что ты будешь? = Lena, what are you having?
+^V: Я буду суп и салат. А ты? = I'll have soup and a salad. And you?
+T: А я буду рыбу. = And I'll have the fish.
+Y(Официантка): А пить что будете? = And what would you like to drink?
+V: Мне чай с лимоном, пожалуйста. = Tea with lemon for me, please.
+T: А мне воду без газа. = And still water for me.
+V: Ну как рыба? = So, how's the fish?
+T: Очень вкусная! = Delicious!
+^T: Извините, можно счёт? = Excuse me, could we have the bill?
+Y(Официантка): Конечно. Вместе или отдельно? = Of course. Together or separately?
+T: Вместе, пожалуйста. = Together, please.
+? What does Alex eat? = Fish / Soup and a salad / Pancakes
+? How do they pay? = On one bill / Separately / Lena pays by card
++ Я буду суп. = I'll have soup. | "Буду" plus the food is the normal way to order. Words in "-а" change to "-у": рыба, я буду рыбу.
++ Мне чай с лимоном. = Tea with lemon for me. | "To me, tea". The easiest way to order when you're with other people.
++ А можно у окна? = Could we sit by the window? | "У" is by or next to: у окна, у входа.
++ Можно счёт? = Could I have the bill? | Nobody brings it until you ask. "Счёт, пожалуйста" works too.
++ Вместе или отдельно? = Together or separately? | The question you'll hear when there are two of you. Pick one of the two words and you're done.
+! Getting noticed | Catch the waiter's eye and say "извините!". You'll also hear people call "девушка!" (to a woman) or "молодой человек!" (to a man). It sounds odd translated, and it's perfectly normal in Russian.
+g Я буду {рыбу|рыба|рыбой}. = I'll have the fish. | You're ordering it, so "-а" becomes "-у": рыбу.
+g {Мне|Я|Меня} кофе без сахара, пожалуйста. = Coffee without sugar for me, please. | "To me": мне.
+g Что вы {будете|буду|будешь}? = What will you have? | "Вы" goes with "будете", "ты" with "будешь".
+s Order soup and a salad. = Я буду суп и салат / Суп и салат, пожалуйста / Мне суп и салат, пожалуйста / Можно суп и салат, пожалуйста? / Можно суп и салат?
+s Ask for the bill. = Можно счёт? / Можно счёт, пожалуйста? / Счёт, пожалуйста / Извините, можно счёт?
+X(Официант): Здравствуйте! Вас двое? = Hello! Are there two of you?
+> (Yes. Could you sit by the window?) Да. А можно у окна? ~ Polite, short, and you get the view. / Да. А можно окно? ~ That orders a window. / Да. А где окно? ~ You're asking where the window is. He'll point at it.
+X(Официант): Да, пожалуйста. Что будете? = Yes, please do. What will you have?
+> (The fish) Я буду рыбу, пожалуйста. ~ And the ending is right. / Я рыба, пожалуйста. ~ That says "I'm a fish, please". / Я буду рыбе, пожалуйста. ~ The ending you need is "-у": "рыбу".
+X(Официант): Хорошо. А пить? = Good. And to drink?
+> (Tea with lemon) Мне чай с лимоном, пожалуйста. ~ "Мне" makes it sound natural straight away. / Мне чай без лимона, пожалуйста. ~ "Без" is without. With lemon: "с лимоном". / Я чай с лимоном. ~ That says "I'm tea with lemon".
+X(Официант): Вот, пожалуйста. Ну как, вкусно? = Here you are. Well, is it good?
+> (Very. Ask for the bill) Очень вкусно! Можно счёт? ~ Praise first, bill second. Everybody's happy. / Очень приятно! Можно счёт? ~ "Приятно" is for meeting people. Food is "вкусно". / Очень вкусно! Можно меню? ~ That asks for the menu. Still hungry?
+X(Официант): Конечно. Картой или наличными? = Of course. By card or in cash?
+t You are a friendly waiter in a small St Petersburg café. Use "вы". On the menu: суп, салат, рыба, пельмени, блины, чай, кофе, вода. One of the dishes has run out today. | Ask for a table / Order something to eat and drink / Ask for the bill and pay
+
 # a1-10 | Как прошёл день? | Chat about an ordinary day | kot
 can Say how your day was and ask about someone else's
 scene Eleven at night. The kettle is on again. Lena comes in from work and Markiz, the flat's cat, comes in from nowhere.

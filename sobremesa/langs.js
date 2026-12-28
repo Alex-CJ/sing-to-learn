@@ -4,7 +4,7 @@ const LANGS = {
   es: {
     name: 'Spanish', own: 'Español', locale: 'es-MX', persona: 'Mexican Spanish',
     head: 'Learn Spanish one conversation at a time',
-    pitch: 'You rent a room above a small restaurant in Mexico City. Sixty-eight lessons later you’re giving the toast.',
+    pitch: 'You rent a room above a small restaurant in Mexico City. Seventy-two lessons later you’re giving the toast.',
     pick: 'A room above Carmen’s restaurant in Mexico City',
     yes: ['Eso es.', 'Muy bien.', 'Perfecto.', 'Así es.', '¡Eso!'],
     names: /^(Mateo|Inés|Valeria|Carmen|Toño|Ramiro|Oaxaca|México)$/, alex: 'Alex',
@@ -19,7 +19,7 @@ const LANGS = {
   ru: {
     name: 'Russian', own: 'Русский', locale: 'ru-RU', persona: 'standard modern Russian',
     head: 'Learn Russian one conversation at a time',
-    pitch: 'You rent a room in a shared flat in St Petersburg. Sixty-eight lessons later you’re giving the toast at a wedding.',
+    pitch: 'You rent a room in a shared flat in St Petersburg. Seventy-two lessons later you’re giving the toast at a wedding.',
     pick: 'A room in Nina Pavlovna’s shared flat in St Petersburg',
     yes: ['Молодец!', 'Отлично!', 'Верно.', 'Точно!', 'Именно так.'],
     names: /^(Костя|Тимур|Лена|Тамара|Нина|Борис|Алекс|Маркиз|Петербург|Москва|Казань)$/, alex: 'Алекс',

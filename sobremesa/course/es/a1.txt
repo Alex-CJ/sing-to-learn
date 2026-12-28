@@ -345,6 +345,84 @@ M: ¡Por fin alguien normal! ¿Otra salsa? = Finally, someone normal! Another sa
 M: Está bien, está bien. Te hago un café. = All right, all right. I'll make you a coffee.
 t You are Mateo, a playful cook at La Sobremesa in Mexico City. You want to know Alex's tastes in food and music, and you share your own strong opinions. | Say two things you like and one you don't / Ask what he likes / Agree with something he says
 
+# a1-11 | No hay agua caliente | Sort out your room | grifo
+can Say what there is and isn't, find things around the house and ask for what you need
+scene Seven in the morning. You've stood under the shower for five minutes, waiting for it to warm up. Carmen is already downstairs.
+C: Buenos días, mi vida. ¿Cómo está el cuarto? = Good morning, dear. How's the room?
+T: Muy bonito, pero no hay agua caliente. = Very nice, but there's no hot water.
+C: ¿No hay? A ver… Ah, el boiler está apagado. = There isn't? Let's see… Ah, the water heater is off.
+^T: ¿Dónde está el boiler? = Where's the water heater?
+C: En el patio, al lado de la puerta. = On the patio, next to the door.
+T: Gracias. ¿Y dónde están las toallas? = Thanks. And where are the towels?
+C: En el clóset, arriba. ¿Necesitas algo más? = In the wardrobe, at the top. Do you need anything else?
+^T: Sí, necesito otra cobija. = Yes, I need another blanket.
+C: Hay dos en la silla azul. = There are two on the blue chair.
+T: Perfecto. ¿Y hay wifi? = Perfect. And is there wifi?
+C: Hay, pero solo Mateo sabe la contraseña. = There is, but only Mateo knows the password.
+? Why is there no hot water? = The heater is off / Mateo used it all / The shower is broken
+? Where are the blankets? = On the blue chair / In the wardrobe / On the patio
++ No hay agua caliente. = There's no hot water. | "No" plus "hay" and the thing, with nothing in between: no hay leche, no hay wifi.
++ Está apagado. = It's off. | The opposite is "prendido". In Spain you'd hear "encendido".
++ Está al lado de la puerta. = It's next to the door. | Other places: arriba (up there), abajo (down there), en la mesa (on the table).
++ Necesito otra cobija. = I need another blanket. | "Otra" already means "another", so there's no "una". In Spain a blanket is "una manta".
++ ¿Hay wifi? = Is there wifi? | It sounds like "wee-fee" or "wai-fai". Both work.
+! "Hay" or "está"? | Use "hay" to say that something exists: hay toallas. Use "está" or "están" to say where a thing you both know about is: las toallas están arriba. With "el", "la", "los" or "las", you almost always want "está" or "están".
+g {Hay|Está|Son} dos toallas en el baño. = There are two towels in the bathroom. | "Hay" for one thing or for twenty.
+g Las llaves {están|está|hay} en la mesa. = The keys are on the table. | You know which keys, and there are several: están.
+g Necesito {otra|una otra|otro} silla. = I need another chair. | "Silla" is feminine, and "otra" never takes "una".
+s Tell Carmen there's no hot water. = No hay agua caliente / Doña Carmen, no hay agua caliente
+s Ask where the towels are. = ¿Dónde están las toallas? / ¿Y dónde están las toallas? / Disculpe, ¿dónde están las toallas?
+I: ¡Hola! ¿Qué buscas? = Hi! What are you looking for?
+> (Ask if there's any coffee) ¿Hay café? ~ Two words and a rising voice. / ¿Está café? ~ To ask if something exists, it's "hay". / ¿Es café? ~ That asks "is it coffee?".
+I: Sí, está arriba, al lado del azúcar. = Yes, it's up there, next to the sugar.
+> (Thank her. Where are the cups?) Gracias. ¿Y dónde están las tazas? ~ Several cups, so "están". / Gracias. ¿Y dónde está las tazas? ~ Nearly. Cups are plural: "están". / Gracias. ¿Y dónde hay las tazas? ~ With "las" you want "están".
+I: En la mesa. Pero no hay leche. = On the table. But there's no milk.
+> (That's fine, without milk then) Está bien. Sin leche, entonces. ~ Easy to live with. / Está bien. Con leche, entonces. ~ "Con" is with, and there isn't any. / No hay, gracias. ~ That says "there isn't any, thanks".
+I: ¿Y tu cuarto? ¿Todo bien? = And your room? Everything OK?
+> (Yes, but you need a lamp) Sí, pero necesito una lámpara. ~ Said without fuss, so it's easy to help. / Sí, pero necesita una lámpara. ~ "Necesita" is he or she needs. For yourself: "necesito". / Sí, pero soy una lámpara. ~ That says "I'm a lamp".
+I: Yo tengo dos. Toma, esta es para ti. = I've got two. Here, this one's for you.
+t You are Doña Carmen, a warm landlady in Mexico City. Alex has just moved into the room upstairs and calls you "usted". Some things are missing from the room, others are there but hard to find. | Say something that is missing / Ask where two things are / Ask for something you need
+
+# a1-12 | Hoy va a llover | Talk about the weather | zont
+can Talk about the weather, say you're hot or cold and take some advice
+scene Eleven in the morning and not a cloud. You're on your way out in a T-shirt. Don Ramiro looks up from his dominoes.
+R: ¿Y tu paraguas? = Where's your umbrella?
+T: ¿Paraguas? ¡Hace sol! = An umbrella? It's sunny!
+R: Ahorita hace sol. En la tarde va a llover. = Right now it's sunny. In the afternoon it's going to rain.
+T: ¿Todos los días? = Every day?
+R: En verano, todos. A las cinco. = In summer, every one. At five o'clock.
+^T: Pero hace mucho calor. = But it's very hot.
+R: En la noche hace frío. ¿Tienes suéter? = At night it's cold. Do you have a jumper?
+T: Sí, en mi cuarto. = Yes, in my room.
+R: Pues llévate el suéter. Y este paraguas. = Then take the jumper with you. And this umbrella.
+^T: Gracias, pero es muy grande. = Thank you, but it's very big.
+R: Es para dos. Nunca se sabe. = It's for two. You never know.
+T: ¡Gracias! Nos vemos a las cinco. = Thanks! See you at five.
+R: A las cinco llueve. Nos vemos a las seis. = At five it rains. See you at six.
+? When does it rain, according to Ramiro? = At five in the afternoon / At eleven in the morning / At night
+? What does he say about the umbrella? = It's big enough for two / It's very old / It belongs to Carmen
++ Hace sol. = It's sunny. | Weather "makes" things in Spanish: hace sol, hace calor (it's hot), hace frío (it's cold), hace viento (it's windy).
++ Va a llover. = It's going to rain. | "Va a" plus a verb looks ahead. When it's already falling: "está lloviendo".
++ Tengo calor. = I'm hot. | The weather "makes" heat, but you "have" it. "Soy caliente" means something you don't want to say to don Ramiro.
++ ¿Cómo está el clima? = What's the weather like? | The usual question in Mexico. In Spain, and in many textbooks, it's "¿qué tiempo hace?".
++ Llévate un suéter. = Take a jumper with you. | You'll hear this from everyone over sixty. The answer is "sí, gracias".
+! Rain at five | Mexico City's rainy season runs roughly from June to September. Mornings are often bright and the storm comes in the afternoon. "Parece que va a llover" (it looks like rain) starts a chat with anyone, anywhere.
+g Hoy {hace|es|está} mucho frío. = It's very cold today. | Heat and cold in the weather use "hace".
+g {Tengo|Hago|Soy} frío. ¿Me das una cobija? = I'm cold. Can you give me a blanket? | A person "has" cold: tengo frío.
+g Mañana va a {llover|llueve|lluvia}. = It's going to rain tomorrow. | After "va a" comes the plain verb. "La lluvia" is the rain.
+s Say it's very hot today. = Hoy hace mucho calor / Hace mucho calor hoy / Hace mucho calor
+s Say it's going to rain in the afternoon. = Va a llover en la tarde / En la tarde va a llover / Va a llover esta tarde / Hoy en la tarde va a llover
+V: ¡Hola! Estoy en Acapulco. ¿Cómo está el clima en la ciudad? = Hi! I'm in Acapulco. What's the weather like in the city?
+> (It's cold and it rains a lot) Hace frío y llueve mucho. ~ Sad news, well delivered. / Es frío y llueve mucho. ~ For the weather it's "hace frío". / Hace frío y lluvia mucho. ~ "Lluvia" is the rain, a thing. The verb is "llueve".
+V: ¡Ay, no! Aquí hace mucho calor. = Oh no! It's really hot here.
+> (Cool! Is it sunny?) ¡Qué padre! ¿Y hace sol? ~ You're happy for her, and curious. / ¡Qué padre! ¿Y eres sol? ~ That asks "are you sun?". Sweet, but no. / ¡Qué padre! ¿Y tienes sol? ~ People "have" heat and cold, but the sun is weather: "hace sol".
+V: Muchísimo. Regreso mañana. ¿Qué me llevo? = Loads. I'm coming back tomorrow. What should I take?
+> (A jumper and an umbrella) Llévate un suéter y un paraguas. ~ You sound just like don Ramiro. / Me llevo un suéter y un paraguas. ~ That's what you are taking. For her: "llévate". / Llévate un sol y un paraguas. ~ She'd love to bring the sun back.
+V: ¿También mañana va a llover? = It's going to rain tomorrow too?
+> (Yes, every day) Sí, todos los días. ~ Short and merciless. / Sí, voy a llover. ~ "I'm going to rain". Please don't. / Sí, todo el día. ~ That's "all day long". Every day: "todos los días".
+V: Entonces me quedo en la playa. ¡Adiós! = Then I'm staying at the beach. Bye!
+t You are Don Ramiro, a gruff but kind retired teacher at a fonda in Mexico City. It's the rainy season. Alex is about to go out. Chat about the weather, ask what Alex is wearing and give advice. | Say what the weather is like / Say you're hot or cold / Ask about the weather later
+
 # a1-10 | ¿Qué tal tu día? | Chat about an ordinary day | paleta
 can Describe your routine and keep an everyday chat going
 scene Evening. Carmen is peeling oranges at the kitchen table and wants company.

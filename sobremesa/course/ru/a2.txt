@@ -349,6 +349,87 @@ M: Красиво сказал! = Beautifully said!
 M: Спасибо, друзья. А шоколад-то вкусный! = Thank you, friends. And the chocolate's good!
 t You are Timur, turning 25 in a communal kitchen in St Petersburg. Alex has come to your party. Use "ты". You're delighted, a little sentimental and very short of sleep. | Congratulate him / Give him a present and say what it is / Say a short toast with two wishes
 
+# a2-11 | Как он выглядит? | Describe someone you're meeting | arbuz
+can Describe what someone looks like and what they're wearing, and recognise a stranger
+scene Kostya's Uncle Gena is coming from Astrakhan, two days by train, and Kostya is driving his tram until eight. You've offered to meet the uncle at the station.
+^T: Костя, а как он выглядит? = Kostya, what does he look like?
+M: Высокий, полный, с усами. = Tall, stout, with a moustache.
+T: А волосы какие? = And what's his hair like?
+M: Волос нет. Совсем. = There's no hair. None at all.
+T: Понятно. А сколько ему лет? = I see. And how old is he?
+M: Шестьдесят, но он говорит, что сорок. = Sixty, but he says forty.
+^T: А в чём он будет? = And what will he be wearing?
+M: В синей куртке. И с арбузом. = A blue jacket. And he'll have a watermelon.
+T: С арбузом? В поезде? = A watermelon? On a train?
+M: Он всегда привозит арбуз. = He always brings a watermelon.
+T: Извините, вы дядя Гена? = Excuse me, are you Uncle Gena?
+X(Дядя Гена): Алекс! Я тебя сразу узнал! = Alex! I recognised you straight away!
+T: Как? = How?
+X(Дядя Гена): Костя сказал: он улыбается всем на вокзале. = Kostya said: he smiles at everyone in the station.
+? What does Uncle Gena look like? = Tall and bald, with a moustache / Tall, with long hair and a beard / Short and bald, with glasses
+? How did he recognise Alex? = Alex was smiling at everyone / Alex was holding a sign / Kostya had sent a photo
++ Как он выглядит? = What does he look like? | For looks. To ask what someone is like as a person: "какой он?".
++ Он высокий, с усами. = He's tall, with a moustache. | "С" plus the feature: с усами, с бородой (with a beard).
++ Он в синей куртке. = He's in a blue jacket. | "В" plus what someone has on: в шапке, в очках (in glasses).
++ У неё длинные волосы. = She has long hair. | "Волосы" is plural. And no "есть" here, because you're describing, not counting.
++ Я тебя сразу узнал. = I recognised you straight away. | A woman says "узнала". To someone you call "вы": "я вас сразу узнал".
+! The smile | In Russia people don't often smile at strangers in the street or at a till. It isn't coldness. A smile is meant for someone, so it's kept for people you know. Once you've met, there'll be plenty.
+g Она {в очках|в очки|с очках} и в шапке. = She's wearing glasses and a hat. | What someone has on: "в" plus "очках", "шапке".
+g У него {короткие|короткий|короткая} волосы. = He has short hair. | "Волосы" is plural: короткие.
+g Мой дядя {с бородой|с борода|в бороде}. = My uncle has a beard. | "С" (with) plus "-ой": с бородой.
+s Ask what she looks like. = Как она выглядит? / А как она выглядит?
+s Say he's tall and wears glasses. = Он высокий, в очках / Он высокий и в очках / Он высокий и носит очки / Он высокий, носит очки
+V: Я встречу твоего брата в аэропорту. Как он выглядит? = I'll meet your brother at the airport. What does he look like?
+> (Tall, with a beard) Высокий, с бородой. ~ Two words and she can already see him. / Высокий, с борода. ~ After "с" it's "бородой". / Высоко, с бородой. ~ "Высоко" is "high up". He's landing soon, but no.
+V: Таких много. А волосы какие? = There are lots of those. And what's his hair like?
+> (Short and dark) Короткие, тёмные. ~ Plural, like "волосы". / Короткий, тёмный. ~ "Волосы" is plural: "короткие, тёмные". / Короткие, весёлые. ~ "Весёлые" is cheerful. Lovely idea for hair.
+V: Он похож на тебя? = Does he look like you?
+> (A bit, but he's more serious) Немного, но он серьёзнее. ~ One "-ее" and the comparison is done. / Немного, но он серьёзно. ~ "Серьёзно" is "seriously". He's "серьёзнее", more serious. / Нет, он похож на арбуз. ~ Brothers do say that. She'll repeat it to him.
+V: А в чём он будет? = And what will he be wearing?
+> (A red hat) В красной шапке. ~ Now she can't miss him. / В красная шапка. ~ After "в" the endings change: "в красной шапке". / С красной шапкой. ~ That's "with a red hat", in his hand perhaps. On his head: "в красной шапке".
+V: Отлично. Найду его по шапке. = Great. I'll find him by the hat.
+t You are Kostya, 30, a cheerful tram driver in St Petersburg. Use "ты". Alex asks you to meet a friend at the station. You've never seen the friend, so keep asking, and mix up one detail so that Alex has to correct you. | Describe how your friend looks / Say what they'll be wearing / Correct Kostya when he gets something wrong
+
+# a2-12 | Покороче, пожалуйста | Get the haircut you wanted | nozhnitsy
+can Explain what you want done, ask for a change and leave happy with the result
+scene Nina Pavlovna has been looking at your hair for a week and saying nothing, which is worse. The hairdresser's round the corner has a free chair.
+Y(Мастер): Здравствуйте! Вы записаны? = Hello! Do you have an appointment?
+T: Нет, я без записи. А можно сейчас? = No, I don't have an appointment. Would now be possible?
+Y(Мастер): Можно. Садитесь. Что будем делать? = It would. Take a seat. What are we doing?
+^T: Покороче, пожалуйста. Но не очень коротко. = A bit shorter, please. But not too short.
+Y(Мастер): Сколько убираем? = How much are we taking off?
+T: Сантиметра два. = About two centimetres.
+Y(Мастер): А чёлку? = And the fringe?
+T: Чёлку не трогайте, пожалуйста. = Leave the fringe alone, please.
+Y(Мастер): Хорошо… Вот, посмотрите. Так нормально? = All right… There, have a look. Is that OK?
+^T: Сзади ещё чуть-чуть покороче. = A tiny bit shorter at the back.
+Y(Мастер): Сейчас. А теперь? = One moment. And now?
+T: Теперь отлично! Спасибо большое. = Now it's great! Thank you very much.
+Y(Мастер): Вам очень идёт. = It really suits you.
+? What should the hairdresser leave alone? = The fringe / The back / The sides
+? What does Alex ask for at the end? = A bit more off the back / A bit more off the fringe / Another appointment
++ Вы записаны? = Do you have an appointment? | You'll hear it at the hairdresser's, the doctor's and the bank. No? "Я без записи."
++ Покороче, пожалуйста. = A bit shorter, please. | "По-" means "a bit" and keeps you safe: покороче, подлиннее (longer), потише (quieter).
++ Не трогайте чёлку. = Leave the fringe alone. | Literally "don't touch". Say it before the scissors come out.
++ Чуть-чуть. = A tiny bit. | Works for hair, sugar, salt and patience.
++ Так нормально? = Is that OK? | Answer "да, отлично" or name the one thing to change. It's what the mirror is for.
+! About two | "Два сантиметра" is two centimetres. Turn it round and it becomes "about two": сантиметра два. The trick works with any number: минут пять (about five minutes), лет сорок (about forty years).
+g Сделайте {покороче|короткий|короткая}, пожалуйста. = Make it a bit shorter, please. | "Покороче" never changes.
+g Не {трогайте|трогаете|трогает} чёлку, пожалуйста! = Leave the fringe alone, please! | A polite request ends in "-йте": трогайте.
+g Подождите {минут пять|минут пятый|пять минута}. = Wait about five minutes. | The number after the noun means "about".
+s Say you don't have an appointment. = Я без записи / Нет, я без записи / У меня нет записи / Нет, у меня нет записи / Я не записан(а) / Нет, я не записан(а)
+s Ask for a bit shorter at the back. = Сзади покороче, пожалуйста / Сзади чуть-чуть покороче, пожалуйста / Сзади ещё покороче, пожалуйста / Покороче сзади, пожалуйста / Сзади ещё чуть-чуть покороче
+X(Мастер): Добрый день! Что будем делать? = Good afternoon! What are we doing?
+> (A bit shorter at the sides) По бокам покороче, пожалуйста. ~ Where and how much. He can start. / По бокам подлинне́е, пожалуйста. ~ That's longer. He's good, but not that good. / По бокам короткий, пожалуйста. ~ "Короткий" describes a thing. You want "покороче".
+X(Мастер): А сверху? = And on top?
+> (Leave the top alone) Сверху не трогайте, пожалуйста. ~ Clear, and just in time. / Сверху не трогаю, пожалуйста. ~ That says "I'm not touching it". / Сверху тоже, пожалуйста. ~ That's "the top as well". There goes the top.
+X(Мастер): Понял. Подождёте минут пять? = Got it. Could you wait about five minutes?
+> (Of course, you'll wait) Конечно, я подожду. ~ Relaxed and correct. / Конечно, я подождите. ~ "Подождите" is what you'd tell him to do. For yourself: "подожду". / Конечно, лет пять. ~ "About five years". Your hair will be longer by then.
+X(Мастер): Ну вот, готово. Так нормально? = There, all done. Is that OK?
+> (Great, just a tiny bit shorter at the back) Отлично! Только сзади чуть-чуть покороче. ~ Praise, then one exact request. / Отлично! Только сзади чуть-чуть подешевле. ~ "Подешевле" is cheaper. Good try. / Отлично! Только не трогайте. ~ That tells him to keep his hands off, so the back stays long.
+X(Мастер): Сейчас сделаем. Вот теперь красота! = Coming right up. Now that's a beauty!
+t You are a chatty hairdresser in St Petersburg. Use "вы". Alex has come without an appointment. Ask what to do at the back, the sides, the top and with the fringe. Then show the result, which isn't quite right yet. | Say what you want / Say what to leave alone / Ask for one more change
+
 # a2-10 | Лучше или дешевле? | Compare and choose | kurtka
 can Compare things, ask for another size and make up your mind
 scene The thin jacket has been officially condemned by the flat. Lena takes you shopping before Nina Pavlovna can knit something.

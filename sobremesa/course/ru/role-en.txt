@@ -393,3 +393,27 @@ A little pipe, or the whole pipe?
 And how many zeros are there in your kopeck?
 A proper document would be better. With a stamp, please.
 Over there, on the right. And then some tea?
+
+a1-11
+Good morning! It’s on the table.
+And whose is it?
+Yes, with pleasure! And may I have the jam?
+In the cupboard.
+
+a1-12
+Yes. Could we sit by the window?
+I’ll have the fish, please.
+Tea with lemon for me, please.
+Delicious! Could I have the bill?
+
+a2-11
+Tall, with a beard.
+Short and dark.
+A bit, but he’s more serious.
+In a red hat.
+
+a2-12
+A bit shorter at the sides, please.
+Leave the top alone, please.
+Of course, I’ll wait.
+Great! Just a tiny bit shorter at the back.
