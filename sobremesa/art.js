@@ -38,11 +38,13 @@ function petals(n, d, r, off = 0) {
   return Array.from({ length: n }, (_, k) => { const a = (k * 360 / n + off) * Math.PI / 180; return `<circle cx="${(50 + d * Math.cos(a)).toFixed(1)}" cy="${(50 + d * Math.sin(a)).toFixed(1)}" r="${r}"/>`; }).join('');
 }
 
-const RIMS = { a1: '#1d5fae', a2: '#0f8a80', b1: '#e5257c', b2: '#ff8f1f', c1: '#1d5fae', c2: '#e5257c' };
+/* Which language's kitchen is being drawn. app.js switches it. */
+let KITCHEN = 'es';
+const RIMS = { es: { a1: '#1d5fae', a2: '#0f8a80', b1: '#e5257c', b2: '#ff8f1f', c1: '#1d5fae', c2: '#e5257c' } };
 
 /* A plate seen from above. Finished lessons leave crumbs and crossed cutlery. */
 function plate(art, level, done) {
-  const c = RIMS[level] || '#1d5fae';
+  const c = RIMS[KITCHEN][level] || '#1d5fae';
   const food = done
     ? `<g transform="rotate(-32 50 50)"><path d="M43 48v22" stroke="#8b8494" stroke-width="4.4" stroke-linecap="round"/><path d="M37 26v11c0 8 12 8 12 0V26M41 26v10M45 26v10" stroke="#8b8494" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M57 50v20" stroke="#5d5668" stroke-width="4.8" stroke-linecap="round"/><path d="M55 50V28c0-3 6 0 6 8v14z" fill="#aaa3b4"/></g><g fill="#c98a4b"><circle cx="68" cy="60" r="1.9"/><circle cx="70" cy="42" r="1.4"/><circle cx="33" cy="50" r="1.6"/><circle cx="63" cy="68" r="1.2"/><circle cx="31" cy="57" r="1.1"/></g>`
     : FOOD[art] || FOOD.concha;
@@ -50,23 +52,24 @@ function plate(art, level, done) {
 }
 
 /* The checkpoint platter. */
+const PLATTERS = { es: { a1: ['olla', 'limon', 'pan'], a2: ['tacos', 'mango', 'elote'], b1: ['olla', 'aguacate', 'sobre'], b2: ['pan', 'megafono', 'cafe'], c1: ['chile', 'olla', 'copa'], c2: ['copa', 'olla', 'flor'] } };
 function platter(level) {
-  const c = RIMS[level];
+  const c = RIMS[KITCHEN][level];
   const at = (k, x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">${FOOD[k]}</g>`;
-  const set = { a1: ['olla', 'limon', 'pan'], a2: ['tacos', 'mango', 'elote'], b1: ['olla', 'aguacate', 'sobre'], b2: ['pan', 'megafono', 'cafe'], c1: ['chile', 'olla', 'copa'], c2: ['copa', 'olla', 'flor'] }[level];
+  const set = PLATTERS[KITCHEN][level];
   return `<svg viewBox="0 0 304 168" aria-hidden="true"><ellipse cx="156" cy="90" rx="146" ry="74" fill="#000" opacity=".22"/><ellipse cx="150" cy="82" rx="146" ry="74" fill="#fffdf8" stroke="#e6dccd"/><ellipse cx="150" cy="82" rx="137" ry="66" fill="none" stroke="${c}" stroke-width="5" stroke-dasharray="11 8"/><ellipse cx="150" cy="82" rx="126" ry="56" fill="none" stroke="${c}" stroke-width="1.6"/><ellipse cx="150" cy="83" rx="120" ry="51" fill="#f4efe5"/>${at(set[0], 28, 30, 1)}${at(set[2], 172, 30, 1)}${at(set[1], 97, 26, 1.080)}</svg>`;
 }
 
-const PEOPLE = {
+const PEOPLE = { es: {
   C: { bg: '#ffd23f', skin: '#c88a5f', top: '#8d2f6b', back: '<circle cx="32" cy="12" r="8" fill="#cfcad6"/><ellipse cx="32" cy="27" rx="17" ry="16" fill="#cfcad6"/>', front: '<path d="M17 28c1-14 29-14 30 0-6-7-10-9-15-9s-10 2-15 9z" fill="#e6e2ea"/>', extra: '<circle cx="17.5" cy="37" r="2.6" fill="#e5257c"/><circle cx="46.5" cy="37" r="2.6" fill="#e5257c"/><path d="M22 28q3-2 5 0M37 28q3-2 5 0" stroke="#8b8494" stroke-width="1.6" fill="none"/>' },
   M: { bg: '#19a79b', skin: '#b97a4e', top: '#fffdf6', back: '', front: '<path d="M16 28c-2-20 34-20 32 0-2-4-4-6-6-7-8 3-14 3-20 0-3 1-5 3-6 7z" fill="#1f1420"/><path d="M16 23c8-5 24-5 32 0v4c-9-4-23-4-32 0z" fill="#e03a2c"/>', extra: '<path d="M23 41c2 6 16 6 18 0-3 8-15 8-18 0z" fill="#1f1420" opacity=".5"/>' },
   V: { bg: '#ff8f1f', skin: '#d9a47a', top: '#2447c6', back: '<path d="M13 44c-3-34 41-34 38 0-6 3-32 3-38 0z" fill="#24151f"/>', front: '<path d="M17 29c1-14 29-15 30-1-5-2-9-4-11-8-4 5-12 8-19 9z" fill="#24151f"/>', extra: '<g fill="none" stroke="#e03a2c" stroke-width="2"><circle cx="25" cy="32" r="5"/><circle cx="39" cy="32" r="5"/><path d="M30 32h4"/></g>' },
   R: { bg: '#e4573d', skin: '#d6a27c', top: '#4c5a34', back: '', front: '<path d="M14 25c0-15 36-15 36 0z" fill="#4f4658"/><path d="M12 25h34c4 0 7 1 7 3H14c-2 0-2-3-2-3z" fill="#393141"/><path d="M15 29v7M49 29v7" stroke="#eceaf0" stroke-width="3"/>', extra: '<path d="M22 40c4-4 8-3 10-1 2-2 6-3 10 1-4 3-8 3-10 1-2 2-6 2-10-1z" fill="#eceaf0"/>' },
   I: { bg: '#e5257c', skin: '#8f5a3a', top: '#ffd23f', back: '<path d="M12 50C6 10 58 10 52 50c-4 4-8 2-8-2H20c0 4-4 6-8 2z" fill="#3a1d16"/>', front: '<path d="M17 30c0-15 30-15 30 0-4-6-8-10-13-10-5 4-11 6-17 10z" fill="#3a1d16"/>', extra: '<g transform="translate(43 13) scale(.13)"><g fill="#fffdf6">' + petals(6, 26, 20) + '</g><circle cx="50" cy="50" r="18" fill="#ffd23f"/></g>' },
   T: { bg: '#2447c6', skin: '#f0c39c', top: '#7cc443', back: '', front: '<path d="M16 30c-3-20 33-22 32-1-3-4-5-6-7-8-6 2-16 1-19-1-3 3-5 6-6 10z" fill="#b5541f"/>', extra: '<g fill="#d0895c"><circle cx="22" cy="37" r="1"/><circle cx="25" cy="38.5" r="1"/><circle cx="39" cy="38.5" r="1"/><circle cx="42" cy="37" r="1"/></g>' },
-};
+} };
 function face(w, name = '') {
-  let p = PEOPLE[w];
+  let p = PEOPLE[KITCHEN][w];
   if (!p) {
     const h = [...name].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7);
     const hair = ['#24151f', '#5b3118', '#8b8494', '#3a1d16'][h % 4], skin = ['#c88a5f', '#e0ad84', '#a56a43'][(h >> 3) % 3], bg = ['#8fd6e8', '#ffb3cf', '#cfe07a', '#c9b6ee'][(h >> 5) % 4], top = ['#4b1d52', '#0f8a80', '#b8281f'][(h >> 7) % 3];
@@ -81,7 +84,7 @@ function face(w, name = '') {
 const uri = (w, h, s) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${s}</svg>`)}")`;
 const put = (x, y, s, r, g) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s}) translate(-50 -50)">${g}</g>`;
 const both = g => g(0, 0) + g(1, 1);
-const CLOTH = {
+const CLOTH = { es: {
   hero: { c: '#e5257c', s: 150, p: uri(150, 150, both((a, b) => put(38 + a * 75, 38 + b * 75, .5, 20 * a, `<g fill="#f4559b">${petals(6, 24, 15)}</g><circle cx="50" cy="50" r="13" fill="#ffd23f"/>`) + `<path d="M${68 + a * 75} ${12 + b * 75}q6 8 0 16q-6-8 0-16z" fill="#c4125f"/>`)) },
   a1: { c: '#ffd23f', s: 140, p: uri(140, 140, both((a, b) => put(35 + a * 70, 35 + b * 70, .62, 30 * a, `<circle cx="42" cy="50" r="21" fill="#f7b81f"/><circle cx="42" cy="50" r="17" fill="#fff1b0"/><g fill="#fbd04a"><path d="M42 48l-5-12h10zM44 49l11-6 2 9zM43 52l9 9-9 4zM40 52l-2 13-9-6zM40 49l-13 3 3-10z"/></g>`) + `<path d="M${52 + a * 70} ${8 + b * 70}c9-4 14 2 13 8-7 2-13-1-13-8z" fill="#5fae3e"/>`)) },
   a2: { c: '#ff8130', s: 72, p: uri(72, 72, `<path d="M0 0h36v36H0zM36 36h36v36H36z" fill="#f26a1b"/><path d="M36 0h36v36H36zM0 36h36v36H0z" fill="#ff9650"/><path d="M36 36h36v36H36z" fill="#e85c10"/><g fill="#fff3d6">${put(18, 54, .13, 0, petals(6, 26, 16))}${put(54, 18, .13, 0, petals(6, 26, 16))}</g>`) },
@@ -89,15 +92,17 @@ const CLOTH = {
   b2: { c: '#2447c6', s: 120, p: uri(120, 120, both((a, b) => put(30 + a * 60, 30 + b * 60, .46, 0, `<g fill="#4166e6">${petals(8, 30, 11)}</g><g fill="#fffdf6">${petals(8, 15, 5)}</g><circle cx="50" cy="50" r="7" fill="#ff8f1f"/>`) + `<circle cx="${60 + a * 60}" cy="${b * 60}" r="3.5" fill="#8fb0ff"/><circle cx="${a * 120}" cy="${60}" r="3.5" fill="#8fb0ff"/>`)) },
   c1: { c: '#dc3226', s: 130, p: uri(130, 130, both((a, b) => put(33 + a * 65, 33 + b * 65, .62, 80 * a, `<path d="M30 33c4 20 18 36 42 39-14-8-20-20-22-37z" fill="#b81f17"/><path d="M28 35c4-8 20-7 23 0-7 4-16 4-23 0z" fill="#ffc531"/>`) + `<circle cx="${65 + a * 65}" cy="${8 + b * 65}" r="3" fill="#ff8a78"/>`)) },
   c2: { c: '#4b1d52', s: 156, p: uri(156, 156, both((a, b) => put(39 + a * 78, 39 + b * 78, .54, 15 * a, `<g fill="#d95f00">${petals(12, 25, 8.5)}</g><g fill="#ff8f1f">${petals(12, 18, 8, 15)}</g><g fill="#ffb636">${petals(9, 10, 6)}</g>`) + `<path d="M${76 + a * 78} ${6 + b * 78}q9 8 4 22q-11-8-4-22z" fill="#7a3b86"/>`)) },
-};
+} };
 
 /* The set table in the header. */
 function heroTable() {
   const pl = (art, lv, x, y, s, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${plate(art, lv).replace(/<svg[^>]*>|<\/svg>/g, '')}</g>`;
-  const bubble = (x, y, w, t, flip, bg, ink) => `<g transform="translate(${x} ${y})"><path d="M${flip ? w - 34 : 14} 40h22l-${flip ? 2 : 20} 22z" fill="${bg}"/><rect width="${w}" height="46" rx="23" fill="${bg}"/><text x="${w / 2}" y="30" text-anchor="middle" font-family="Figtree,system-ui,sans-serif" font-weight="700" font-size="19" fill="${ink}">${t}</text></g>`;
-  return `<svg viewBox="0 0 640 520" role="img" aria-label="A table seen from above, set with sweet bread, coffee, tacos, mole, dominoes and fruit">
+  const bubble = (x, y, w, t, flip, bg, ink) => `<g transform="translate(${x} ${y})"><path d="M${flip ? w - 34 : 14} 40h22l-${flip ? 2 : 20} 22z" fill="${bg}"/><rect width="${w}" height="46" rx="23" fill="${bg}"/><text x="${w / 2}" y="30" text-anchor="middle" font-family="Figtree,Geologica,system-ui,sans-serif" font-weight="700" font-size="19" fill="${ink}">${t}</text></g>`;
+  const s = SETTINGS[KITCHEN];
+  return `<svg viewBox="0 0 640 520" role="img" aria-label="${s.alt}">${s.draw(pl, bubble)}</svg>`;
+}
+const SETTINGS = { es: { alt: 'A table seen from above, set with sweet bread, coffee, tacos, mole, dominoes and fruit', draw: (pl, bubble) => `
   <g transform="rotate(-9 320 260)">${pl('olla', 'a1', 196, 128, 2.5)}${pl('concha', 'b1', 40, 40, 1.550, 8)}${pl('tacos', 'a2', 456, 54, 1.7, 6)}${pl('aguacate', 'c1', 20, 296, 1.6, -6)}${pl('flor', 'b2', 480, 300, 1.350)}</g>
   <g transform="translate(236 -4) scale(1.250) rotate(12 50 50)"><circle cx="53" cy="55" r="33" fill="#000" opacity=".2"/><circle cx="50" cy="50" r="33" fill="#fffdf8"/><circle cx="50" cy="50" r="30" fill="none" stroke="#1d5fae" stroke-width="2"/>${FOOD.cafe}</g>
   <g transform="translate(206 396) scale(1.150)">${FOOD.domino}</g><g transform="translate(318 408) scale(1.050) rotate(30 50 50)">${FOOD.limon}</g><g transform="translate(392 -8) scale(.900) rotate(-20 50 50)">${FOOD.chile}</g>
-  ${bubble(18, 214, 176, '¿Con azúcar?', false, '#fffdf8', '#231621')}${bubble(404, 238, 216, 'No, así está bien.', true, '#ffd23f', '#231621')}</svg>`;
-}
+  ${bubble(18, 214, 176, '¿Con azúcar?', false, '#fffdf8', '#231621')}${bubble(404, 238, 216, 'No, así está bien.', true, '#ffd23f', '#231621')}` } };

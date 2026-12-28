@@ -1,16 +1,20 @@
 'use strict';
-/* Sobremesa. The course itself lives in data/<language>/, made from course/<language>/*.txt by tools/build.py. */
+/* Sobremesa. The courses live in data/<language>/, made from course/<language>/*.txt by tools/build.py.
+   What differs between languages is in langs.js; the pictures are in art.js and art-ru.js. */
 {
-const LANG = 'es', LOCALE = 'es-MX', LANG_NAME = 'Spanish';
+let LANG = 'es', X = LANGS.es;
 const HOSTED = !window.claude?.use && !/claude/i.test(location.hostname);
 const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/* Russian text carries stress marks. mk() takes them out when the learner has switched them off. */
+const bare = s => String(s).replace(STRESS, '');
+const mk = s => LANG === 'ru' && G.stress === false ? bare(s) : String(s);
+const esc = s => mk(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const h = html => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const use = n => window.claude?.use ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
-const DARKTEXT = { a1: 1, a2: 1 };
+const dark = lv => X.light.includes(lv), cloth = k => CLOTH[LANG][k];
 const PASS = 75;
 
 const I = {
@@ -20,30 +24,33 @@ const I = {
 };
 
 /* ---------- Saved progress: this browser first, then the viewer's private record when signed in ---------- */
-const KEY = 'sobremesa-' + LANG;
-const blank = () => ({ v: 1, reset: 0, done: {}, cp: {}, cards: {}, days: [], at: null, prefs: {} });
+const store = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); localStorage.setItem(k, JSON.stringify(v)); } catch {} return null; };
+/* Choices that hold for every language: which course, colours, speed, what is shown under a line. */
+const G = store('sobremesa-prefs') || {};
+const keep = () => store('sobremesa-prefs', G);
+const KEY = () => 'sobremesa-' + LANG;
+const blank = () => ({ v: 1, reset: 0, done: {}, cp: {}, cards: {}, days: [], abc: [], from: null, at: null });
 let S = blank();
-try { S = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch {}
-let remote = null, saving = false, again = false;
+let cloud = null, saving = false, again = false;
 function merge(a, b) {
   if ((a.reset || 0) !== (b.reset || 0)) return (a.reset || 0) > (b.reset || 0) ? a : b;
-  const o = { ...blank(), ...a, reset: a.reset || 0 };
+  const o = { ...blank(), ...a, reset: a.reset || 0, from: a.from || b.from || null };
   o.done = { ...b.done }; for (const k in a.done) if (!o.done[k] || a.done[k].t >= o.done[k].t) o.done[k] = a.done[k];
   o.cp = { ...b.cp }; for (const k in a.cp) o.cp[k] = Math.max(o.cp[k] || 0, a.cp[k]);
   o.cards = { ...b.cards }; for (const k in a.cards) if (!o.cards[k] || a.cards[k][2] >= o.cards[k][2]) o.cards[k] = a.cards[k];
-  o.days = [...new Set([...(b.days || []), ...(a.days || [])])].sort().slice(-400);
+  for (const k of ['days', 'abc']) o[k] = [...new Set([...(b[k] || []), ...(a[k] || [])])].sort().slice(-400);
   return o;
 }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} push(); }
+function save() { store(KEY(), S); push(); }
 async function push() {
-  if (!remote) return;
+  if (!cloud) return;
   if (saving) { again = true; return; }
   saving = true;
+  const k = KEY();
   try {
-    const snap = await remote.get();
-    if (snap.exists) S = merge(S, snap.data());
-    await remote.set({ ...S, at: null });
-    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {}
+    const doc = cloud(k), snap = await doc.get(), all = snap.exists ? merge(store(k) || S, snap.data()) : store(k) || S;
+    await doc.set({ ...all, at: null });
+    if (k === KEY()) { S = merge(S, all); store(k, S); } else store(k, all);
   } catch {}
   saving = false;
   if (again) { again = false; push(); }
@@ -52,8 +59,8 @@ async function push() {
   const [db, user] = await Promise.all([use('db'), use('user')]);
   const id = db && user && await user.id().catch(() => null);
   if (!id) return;
-  remote = db.doc(`data/users/${id}/${KEY}`);
-  await push(); if (outline.length && !L) home();
+  cloud = k => db.doc(`data/users/${id}/${k}`);
+  await push(); if (outline.length && !L && !view) home();
 })();
 function streak() {
   const have = new Set(S.days), d = new Date(); let n = 0;
@@ -71,16 +78,16 @@ function grade(key, ok) {
 }
 
 /* ---------- Course data ---------- */
-let outline = []; const levels = {};
+let outline = []; let levels = {};
 const getJSON = async u => { const r = await fetch(u); if (!r.ok) throw Error(u); return r.json(); };
-const level = id => levels[id] ??= getJSON(`data/${LANG}/${id}.json`).catch(e => { delete levels[id]; throw e; });
+const level = id => levels[id] ??= getJSON(`data/${LANG}/${id}.json`).catch(e => { levels = { ...levels }; delete levels[id]; throw e; });
 const lesson = async id => (await level(id.slice(0, 2))).find(l => l.id === id);
 const allLessons = () => outline.flatMap(v => v.lessons.map(l => ({ ...l, lv: v.id })));
-/* Passing a checkpoint counts for every level below it, so people can skip ahead. */
-const nextUp = () => { const top = outline.reduce((m, v, i) => S.cp[v.id] >= PASS ? i : m, -1); return outline.slice(top + 1).flatMap(v => v.lessons.map(l => ({ ...l, lv: v.id }))).find(l => l.cp || !S.done[l.id]); };
+/* Passing a checkpoint, or being placed by the level finder, counts for every level below, so people can skip ahead. */
+const nextUp = () => { const top = outline.reduce((m, v, i) => S.cp[v.id] >= PASS ? i : m, Math.max(0, outline.findIndex(v => v.id === S.from)) - 1); return outline.slice(top + 1).flatMap(v => v.lessons.map(l => ({ ...l, lv: v.id }))).find(l => l.cp || !S.done[l.id]); };
 
 /* ---------- Sound ---------- */
-const files = {}, player = new Audio(); let stopNow = null;
+let files = {}; const player = new Audio(); let stopNow = null;
 const sound = l => files[l.id] ??= fetch(`audio/${LANG}/${l.id}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { delete files[l.id]; return null; });
 function hush() { player.pause(); if (stopNow) { stopNow(false); stopNow = null; } tts?.stop?.(); try { speechSynthesis.cancel(); } catch {} }
 /* Resolves true when the clip has been heard, false when it was stopped or can't play. */
@@ -92,13 +99,13 @@ async function clip(l, n, text) {
   if (!buf) return text ? Promise.race([gone, browserVoice(text)]) : false;
   const [o, len] = l.clips[n], url = URL.createObjectURL(new Blob([buf.slice(o, o + len)], { type: 'audio/mpeg' }));
   const ended = new Promise(r => { player.onended = () => r(true); player.onerror = () => r(false); });
-  player.src = url; player.preservesPitch = true; player.playbackRate = S.prefs.slow ? .75 : 1;
+  player.src = url; player.preservesPitch = true; player.playbackRate = G.slow ? .75 : 1;
   try { await player.play(); } catch { URL.revokeObjectURL(url); return false; }
   const ok = await Promise.race([ended, gone]); URL.revokeObjectURL(url); return ok;
 }
 function browserVoice(text) {
   if (!window.speechSynthesis || !HOSTED) return Promise.resolve(false);
-  return new Promise(r => { const u = new SpeechSynthesisUtterance(text); u.lang = LOCALE; u.rate = S.prefs.slow ? .75 : .95; u.onend = () => r(true); u.onerror = () => r(false); speechSynthesis.speak(u); });
+  return new Promise(r => { const u = new SpeechSynthesisUtterance(bare(text)); u.lang = X.locale; u.rate = G.slow ? .75 : .95; u.onend = () => r(true); u.onerror = () => r(false); speechSynthesis.speak(u); });
 }
 let ac; function clink(ok) {
   try {
@@ -125,7 +132,7 @@ function wireMic(btn, onText, onEnd) {
       dict.start({ language: LANG }).catch(e => { off.forEach(f => f()); stop = null; btn.classList.remove('live'); if (e?.code === 'not_granted' || e?.code === 'unavailable') { dict = null; btn.remove(); } if (e?.code !== 'dismissed' && e?.code !== 'stopped') toast('The microphone isn’t available. Type your answer instead.'); });
       stop = () => dict?.stop();
     } else {
-      const r = new Rec(); r.lang = LOCALE; r.interimResults = true;
+      const r = new Rec(); r.lang = X.locale; r.interimResults = true;
       r.onresult = e => { base = [...e.results].map(x => x[0].transcript).join(' '); onText(base.trim()); };
       r.onend = end; r.onerror = e => { if (e.error === 'not-allowed') toast('Your browser is blocking the microphone. Allow it for this site, or type instead.'); };
       r.start(); stop = () => r.stop();
@@ -136,8 +143,8 @@ function wireMic(btn, onText, onEnd) {
 function toast(t) { document.querySelectorAll('.toast').forEach(e => e.remove()); const e = h(`<div class="toast" role="status">${esc(t)}</div>`); document.body.append(e); setTimeout(() => e.remove(), 4500); }
 
 /* ---------- Comparing answers ---------- */
-const flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-const letters = s => s.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
+const flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
+const letters = s => bare(s).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
 function like(a, b) {
   if (a === b) return 1; if (!a || !b) return 0;
   let p = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -146,42 +153,156 @@ function like(a, b) {
 }
 const best = (said, list) => list.map(x => ({ x, r: like(flat(said), flat(x)) })).sort((a, b) => b.r - a.r)[0];
 
+/* ---------- Language, colours, addresses ---------- */
+const go = path => { const to = `#${LANG}/${path}`; if (location.hash === to) route(); else location.hash = to; };
+const wear = k => { const v = cloth(k); return `background-color:${v.c};background-image:${v.p};background-size:${v.s}px`; };
+const wearAttr = k => wear(k).replace(/"/g, '&quot;');
+function paint() {
+  const r = document.documentElement; r.dataset.lang = LANG;
+  if (G.theme) r.dataset.theme = G.theme; else if (r.dataset.own) delete r.dataset.theme;
+  if (G.theme) r.dataset.own = 1; else delete r.dataset.own;
+}
+/* Switches course. Each language keeps its own progress. */
+async function setLang(l) {
+  if (l === LANG && outline.length) return true;
+  hush(); LANG = l; X = LANGS[l]; KITCHEN = l; G.lang = l; keep(); paint();
+  S = { ...blank(), ...store(KEY()) }; levels = {}; files = {}; outline = [];
+  $('#table').innerHTML = heroTable(); $('#top').style.cssText = wear('hero');
+  try { const o = await getJSON(`data/${l}/outline.json`); if (l !== LANG) return false; outline = o; }
+  catch { $('#course').innerHTML = '<p class="loading">The course didn’t load. Check your connection and reload the page.</p>'; return false; }
+  push(); return true;
+}
+
 /* ---------- Home ---------- */
-const clothCSS = k => `background-color:${CLOTH[k].c};background-image:${CLOTH[k].p};background-size:${CLOTH[k].s}px`;
+const isDone = l => l.cp ? S.cp[l.lv] >= PASS : !!S.done[l.id];
+function navBar() {
+  const d = due().length, on = view || 'course';
+  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['phrases', 'Phrases'], ['grammar', 'Grammar'], ['radio', 'Radio'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
+  $('#links').innerHTML = links.map(([k, t]) => `<a href="#${LANG}/${k === 'course' ? '' : k}"${on === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
+  $('#lang').textContent = X.own; $('#lang').lang = LANG;
+}
+function week() {
+  const names = ['S', 'M', 'T', 'W', 'T', 'F', 'S'], out = [], st = streak();
+  if (!S.days.length) return '';
+  for (let i = 6; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const y = S.days.includes(today(d)); out.push(`<span class="${y ? 'ate' : ''}${i ? '' : ' now'}"><i></i>${names[d.getDay()]}</span>`); }
+  return `<div class="week" role="img" aria-label="${st} day${st === 1 ? '' : 's'} in a row">${out.join('')}</div><p class="hint">${st > 1 ? `${st} days in a row at the table.` : st ? 'You’ve been to the table today or yesterday. Come back tomorrow to start a streak.' : 'Your chair is still here. One lesson restarts your streak.'}</p>`;
+}
 function home() {
-  const n = nextUp(), list = allLessons(), done = list.filter(l => l.cp ? S.cp[l.lv] >= PASS : S.done[l.id]).length, d = due().length, st = streak();
-  $('#top').style.cssText = clothCSS('hero');
-  if (!$('#table').firstChild) $('#table').innerHTML = heroTable();
-  $('#stats').innerHTML = (st ? `<span>${st} day${st > 1 ? 's' : ''} in a row</span>` : '') + (Object.keys(S.cards).length ? `<button id="review">Leftovers${d ? ` (${d})` : ''}</button>` : '');
-  if ($('#review')) $('#review').onclick = () => location.hash = 'leftovers';
-  $('#resume').innerHTML = n
-    ? `<a class="btn sun" href="#${n.id}">${done ? 'Continue' : 'Start the first lesson'}</a><span class="hint">${done ? `Next: ${esc(n.title)}` : 'Know some Spanish already? Take a checkpoint and skip ahead.'}</span>`
-    : `<p>You’ve passed the last checkpoint. The table is yours.</p>`;
-  $('#levels').innerHTML = outline.map(v => { const f = v.lessons.filter(l => l.cp ? S.cp[v.id] >= PASS : S.done[l.id]).length, w = S.cp[v.id] >= PASS ? 100 : f / v.lessons.length * 100; return `<a href="#${v.id}" class="${DARKTEXT[v.id] ? 'dark' : ''}" style="background:${CLOTH[v.id].c}" aria-label="${v.code}, ${esc(v.name)}, ${Math.round(w)} percent done">${v.code}<i style="width:${w}%"></i></a>`; }).join('');
-  $('#course').innerHTML = outline.map(v => {
+  const n = nextUp(), done = allLessons().filter(isDone).length;
+  navBar(); $('#page').hidden = true; $('#course').hidden = $('#levels').hidden = $('#hero').hidden = false;
+  $('#head').textContent = X.head; $('#pitch').textContent = X.pitch; $('#fine').textContent = X.fine;
+  $('#resume').innerHTML = (n
+    ? `<a class="btn sun" href="#${LANG}/${n.id}">${done ? 'Continue' : 'Start the first lesson'}</a>${done ? `<span class="hint">Next: <span lang="${LANG}">${esc(n.title)}</span></span>` : `<span class="hint">${X.guess} <a href="#${LANG}/level">Find your level</a></span>`}`
+    : '<p>You’ve passed the last checkpoint. The table is yours.</p>') + week();
+  $('#levels').innerHTML = outline.map(v => { const f = v.lessons.filter(l => isDone({ ...l, lv: v.id })).length, w = S.cp[v.id] >= PASS ? 100 : f / v.lessons.length * 100; return `<a href="#${LANG}/${v.id}" data-lv="${v.id}" class="${dark(v.id) ? 'dark' : ''}" style="background:${cloth(v.id).c}" aria-label="${v.code}, ${esc(v.name)}, ${Math.round(w)} percent done">${v.code}<i style="width:${w}%"></i></a>`; }).join('');
+  const cast = done < 3 ? `<section class="cast"><div class="wrap"><h2>Who you’ll be talking to</h2><ul>${X.cast.map(([w, name, line]) => `<li>${face(w, name)}<b lang="${LANG}">${esc(name)}</b><span>${esc(line)}</span></li>`).join('')}</ul></div></section>` : '';
+  const abc = LANG === 'ru' && S.abc.length < 7 ? `<a class="slate" href="#ru/abc"><span class="glyphs" lang="ru" aria-hidden="true">Жя</span><span><b>${S.abc.length ? 'Finish the alphabet' : 'New to Cyrillic? Read it first'}</b><span>${S.abc.length ? `${S.abc.length} of 7 sittings done` : 'Seven short sittings, and every lesson after gets easier'}</span></span></a>` : '';
+  $('#course').innerHTML = cast + outline.map(v => {
     const cp = v.lessons.find(l => l.cp), sc = S.cp[v.id];
-    return `<section class="cloth" id="${v.id}" style="--c:${CLOTH[v.id].c};${clothCSS(v.id).replace(/"/g, '&quot;')}"><div class="wrap">
-      <div class="card"><span class="big">${v.code}</span><h2>${esc(v.name)}</h2><p>${esc(v.blurb)}</p></div>
+    return `<section class="cloth${dark(v.id) ? ' dark' : ''}" id="${v.id}" style="--c:${cloth(v.id).c};${wearAttr(v.id)}"><div class="wrap">
+      <div class="card"><span class="big">${v.code}</span><h2>${esc(v.name)}</h2><p>${esc(v.blurb)}</p></div>${v.id === 'a1' ? abc : ''}
       <ul class="plates">${v.lessons.filter(l => !l.cp).map(l => { const nx = n?.id === l.id; return `<li><button class="lesson${nx ? ' next' : ''}" data-id="${l.id}">${plate(l.art, v.id, S.done[l.id])}<span class="tag"><b lang="${LANG}">${esc(l.title)}</b><span>${nx ? 'Start here' : esc(l.sub)}</span></span></button></li>`; }).join('')}</ul>
       <div class="check">${platter(v.id)}<div class="note">${sc >= PASS ? `<span class="stamp">${v.code} passed, ${sc}%</span>` : ''}<h3>${v.code} checkpoint: <span lang="${LANG}">${esc(cp.title)}</span></h3><p>${esc(cp.sub)}. Pass it and you can:</p><ul>${cp.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul><button class="btn" data-id="${cp.id}">${sc >= PASS ? 'Take it again' : sc != null ? `Try again (last time ${sc}%)` : 'Take the checkpoint'}</button></div></div>
     </div></section>`;
   }).join('');
-  $('#course').querySelectorAll('[data-id]').forEach(b => b.onclick = () => location.hash = b.dataset.id);
+  $('#course').querySelectorAll('[data-id]').forEach(b => b.onclick = () => { const id = b.dataset.id; if (S.done[id]) again4(id); else go(id); });
   spy.disconnect(); document.querySelectorAll('.cloth').forEach(s => spy.observe(s));
 }
-const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.levels a').forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
-$('#reset').onclick = e => {
-  if (e.target.dataset.sure) { S = { ...blank(), reset: Date.now() }; save(); home(); e.target.textContent = 'Start the course over'; delete e.target.dataset.sure; scrollTo(0, 0); }
-  else { e.target.dataset.sure = 1; e.target.textContent = 'This clears all your progress. Press again to confirm.'; }
-};
+
+/* ---------- Small windows: a finished plate, and settings ---------- */
+function pop(html, label) {
+  document.querySelectorAll('dialog').forEach(d => d.remove());
+  const d = h(`<dialog aria-label="${esc(label)}"><button class="shut" aria-label="Close">${I.x}</button>${html}</dialog>`);
+  document.body.append(d); d.onclick = e => { if (e.target === d) d.close(); }; d.onclose = () => d.remove(); d.querySelector('.shut').onclick = () => d.close();
+  d.showModal(); return d;
+}
+function again4(id) {
+  const l = allLessons().find(x => x.id === id);
+  const d = pop(`<div class="again">${plate(l.art, l.lv)}<div><h2 lang="${LANG}">${esc(l.title)}</h2><p>${esc(l.sub)}</p></div></div><div class="opts">
+    <button class="opt" data-k="role"><span>Role play only<small>Straight to your side of the conversation</small></span></button>
+    <button class="opt" data-k="listen"><span>Just listen<small>Hear the scene again, hands free</small></span></button>
+    ${sample ? '<button class="opt" data-k="talk"><span>Talk with Claude<small>The same situation without a script</small></span></button>' : ''}
+    <button class="opt" data-k="full"><span>Do the whole lesson again<small>Every exercise from the start</small></span></button></div>`, l.title);
+  d.querySelectorAll('[data-k]').forEach(b => b.onclick = async () => { const k = b.dataset.k; d.close(); if (k === 'talk') { try { talkTo(await lesson(id)); } catch { toast('That lesson didn’t load. Check your connection and try again.'); } } else go({ role: 'role-', listen: 'listen-', full: '' }[k] + id); });
+}
+function settings() {
+  const seg = (k, name, opts, now) => `<fieldset><legend>${name}</legend><div class="seg">${opts.map(([v, t]) => `<label><input type="radio" name="${k}" value="${v}"${String(now) === String(v) ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset>`;
+  const d = pop(`<h2>Settings</h2>
+    ${seg('theme', 'Colours', [['', 'Match device'], ['light', 'Light'], ['dark', 'Dark']], G.theme || '')}
+    ${seg('slow', 'Voices', [['', 'Normal speed'], ['1', 'Slower']], G.slow ? 1 : '')}
+    ${seg('en', 'English under each line', [['auto', 'A1 and A2 only'], ['1', 'Always'], ['', 'Never']], G.en == null ? 'auto' : G.en ? 1 : '')}
+    ${LANG === 'ru' ? seg('stress', 'Stress marks (до́ма)', [['1', 'Show'], ['', 'Hide']], G.stress === false ? '' : 1) + seg('lat', 'English spelling of the sounds (dóma)', [['auto', 'A1 only'], ['1', 'Always'], ['', 'Never']], G.lat == null ? 'auto' : G.lat ? 1 : '') : ''}
+    <button class="plain" id="reset">Clear my ${X.name} progress</button>`, 'Settings');
+  d.addEventListener('change', e => { const { name, value } = e.target; if (value === 'auto') delete G[name]; else G[name] = name === 'theme' ? value : !!value; keep(); paint(); if (view) route(); else home(); });
+  d.querySelector('#reset').onclick = e => {
+    if (e.target.dataset.sure) { S = { ...blank(), reset: Date.now() }; save(); d.close(); home(); scrollTo(0, 0); toast(`Your ${X.name} progress is cleared.`); }
+    else { e.target.dataset.sure = 1; e.target.textContent = `This clears every ${X.name} lesson you’ve finished. Press again to confirm.`; }
+  };
+}
+$('#gear').onclick = settings; $('#lang').onclick = () => { location.hash = 'languages'; };
+
+/* ---------- Pages beside the course ---------- */
+let view = null;
+function page(name, html) {
+  view = name; $('#hero').hidden = $('#course').hidden = $('#levels').hidden = true; navBar(); $('#fine').textContent = X.fine;
+  const p = $('#page'); p.hidden = false; p.className = 'page ' + name; p.innerHTML = `<div class="wrap">${html}</div>`; scrollTo(0, 0); return p;
+}
+const wholeCourse = () => Promise.all(outline.map(v => level(v.id)));
+const speak1 = async (b, l, a, text) => { document.querySelectorAll('.sound.on').forEach(x => x.classList.remove('on')); b.classList.add('on'); await clip(l, a, text); b.classList.remove('on'); };
+const offline = () => page(view || 'phrases', '<h1>This page didn’t load</h1><p class="lead">Check your connection and try again.</p>');
+
+/* Every phrase in the course, searchable in both languages. */
+async function phrases() {
+  const at = run, p = page('phrases', `<h1>Phrases</h1><p class="lead">All the phrases the lessons teach. Search also looks through every line in the scenes. Add a phrase to Leftovers and it’ll come back for practice.</p><div class="find"><input type="search" id="q" placeholder="Search ${X.name} or English" aria-label="Search the phrases"><label class="tick"><input type="checkbox" id="mine"> Only lessons I’ve done</label></div><div id="out"><p class="loading">Fetching the phrases…</p></div>`);
+  let all; try { all = await wholeCourse(); } catch { return offline(); }
+  if (at !== run || view !== 'phrases') return;
+  const rows = all.flatMap((ls, i) => ls.filter(l => !l.cp).flatMap(l => l.ph.map((ph, n) => ({ l, ph, n, lv: outline[i], hay: ' ' + flat(ph.es + ' ' + ph.en) }))));
+  /* A search also looks through everything said in the scenes. */
+  const taught = new Set(rows.map(r => flat(r.ph.es))); all.forEach((ls, i) => ls.forEach(l => l.dlg.forEach(d => { if (!taught.has(flat(d.es))) rows.push({ l, ph: { ...d, note: `${d.n}, in “${l.title}”` }, n: -1, lv: outline[i], hay: ' ' + flat(d.es + ' ' + d.en) }); })));
+  const out = p.querySelector('#out'), draw = () => {
+    const q = flat(p.querySelector('#q').value), mine = p.querySelector('#mine').checked, hit = rows.filter(r => (q ? q.split(' ').every(w => r.hay.includes(' ' + w)) : r.n >= 0) && (!mine || S.done[r.l.id]));
+    out.innerHTML = hit.length ? outline.map(v => { const rs = hit.filter(r => r.lv === v); return rs.length ? `<details${q || mine || v.id === (nextUp()?.lv || 'a1') ? ' open' : ''}><summary style="--c:${cloth(v.id).c}" class="${dark(v.id) ? 'dark' : ''}"><b>${v.code}</b> ${esc(v.name)} <span>${rs.length} ${q ? (rs.length === 1 ? 'match' : 'matches') : 'phrases'}</span></summary><ul class="moves">${rs.map(r => `<li data-i="${rows.indexOf(r)}"><button class="sound" aria-label="Play: ${esc(r.ph.es)}">${I.play}</button><div><b lang="${LANG}">${esc(r.ph.es)}</b><span>${esc(r.ph.en)}</span><p>${esc(r.ph.note)}</p></div>${r.n < 0 ? '' : `<button class="chip add" aria-pressed="${!!S.cards[`${r.l.id}:${r.n}`]}">${S.cards[`${r.l.id}:${r.n}`] ? 'In Leftovers' : 'Add'}</button>`}</li>`).join('')}</ul></details>` : ''; }).join('')
+      : `<p class="lead">${mine && !q ? 'You haven’t finished a lesson yet. Your phrases will collect here as you do.' : 'No phrase matches that. Try a shorter word.'}</p>`;
+  };
+  p.querySelector('#q').oninput = draw; p.querySelector('#mine').onchange = draw; draw();
+  out.onclick = e => {
+    const li = e.target.closest('li'), b = e.target.closest('button'); if (!li || !b) return; const r = rows[li.dataset.i];
+    if (b.classList.contains('sound')) return speak1(b, r.l, r.ph.a, r.ph.es);
+    const k = `${r.l.id}:${r.n}`; if (S.cards[k]) return toast('That one is already in Leftovers.');
+    S.cards[k] = [0, Date.now(), Date.now()]; save(); navBar(); b.textContent = 'In Leftovers'; b.setAttribute('aria-pressed', true);
+  };
+}
+
+/* The tip from every lesson, gathered into one short grammar book. */
+async function grammar() {
+  const at = run, p = page('grammar', `<h1>Grammar</h1><p class="lead">One idea from each lesson, in the order you meet them.</p><div class="find"><input type="search" id="q" placeholder="Search the notes" aria-label="Search the grammar notes"></div><div id="out"><p class="loading">Fetching the notes…</p></div>`);
+  let all; try { all = await wholeCourse(); } catch { return offline(); }
+  if (at !== run || view !== 'grammar') return;
+  const draw = () => {
+    const q = flat(p.querySelector('#q').value);
+    const html = outline.map((v, i) => { const ls = all[i].filter(l => !l.cp && l.tip && (!q || flat(l.tip.t + ' ' + l.tip.x).includes(q))); return ls.length ? `<h2 class="lvh"><b style="--c:${cloth(v.id).c}" class="${dark(v.id) ? 'dark' : ''}">${v.code}</b>${esc(v.name)}</h2><div class="notes">${ls.map(l => `<article><h3>${esc(l.tip.t)}</h3><p>${esc(l.tip.x)}</p><a href="#${LANG}/${l.id}">Lesson: <span lang="${LANG}">${esc(l.title)}</span></a></article>`).join('')}</div>` : ''; }).join('');
+    p.querySelector('#out').innerHTML = html || '<p class="lead">No note mentions that. Try a shorter word.</p>';
+  };
+  p.querySelector('#q').oninput = draw; draw();
+}
+
+/* The first thing a new visitor sees: which table to sit at. */
+function languages() {
+  view = 'languages'; if (!P.hidden) close(); view = 'languages';
+  const was = KITCHEN, half = k => { KITCHEN = k; const c = CLOTH[k].hero, v = LANGS[k], s = store('sobremesa-' + k), n = Object.keys(s?.done || {}).length; return `<button data-l="${k}" style="--c:${c.c};background-color:${c.c};background-image:${c.p.replace(/"/g, '&quot;')};background-size:${c.s}px"><span class="tbl">${heroTable()}</span><span class="lab"><b lang="${k}">${v.own}</b><strong>${v.name}</strong><span>${esc(v.pick)}</span><em>${n ? `${n} of 60 lessons done` : 'Start here'}</em></span></button>`; };
+  const e = h(`<div id="pick2"><h1>Pull up a chair. Which language?</h1><div>${half('es')}${half('ru')}</div></div>`); KITCHEN = was;
+  document.querySelector('#pick2')?.remove(); document.body.append(e); document.body.classList.add('busy');
+  e.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { location.hash = b.dataset.l + '/'; }); e.querySelector('button').focus({ preventScroll: true });
+}
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.levels a').forEach(a => a.dataset.lv === e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
 
 /* ---------- Lesson player ---------- */
-let L = null, steps = [], at = 0, run = 0, tally = [], from = null;
+let L = null, steps = [], at = 0, run = 0, tally = [], from = null, began = 0, mode = null;
 const P = $('#player');
 function frame(lv, label) {
-  P.innerHTML = `<div class="bar" style="background:${CLOTH[lv].c}"><button aria-label="Close and go back to the table">${I.x}</button><div class="track" role="progressbar" aria-label="Lesson progress"><i></i></div><span class="who">${esc(label)}</span></div><div class="stage"><div class="sheet"></div></div><div class="act"><div></div></div>`;
-  P.querySelector('.bar button').onclick = () => { location.hash = lv; };
-  P.hidden = false; document.body.classList.add('busy');
+  P.innerHTML = `<div class="bar" style="background:${cloth(lv).c}"><button aria-label="Close and go back to the table">${I.x}</button><div class="track" role="progressbar" aria-label="Lesson progress"><i></i></div><span class="who">${esc(label)}</span></div><div class="stage"><div class="sheet"></div></div><div class="act"><div></div></div>`;
+  P.querySelector('.bar button').onclick = () => { go(from || lv); };
+  latMark(); P.hidden = false; document.body.classList.add('busy');
 }
 const sheet = () => P.querySelector('.sheet'), act = () => P.querySelector('.act');
 function foot(html, cls = '') { act().className = 'act ' + cls; act().firstElementChild.innerHTML = html; return act(); }
@@ -190,33 +311,33 @@ function primary(label, fn, extra = '', cls = '', off = false) {
   b.onclick = fn; return b;
 }
 const down = () => { const s = P.querySelector('.stage'); s.scrollTo({ top: s.scrollHeight, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
-function close() { run++; hush(); L = null; P.hidden = true; P.innerHTML = ''; document.body.classList.remove('busy'); home(); }
+function close() { run++; hush(); L = null; P.hidden = true; P.innerHTML = ''; document.body.classList.remove('busy'); if (outline.length) home(); }
 
-async function open(id) {
+async function open(id, only = null) {
   const me = ++run; let l;
   try { l = await lesson(id); } catch { toast('That lesson didn’t load. Check your connection and try again.'); return; }
   if (!l || me !== run) return;
-  L = l; from = null; tally = []; sound(l);
-  steps = l.cp ? await checkpointSteps(l) : lessonSteps(l);
+  L = l; from = null; mode = only; tally = []; began = Date.now(); sound(l);
+  steps = only === 'role' ? [{ k: 'role' }, { k: 'end' }] : l.cp ? await checkpointSteps(l) : lessonSteps(l);
   if (me !== run) return;
   frame(id.slice(0, 2), l.cp ? l.id.slice(0, 2).toUpperCase() + ' checkpoint' : l.title);
-  at = !l.cp && S.at?.id === id && S.at.i < steps.length - 1 ? S.at.i : 0;
+  at = !l.cp && !only && S.at?.id === id && S.at.i < steps.length - 1 ? S.at.i : 0;
   show();
 }
 function lessonSteps(l) {
   const b = l.dlg.filter(d => d.build);
-  return [{ k: 'intro' }, { k: 'dlg' }, ...l.q.map(q => ({ k: 'ask', q })), { k: 'moves' }, { k: 'pairs' }, { k: 'tip' },
+  return [{ k: 'intro' }, { k: 'dlg' }, ...l.q.map(q => ({ k: 'ask', q })), { k: 'moves' }, { k: 'pairs' }, ...(canMic() ? [{ k: 'echo', p: l.ph[1] }] : []), { k: 'tip' },
     { k: 'gap', g: l.gap[0] }, { k: 'build', d: b[0] }, { k: 'hear', p: l.ph[0] }, { k: 'gap', g: l.gap[1] }, { k: 'say', s: l.say[0] },
-    { k: 'build', d: b[1] }, { k: 'hear', p: l.ph[3] }, { k: 'gap', g: l.gap[2] }, { k: 'say', s: l.say[1] }, { k: 'role' }, { k: 'end' }];
+    { k: 'order' }, { k: 'build', d: b[1] }, { k: 'dict', p: l.ph[3] || l.ph[2] }, { k: 'gap', g: l.gap[2] }, { k: 'say', s: l.say[1] }, { k: 'role' }, { k: 'end' }].filter(x => x.k !== 'build' || x.d);
 }
 async function checkpointSteps(l) {
   const others = (await level(l.id.slice(0, 2))).filter(x => !x.cp), pick = shuffle(others);
-  const mix = [...pick.slice(0, 4).map(x => ({ k: 'gap', g: shuffle(x.gap)[0], l: x })), ...pick.slice(4, 7).map(x => ({ k: 'hear', p: shuffle(x.ph)[0], l: x })), ...pick.slice(7, 9).map(x => ({ k: 'build', d: shuffle(x.dlg.filter(d => d.build))[0], l: x }))];
+  const mix = [...pick.slice(0, 4).map(x => ({ k: 'gap', g: shuffle(x.gap)[0], l: x })), ...pick.slice(4, 7).map((x, i) => ({ k: i % 2 ? 'dict' : 'hear', p: shuffle(x.ph)[0], l: x })), ...pick.slice(7, 9).map(x => ({ k: 'build', d: shuffle(x.dlg.filter(d => d.build))[0], l: x }))];
   return [{ k: 'intro' }, { k: 'dlg' }, ...l.q.map(q => ({ k: 'ask', q })), ...shuffle(mix), { k: 'role' }, { k: 'result' }];
 }
 function show() {
   hush(); const s = steps[at], me = ++run;
-  if (!L.cp && s.k !== 'end') { S.at = { id: L.id, i: s.again ? S.at?.i || 0 : at }; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
+  if (!L.cp && !mode && s.k !== 'end') { S.at = { id: L.id, i: s.again ? S.at?.i || 0 : at }; store(KEY(), S); }
   P.querySelector('.track i').style.width = at / (steps.length - 1) * 100 + '%';
   P.querySelector('.track').setAttribute('aria-valuenow', Math.round(at / (steps.length - 1) * 100));
   sheet().className = 'sheet'; sheet().innerHTML = ''; foot(''); P.querySelector('.stage').scrollTop = 0;
@@ -230,21 +351,33 @@ function verdict(ok, title, text, s, extra = '') {
   const b = primary('Continue', next, `<div class="verdict" role="status"><b>${esc(title)}</b>${text ? `<span>${esc(text)}</span>` : ''}</div>${extra}`, ok ? 'yes' : 'no');
   b.focus({ preventScroll: true }); return b;
 }
-const yes = () => ['Eso es.', 'Muy bien.', 'Perfecto.', 'Así es.', '¡Eso!'][Math.floor(Math.random() * 5)];
+const yes = () => X.yes[Math.floor(Math.random() * X.yes.length)];
 const soundBtn = (label = 'Play') => `<button class="sound" aria-label="${label}">${I.play}</button>`;
 const againNote = s => s.again ? '<p class="lead">One more time.</p>' : '';
 
+/* The rough English spelling under a Russian line. Shown for A1 unless the learner chooses otherwise. */
+const latOn = () => LANG === 'ru' && (G.lat ?? L?.id?.startsWith('a1') ?? false);
+const sounds = t => LANG === 'ru' ? `<i class="lat">${esc(soundsLike(t))}</i>` : '';
+const latMark = () => P.classList.toggle('lat-on', !!latOn());
 function bubble(d, l, hidden) {
   const me = d.w === 'T';
-  const e = h(`<div class="line${me ? ' me' : ''}"><span class="nm">${esc(d.n)}</span>${face(d.w, d.n)}<button class="bub">${hidden ? `<span class="wave" aria-label="Listen">${'<i></i>'.repeat(9)}</span>` : `<span lang="${LANG}">${esc(d.es)}</span><small>${esc(d.en || '')}</small>`}</button></div>`);
+  const e = h(`<div class="line${me ? ' me' : ''}"><span class="nm">${esc(d.n)}</span>${face(d.w, d.n)}<button class="bub">${hidden ? `<span class="wave" aria-label="Listen">${'<i></i>'.repeat(9)}</span>` : `<span lang="${LANG}">${esc(d.es)}</span>${sounds(d.es)}<small>${esc(d.en || '')}</small>`}</button></div>`);
   const b = e.querySelector('.bub');
   e.play = async () => { b.classList.add('on'); const r = await clip(l, d.a, d.es); b.classList.remove('on'); return r; };
-  b.onclick = () => { if (!hidden && d.en) b.classList.toggle('open'); e.play(); };
+  b.onclick = () => {
+    if (!hidden && d.en) { b.classList.toggle('open'); if (sample && l.dlg && !e.querySelector('.why')) { const y = h('<button class="why">Explain this line</button>'); y.onclick = () => explain(y, d, l); e.append(y); } }
+    e.play();
+  };
   return e;
+}
+async function explain(btn, d, l) {
+  const out = h('<p class="why-out" role="status">Claude is reading the line…</p>'); btn.replaceWith(out);
+  try { const r = await sample(`You are a clear, friendly ${X.name} teacher (${X.persona}). In the scene "${bare(l.title)}" (${bare(l.scene)}), ${bare(d.n)} says: "${bare(d.es)}" (${d.en}). For an English-speaking learner at level ${l.id.slice(0, 2).toUpperCase()}, explain in at most three short sentences what each tricky word or ending is doing and when people really say this. Quote ${X.name} in “”. Plain text, no greeting, no markdown.`); out.textContent = r.text; }
+  catch { out.textContent = 'Claude couldn’t answer just now.'; }
 }
 function options(host, list, right, onPick) {
   const box = h('<div class="opts"></div>');
-  shuffle(list).forEach(o => { const b = h(`<button class="opt">${esc(o)}</button>`); b.onclick = () => { box.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.textContent === right) x.classList.add('right'); }); if (o !== right) b.classList.add('wrong'); onPick(o === right); }; box.append(b); });
+  shuffle(list).forEach(o => { const b = h(`<button class="opt">${esc(o)}</button>`); b.onclick = () => { box.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.textContent === mk(right)) x.classList.add('right'); }); if (o !== right) b.classList.add('wrong'); onPick(o === right); }; box.append(b); });
   host.append(box); return box;
 }
 
@@ -259,11 +392,11 @@ const STEP = {
     const hidden = l.cp, lv = l.id[0];
     host.innerHTML = `<h2>${hidden ? 'Listen' : 'Listen in'}</h2><p class="lead">${hidden ? 'No text this time. Tap a bubble to hear it again.' : 'Tap any line to hear it again and see what it means.'}</p><div class="chat"></div>`;
     const chat = host.querySelector('.chat'); let i = 0, going = false, tok = 0;
-    if ((S.prefs.en ?? (lv === 'a')) && !hidden) chat.classList.add('en');
-    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>`}<button class="chip" data-t="slow" aria-pressed="${!!S.prefs.slow}">Slower</button></span>`;
+    if ((G.en ?? (lv === 'a')) && !hidden) chat.classList.add('en');
+    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>${LANG === 'ru' ? `<button class="chip" data-t="lat" aria-pressed="${latOn()}">Sounds</button>` : ''}`}<button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
     const bar = (label, fn) => {
       primary(label, fn, chips);
-      act().querySelectorAll('.chip').forEach(c => c.onclick = () => { const k = c.dataset.t; if (k === 'en') S.prefs.en = chat.classList.toggle('en'); else { S.prefs.slow = !S.prefs.slow; player.playbackRate = S.prefs.slow ? .75 : 1; } c.setAttribute('aria-pressed', !!S.prefs[k]); save(); });
+      act().querySelectorAll('.chip').forEach(c => c.onclick = () => { const k = c.dataset.t; if (k === 'en') G.en = chat.classList.toggle('en'); else if (k === 'lat') { G.lat = !latOn(); latMark(); } else { G.slow = !G.slow; player.playbackRate = G.slow ? .75 : 1; } c.setAttribute('aria-pressed', !!G[k]); keep(); });
     };
     const finish = () => { going = false; bar('Continue', next); };
     async function go() {
@@ -282,7 +415,7 @@ const STEP = {
     options(host, s.q.o, s.q.o[0], ok => verdict(ok, ok ? yes() : 'Not quite.', ok ? '' : s.q.o[0] + '.', s));
   },
   moves(host, s, l) {
-    host.innerHTML = `<h2>Five things to steal</h2><p class="lead">Say each one out loud after you hear it.</p><ul class="moves">${l.ph.map(p => `<li>${soundBtn('Play: ' + esc(p.es))}<div><b lang="${LANG}">${esc(p.es)}</b><span>${esc(p.en)}</span><p>${esc(p.note)}</p></div></li>`).join('')}</ul>`;
+    host.innerHTML = `<h2>Five phrases to keep</h2><p class="lead">Say each one out loud after you hear it.</p><ul class="moves">${l.ph.map(p => `<li>${soundBtn('Play: ' + esc(p.es))}<div><b lang="${LANG}">${esc(p.es)}</b>${sounds(p.es)}<span>${esc(p.en)}</span><p>${esc(p.note)}</p></div></li>`).join('')}</ul>`;
     host.querySelectorAll('.sound').forEach((b, i) => b.onclick = () => clip(l, l.ph[i].a, l.ph[i].es));
     primary('Continue', next);
   },
@@ -311,11 +444,11 @@ const STEP = {
   },
   build(host, s, l) {
     const words = s.d.es.split(/\s+/).map(w => w.replace(/^[¿¡"“(]+|[.,;:!?"”)…]+$/g, '')).filter(w => /[\p{L}\p{N}]/u.test(w));
-    if (words[0] && !/^(Mateo|Inés|Valeria|Carmen|Toño|Oaxaca)$/.test(words[0])) words[0] = words[0][0].toLowerCase() + words[0].slice(1);
+    if (words[0] && !X.names.test(bare(words[0]))) words[0] = words[0][0].toLowerCase() + words[0].slice(1);
     const size = words.length > 8 ? Math.ceil(words.length / 7) : 1, want = [];
     for (let i = 0; i < words.length; i += size) want.push(words.slice(i, i + size).join(' '));
-    const extra = size > 1 ? [] : shuffle(l.dlg.filter(d => d !== s.d).flatMap(d => d.es.split(/\s+/)).map(w => w.replace(/[^\p{L}]/gu, '').toLowerCase()).filter(w => w.length > 1 && !words.some(x => flat(x) === flat(w)))).slice(0, 2);
-    host.innerHTML = `<h2>Say it in ${LANG_NAME}</h2>${againNote(s)}<p class="gap">${esc(s.d.en)}</p><div class="build" aria-label="Your sentence" aria-live="polite"></div><div class="bank"></div>`;
+    const extra = size > 1 ? [] : shuffle(l.dlg.filter(d => d !== s.d).flatMap(d => d.es.split(/\s+/)).map(w => w.replace(/[^\p{L}\u0301-]/gu, '').toLowerCase()).filter(w => w.length > 1 && !words.some(x => flat(x) === flat(w)))).slice(0, 2);
+    host.innerHTML = `<h2>Say it in ${X.name}</h2>${againNote(s)}<p class="gap">${esc(s.d.en)}</p><div class="build" aria-label="Your sentence" aria-live="polite"></div><div class="bank"></div>`;
     const out = host.querySelector('.build'), bank = host.querySelector('.bank'), mine = [];
     const go = primary('Check', () => {
       const ok = mine.map(m => m.t).join(' ') === want.join(' ');
@@ -330,50 +463,107 @@ const STEP = {
     const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play; play();
     options(host, [s.p.es, ...shuffle(l.ph.filter(p => p !== s.p)).slice(0, 2).map(p => p.es)], s.p.es, ok => verdict(ok, ok ? yes() : `It was “${s.p.es}”`, s.p.en, s));
   },
+  /* Type what you hear. */
+  dict(host, s, l) {
+    host.innerHTML = `<h2>Write what you hear</h2>${againNote(s)}<button class="sound big" aria-label="Play it again">${I.play}</button><div id="w"></div>`;
+    const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play;
+    answerBox(host.querySelector('#w'), said => {
+      const r = like(flat(said), flat(s.p.es)), ok = r >= .85; host.querySelectorAll('textarea,.write button,.keys button').forEach(e => e.disabled = true);
+      verdict(ok, ok ? (r === 1 ? yes() : 'Close enough.') : 'It was:', r === 1 ? s.p.en : `${s.p.es} (${s.p.en})`, s); play();
+    }, 'Check', false); play();
+  },
+  /* Put four lines of the scene back in order. */
+  order(host, s, l) {
+    const n = Math.min(4, l.dlg.length), spots = [...Array(l.dlg.length - n + 1).keys()].filter(i => new Set(l.dlg.slice(i, i + n).map(d => d.es)).size === n), i0 = spots[Math.floor(Math.random() * spots.length)] || 0;
+    const want = l.dlg.slice(i0, i0 + n), mine = [];
+    host.innerHTML = `<h2>Who said what, when?</h2>${againNote(s)}<p class="lead">Tap the lines in the order you heard them.</p><div class="opts order"></div>`;
+    const box = host.querySelector('.opts');
+    const check = primary('Check', async () => {
+      const ok = mine.every((m, i) => m === want[i]); box.querySelectorAll('.opt').forEach(b => { b.disabled = true; });
+      if (!ok) { box.innerHTML = ''; want.forEach((d, i) => box.append(h(`<div class="opt right"><u>${i + 1}</u>${face(d.w, d.n)}<span lang="${LANG}">${esc(d.es)}</span></div>`))); }
+      verdict(ok, ok ? yes() : 'It went like this.', '', s); const me = run; for (const d of want) { if (me !== run || !await clip(l, d.a, d.es)) break; }
+    }, '', '', true);
+    const num = () => { box.querySelectorAll('.opt').forEach(b => { const k = mine.indexOf(b.d); b.querySelector('u').textContent = k < 0 ? '' : k + 1; b.classList.toggle('sel', k >= 0); }); check.disabled = mine.length < n; };
+    let mix = shuffle(want); if (mix.every((d, i) => d === want[i])) mix = [...mix.slice(1), mix[0]];
+    mix.forEach(d => { const b = h(`<button class="opt"><u></u>${face(d.w, d.n)}<span lang="${LANG}">${esc(d.es)}</span></button>`); b.d = d; b.onclick = () => { const k = mine.indexOf(d); if (k < 0) mine.push(d); else mine.splice(k, 1); num(); }; box.append(b); });
+  },
+  /* Hear a phrase and say it back; the words that came through light up. */
+  echo(host, s, l, live) {
+    const words = s.p.es.split(/\s+/);
+    host.innerHTML = `<h2>Say it back</h2><p class="lead">Listen, then press the microphone and say it the same way.</p><p class="gap echo" lang="${LANG}">${words.map(w => `<span>${esc(w)}</span>`).join(' ')}</p>${sounds(s.p.es)}<p class="lead">${esc(s.p.en)}</p><div class="duo"><button class="sound big" aria-label="Play it again">${I.play}</button><button class="mic big" aria-label="Speak your answer">${I.mic}</button></div><p class="turn" id="heard" role="status"></p>`;
+    const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play; play();
+    const light = v => { const got = flat(v).split(' '); let n = 0; host.querySelectorAll('.echo span').forEach((e, i) => { const w = flat(words[i]), ok = !w || got.some(g => like(g, w) > .7); e.classList.toggle('ok', ok); n += ok; }); return n / words.length; };
+    wireMic(host.querySelector('.mic'), light, v => { if (!live() || !v) return; const r = light(v); $('#heard').textContent = r >= .8 ? yes() : r >= .4 ? 'Most of it came through. Try again, or carry on.' : 'That didn’t come through clearly. Try again, or carry on.'; if (r >= .8) { clink(true); primary('Continue', next, '', 'yes'); } });
+    primary('Skip speaking', next).classList.add('quiet');
+  },
   say(host, s, l) {
     host.innerHTML = `<h2>${canMic() ? 'Say it, or type it' : 'Your words'}</h2>${againNote(s)}<p class="gap">${esc(s.s.p)}</p><div id="w"></div>`;
     answerBox(host.querySelector('#w'), said => judge(said, s.s.ans, host, s, () => clip(l, s.s.a, s.s.ans[0]), s.s.p));
   },
   role(host, s, l, live) { rolePlay(host, l, live); },
   end(host, s, l) {
-    const fresh = !S.done[l.id]; S.done[l.id] = { t: Date.now() }; S.at = null; mark();
+    const fresh = !S.done[l.id]; if (!mode || fresh) S.done[l.id] = { t: Date.now() }; if (!mode) S.at = null; mark();
     if (fresh) l.ph.forEach((p, i) => { const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(4, 0, 0, 0); S.cards[`${l.id}:${i}`] ??= [1, +d, Date.now()]; });
-    save(); clink(true);
-    const n = nextUp();
-    host.innerHTML = `<div class="end">${plate(l.art, l.id.slice(0, 2), true)}<h2>Clean plate</h2><p class="lead">Now you can:</p><ul class="cans">${l.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul>${sample ? `<p class="lead">Ready to try it without a script? Claude will play ${esc(roleName(l))}.</p>` : `<p class="lead">Tomorrow these five phrases will be waiting for you in Leftovers.</p>`}</div>`;
-    primary(n ? (n.cp ? `Take the ${n.lv.toUpperCase()} checkpoint` : 'Next lesson') : 'Back to the table', () => location.hash = n ? n.id : l.id.slice(0, 2), `<span class="left">${sample ? '<button class="btn quiet" id="tk">Talk with Claude</button>' : ''}</span>`);
+    save(); clink(true); petalsFall();
+    const n = nextUp(), right = tally.filter(Boolean).length, mins = Math.max(1, Math.round((Date.now() - began) / 6e4)), st = streak(), lv = l.id.slice(0, 2);
+    const facts = [tally.length && [`${right} of ${tally.length}`, 'right'], fresh && [`+${l.ph.length}`, 'phrases'], began && mins < 90 && [mins, mins === 1 ? 'minute' : 'minutes'], st > 1 && [st, 'days in a row']].filter(Boolean);
+    host.innerHTML = `<div class="end"><div class="clear">${plate(l.art, lv)}${plate(l.art, lv, true)}</div><h2>Clean plate</h2><dl class="facts">${facts.map(([a, b]) => `<div><dt>${b}</dt><dd>${a}</dd></div>`).join('')}</dl><p class="turn">Now you can:</p><ul class="cans">${l.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul><p class="lead">${sample ? `Ready to try it without a script? Claude will play ${esc(roleName(l))}.` : `Tomorrow ${fresh ? 'these phrases' : 'your phrases'} will be waiting for you in Leftovers.`}</p></div>`;
+    primary(mode ? 'Back to the table' : n ? (n.cp ? `Take the ${n.lv.toUpperCase()} checkpoint` : 'Next lesson') : 'Back to the table', () => go(n && !mode ? n.id : lv), `<span class="left">${sample ? '<button class="btn quiet" id="tk">Talk with Claude</button>' : ''}</span>`);
     if ($('#tk')) $('#tk').onclick = () => talkTo(l);
   },
   result(host, s, l) {
     const lv = l.id.slice(0, 2), pc = Math.round(tally.filter(Boolean).length / tally.length * 100), ok = pc >= PASS;
-    S.cp[lv] = Math.max(S.cp[lv] || 0, pc); mark(); save(); clink(ok);
+    S.cp[lv] = Math.max(S.cp[lv] || 0, pc); mark(); save(); clink(ok); if (ok) petalsFall();
     const n = nextUp();
     host.innerHTML = `<div class="end">${platter(lv)}${ok ? `<span class="stamp">${lv.toUpperCase()} passed</span>` : ''}<h2>${pc}%</h2><p class="lead">${ok ? 'You held your own at the table. You can:' : `You need ${PASS}% to pass. These are the things to go over again:`}</p><ul class="cans">${l.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul></div>`;
-    primary(ok && n ? `Go on to ${n.lv.toUpperCase()}` : ok ? 'Back to the table' : 'Try again', () => { if (ok) location.hash = n ? n.lv : lv; else open(l.id); }, `<span class="left">${sample ? '<button class="btn quiet" id="tk">Talk with Claude</button>' : ''}</span>`);
+    primary(ok && n ? `Go on to ${n.lv.toUpperCase()}` : ok ? 'Back to the table' : 'Try again', () => { if (ok) go(n ? n.lv : lv); else open(l.id); }, `<span class="left">${sample ? '<button class="btn quiet" id="tk">Talk with Claude</button>' : ''}</span>`);
     if ($('#tk')) $('#tk').onclick = () => talkTo(l);
   },
 };
 
-/* A text box with a microphone beside it when there is one. */
-function answerBox(host, onGo, label = 'Check') {
-  host.innerHTML = `<div class="write"><textarea id="answer" rows="1" lang="${LANG}" placeholder="In ${LANG_NAME}…" aria-label="Your answer in ${LANG_NAME}" autocapitalize="sentences" autocomplete="off" spellcheck="false"></textarea>${canMic() ? `<button class="mic" aria-label="Speak your answer">${I.mic}</button>` : ''}</div>`;
-  const t = host.querySelector('textarea'), go = primary(label, () => { const v = t.value.trim(); if (v) { hush(); onGo(v); } }, '', '', true);
-  const fit = () => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 4 + 'px'; go.disabled = !t.value.trim(); };
-  t.oninput = fit; t.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); e.stopPropagation(); go.click(); } };
+/* A text box with a microphone beside it when there is one, and the letters an English keyboard lacks. */
+function answerBox(host, onGo, label = 'Check', talk = true) {
+  const mic = talk && canMic(), ru = LANG === 'ru', open = ru ? G.keys !== false : true;
+  host.innerHTML = `<div class="write"><textarea id="answer" rows="1" lang="${LANG}" placeholder="In ${X.name}…" aria-label="Your answer in ${X.name}" autocapitalize="sentences" autocomplete="off" spellcheck="false"></textarea>${mic ? `<button class="mic" aria-label="Speak your answer">${I.mic}</button>` : ''}</div>
+    ${ru ? `<div class="kbar"><button class="chip" id="kb" aria-pressed="${open}">Russian keyboard</button><span>Or type with Latin letters: privet becomes привет.</span></div>` : ''}<div class="keys ${LANG}"${open ? '' : ' hidden'}>${X.keys.map((r, i) => `<div>${[...r].map(c => `<button type="button" tabindex="-1" data-c="${c}">${c}</button>`).join('')}${ru && i === 2 ? '<button type="button" tabindex="-1" data-c="back" class="wide" aria-label="Delete">⌫</button>' : ''}</div>`).join('')}${ru ? '<div><button type="button" tabindex="-1" data-c="up" class="wide" aria-label="Capital letter">⇧</button><button type="button" tabindex="-1" data-c="," >,</button><button type="button" tabindex="-1" data-c=" " class="space" aria-label="Space">пробел</button><button type="button" tabindex="-1" data-c=".">.</button><button type="button" tabindex="-1" data-c="?">?</button></div>' : ''}</div>`;
+  const t = host.querySelector('textarea'), keys = host.querySelector('.keys'), touch = matchMedia('(pointer:coarse)').matches; let up = false;
+  const fix = () => { if (!ru) return; const v = toCyrillic(t.value); if (v !== t.value) { const end = t.value.length - t.selectionEnd; t.value = v; t.setSelectionRange(v.length - end, v.length - end); } };
+  const send = primary(label, () => { fix(); const v = t.value.trim(); if (v) { hush(); onGo(v); } }, '', '', true);
+  const fit = () => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 4 + 'px'; send.disabled = !t.value.trim(); };
+  t.oninput = e => { if (!e.isComposing) fix(); fit(); }; t.addEventListener('compositionend', () => { fix(); fit(); });
+  t.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); e.stopPropagation(); send.click(); } };
+  const soft = () => { if (ru && touch) t.inputMode = keys.hidden ? 'text' : 'none'; }; soft();
+  keys.onpointerdown = e => e.preventDefault();
+  keys.onclick = e => {
+    const c = e.target.closest('button')?.dataset.c; if (!c || t.disabled) return;
+    const shift = v => { up = v; keys.classList.toggle('up', v); };
+    if (c === 'up') return shift(!up);
+    const a = t.selectionStart, b = t.selectionEnd;
+    if (c === 'back') t.setRangeText('', a === b ? Math.max(0, a - 1) : a, b, 'end'); else { t.setRangeText(up ? c.toUpperCase() : c, a, b, 'end'); if (c !== ' ') shift(false); }
+    fit(); if (!touch) t.focus({ preventScroll: true });
+  };
+  const kb = host.querySelector('#kb'); if (kb) kb.onclick = () => { keys.hidden = !keys.hidden; G.keys = !keys.hidden; keep(); kb.setAttribute('aria-pressed', !keys.hidden); soft(); t.focus({ preventScroll: true }); };
   if (host.querySelector('.mic')) wireMic(host.querySelector('.mic'), v => { t.value = v; fit(); });
   t.focus({ preventScroll: true }); return t;
 }
+/* A few petals over the table when something is finished. */
+function petalsFall() {
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const cols = LANG === 'ru' ? ['#2447c6', '#8fb0ff', '#e03a2c', '#ffd23f', '#fffdf8'] : ['#e5257c', '#ff8f1f', '#ffd23f', '#19a79b', '#ff8dbd'];
+  const e = h(`<div class="petals" aria-hidden="true">${Array.from({ length: 34 }, (_, i) => `<i style="left:${Math.random() * 100}%;background:${cols[i % 5]};animation-delay:${(Math.random() * .7).toFixed(2)}s;animation-duration:${(2 + Math.random() * 1.6).toFixed(2)}s;--x:${Math.round(Math.random() * 160 - 80)}px;--r:${Math.round(Math.random() * 700)}deg"></i>`).join('')}</div>`);
+  P.append(e); setTimeout(() => e.remove(), 4600);
+}
 /* Exact and near answers pass. Anything else is shown next to the models, and the learner decides. */
 function judge(said, ans, host, s, play, prompt) {
-  const b = best(said, ans); host.querySelectorAll('textarea,.mic').forEach(e => e.disabled = true);
-  if (b.r >= .88) { const exact = letters(said) === letters(b.x); verdict(true, yes(), b.r < 1 ? `Check the spelling: ${b.x}` : exact ? '' : `With its accents: ${b.x}`, s); play(); return; }
+  const b = best(said, ans); host.querySelectorAll('textarea,.write button,.keys button').forEach(e => e.disabled = true);
+  if (b.r >= .88) { const exact = letters(said) === letters(b.x); verdict(true, yes(), b.r < 1 ? `Check the spelling: ${b.x}` : exact || LANG === 'ru' ? '' : `With its accents: ${b.x}`, s); play(); return; }
   play(); host.append(h(`<div class="models"><b>Ways to say it</b><ul lang="${LANG}">${ans.slice(0, 3).map(a => `<li>${esc(a)}</li>`).join('')}</ul><p id="cl"></p></div>`)); down();
   const f = foot(`<div class="verdict"><b>Compare yours with these.</b><span>There’s more than one good way to say it.</span></div>${sample ? '<button class="chip" id="ck">Ask Claude about mine</button>' : ''}<button class="btn quiet" id="nk">Practise it again</button><button class="btn go">Mine works too</button>`);
   f.querySelector('.go').onclick = () => { tally.push(true); clink(true); s.on ? s.on(true) : next(); };
   f.querySelector('#nk').onclick = () => { if (s.on) return s.on(false); tally.push(false); if (!s.again) steps.splice(steps.findIndex(x => x.k === 'role'), 0, { ...s, again: true }); next(); };
   if (f.querySelector('#ck')) f.querySelector('#ck').onclick = async e => {
     e.target.disabled = true; const out = host.querySelector('#cl'); out.textContent = 'Claude is reading it…';
-    try { const r = await sample(`You are a kind, precise ${LANG_NAME} teacher (Mexican Spanish). Task given to the learner: "${prompt}". Model answers: ${ans.join(' / ')}. The learner wrote: "${said}". In at most two short plain-English sentences, say whether it works in real conversation and fix what doesn't. Quote Spanish in “”. No greeting, no markdown.`); out.textContent = r.text; }
+    try { const r = await sample(`You are a kind, precise ${X.name} teacher (${X.persona}). Task given to the learner: "${prompt}". Model answers: ${bare(ans.join(' / '))}. The learner wrote: "${said}". In at most two short plain-English sentences, say whether it works in real conversation and fix what doesn't. Quote ${X.name} in “”. No greeting, no markdown.`); out.textContent = r.text; }
     catch { out.textContent = 'Claude couldn’t answer just now.'; }
     down();
   };
@@ -390,12 +580,12 @@ async function rolePlay(host, l, live) {
       const settle = (b, o) => {
         const ok = o === r.o[0]; if (first) { tally.push(ok); first = false; } clink(ok);
         if (!ok && !l.cp) { b.classList.add('wrong'); b.disabled = true; b.innerHTML = `<span>${esc(o.es)}<em>${esc(o.fb)}</em></span>`; if ($('#heard')) $('#heard').textContent = 'Not that one. Try another.'; else foot('<div class="verdict"><b>Not that one. Try another.</b></div>'); return; }
-        pick.innerHTML = ''; const e = bubble({ w: 'T', n: 'Alex', es: r.o[0].es, a: r.a }, l); chat.append(e);
+        pick.innerHTML = ''; const e = bubble({ w: 'T', n: l.me || X.alex, es: r.o[0].es, a: r.a }, l); chat.append(e);
         chat.append(h(`<p class="fbk"${ok ? '' : ' style="color:var(--no)"'}>${ok ? '' : `You picked “${esc(o.es)}” `}${esc(o.fb)}</p>`)); down(); e.play();
         primary('Continue', () => done(), '', ok ? 'yes' : 'no').focus({ preventScroll: true });
       };
       pick.innerHTML = `<p class="turn">${esc(r.hint)}</p><div class="opts" lang="${LANG}"></div>`;
-      const box = pick.querySelector('.opts'), btns = shuffle(r.o).map(o => { const b = h(`<button class="opt"><span>${esc(o.es)}</span></button>`); b.onclick = () => settle(b, o); box.append(b); return { b, o }; });
+      const box = pick.querySelector('.opts'), btns = shuffle(r.o).map(o => { const b = h(`<button class="opt"><span>${esc(o.es)}${sounds(o.es)}</span></button>`); b.onclick = () => settle(b, o); box.append(b); return { b, o }; });
       foot(canMic() ? `<div class="verdict" id="heard">Tap a reply, or press the microphone and say one.</div><button class="mic" aria-label="Speak your answer">${I.mic}</button>` : '');
       const m = act().querySelector('.mic');
       if (m) wireMic(m, v => { const q = $('#heard'); if (q) q.textContent = v; }, v => { if (!v || !live()) return; const b = best(v, btns.filter(x => !x.b.disabled).map(x => x.o.es)); if (b && b.r > .6) { const x = btns.find(y => y.o.es === b.x); settle(x.b, x.o); } else if ($('#heard')) $('#heard').textContent = `I heard “${v}”. That isn’t close to any of these. Try once more.`; });
@@ -407,26 +597,26 @@ async function rolePlay(host, l, live) {
 }
 
 /* ---------- Open conversation with Claude ---------- */
-const roleName = l => (l.talk.brief.match(/^You(?:'re| are) (?:both )?(?:the |a |an )?([^,.(]+)/)?.[1] || 'your partner').trim();
+const roleName = l => (l.talk.brief.match(/^You(?:'re| are) (?:both )?(?:the |a |an )?([^,.(]+)/)?.[1] || 'your partner').split(/ (?:who|in|at|for|with|on|by|sitting|from) /)[0].trim();
 async function talkTo(l) {
   const me = ++run; hush(); const live = () => me === run;
   frame(l.id.slice(0, 2), l.title); P.querySelector('.track').style.visibility = 'hidden'; L = l;
-  const host = sheet(), log = [], met = l.talk.goals.map(() => false), who = roleName(l), first = l.role.find(r => r.w)?.w, w = l.talk.brief.match(/Carmen/) ? 'C' : l.talk.brief.match(/^You are (?:Don )?Ramiro/i) ? 'R' : l.talk.brief.match(/^You are Mateo/) ? 'M' : l.talk.brief.match(/^You are Valeria/) ? 'V' : l.talk.brief.match(/^You are Inés/) ? 'I' : first === 'Y' ? 'Y' : 'X';
+  const host = sheet(), log = [], met = l.talk.goals.map(() => false), who = roleName(l), first = l.role.find(r => r.w)?.w, w = X.who[Object.keys(X.who).find(k => who.includes(k))] || (first === 'Y' ? 'Y' : 'X');
   host.innerHTML = `<h2>Talk it through</h2><p class="lead">No script. Claude is ${esc(who)} and you’re yourself, or Alex if you like. Mistakes are fine, and corrections stay on the side.</p><ul class="goals">${l.talk.goals.map(g => `<li>${esc(g)}</li>`).join('')}</ul><div class="chat"></div><div id="w" style="margin-top:20px"></div>`;
   const chat = host.querySelector('.chat'); if (l.id[0] === 'a') chat.classList.add('en');
   const code = l.id.slice(0, 2).toUpperCase();
-  const rules = { A1: 'Use only very common words and present tense, one short sentence plus one short question.', A2: 'Use simple everyday sentences, basic past and "ir a" future. Two short sentences at most.', B1: 'Use natural everyday Spanish, clear and not too idiomatic. Two or three sentences.', B2: 'Speak naturally at normal complexity, with common idioms. Two or three sentences.', C1: 'Speak as you would to an educated native speaker, with nuance and register.', C2: 'Speak with full native range: humour, allusion, idiom, subtext.' }[code];
-  const say = async (e, t) => { e.querySelector('.bub').classList.add('on'); try { if (tts) await tts.speak(t, { language: LOCALE, rate: S.prefs.slow ? .8 : 1 }); } catch {} e.querySelector('.bub').classList.remove('on'); };
+  const rules = { A1: 'Use only very common words and present tense, one short sentence plus one short question.', A2: X.rules.A2, B1: 'Use natural everyday language, clear and not too idiomatic. Two or three sentences.', B2: 'Speak naturally at normal complexity, with common idioms. Two or three sentences.', C1: 'Speak as you would to an educated native speaker, with nuance and register.', C2: 'Speak with full native range: humour, allusion, idiom, subtext.' }[code];
+  const say = async (e, t) => { e.querySelector('.bub').classList.add('on'); try { if (tts) await tts.speak(bare(t), { language: X.locale, rate: G.slow ? .8 : 1 }); } catch {} e.querySelector('.bub').classList.remove('on'); };
   async function turn() {
     foot('<div class="verdict">' + esc(who) + ' is thinking…</div>');
-    const prompt = `You are playing a character in a ${LANG_NAME} conversation lesson. ${l.talk.brief}
+    const prompt = `You are playing a character in a ${X.name} conversation lesson. ${l.talk.brief}
 Scene for context: ${l.scene}
-The learner is at CEFR level ${code}. ${rules} Speak Mexican Spanish unless your character is from elsewhere. Stay in character, react to what the learner actually said, and keep the conversation moving with something to answer. Never lecture about grammar in character.
+The learner is at CEFR level ${code}. ${rules} ${X.talk} Stay in character, react to what the learner actually said, and keep the conversation moving with something to answer. Never lecture about grammar in character.
 Learner's goals: ${l.talk.goals.map((g, i) => `${i + 1}) ${g}`).join(' ')}
 Conversation so far:
 ${log.length ? log.map(x => `${x.me ? 'LEARNER' : 'YOU'}: ${x.t}`).join('\n') : '(You speak first: open the scene.)'}
-${log.length ? "Look only at the learner's last message for a correction. Correct a real error or something a native speaker would find odd. Ignore missing accents, punctuation and capitals, and don't correct good informal speech." : ''}
-Answer with JSON only: {"reply": your next line in ${LANG_NAME}, "en": its English translation, "better": the learner's last message corrected in ${LANG_NAME} or null, "why": one short plain-English reason or null, "met": array of goal numbers the learner has achieved so far}`;
+${log.length ? "Look only at the learner's last message for a correction. Correct a real error or something a native speaker would find odd. Ignore missing accents, е written for ё, punctuation and capitals, and don't correct good informal speech." : ''}
+Answer with JSON only: {"reply": your next line in ${X.name}, "en": its English translation, "better": the learner's last message corrected in ${X.name} or null, "why": one short plain-English reason or null, "met": array of goal numbers the learner has achieved so far}`;
     let r; try { r = await sample.json(prompt, { cache: false }); } catch (e) {
       if (!live()) return;
       if (e?.code === 'not_granted') { sample = null; foot('<div class="verdict"><b>Claude isn’t switched on for this page.</b><span>You can allow it in the page’s permissions menu.</span></div>'); return; }
@@ -447,53 +637,152 @@ Answer with JSON only: {"reply": your next line in ${LANG_NAME}, "en": its Engli
   async function wrap() {
     hush(); foot('<div class="verdict">Reading the whole conversation…</div>'); host.querySelector('#w').innerHTML = '';
     try {
-      const r = await sample.json(`A learner of Mexican Spanish at level ${code} just had this practice conversation (goals: ${l.talk.goals.join('; ')}):\n${log.map(x => `${x.me ? 'LEARNER' : 'PARTNER'}: ${x.t}`).join('\n')}\nGive honest, specific, encouraging feedback about conversation skills as well as language. JSON only: {"well": one sentence naming something specific they did well, quoting it, "try": up to 3 items [{"said": what they said, "better": a more natural version, "why": one short reason}], "next": one concrete thing to try next time}. Reasons in plain English.`);
+      const r = await sample.json(`A learner of ${X.persona} at level ${code} just had this practice conversation (goals: ${l.talk.goals.join('; ')}):\n${log.map(x => `${x.me ? 'LEARNER' : 'PARTNER'}: ${x.t}`).join('\n')}\nGive honest, specific, encouraging feedback about conversation skills as well as language. JSON only: {"well": one sentence naming something specific they did well, quoting it, "try": up to 3 items [{"said": what they said, "better": a more natural version, "why": one short reason}], "next": one concrete thing to try next time}. Reasons in plain English.`);
       if (!live()) return; mark(); save();
       host.innerHTML = `<h2>How it went</h2><p class="lead">${esc(r.well || '')}</p><ul class="moves">${(Array.isArray(r.try) ? r.try : []).map(x => `<li style="grid-template-columns:minmax(0,1fr)"><div><p lang="${LANG}">${esc(x.said)}</p><b lang="${LANG}">${esc(x.better)}</b><p>${esc(x.why)}</p></div></li>`).join('')}</ul><p class="turn">Next time</p><p>${esc(r.next || '')}</p>`;
-      P.querySelector('.stage').scrollTop = 0; primary('Back to the table', () => location.hash = l.id.slice(0, 2), '<span class="left"><button class="btn quiet" id="tk">Talk again</button></span>'); $('#tk').onclick = () => talkTo(l);
-    } catch { if (live()) primary('Back to the table', () => location.hash = l.id.slice(0, 2), '<div class="verdict"><b>The feedback didn’t come through.</b></div>'); }
+      P.querySelector('.stage').scrollTop = 0; primary('Back to the table', () => go(l.id.slice(0, 2)), '<span class="left"><button class="btn quiet" id="tk">Talk again</button></span>'); $('#tk').onclick = () => talkTo(l);
+    } catch { if (live()) primary('Back to the table', () => go(l.id.slice(0, 2)), '<div class="verdict"><b>The feedback didn’t come through.</b></div>'); }
   }
   turn();
 }
 
 /* ---------- Leftovers: phrases come back after 1, 3, 7, 16 and 35 days ---------- */
 async function leftovers() {
-  const me = ++run; let keys = due(), early = false; if (!keys.length) { keys = shuffle(Object.keys(S.cards)); early = true; }
+  const me = ++run; view = null; let keys = due(), early = false; if (!keys.length) { keys = shuffle(Object.keys(S.cards)); early = true; }
   keys = keys.slice(0, 12); L = { id: 'a1', clips: [] }; frame('a1', 'Leftovers'); let i = 0, good = 0;
-  if (!keys.length) { sheet().innerHTML = '<h2>Nothing left over yet</h2><p class="lead">Finish a lesson and its phrases will come back here the next day.</p>'; primary('Back to the table', () => location.hash = 'a1'); return; }
+  if (!keys.length) { sheet().innerHTML = '<h2>Nothing left over yet</h2><p class="lead">Finish a lesson and its phrases will come back here the next day. You can add others from the phrasebook.</p>'; primary('Back to the table', () => go('a1')); return; }
   const step = async () => {
     P.querySelector('.track i').style.width = i / keys.length * 100 + '%';
-    if (i >= keys.length) { mark(); save(); sheet().innerHTML = `<div class="end">${plate('olla', 'a1', true)}<h2>All finished</h2><p class="lead">You remembered ${good} of ${keys.length}. The ones you missed come back first.</p></div>`; primary('Back to the table', () => location.hash = 'a1'); return; }
+    if (i >= keys.length) { mark(); save(); sheet().innerHTML = `<div class="end">${plate(X.best, 'a1', true)}<h2>All finished</h2><p class="lead">You remembered ${good} of ${keys.length}. The ones you missed come back first.</p></div>`; primary('Back to the table', () => go('a1')); return; }
     const [id, n] = keys[i].split(':'); let l; try { l = await lesson(id); } catch { toast('A phrase didn’t load. Check your connection.'); return; }
     if (me !== run) return; const p = l?.ph[n]; if (!p) { delete S.cards[keys[i++]]; return step(); }
     const host = sheet(), s = { on: ok => { grade(keys[i], ok); good += ok; i++; save(); step(); } };
     host.innerHTML = `<h2>How do you say…</h2>${early && !i ? '<p class="lead">Nothing is due today, so this is extra practice.</p>' : ''}<p class="gap">${esc(p.en)}</p><p class="lead">From “${esc(l.title)}”</p><div id="w"></div>`;
     const play = () => clip(l, p.a, p.es);
-    answerBox(host.querySelector('#w'), v => { const b = best(v, [p.es]); if (b.r >= .88) { host.querySelectorAll('textarea,.mic').forEach(e => e.disabled = true); clink(true); play(); primary('Continue', () => s.on(true), `<div class="verdict"><b>${yes()}</b><span>${esc(p.es)}</span></div>`, 'yes').focus({ preventScroll: true }); } else judge(v, [p.es], host, s, play, `Say: ${p.en}`); });
+    answerBox(host.querySelector('#w'), v => { const b = best(v, [p.es]); if (b.r >= .88) { host.querySelectorAll('textarea,.write button,.keys button').forEach(e => e.disabled = true); clink(true); play(); primary('Continue', () => s.on(true), `<div class="verdict"><b>${yes()}</b><span>${esc(p.es)}</span></div>`, 'yes').focus({ preventScroll: true }); } else judge(v, [p.es], host, s, play, `Say: ${p.en}`); });
     const skip = h('<span class="left"><button class="chip">I don’t remember</button></span>'); act().firstElementChild.prepend(skip);
     skip.firstChild.onclick = () => { host.querySelector('#w').innerHTML = `<p class="gap" lang="${LANG}">${esc(p.es)}</p><p>${esc(p.note)}</p>`; play(); primary('Continue', () => s.on(false)); };
   };
   step();
 }
 
+/* ---------- Radio: the scenes back to back, for the bus or the washing-up ---------- */
+async function radio(startId) {
+  const me = ++run, live = () => me === run; view = null; let list = allLessons().filter(l => S.done[l.id]);
+  const fresh = !list.length; if (fresh) list = allLessons().filter(l => !l.cp && l.lv === (nextUp()?.lv || 'a1'));
+  if (startId && !list.some(l => l.id === startId)) list = [allLessons().find(l => l.id === startId), ...list];
+  let i = Math.max(0, list.findIndex(l => l.id === startId)), playing = true, line = 0, tok = 0, text = true;
+  frame(list[i].lv, 'Radio'); from = startId ? list[i].lv : null; P.querySelector('.track').style.visibility = 'hidden';
+  async function scene() {
+    const t = ++tok, ok = () => live() && t === tok; hush(); let l; try { l = await lesson(list[i].id); } catch { toast('That scene didn’t load. Check your connection.'); return; }
+    if (!ok()) return; L = l; latMark(); from = l.id.slice(0, 2); P.querySelector('.bar').style.background = cloth(from).c;
+    if (l !== scene.l) { scene.l = l; line = 0; const en = G.en ?? l.id[0] === 'a';
+      sheet().innerHTML = `<div class="opening">${plate(l.art, from)}<div><h2 lang="${LANG}">${esc(l.title)}</h2><p class="scene">${esc(l.scene)}</p>${fresh && !startId ? '<p class="lead">You haven’t finished a lesson yet, so here is what’s coming up.</p>' : ''}</div></div><div class="chat${en ? ' en' : ''}"></div>`;
+      const chat = sheet().querySelector('.chat'); l.dlg.forEach((d, k) => { const b = bubble(d, l, !text); b.querySelector('.bub').onclick = () => { line = k; playing = true; scene(); }; chat.append(b); }); P.querySelector('.stage').scrollTop = 0; }
+    controls(); const rows = [...sheet().querySelectorAll('.line')]; let quick = 0;
+    rows.forEach((r, k) => r.classList.toggle('dim', playing && k > line));
+    while (playing && ok() && line < l.dlg.length) {
+      const r = rows[line]; r.classList.remove('dim'); r.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      const t0 = Date.now(), heard = await r.play(); if (!ok()) return;
+      if (!heard && Date.now() - t0 < 200 && ++quick > 1) { playing = false; line = Math.max(0, line - 1); controls(); toast('Press play to start the sound.'); return; }
+      line++; await wait(heard ? 350 : 400);
+    }
+    if (!playing || !ok()) return;
+    await wait(1800); if (!ok()) return; mark(); save(); i = (i + 1) % list.length; scene.l = null; scene();
+  }
+  function controls() {
+    const f = foot(`<span class="left row"><button class="chip" data-t="text" aria-pressed="${text}">Text</button><button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span><button class="btn quiet" id="pv" aria-label="Previous scene">Back</button><button class="btn go">${playing ? 'Pause' : 'Play'}</button><button class="btn quiet" id="nx" aria-label="Next scene">Skip</button>`);
+    f.querySelector('.go').onclick = () => { playing = !playing; if (playing) { if (line >= L.dlg.length) line = 0; scene(); } else { tok++; hush(); controls(); } };
+    const jump = d => { i = (i + d + list.length) % list.length; scene.l = null; playing = true; scene(); }; f.querySelector('#pv').onclick = () => jump(-1); f.querySelector('#nx').onclick = () => jump(1);
+    f.querySelectorAll('.chip').forEach(c => c.onclick = () => { if (c.dataset.t === 'slow') { G.slow = !G.slow; keep(); player.playbackRate = G.slow ? .75 : 1; c.setAttribute('aria-pressed', G.slow); } else { text = !text; const k = line; scene.l = null; scene().then(() => 0); line = k; } });
+  }
+  scene();
+}
+
+/* ---------- Level finder: four questions a level, climbing until it stops being easy ---------- */
+async function findLevel() {
+  const me = ++run, live = () => me === run; view = null; L = { id: 'a1', clips: [] }; frame('a1', 'Find your level'); from = null;
+  const ids = outline.map(v => v.id), passed = {}; let asked = 0;
+  const place = lv => {
+    P.querySelector('.track i').style.width = '100%'; const v = outline.find(x => x.id === lv), top = Object.keys(passed).length && ids.every(x => passed[x] !== false) && lv === 'c2';
+    sheet().innerHTML = `<div class="end">${platter(lv)}<h2>${lv === 'a1' ? 'Start at the beginning' : `Sit down at ${v.code}`}</h2><p class="lead">${lv === 'a1' ? 'The first lesson assumes nothing, and it moves quickly.' : top ? 'You got through everything we have. Try the C2 lessons for the fine details.' : `${esc(v.name)}: ${esc(v.blurb)}`}</p></div>`;
+    primary(lv === 'a1' ? 'Start the first lesson' : `Start ${v.code}`, () => { S.from = lv; save(); go(nextUp()?.id || lv); }, '<span class="left"><button class="chip" id="tbl">See the whole course</button></span>');
+    $('#tbl').onclick = () => { S.from = lv; save(); go(lv); };
+  };
+  async function test(lv) {
+    let ls; try { ls = (await level(lv)).filter(x => !x.cp); } catch { toast('The questions didn’t load. Check your connection.'); return; }
+    if (!live()) return; const p = shuffle(ls), qs = [['gap', p[0]], ['mean', p[1]], ['gap', p[2]], ['mean', p[3]]]; let good = 0;
+    for (const [k, l] of qs) {
+      sound(l); const host = sheet(); foot(`<span class="left"><button class="chip" id="idk">I don’t know</button></span>`); P.querySelector('.track i').style.width = Math.min(92, asked * 6) + '%'; P.querySelector('.stage').scrollTop = 0;
+      const ok = await new Promise(done => {
+        $('#idk').onclick = () => done(false);
+        if (k === 'gap') { const g = shuffle(l.gap)[0]; host.innerHTML = `<h2>Fill the gap</h2><p class="gap" lang="${LANG}">${esc(g.pre)}<u>&nbsp;</u>${esc(g.post)}</p><p class="lead">${esc(g.en)}</p>`; options(host, g.o, g.o[0], done); }
+        else { const ph = shuffle(l.ph)[0], play = () => clip(l, ph.a, ph.es); host.innerHTML = `<h2>What did you hear?</h2><button class="sound big" aria-label="Play it again">${I.play}</button>`; host.querySelector('.sound').onclick = play; options(host, [ph.en, ...shuffle(ls.flatMap(x => x.ph).filter(x => x !== ph)).slice(0, 2).map(x => x.en)], ph.en, done); play(); }
+      });
+      if (!live()) return; asked++; good += ok; clink(ok); await wait(ok ? 450 : 1100); if (!live()) return;
+    }
+    passed[lv] = good >= 3; const i = ids.indexOf(lv);
+    if (passed[lv]) { const nx = ids[i + 1]; if (!nx) return place('c2'); return passed[nx] === false ? place(nx) : test(nx); }
+    const pv = ids[i - 1]; if (!pv || passed[pv]) return place(lv); test(pv);
+  }
+  sheet().innerHTML = `<div class="opening wide">${platter('b1')}<div><h2>Find your level</h2><p class="scene">Four quick questions at a time. They get harder while you keep getting them right, and stop when they’ve found your seat.</p></div></div>`;
+  primary('Start the questions', () => test('a2'), '<span class="left"><button class="chip" id="new">I’m a complete beginner</button></span>'); $('#new').onclick = () => place('a1');
+}
+
+/* ---------- The Russian alphabet, seven short sittings ---------- */
+let ABC = null;
+const abcData = async () => ABC ??= await getJSON('data/ru/abc.json');
+async function alphabet() {
+  const at = run; page('abc', '<p class="loading">Sharpening the pencils…</p>');
+  let a; try { a = await abcData(); } catch { return offline(); } if (at !== run || view !== 'abc') return;
+  const n = a.groups.findIndex((g, i) => !S.abc.includes(i)), p = page('abc', `<h1>The alphabet</h1><p class="lead">${esc(a.blurb)}</p><ol class="sittings">${a.groups.map((g, i) => `<li><a href="#ru/abc-${i + 1}" class="${S.abc.includes(i) ? 'done' : ''}${i === n ? ' next' : ''}"><span class="glyphs" lang="ru">${g.letters.map(x => x.l[0]).join(' ')}</span><b>${esc(g.title)}</b><span>${S.abc.includes(i) ? 'Done. Open it again any time.' : esc(g.blurb)}</span></a></li>`).join('')}</ol>`);
+}
+async function sitting(k) {
+  const me = ++run; let a; try { a = await abcData(); } catch { toast('The alphabet didn’t load. Check your connection.'); return; }
+  if (me !== run) return; view = null; L = { id: 'abc', clips: a.clips }; sound(L); const g = a.groups[k]; frame('a1', 'Alphabet'); from = 'abc'; let i = 0, good = 0; const host = sheet(), l = L, reads = shuffle(g.read);
+  const bar = v => P.querySelector('.track i').style.width = v * 100 + '%';
+  host.innerHTML = `<h2>${esc(g.title)}</h2><p class="lead">${esc(g.blurb)} Tap each letter to hear it in a word.</p><ul class="letters">${g.letters.map((x, j) => `<li><button data-j="${j}"><b lang="ru">${x.l.join('')}</b><span>${esc(x.s)}</span><em lang="ru">${esc(x.w)}</em><small>${esc(x.en)}</small></button></li>`).join('')}</ul>`;
+  host.querySelectorAll('[data-j]').forEach(b => b.onclick = async () => { const x = g.letters[b.dataset.j]; b.classList.add('on', 'seen'); await clip(l, x.a, x.w); b.classList.remove('on'); });
+  const step = () => {
+    bar((i + 1) / (reads.length + 2)); P.querySelector('.stage').scrollTop = 0;
+    if (i >= reads.length) {
+      if (!S.abc.includes(k)) S.abc.push(k); mark(); save(); clink(true); petalsFall(); bar(1); const last = S.abc.length >= a.groups.length;
+      host.innerHTML = `<div class="end"><p class="bigglyphs" lang="ru">${g.letters.map(x => x.l[0]).join(' ')}</p><h2>${last ? 'You can read Russian' : 'You can read these now'}</h2><p class="lead">${good} of ${reads.length} words right. ${last ? 'Slowly at first, and that’s fine.' : ''}</p></div>`;
+      primary(last || k + 1 >= a.groups.length ? 'Start the first lesson' : 'Next letters', () => go(last || k + 1 >= a.groups.length ? nextUp()?.id || 'a1' : `abc-${k + 2}`), '<span class="left"><button class="chip" id="bk">All the letters</button></span>'); $('#bk').onclick = () => go('abc'); return;
+    }
+    const r = reads[i]; host.innerHTML = `<h2>Read it aloud, then choose</h2><p class="bigword" lang="ru">${esc(r.w)}</p>`; foot('');
+    options(host, r.o, r.o[0], ok => { good += ok; clink(ok); clip(l, r.a, r.w); i++; primary('Continue', step, `<div class="verdict"><b>${ok ? yes() : `It says “${esc(r.o[0])}”.`}</b></div>`, ok ? 'yes' : 'no').focus({ preventScroll: true }); });
+  };
+  primary('Read some words', step); bar(.05);
+}
+
 /* ---------- Addresses, keys, start ---------- */
-function route() {
-  const k = location.hash.slice(1);
-  if (/^[abc][12]-(\d\d|cp)$/.test(k)) { open(k); return; }
-  if (k === 'leftovers') { leftovers(); return; }
-  if (!P.hidden) close();
-  const el = k && document.getElementById(k); if (el) el.scrollIntoView();
+async function route() {
+  let k = decodeURIComponent(location.hash.slice(1)); document.querySelectorAll('dialog').forEach(d => d.close());
+  if (k === 'languages') { languages(); return; }
+  document.querySelector('#pick2')?.remove(); document.body.classList.toggle('busy', !P.hidden);
+  const m = k.match(/^(es|ru)(?:\/(.*))?$/); if (m) { k = m[2] || ''; if (!await setLang(m[1])) return; } else if (!outline.length && !await setLang(LANG)) return;
+  view = null; let x;
+  if (/^[abc][12]-(\d\d|cp)$/.test(k)) return open(k);
+  if (x = k.match(/^role-([abc][12]-\d\d)$/)) return open(x[1], 'role');
+  if (x = k.match(/^listen-([abc][12]-\d\d)$/)) return radio(x[1]);
+  if (x = LANG === 'ru' && k.match(/^abc-([1-7])$/)) return sitting(x[1] - 1);
+  if (k === 'radio') return radio();
+  if (k === 'level') return findLevel();
+  if (k === 'leftovers') return leftovers();
+  const was = !P.hidden; if (was) close(); else { run++; hush(); }
+  if (k === 'phrases') return phrases();
+  if (k === 'grammar') return grammar();
+  if (k === 'abc' && LANG === 'ru') return alphabet();
+  home(); const el = k && document.getElementById(k); if (el) el.scrollIntoView(); else if (!was) scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
 addEventListener('keydown', e => {
-  if (P.hidden) return;
+  if (P.hidden || document.querySelector('dialog[open]')) return;
   if (e.key === 'Escape') { P.querySelector('.bar button')?.click(); return; }
-  if (/^[1-3]$/.test(e.key) && !/TEXTAREA|INPUT/.test(e.target.tagName)) { const o = [...sheet().querySelectorAll('.opts .opt')][e.key - 1]; if (o && !o.disabled) o.click(); }
-  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]),textarea')].filter(x => x.offsetParent); if (!f.length) return; if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
+  if (/^[1-4]$/.test(e.key) && !/TEXTAREA|INPUT/.test(e.target.tagName)) { const o = [...sheet().querySelectorAll('.opts .opt')][e.key - 1]; if (o && !o.disabled) o.click(); }
+  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),textarea')].filter(x => x.offsetParent); if (!f.length) return; if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
 });
-$('#top').style.cssText = clothCSS('hero'); $('#table').innerHTML = heroTable();
-(async () => {
-  try { outline = await getJSON(`data/${LANG}/outline.json`); } catch { $('#course').innerHTML = '<p class="loading">The course didn’t load. Check your connection and reload the page.</p>'; return; }
-  home(); route();
-})();
+LANG = LANGS[G.lang] ? G.lang : 'es'; X = LANGS[LANG]; KITCHEN = LANG; paint();
+if (!location.hash.slice(1) && !G.lang && !store('sobremesa-es')) languages(); else route();
 }
