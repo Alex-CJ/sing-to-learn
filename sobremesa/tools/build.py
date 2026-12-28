@@ -144,6 +144,15 @@ def load_abc(lang):
             out['groups'][-1]['letters'].append(dict(l=l.split(), s=snd, w=w, en=en)); out['groups'][-1]['texts'].append(w)
     return out
 
+def load_numbers(lang):
+    """Prices, times and phone numbers to catch by ear: `45 = Son cuarenta y cinco pesos. | note`."""
+    p, sets = ROOT / 'course' / lang / 'numbers.txt', []
+    for s in p.read_text().splitlines() if p.exists() else []:
+        a = [x.strip() for x in s.lstrip('% ').split(' | ')]
+        if s.startswith('%'): sets.append(dict(id=a[0], title=a[1], blurb=a[2], items=[]))
+        elif s.strip(): n, w = two(a[0]); sets[-1]['items'].append(dict(n=n, w=w, note=a[1] if len(a) > 1 else ''))
+    return sets
+
 def marks(lang):
     p = ROOT / 'course' / lang / 'stress.json'
     return json.loads(p.read_text()) if p.exists() else {}
@@ -210,4 +219,7 @@ if __name__ == '__main__':
             for x in g['letters'] + g['read']: x['w'] = S.get(x['w'], x['w']); x['a'] = n; n += 1
         abc['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
         (out / 'abc.json').write_text(json.dumps(curly(abc), ensure_ascii=False, separators=(',', ':')) + '\n')
+    sets, idx = load_numbers(lang), ROOT / 'audio' / lang / 'numbers.json'
+    for a, x in enumerate(x for v in sets for x in v['items']): x['w'] = S.get(x['w'], x['w']); x['a'] = a
+    (out / 'numbers.json').write_text(json.dumps(curly(dict(sets=sets, clips=[x[:2] for x in json.loads(idx.read_text())] if idx.exists() else [])), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")

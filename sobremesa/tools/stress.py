@@ -8,7 +8,7 @@ record.py read it, so learners see the stress and the voices follow it. A word m
 hand in the course text (with the U+0301 accent) or in FIX below is left as it is.
 """
 import json, re, sys
-from build import load, texts, load_abc, ROOT
+from build import load, texts, load_abc, load_numbers, ROOT
 ACC, VOW = '\u0301', 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 WORD = re.compile(r'[А-Яа-яЁё\u0301]+')
 FIX = {}
@@ -42,7 +42,7 @@ if __name__ == '__main__':
     lang = sys.argv[1]
     path = ROOT / 'course' / lang / 'stress.json'
     old = json.loads(path.read_text()) if path.exists() and '--all' not in sys.argv else {}
-    want = sorted({t for lv in load(lang)[0] for l in lv['lessons'] for t in texts(l)} | {t for g in load_abc(lang)['groups'] for t in g['texts']})
+    want = sorted({t for lv in load(lang)[0] for l in lv['lessons'] for t in texts(l)} | {t for g in load_abc(lang)['groups'] for t in g['texts']} | {x['w'] for v in load_numbers(lang) for x in v['items']})
     from ruaccent import RUAccent
     model = RUAccent(); model.load(omograph_model_size='turbo3.1', use_dictionary=True, tiny_mode=False)
     out = {}

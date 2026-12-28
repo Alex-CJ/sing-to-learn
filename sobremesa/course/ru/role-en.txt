@@ -70,7 +70,7 @@ A little.
 a2-03
 Hello. One ticket to Vyborg, please.
 No, just one way.
-Oh! And which platform is it from?
+Oh! And which track is it from?
 From five, right and down. Thank you!
 a2-04
 Thank you, I’ll be careful.
@@ -110,15 +110,15 @@ No, they’re very comfortable. I’ll take them.
 a2-cp
 Wait. Can you eat one like that?
 No, but every summer my grandfather and I used to fish.
-My leg hurts.
+My foot hurts.
 An hour. But I already feel better.
-I can’t, my leg hurts. Let me make the tea!
+I can’t, my foot hurts. Let me make the tea!
 Kostya! What time is the train back?
 Tamara Ilyinichna, I wish you good health and a dry roof! To you!
 b1-01
 You won’t believe it! I’m walking along the embankment today…
 And suddenly a dog jumps into the water!
-At first I shouted, and then I went in after it.
+At first I shouted, and then I climbed down after it.
 In the end it climbed out by itself, and I was the one who fell in!
 b1-02
 What happened? Tell me!
@@ -210,7 +210,7 @@ Because I live here. In other words, it’s my home.
 May I clarify? We’re not demanding, we’re proposing.
 b2-08
 Yes, they’re coming for dinner.
-For you, madam, a special roast.
+For you, madam, specially well done.
 Cheese pancakes. At least, that was the plan.
 Is that irony or the truth?
 b2-09
@@ -290,7 +290,7 @@ I’ll start with the milk. Half an hour ago I found out there used to be a door
 c2-01
 I spent three hours persuading him. I didn’t manage it.
 Well… I let it slip.
-He didn’t tell tales. Just a few slips of the tongue.
+He didn’t tell tales. Just a few reservations.
 Just don’t talk yourselves into divorcing the institute!
 c2-02
 Two architects meet…

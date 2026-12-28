@@ -29,7 +29,7 @@ s Turn down the sugar: it's fine like this. = No, gracias. Así está bien / No 
 C: ¿Quién es? = Who is it?
 > (Say hello and who you are) Buenas tardes. Soy Alex. ~ A greeting first, then your name. Exactly what she needs. / Estoy Alex. ~ "Estoy" is for places and moods. For who you are, it's "soy". / Muchas gracias, Carmen. ~ That thanks her, but she still doesn't know who's at the door.
 C: ¡Mucho gusto! Yo soy Carmen. = Nice to meet you! I'm Carmen.
-> (Be polite back) Mucho gusto, doña Carmen. ~ Repeating it back is the natural reply, and "doña" is a lovely touch. / Por favor, doña Carmen. ~ "Por favor" is for asking. Here you return the greeting. / Buenas noches, Carmen. ~ It's still afternoon, and "buenas noches" sounds like you're leaving.
+> (Be polite back) Mucho gusto, doña Carmen. ~ Repeating it back is the natural reply, and "doña" is a lovely touch. / Por favor, doña Carmen. ~ "Por favor" is for asking. Here you return the greeting. / Buenas noches, Carmen. ~ It's still afternoon. "Buenas noches" is for after dark.
 C: Pasa, estás en tu casa. ¿Quieres algo de tomar? = Come in, make yourself at home. Do you want something to drink?
 > (Ask for water) Sí, gracias. Un vaso de agua, por favor. ~ Accept, thank, ask. A glass of water is "un vaso de agua". / Sí, soy agua. ~ That says "Yes, I am water". Just name the drink: "agua, por favor". / Así está bien. ~ This politely turns the drink down.
 C: Claro. ¿Fría? = Of course. Cold?
@@ -165,7 +165,7 @@ Y(Señora): Sí, en la farmacia. Está enfrente del parque. = Yes, at the pharma
 ^T: Entonces, dos cuadras y a la izquierda. = So, two blocks and left.
 Y(Señora): Exacto. Son cinco minutos caminando. = Exactly. It's five minutes on foot.
 T: Muchas gracias. ¡Qué amable! = Thank you very much. How kind!
-Y(Señora): Para servirle. = At your service.
+Y(Señora): Para servirte. = At your service.
 ? Where do you turn? = Left at the pharmacy / Right at the pharmacy / Left at the metro
 ? What is across from the metro? = The park / The pharmacy / The restaurant
 + Disculpe, ¿dónde está…? = Excuse me, where is …? | "Disculpe" is polite, for strangers. With friends it's "oye".
@@ -179,15 +179,15 @@ g Sigue {derecho|derecha|izquierda} tres cuadras. = Go straight for three blocks
 g La farmacia está {enfrente del|enfrente el|en frente} parque. = The pharmacy is across from the park. | "Enfrente de" plus "el" becomes "enfrente del".
 s Ask a stranger, politely, where the bathroom is. = Disculpe, ¿dónde está el baño? / Perdón, ¿dónde está el baño? / Disculpe, ¿dónde está el baño, por favor?
 s Check you got it: two blocks and to the right? = ¿Dos cuadras y a la derecha? / Entonces, dos cuadras y a la derecha
-Y(Señora): ¿Le puedo ayudar? = Can I help you?
+Y(Señora): ¿Te puedo ayudar? = Can I help you?
 > (You need a pharmacy) Sí, disculpe, ¿dónde hay una farmacia? ~ "Hay" fits because any pharmacy will do. For a specific one: "¿dónde está la farmacia?". / Sí, ¿quién es la farmacia? ~ "Quién" is who. / Sí, sigue derecho. ~ That gives her directions.
 Y(Señora): Hay una aquí cerca. Sigue derecho y das vuelta a la derecha. = There's one nearby. Go straight and turn right.
 > (Echo it back) ¿Derecho y a la derecha? ~ Great echo. Those two words are easy to mix up. / ¿Derecha y a la derecha? ~ Listen again: "derecho" (straight), then "derecha" (right). / ¡Qué padre! ~ Friendly, but check the directions first.
 Y(Señora): Eso es. = That's it.
 > (Is it far?) ¿Está lejos? ~ "Estar" for distance and location. Spot on. / ¿Es lejos? ~ You'll be understood, but standard Spanish uses "está". / ¿Hay lejos? ~ "Hay" is "there is". Ask with "está".
 Y(Señora): No, tres cuadras nada más. = No, just three blocks.
-> (Thank her warmly) Muchas gracias, ¡qué amable! ~ "Qué amable" is a gracious way to thank a stranger. / Mucho gusto, señora. ~ This introduces yourself just as you're leaving. / De nada. ~ That's "you're welcome". It's her line.
-Y(Señora): De nada. ¡Que le vaya bien! = You're welcome. Take care!
+> (Thank her warmly) Muchas gracias, ¡qué amable! ~ "Qué amable" is a gracious way to thank a stranger. / Mucho gusto, señora. ~ That's for introducing yourself, and you're just leaving. / De nada. ~ That's "you're welcome". It's her line.
+Y(Señora): De nada. ¡Que te vaya bien! = You're welcome. Take care!
 t You are a friendly passer-by in Mexico City. Alex, a beginner in Spanish, stops you in the street to ask the way. Use simple directions: derecho, izquierda, derecha, cuadras, enfrente de. | Ask where a place is / Repeat the directions back / Ask if it's far
 
 # a1-06 | ¿Cuánto cuesta? | Buy fruit at the market | aguacate
@@ -214,7 +214,7 @@ X(Vendedor): Uy, no, güerito. ¿No tiene más chico? = Oh no, friend. Don't you
 ! "Usted" at the market | The seller says "pruebe" and "tiene": the polite "usted" forms. Match them. In shops, with strangers and with older people, "usted" is a safe start in Mexico.
 g ¿Cuánto {cuestan|cuesta|cuesto} los mangos? = How much are the mangos? | Several mangos, so the verb is plural: cuestan.
 g Me {llevo|llevas|lleva} dos kilos. = I'll take two kilos. | You're speaking for yourself: llevo.
-g {Medio|Un medio|Media} kilo de tomates, por favor. = Half a kilo of tomatoes, please. | "Medio kilo", no "un". "Media" goes with feminine words: media hora.
+g {Medio|Un medio|Media} kilo de jitomates, por favor. = Half a kilo of tomatoes, please. | "Medio kilo", no "un". "Media" goes with feminine words: media hora.
 s Ask how much the avocados cost. = ¿Cuánto cuestan los aguacates? / ¿A cuánto están los aguacates? / ¿Cuánto cuestan los aguacates, por favor?
 s Say you'll take a kilo of mangos. = Me llevo un kilo de mangos / Un kilo de mangos, por favor / Quiero un kilo de mangos / Me da un kilo de mangos
 Y(Vendedora): ¡Buenos días! ¿Qué le doy? = Good morning! What can I give you?
@@ -298,7 +298,7 @@ s Ask Valeria if she wants to go to the cinema. = ¿Quieres ir al cine? / ¿Vamo
 M: Oye, mañana hay partido. ¿Quieres venir? = Hey, there's a match tomorrow. Want to come?
 > (You'd love to. What time?) ¡Me encantaría! ¿A qué hora? ~ Enthusiasm plus the next practical question. / Me encanta. ¿Qué hora es? ~ That asks what time it is now. For the event: "¿a qué hora?". / Sí, soy mañana. ~ "I am tomorrow" is poetic, but no.
 M: Empieza a las cinco. = It starts at five.
-> (Suggest meeting at 4:30) ¿Nos vemos a las cuatro y media? ~ Well timed, and well said. / ¿Nos vemos a la cuatro y media? ~ Only one o'clock takes "a la". Four is "a las cuatro". / ¿Nos vemos en cuatro medias? ~ This one means "in four socks". Really.
+> (Suggest meeting at 4:30) ¿Nos vemos a las cuatro y media? ~ Well timed, and well said. / ¿Nos vemos a la cuatro y media? ~ Only one o'clock takes "a la". Four is "a las cuatro". / ¿Nos vemos en cuatro medias? ~ This one means "in four stockings". Really.
 M: Va. ¿Dónde? = OK. Where?
 > (At the metro entrance) En la entrada del metro. ~ Clear and easy to find. / Está la entrada del metro. ~ You need "en" for the meeting place. / Derecho y a la izquierda. ~ Those are directions. He wants a meeting point.
 M: Perfecto. = Perfect.

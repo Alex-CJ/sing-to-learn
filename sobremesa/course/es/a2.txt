@@ -145,7 +145,7 @@ s Say you left it in the restaurant. = La dejé en el restaurante / Creo que la 
 Y(Recepcionista): Hotel Regina, buenas noches. = Hotel Regina, good evening.
 > (You've lost your backpack) Buenas noches. Se me perdió una mochila. ~ Greeting, then the problem. / Buenas noches. Estoy perdido con mochila. ~ That says you're the one who's lost. / Se me perdió mochilas. ~ One backpack: "una mochila".
 Y(Recepcionista): ¿Dónde la dejó? = Where did you leave it?
-> (You think in the lobby) Creo que la dejé en la entrada. ~ "La" matches "mochila". / Creo que lo dejé en la entrada. ~ Close. "Mochila" is feminine: la dejé. / Creo que me dejó en la entrada. ~ "I think it left me at the entrance". Heartbreaking, but no.
+> (You think at the entrance) Creo que la dejé en la entrada. ~ "La" matches "mochila". / Creo que lo dejé en la entrada. ~ Close. "Mochila" is feminine: la dejé. / Creo que me dejó en la entrada. ~ "I think it left me at the entrance". Heartbreaking, but no.
 Y(Recepcionista): ¿Y cómo es? = And what does it look like?
 > (Blue, medium-sized, with a camera inside) Es azul, mediana, y tiene una cámara adentro. ~ Colour, size, contents. Textbook description. / Estoy azul y mediana. ~ Now you're describing yourself. / Es muy bonita. ~ Probably true, but it won't help her find it.
 Y(Recepcionista): Tengo dos mochilas azules. ¿Es la grande? = I have two blue backpacks. Is it the big one?
@@ -169,7 +169,7 @@ M: Bueno… va. Te guardo pastel. = Well… OK. I'll save you some cake.
 ? Why can't Alex go? = There's work due on Sunday / There's another party / Alex feels ill
 ? How does Alex keep Mateo happy? = By suggesting coffee on Monday / By promising to come late / By sending a present
 + Me encantaría, pero no puedo. = I'd love to, but I can't. | The warm part comes first, always.
-+ Qué pena. = What a shame. | In Colombia it means "how embarrassing" or "sorry". Inés says it ten times a day.
++ Qué pena. = What a shame. | In Mexico and Colombia it can also mean "how embarrassing" or "I'm so sorry". Inés says it ten times a day. For a plain "what a shame", "qué lástima" is always safe.
 + Tengo que trabajar. = I have to work. | "Tener que" plus a verb: tengo que irme, tengo que estudiar.
 + ¿Qué tal el lunes? = How about Monday? | The counter-offer proves you meant the "I'd love to".
 + Ándale. = Come on. | It can be "come on", "that's it" or "go on, then". You'll hear it all day.
@@ -222,7 +222,7 @@ C: ¡Qué bonito! ¿Y qué hacías en el invierno? = How lovely! And what did yo
 > (You used to skate with your brother) Patinaba en el lago con mi hermano. ~ A habit, so "patinaba". She's trying to picture ice. / Patiné en el lago con mi hermano. ~ That's one single time. For every winter: "patinaba". / Había invierno. ~ "There was winter". She asked what you did.
 C: ¿En el lago? ¿Y no te daba miedo? = On the lake? And weren't you scared?
 > (A little, but it was very fun) Un poco, pero era muy divertido. ~ "Era" describes how it felt. / Un poco, pero fue muy divertida. ~ "Fue" sums up one occasion, and "divertida" would need something feminine. / Un poco, pero soy muy divertido. ~ "But I'm very funny". Also possible.
-C: Yo tampoco conocía el mar. Lo vi a los veinte años. = I didn't know the sea either. I saw it at twenty.
+C: Yo no conocía el mar. Lo vi por primera vez a los veinte años. = I'd never seen the sea. I first saw it at twenty.
 > (Ask what it was like) ¿Y cómo fue? ¿Le gustó? ~ One event, so the question switches to "fue" and "gustó". Beautifully done. / ¿Y cómo está? ~ That asks how the sea is doing now. / ¿Y le gustaba veinte años? ~ Mixed up. Ask about that day: "¿le gustó?".
 C: Lloré. Era más grande que todo lo que yo conocía. = I cried. It was bigger than everything I knew.
 t You are Doña Carmen, 68, looking at old photos with Alex on a rainy afternoon. You grew up in a village near Puebla and came to Mexico City at 15. Tell short vivid memories and ask about Alex's childhood. | Ask three questions about her past / Describe where you grew up / Say what you used to do
@@ -393,7 +393,7 @@ V: Pues vamos a caminar. Alex, ¿tú puedes hablar con el hotel? = Then we'll wa
 ? Where's the garage? = Two kilometres back / In the next village / Next to the hotel
 ? What is Alex asked to do? = Speak to the hotel / Walk to the garage / Buy petrol
 Y(Hotel): Hotel Las Flores, buenas tardes. = Hotel Las Flores, good afternoon.
-> (Say you have a reservation) Buenas tardes. Tengo una reservación para hoy, de parte de Alex Moreau. ~ Everything she needs, in one breath. / Buenas tardes. Soy una reservación. ~ You have one, you aren't one. / Buenas tardes. ¿De parte de quién? ~ That's her question to you.
+> (Say you have a reservation) Buenas tardes. Tengo una reservación para hoy, a nombre de Alex Moreau. ~ Everything she needs, in one breath. / Buenas tardes. Soy una reservación. ~ You have one, you aren't one. / Buenas tardes. ¿De parte de quién? ~ That's her question to you.
 Y(Hotel): Ah, sí. ¿A qué hora van a llegar? = Ah, yes. What time are you going to arrive?
 > (Late. The car broke down.) Vamos a llegar tarde. Es que se nos descompuso el coche. ~ "Se nos descompuso": it broke down on us. No blame, all sympathy. / Llegamos tarde ayer. Es que descompusimos el coche. ~ That's "yesterday", and it sounds like you broke it on purpose. / Vamos a tarde. ~ The verb "llegar" got lost on the road.
 Y(Hotel): Uy, la recepción cierra a las diez. = Oh dear, reception closes at ten.

@@ -200,8 +200,9 @@ async function setLang(l) {
 const isDone = l => l.cp ? S.cp[l.lv] >= PASS : !!S.done[l.id];
 function navBar() {
   const d = due().length, on = view || 'course';
-  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['phrases', 'Phrases'], ['grammar', 'Grammar'], ['radio', 'Radio'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
+  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['phrases', 'Phrases'], ['grammar', 'Grammar'], ['numbers', 'Numbers'], ['radio', 'Radio'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
   $('#links').innerHTML = links.map(([k, t]) => `<a href="#${LANG}/${k === 'course' ? '' : k}"${on === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
+  const cur = $('#links [aria-current]'); if (cur) $('#links').scrollLeft = cur.offsetLeft - 90;
   $('#lang').textContent = X.own; $('#lang').lang = LANG;
 }
 function week() {
@@ -787,6 +788,50 @@ async function sitting(k) {
   primary('Read some words', step); bar(.05);
 }
 
+/* ---------- Numbers by ear: hear a price, a time or a phone number and write it down ---------- */
+const numberData = () => levels.numbers ??= getJSON(`data/${LANG}/numbers.json`).catch(e => { delete levels.numbers; throw e; });
+async function numbers() {
+  const at = run; page('numbers', '<p class="loading">Counting the change…</p>');
+  let d; try { d = await numberData(); } catch { return offline(); } if (at !== run || view !== 'numbers') return;
+  const show = { prices: [d.sets[0].items[1], d.sets[0].items[7]], times: [d.sets[1].items[1], d.sets[1].items[2]], phones: [d.sets[2].items[0]] };
+  page('numbers', `<h1>Numbers by ear</h1><p class="lead">The part of a conversation that goes past fastest. Listen, then write down what you caught. Ten at a time.</p><ul class="tickets">${d.sets.map(v => `<li><a href="#${LANG}/numbers-${v.id}"><span class="digits" aria-hidden="true">${show[v.id].map(x => `<i>${x.n}</i>`).join('')}</span><b>${esc(v.title)}</b><span>${esc(v.blurb)}</span></a></li>`).join('')}<li><a href="#${LANG}/numbers-mix"><span class="digits" aria-hidden="true"><i>?</i></span><b>All mixed up</b><span>You won’t know which kind is coming</span></a></li></ul>`);
+}
+async function numberRound(kind) {
+  const me = ++run, live = () => me === run; let d; try { d = await numberData(); } catch { toast('The numbers didn’t load. Check your connection.'); return; }
+  if (!live()) return; view = null; L = { id: 'numbers', clips: d.clips }; sound(L); frame('a2', 'Numbers'); from = 'numbers';
+  const l = L, list = shuffle(d.sets.filter(v => kind === 'mix' || v.id === kind).flatMap(v => v.items.map(x => ({ ...x, id: v.id })))).slice(0, 10), host = sheet(); let i = 0, good = 0; const missed = [];
+  const only = v => v.replace(/\D/g, '');
+  /* 7:30 and 19:30 are the same appointment, and 8.5 is 8.50. */
+  const fits = (v, x) => {
+    if (x.id === 'times') { const [a, b = '00'] = v.trim().split(/[^\d]+/).filter(Boolean), [c, m] = x.n.split(':'); const [hh, mm] = !/\D/.test(v.trim()) && a?.length > 2 ? [a.slice(0, -2), a.slice(-2)] : [a, b]; return hh !== undefined && +hh % 12 === +c % 12 && +mm === +m; }
+    if (x.n.includes('.')) return parseFloat(v.replace(',', '.')) === +x.n;
+    return only(v) === only(x.n);
+  };
+  const step = () => {
+    P.querySelector('.track i').style.width = i / list.length * 100 + '%'; P.querySelector('.stage').scrollTop = 0;
+    if (i >= list.length) {
+      mark(); save(); clink(true); if (good >= 8) petalsFall();
+      host.innerHTML = `<div class="end"><p class="bigglyphs">${good} of ${list.length}</p><h2>${good >= 9 ? 'Nobody will overcharge you' : good >= 6 ? 'Good ears' : 'These take practice'}</h2>${missed.length ? '<p class="lead">Listen once more to the ones that got away:</p>' : ''}</div>${missed.length ? `<ul class="moves">${missed.map((x, j) => `<li><button class="sound" data-j="${j}" aria-label="Play ${x.n}">${I.play}</button><div><b>${x.n}</b><span lang="${LANG}">${esc(x.w)}</span><p>${esc(x.note)}</p></div></li>`).join('')}</ul>` : ''}`;
+      host.querySelectorAll('[data-j]').forEach(b => b.onclick = () => speak1(b, l, missed[b.dataset.j].a, missed[b.dataset.j].w));
+      primary('Ten more', () => numberRound(kind), '<span class="left"><button class="btn quiet" id="bk">Back to numbers</button></span>'); $('#bk').onclick = () => go('numbers'); return;
+    }
+    const x = list[i], play = () => clip(l, x.a, x.w);
+    host.innerHTML = `<h2>${{ prices: 'How much is it?', times: 'What time?', phones: 'What’s the number?' }[x.id]}</h2><button class="sound big" aria-label="Play it again">${I.play}</button><div class="write"><input id="num" inputmode="${x.id === 'phones' ? 'numeric' : x.id === 'prices' ? 'decimal' : 'text'}" autocomplete="off" aria-label="Write the number" placeholder="${{ prices: '0', times: '0:00', phones: '00 00 00' }[x.id]}"></div>`;
+    host.querySelector('.sound').onclick = play; const t = host.querySelector('input');
+    const chips = `<span class="left"><button class="chip" id="sl" aria-pressed="${!!G.slow}">Slower</button><button class="chip" id="no">Tell me</button></span>`;
+    const check = said => {
+      const ok = said != null && fits(said, x); t.disabled = true; good += ok; if (!ok) missed.push(x); clink(ok); i++;
+      host.append(h(`<div class="models"><b class="num">${x.n}</b><p lang="${LANG}">${esc(x.w)}</p>${x.note ? `<p>${esc(x.note)}</p>` : ''}</div>`)); play(); down();
+      primary('Continue', step, `<div class="verdict" role="status"><b>${ok ? yes() : said == null ? 'Here it is.' : `It was ${x.n}.`}</b></div>`, ok ? 'yes' : 'no').focus({ preventScroll: true });
+    };
+    const b = primary('Check', () => { if (/\d/.test(t.value)) check(t.value); }, chips, '', true);
+    $('#sl').onclick = e => { G.slow = !G.slow; keep(); e.target.setAttribute('aria-pressed', G.slow); play(); }; $('#no').onclick = () => check(null);
+    t.oninput = () => { b.disabled = !/\d/.test(t.value); }; t.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); b.click(); } };
+    t.focus({ preventScroll: true }); play();
+  };
+  step();
+}
+
 /* ---------- Addresses, keys, start ---------- */
 async function route() {
   let k = decodeURIComponent(location.hash.slice(1)); document.querySelectorAll('dialog').forEach(d => d.close());
@@ -800,10 +845,12 @@ async function route() {
   if (x = LANG === 'ru' && k.match(/^abc-([1-7])$/)) return sitting(x[1] - 1);
   if (k === 'radio') return radio();
   if (k === 'level') return findLevel();
+  if (x = k.match(/^numbers-(prices|times|phones|mix)$/)) return numberRound(x[1]);
   if (k === 'leftovers') return leftovers();
   const was = !P.hidden; if (was) close(); else { run++; hush(); }
   if (k === 'phrases') return phrases();
   if (k === 'grammar') return grammar();
+  if (k === 'numbers') return numbers();
   if (k === 'abc' && LANG === 'ru') return alphabet();
   home(); const el = k && document.getElementById(k); if (el) el.scrollIntoView(); else if (!was) scrollTo(0, 0);
 }
@@ -812,7 +859,7 @@ addEventListener('keydown', e => {
   if (P.hidden || document.querySelector('dialog[open]')) return;
   if (e.key === 'Escape') { P.querySelector('.bar button')?.click(); return; }
   if (/^[1-4]$/.test(e.key) && !/TEXTAREA|INPUT/.test(e.target.tagName)) { const o = [...sheet().querySelectorAll('.opts .opt')][e.key - 1]; if (o && !o.disabled) o.click(); }
-  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),textarea')].filter(x => x.offsetParent); if (!f.length) return; if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
+  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),textarea,input')].filter(x => x.offsetParent); if (!f.length) return; if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
 });
 LANG = LANGS[G.lang] ? G.lang : 'es'; X = LANGS[LANG]; KITCHEN = LANG; paint();
 if (!location.hash.slice(1) && !G.lang && !store('sobremesa-es')) languages(); else route();

@@ -179,7 +179,7 @@ g No creo que {sea|es|está} tan grave. = I don't think it's that serious. | "No
 s Say you don't quite agree. = No estoy tan de acuerdo / No estoy muy de acuerdo / No estoy del todo de acuerdo
 s Admit she's right about that. = En eso tienes razón / Tienes razón en eso / En eso sí tienes razón
 V: Yo digo que los turistas están arruinando el barrio. = I say tourists are ruining the neighbourhood.
-> (You see her point but don't fully agree) Es cierto que los precios subieron, pero no creo que sea solo por eso. ~ Concession, then doubt, with the subjunctive in place. / Estás mal. ~ In four syllables you've turned a chat into a fight. / Sí, tienes toda la razón. ~ Polite, but it isn't what you think, and the chat dies there.
+> (You see her point but don't fully agree) Es cierto que los precios subieron, pero no creo que sea solo por eso. ~ Concession, then doubt, with the subjunctive in place. / Estás mal. ~ In three syllables you've turned a chat into a fight. / Sí, tienes toda la razón. ~ Polite, but it isn't what you think, and the chat dies there.
 V: ¿Entonces por qué? = Then why?
 > (Offer another cause, tentatively) A lo mejor también es porque casi no construyen vivienda barata. ~ "A lo mejor también" adds an idea without cancelling hers. / Es obvio que es por la vivienda. ~ "Es obvio" tells her she should have known. / A lo mejor sea la vivienda. ~ "A lo mejor" takes the normal verb: "es".
 V: Bueno, eso influye. Pero cierran una fonda cada mes. = Well, that's a factor. But a little restaurant closes every month.
@@ -211,10 +211,10 @@ Y(Ortega): No hay días normales. ¿Puede empezar el lunes? = There are no norma
 + Cuénteme de usted. = Tell me about yourself. | To a friend: cuéntame de ti.
 + ¿Tiene alguna pregunta? = Do you have any questions? | Always have one ready. "No, ninguna" sounds uninterested.
 ! Admit the gap, then build the bridge | "En prensa no tanto, pero he hecho muchos retratos." First the honest gap, then "pero" and what you do bring. Interviewers trust the second half more because you gave them the first.
-g {Llevo|Tengo|Estoy} tres años viviendo aquí. = I've been living here for three years. | "Llevar" plus time plus -iendo.
+g {Llevo|Soy|Estoy} tres años viviendo aquí. = I've been living here for three years. | "Llevar" plus time plus -iendo.
 g Me {cuesta|cuesto|cuestan} trabajo levantarme temprano. = I find it hard to get up early. | The activity is the subject: cuesta.
 g Eso es {lo que|que|lo cual que} más me gusta. = That's what I like most. | "Lo que" is "the thing that".
-s Say you've been studying Spanish for two years. = Llevo dos años estudiando español / Llevo estudiando español dos años / Hace dos años que estudio español
+s Say you've been studying Spanish for two years. = Llevo dos años estudiando español / Tengo dos años estudiando español / Llevo estudiando español dos años / Hace dos años que estudio español
 s Say you find it hard to speak in public. = Me cuesta trabajo hablar en público / Me cuesta hablar en público
 X(Entrevistador): Buenas tardes. Hábleme de su experiencia. = Good afternoon. Tell me about your experience.
 > (Four years in restaurants) Llevo cuatro años trabajando en restaurantes. ~ One clean line with everything in it. / Tengo trabajando cuatro años restaurantes. ~ Mexicans do say "tengo cuatro años trabajando en…", but the order and the "en" matter. / Soy cuatro años en restaurantes. ~ Time spent takes "llevo".
@@ -299,7 +299,7 @@ I: Uy. ¿Qué hizo? = Oh dear. What did she do?
 I: ¿Y se lo has dicho? = And have you told her?
 > (No, you feel embarrassed) No, me da pena. ~ Mexican "pena": shyness. She's Colombian and says it all day too. / No, estoy embarazado. ~ The famous trap. "Embarazada" means pregnant. / No, me da igual. ~ "I don't care", but you clearly do.
 I: Podrías decírselo sin pelear. = You could tell her without a fight.
-> (Try it: "it's hard for me when plans change") Sí: "Se me complica mucho cuando cambian los planes". ~ You described the effect, not her character. She can hear that. / Sí: "Usted siempre cambia todo". ~ "Siempre" and "usted" together sound like a trial. / Sí: "Ya no aguanto a usted". ~ That's a resignation letter.
+> (Try it: "it's hard for me when plans change") Sí: "Se me complica mucho cuando cambian los planes". ~ You described the effect, not her character. She can hear that. / Sí: "Usted siempre cambia todo". ~ "Siempre" and "usted" together sound like a trial. / Sí: "Ya no la aguanto". ~ That's a resignation letter.
 I: ¡Eso! Perfecto. Ensáyalo conmigo. = That's it! Perfect. Practise it with me.
 t You are Mateo. You notice that Alex is upset today. Ask gentle questions to find out what's wrong and share something that stresses you too. | Say what's bothering you and why / Name two different emotions / Respond with sympathy to his problem
 
@@ -309,7 +309,7 @@ scene Fewer customers every month. Mateo has called a meeting: four people, one 
 M: Necesitamos ideas. No hay ideas malas. = We need ideas. There are no bad ideas.
 R: ¿Y si quitamos la música? = What if we get rid of the music?
 M: Bueno, casi no hay ideas malas. = Well, there are almost no bad ideas.
-^T: Se me ocurre algo. ¿Y si abrimos los jueves de noche? = I've got an idea. What if we open on Thursday nights?
+^T: Se me ocurre algo. ¿Y si abrimos los jueves en la noche? = I've got an idea. What if we open on Thursday nights?
 V: Me gusta. ¿Para cenar? = I like it. For dinner?
 T: Para cenar y platicar. Una mesa larga, gente que no se conoce. = For dinner and talking. One long table, people who don't know each other.
 M: ¿Con desconocidos? No sé si la gente se anime. = With strangers? I don't know if people would go for it.

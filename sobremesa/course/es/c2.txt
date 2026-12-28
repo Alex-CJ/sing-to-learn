@@ -122,15 +122,15 @@ scene Don Ramiro's brother died on Tuesday. On Wednesday Ramiro comes in at his 
 C: Lo acompaño en su dolor, Ramiro. = I'm with you in your grief, Ramiro.
 R: Gracias, Carmen. = Thank you, Carmen.
 ^T: Lo siento mucho, don Ramiro. No sé qué decirle. = I'm so sorry, don Ramiro. I don't know what to say to you.
-R: No diga nada. Siéntese. = Don't say anything. Sit down.
+R: No digas nada. Siéntate. = Don't say anything. Sit down.
 T: … = …
 R: Se llamaba Ernesto. Hacía trampa en el dominó. = His name was Ernesto. He cheated at dominoes.
 T: ¿Bien o mal? = Well or badly?
 R: Pésimo. Se le notaba todo en las orejas. = Terribly. It all showed in his ears.
 ^T: Me habría gustado conocerlo. = I would have liked to meet him.
-R: Le habría ganado a usted. Haciendo trampa. = He'd have beaten you. By cheating.
+R: Te habría ganado a ti. Haciendo trampa. = He'd have beaten you. By cheating.
 T: ¿Jugamos una por él? = Shall we play one for him?
-R: Reparta. = Deal.
+R: Reparte. = Deal.
 ? What does Ramiro need? = Company and ordinary things / Advice / To be left alone
 ? What does Alex get right about the cheating? = Asking a light question that lets him remember / Changing the subject / Saying it doesn't matter
 + Lo acompaño en su dolor. = I'm with you in your grief. | Traditional, dignified, never wrong. "Mi más sentido pésame" is the formal formula.
@@ -153,7 +153,7 @@ Y(Hija): No sé qué hacer con sus cosas. Dejó una caja llena de fichas. = I do
 Y(Hija): ¡Siempre! ¿Cómo supo? = Always! How did you know?
 > (Tell her, and offer something concrete) Su tío nos contó. El jueves jugamos en su honor. Venga, si tiene ganas. ~ A name kept alive, a day, a chair, and "si tiene ganas" so she's free to say no. / Todo el mundo lo sabía. ~ That suddenly sounds like gossip. / Aquí estoy para lo que necesite. ~ Kind but abstract. "Thursday" is easier to accept.
 Y(Hija): Me van a ver las orejas. = You'll be able to tell by my ears.
-t You are Don Ramiro, a few weeks after your brother Ernesto died. You're not one to talk about feelings. You drift between memories, dominoes and silence ("…"). If Alex offers clichés, go quiet. If Alex asks about Ernesto, tell stories. Use "usted". | Say something simple and true / Ask what Ernesto was like / Offer something concrete
+t You are Don Ramiro, a few weeks after your brother Ernesto died. You're not one to talk about feelings. You drift between memories, dominoes and silence ("…"). If Alex offers clichés, go quiet. If Alex asks about Ernesto, tell stories.  | Say something simple and true / Ask what Ernesto was like / Offer something concrete
 
 # c2-05 | Unas palabras | Improvise a toast | copa
 can Build a short speech with an opening, one story, a turn and a toast
@@ -202,7 +202,7 @@ X(Julián): ¡Mirá vos! Te salió perfecto. = Well, look at you! That came out 
 Y(Marta): Oye, ¿dónde puedo coger un taxi luego? = Hey, where can I get a taxi later?
 ^M: Aquí mejor "tomar" un taxi, Marta. Créeme. = Here you'd better "take" a taxi, Marta. Trust me.
 Y(Marta): ¡Ay, madre! ¿Qué he dicho? = Oh my goodness! What did I say?
-I: Nada grave. Yo dije que me daba pena y me dieron el pésame. = Nothing serious. I said I was "apenada" and got condolences.
+I: Nada grave. Yo le dije a Marta que me daba pena y me dio el pésame. = Nothing serious. I told Marta "me da pena" and she gave me her condolences.
 ^T: Lo bonito es que todos hablamos español y nadie habla el mismo. = The lovely thing is that we all speak Spanish and nobody speaks the same one.
 X(Julián): Y la torta esta está bárbara, che. ¿Es de cumpleaños? = And this torta is amazing. Is it for a birthday?
 M: Es un sándwich. = It's a sandwich.
@@ -227,7 +227,7 @@ X(Julián): Che, ¿y "ahorita" qué es? Mateo me dijo "ahorita voy" hace una hor
 I: En Medellín "ahorita" puede ser más tarde o hace un rato. = In Medellín "ahorita" can be later on or a little while ago.
 > (Point out the irony of it) Misma palabra, dos relojes. ~ C2 is sometimes just four words. / Entonces los colombianos lo usan mal. ~ Nobody uses it "wrong". That's the whole evening's point. / Qué interesante diferencia dialectal. ~ Accurate, and the table's temperature fell two degrees.
 X(Julián): ¿Y vos cómo hablás, al final? Tenés acento de todos lados. = And how do you speak, in the end? You've got an accent from everywhere.
-> (Answer with grace, using a bit of everyone) Pues hablo de esta mesa, che. Con eso me alcanza, parce. ~ You took one word from each and gave it back. They're toasting you. / Hablo español neutro. ~ Nobody does, and Julián has just raised an eyebrow. / Mal, muy mal, perdón. ~ After sixty lessons? Absolutely not.
+> (Answer with grace, using a bit of everyone) Pues hablo el español de esta mesa, che. Con eso me alcanza, parce. ~ You took one word from each and gave it back. They're toasting you. / Hablo español neutro. ~ Nobody does, and Julián has just raised an eyebrow. / Mal, muy mal, perdón. ~ After sixty lessons? Absolutely not.
 Y(Marta): ¡Olé! O como se diga aquí. = Olé! Or however you say it here.
 t You are Julián from Buenos Aires. Speak real rioplatense: vos sos, tenés, che, dale, laburo, bondi. You've just arrived in Mexico City and keep stumbling over local words (ahorita, torta, camión, popote). Alex helps you. | Understand him and reply naturally / Explain two Mexican words / Clear up a misunderstanding without mocking anyone
 

@@ -84,7 +84,7 @@ X(Arizmendi): Agradezco su disposición para sostener este encuentro. = I'm grat
 X(Arizmendi): Me temo que mi representada no contempla modificaciones. = I'm afraid my client is not contemplating changes.
 T: Lo comprendo. No obstante, el contrato prevé un derecho de preferencia. = I understand. Nevertheless, the contract provides for a right of first refusal.
 X(Arizmendi): Un derecho cuyo plazo, según entiendo, ha vencido. = A right whose time limit, as I understand it, has expired.
-^T: Vencería si se nos hubiera notificado, lo cual no ocurrió. = It would have expired if we'd been notified, which did not happen.
+^T: Habría vencido si se nos hubiera notificado, lo cual no ocurrió. = It would have expired if we'd been notified, which did not happen.
 X(Arizmendi): Habría que revisar el expediente. = The file would have to be reviewed.
 T: Con gusto. De ser así, ¿podríamos dejar asentado que el plazo sigue abierto? = Gladly. If that's the case, could we put on record that the time limit is still open?
 X(Arizmendi): Podríamos dejar asentado que existe una controversia. = We could put on record that there is a dispute.
@@ -180,8 +180,8 @@ s Bring the story back to the photo. = Volviendo a la foto / Volviendo a la foto
 R: Que si es mía la olla, preguntas. Es una historia larga. = You're asking if the pot's mine. It's a long story.
 > (Invite him to tell it) Tengo toda la tarde. ¿Cómo fue que la prestó? ~ Time and a door. He's putting down his dominoes. / ¿Es suya, sí o no? ~ You'll get the fact and lose the story. / Ya me la contó doña Carmen. ~ Now he'll never tell you his version.
 R: Era de mi madre. En aquel entonces yo no la usaba, ella ya había muerto. = It was my mother's. Back then I didn't use it, she had already died.
-> (Follow the feeling, gently) Y aun así la prestó. ~ Four words that see what he did. He'll go on. / Lo siento mucho. ¿Y cuánto costaba la olla? ~ You touched the wound and then asked the price. / ¿De qué murió? ~ Maybe later. The story is about the pot.
-R: Había que cocinar. Y ella, por cierto, hacía el mismo mole. = People had to eat. And she, by the way, made the same mole.
+> (Follow the feeling, gently) Y aun así la prestó. ~ Five words that see what he did. He'll go on. / Lo siento mucho. ¿Y cuánto costaba la olla? ~ You touched the wound and then asked the price. / ¿De qué murió? ~ Maybe later. The story is about the pot.
+R: Había que cocinar. Y ella, por cierto, hacía el mismo mole. = Somebody had to cook. And she, by the way, made the same mole.
 > (Catch the aside) ¿El mismo? O sea que la receta de doña Carmen… ~ You heard the treasure inside "por cierto" and left the sentence open for him. / Qué rico. ~ You stepped right over the best line in the story. / Volviendo a la olla, ¿de qué color es? ~ You went back at exactly the wrong moment.
 R: Yo no he dicho nada. Y tú no has oído nada. = I've said nothing. And you've heard nothing.
 > (Promise, with a smile) Nada de nada. Pero para cuando se muera el secreto, que alguien lo tenga escrito, ¿no? ~ Playful, respectful, and he'll come back tomorrow with a notebook. / Lo voy a publicar mañana. ~ He'll never speak to you again. / Está bien. ~ Safe. You could have opened one more door.
@@ -192,7 +192,7 @@ t You are Doña Carmen being recorded by Alex about your life: the village, sewi
 can Criticise work precisely and kindly, and receive criticism without defending
 scene Mateo has a new menu for the grand reopening. Foam is involved. So is a syringe.
 M: Dime la verdad. ¿Qué te pareció? = Tell me the truth. What did you think?
-^T: La técnica es impecable. Lo que echo de menos es a tu abuela. = The technique is flawless. What I miss is your grandmother.
+^T: La técnica es impecable. Lo que extraño es a tu abuela. = The technique is flawless. What I miss is your grandmother.
 M: ¿Cómo que a mi abuela? = What do you mean, my grandmother?
 T: El mole en espuma es ingenioso, pero dura dos segundos en la boca. El suyo se queda toda la tarde. = Mole as foam is clever, but it lasts two seconds in your mouth. Hers stays all afternoon.
 M: Auch. = Ouch.
@@ -204,14 +204,14 @@ T: A lo mejor por eso: ahí no estabas tratando de impresionar a nadie. = Maybe 
 M: Te odio un poquito. Pásame la olla grande. = I hate you a little bit. Pass me the big pot.
 ? What's wrong with the mole? = It's clever but it doesn't last / It's too spicy / It's cold
 ? Why is the dessert better? = He wasn't trying to impress anyone / It took longer / Carmen made it
-+ Lo que echo de menos es… = What I miss is … | Points at what's absent, not at what's bad.
++ Lo que extraño es… = What I miss is … | Points at what's absent, not at what's bad.
 + En cambio… = On the other hand … | Contrasts two things. "Sin embargo" contrasts two ideas.
 + No te lo digo para desanimarte. = I'm not saying it to discourage you. | Declares your intention before they guess it.
 + Le falta un hervor. = It's not quite there yet. | Literally "it needs one more boil". For ideas, drafts and some people.
 + Me quedo con… = My favourite is … / I'd keep … | How to pick a winner without naming a loser.
 ! Describe the effect | "Está mal" invites a fight. "Dura dos segundos en la boca" can't be argued with, because it's what happened to you. Good criticism is specific, sensory and about the work. Then say just as precisely what does work.
 g Este plato es pesado. El otro, {en cambio|sin cambio|al cambio}, es ligero. = This dish is heavy. The other one, on the other hand, is light. | "En cambio" contrasts two items.
-g Lo que {echo de menos|echo menos|hecho de menos} es el mar. = What I miss is the sea. | "Echar de menos", no h: from "echar".
+g Lo que {extraño|me extraño|extraña} es el mar. = What I miss is the sea. | "Extrañar" is to miss. In Spain: "echar de menos".
 g No te lo digo para {que te enojes|que te enojas|te enojar}. = I'm not telling you so that you get angry. | "Para que" plus subjunctive.
 s Say you're not telling them to discourage them. = No te lo digo para desanimarte / No lo digo para desanimarte / No te lo digo para desanimarte, al contrario
 s Say the idea isn't quite there yet (the boiling idiom). = Le falta un hervor / A la idea le falta un hervor / Todavía le falta un hervor
@@ -297,7 +297,7 @@ V: Perfecto. Ahora a mi jefe, para salir temprano el viernes. = Perfect. Now my 
 V: Y a mi hermano, que me regrese el dinero. = And my brother, to give me my money back.
 > (Sibling level) "Oye, ¿cuándo me caes con lo mío? Con amor, tu banco." ~ "Caer con" is slang for paying up, and the signature does the rest. / "Estimado hermano: agradeceré la devolución del monto." ~ As a joke, brilliant. As a message, ice. / "Devuélveme mi dinero." ~ Clear, but Christmas is coming.
 V: Eres un peligro. ¿Y a mí cómo me escribirías? = You're dangerous. And how would you write to me?
-> (Close friend) "Ya vente, que se enfría la sopa." ~ Six words with nothing formal in them, and it's the warmest message of the four. / "Estimada Valeria: reciba un cordial saludo." ~ After all these years? / "Hola. ¿Cómo estás? Espero que bien." ~ Correct, distant, a textbook from 1994.
+> (Close friend) "Ya vente, que se enfría la sopa." ~ Seven words with nothing formal in them, and it's the warmest message of the four. / "Estimada Valeria: reciba un cordial saludo." ~ After all these years? / "Hola. ¿Cómo estás? Espero que bien." ~ Correct, distant, a textbook from 1994.
 V: Voy. = On my way.
 t You play three people in turn, and say who you are each time: Mateo's cousin Beto (slang), doña Meche (courteous, prickly) and a borough official (formal). Alex needs the same thing from all three: help with a street party. | Ask Beto like a friend / Ask Meche with courtesy / Ask the official formally
 
@@ -318,7 +318,7 @@ T: Pues ahora dejen de escucharme, porque yo quiero firmar. = Well, now stop lis
 ? What does Alex actually want? = To sign / To leave / To wait a year
 + Por mucho que… = However much … | Plus subjunctive when it's open or hypothetical: por mucho que nos duela.
 + Aun suponiendo que… = Even supposing that … | Grants a point for the sake of argument.
-+ Con todo y eso… = Even so … | After listing everything against, turn here. In Spain: "aun así".
++ Con todo y eso… = Even so … | After listing everything against, turn here. "Aun así" works everywhere. In Spain you'll also hear "con todo y con eso".
 + Si bien… = While, although … | Formal concession, indicative: si bien el riesgo existe.
 + Me cae gordo. = I can't stand it. | Literally "it falls fat on me". For people and situations.
 ! Fact or for the sake of argument? | "Aunque es caro, lo compro": it is expensive, we both know it. "Aunque sea caro, lo compro": expensive or not, I don't care. Indicative informs, subjunctive waves it away. The same goes for "por mucho que".

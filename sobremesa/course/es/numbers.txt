@@ -1,0 +1,47 @@
+% prices | Prices | What people say at the counter
+28 = Veintiocho pesos.
+45 = Son cuarenta y cinco pesos.
+67 = Sesenta y siete pesos. | Sesenta is 60, setenta is 70. One letter apart.
+76 = Setenta y seis pesos. | Setenta is 70, sesenta is 60. One letter apart.
+99 = Noventa y nueve pesos.
+14 = Catorce pesos.
+40 = Son cuarenta pesos.
+120 = Son ciento veinte pesos.
+150 = Ciento cincuenta.
+215 = Doscientos quince pesos.
+350 = Son trescientos cincuenta.
+580 = Quinientos ochenta pesos. | Quinientos is 500. It doesn’t sound like cinco.
+715 = Setecientos quince pesos.
+940 = Son novecientos cuarenta pesos.
+1200 = Mil doscientos pesos. | Mil needs no “un” before it.
+1500 = Mil quinientos.
+2750 = Dos mil setecientos cincuenta pesos.
+13000 = Trece mil pesos al mes.
+512 = Quinientos doce pesos.
+8.50 = Ocho cincuenta. | Eight pesos fifty. Prices drop the word pesos.
+% times | Times | When to turn up
+1:00 = Es la una. | One o’clock is the only hour with “es”.
+3:30 = A las tres y media.
+7:45 = Cuarto para las ocho. | A quarter to eight, so the hour isn’t eight yet.
+6:15 = Son las seis y cuarto.
+8:50 = Son diez para las nueve. | Mexico counts down to the next hour: diez para las nueve.
+11:20 = A las once y veinte.
+2:05 = Son las dos y cinco.
+5:00 = A las cinco de la tarde.
+8:30 = A las ocho y media de la noche.
+3:40 = Veinte para las cuatro. | Twenty to four.
+12:00 = Nos vemos al mediodía.
+10:00 = A las diez de la mañana.
+12:45 = Cuarto para la una. | A quarter to one.
+6:55 = Faltan cinco para las siete. | Five to go until seven.
+9:10 = A las nueve y diez.
+7:25 = Son las siete y veinticinco.
+% phones | Phone numbers | Mexicans say them in pairs
+55 12 34 81 = Cincuenta y cinco, doce, treinta y cuatro, ochenta y uno.
+22 40 16 73 = Veintidós, cuarenta, dieciséis, setenta y tres.
+33 60 70 15 = Treinta y tres, sesenta, setenta, quince.
+81 29 05 44 = Ochenta y uno, veintinueve, cero cinco, cuarenta y cuatro.
+56 18 92 27 = Cincuenta y seis, dieciocho, noventa y dos, veintisiete.
+99 13 30 62 = Noventa y nueve, trece, treinta, sesenta y dos.
+77 41 58 10 = Setenta y siete, cuarenta y uno, cincuenta y ocho, diez.
+24 67 76 03 = Veinticuatro, sesenta y siete, setenta y seis, cero tres.

@@ -281,6 +281,17 @@ details .moves li{grid-template-columns:56px minmax(0,1fr) auto}
 .bigword{font-size:clamp(46px,11vw,76px);font-weight:700;text-align:center;margin:20px 0 34px;line-height:1.1}
 .bigglyphs{font-family:var(--display);font-size:clamp(34px,9vw,60px);color:var(--pinkt);margin-bottom:12px}
 
+/* Numbers */
+.tickets{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tickets a{display:grid;padding:24px 26px 22px;color:#231621;background:#ffd23f;border-radius:4px;text-decoration:none;box-shadow:0 5px 0 #c99a10;height:100%;align-content:end}
+.tickets li:nth-child(even) a{transform:rotate(.7deg)}.tickets li:nth-child(odd) a{transform:rotate(-.6deg)}
+.tickets a:hover{transform:rotate(0) translateY(-3px)}
+.digits{display:flex;flex-wrap:wrap;gap:0 20px;font-family:var(--display);font-size:46px;line-height:1.15;margin-bottom:14px}.digits i{font-style:normal}
+.tickets b{font-size:20px}
+.write input{width:100%;text-align:center;font-family:var(--display);font-size:42px;min-height:84px;border:2px solid var(--line);border-radius:18px;background:var(--paper);padding:8px 16px}
+.write input:focus{outline:0;border-color:var(--pink)}
+.models .num{font-family:var(--display);font-weight:400;font-size:34px;line-height:1.2}
+
 /* First visit */
 #pick2{position:fixed;inset:0;z-index:15;display:grid;grid-template-rows:auto minmax(0,1fr);background:var(--paper);overflow:auto}
 #pick2 h1{font-size:clamp(26px,4vw,42px);text-align:center;padding:26px 20px}
@@ -358,6 +369,7 @@ details .moves li{grid-template-columns:56px minmax(0,1fr) auto}
   .fbk{padding-left:49px}.me+.fbk{padding-right:49px}.fix{margin-right:49px}
   .links a{padding:10px 11px;font-size:15px}
   details .moves li{grid-template-columns:48px minmax(0,1fr);gap:6px 12px}details .add{grid-column:2;justify-self:start}.moves .sound{width:48px;height:48px}
+  .tickets{grid-template-columns:minmax(0,1fr);gap:16px}.digits{font-size:38px}
   .sittings a{grid-template-columns:minmax(0,1fr);padding:14px 18px}
   .facts{gap:8px}.facts div{padding:9px 14px;min-width:86px}.facts dd{font-size:23px}
   .letters{grid-template-columns:repeat(2,minmax(0,1fr))}

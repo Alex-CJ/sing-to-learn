@@ -45,7 +45,7 @@ Me neither.
 Thanks, but I don’t eat much spicy food.
 a1-10
 Fine, but I’m very hungry.
-Around one.
+At one.
 And what time do you eat?
 Yes, please. How delicious!
 a1-cp
@@ -128,9 +128,9 @@ Wow! And how are you?
 No wonder there are twenty loaves on the table.
 b1-03
 Ugh, that’s hard. And how do you feel about it?
-If I were you, I’d tell her exactly that.
-What if you offer her help finding a job?
-The worst that can happen is she says no.
+If I were you, I’d tell him exactly that.
+What if you offer him help finding a job?
+The worst that can happen is he says no.
 b1-04
 I hope it goes really well.
 I’m glad you’re trying.
@@ -159,7 +159,7 @@ Yes: “It gets really difficult for me when the plans change.”
 b1-09
 I like it. And how would we serve seven courses with two people?
 That’s it! And doña Carmen could make the dessert.
-I have an idea: let her choose the theme.
+I have an idea: let her choose the topic.
 Then we eat it ourselves. The worst that can happen is leftover mole.
 b1-10
 She asked me if a letter had arrived.
@@ -270,7 +270,7 @@ Go on, before the current takes it.
 c1-08
 “Mrs Elvira, thank you very much for the invitation. I’m so sorry, but I won’t be able to join you this Sunday.”
 “Hi Jorge: on Friday I’d need to leave at three. I’ll have everything ready before then. Is that OK with you?”
-“Hey, when are you dropping by with what you owe me? Love, your bank.”
+“Hey, when are you coughing up what you owe me? Love, your bank.”
 “Come on home, the soup’s getting cold.”
 c1-09
 While tradition matters, a place that doesn’t change turns into a museum.
@@ -292,7 +292,7 @@ Certainly. Shall we put the roof on record while dessert is on its way?
 c2-01
 Perfect. The “E” looks very sure of itself.
 From the metro, barely at all.
-And cooking comes so easily to you.
+And considering how good you are at cooking.
 I’m joking, eh. I love it. You can tell you made it.
 c2-02
 A horse walks into a bar…
@@ -302,11 +302,11 @@ I don’t know. What does he do?
 c2-03
 One moment. Valeria, what bothered you most?
 What I’m hearing is that it wasn’t the sentence, it was the surprise.
-So you wanted it to be a present, and it landed like a blow.
+So she wanted it to be a present, and it landed like a blow.
 What would you both need to put it behind you?
 c2-04
 Yes. I’m so sorry about don Ernesto.
-How hard.
+That’s so hard.
 And is it true that he cheated?
 Your uncle told us. We’re playing in his honour on Thursday. Come, if you feel like it.
 c2-05

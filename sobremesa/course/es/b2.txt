@@ -209,7 +209,7 @@ R: Cinco minutos. Ni uno más. = Five minutes. Not one more.
 ? What finally moves Ramiro? = The idea of the street's story being lost / The money / Being afraid
 ? What did the lawyer say about him? = She became a lawyer thanks to him / He failed her unfairly / He should retire
 + Precisamente por eso. = Precisely because of that. | Takes their reason for "no" and turns it into a reason for "yes".
-+ Ni lo pienses. = Don't even think about it. | "Ni" plus verb is an emphatic no: ni hablar, ni modo.
++ Ni lo pienses. = Don't even think about it. | "Ni" plus verb is an emphatic no: ni hablar, ni lo sueñes.
 + Imagínese que… = Imagine that … | Paints a picture. To a friend: imagínate que…
 + Un golpe bajo. = A low blow. | Emotional arguments that hit where it hurts.
 + Vale la pena. = It's worth it. | "Vale la pena intentarlo": it's worth trying.
@@ -338,7 +338,7 @@ Y(Locutora): Volvemos. Alex, muchos dicen: si no pueden pagar, que se muden. = W
 Y(Locutora): Muy bonito, ¿pero quién paga las reparaciones? = Very nice, but who pays for the repairs?
 > (Answer straight, then bridge) Es una buena pregunta. Las hemos pagado los inquilinos, y tenemos los recibos. ~ A straight answer with proof. Hard to beat. / Lo importante es la comunidad. ~ You dodged. Everyone in the car heard you dodge. / No sé, pregúntele a doña Carmen. ~ She's listening at home with her hand over her mouth.
 Y(Locutora): ¿Y si pierden? = And if you lose?
-> (Don't promise what you can't) Es posible que perdamos. Lo que no es posible es quedarse callados. ~ Honest, and stronger than any promise. / No vamos a perder. ~ Brave. If you do lose, they'll replay it. / Es posible que perdemos. ~ "Es posible que" plus subjunctive: perdamos.
+> (Don't promise what you can't) Es posible que perdamos. Lo que no es posible es quedarnos callados. ~ Honest, and stronger than any promise. / No vamos a perder. ~ Brave. If you do lose, they'll replay it. / Es posible que perdemos. ~ "Es posible que" plus subjunctive: perdamos.
 Y(Locutora): Última palabra, diez segundos. = Last word, ten seconds.
 > (End with an invitation) La asamblea es el sábado a las seis. Los esperamos con café. ~ Place, time, coffee. People can act on that. / Bueno, pues eso, gracias, no sé, saludos. ~ The ending is what they'll remember. / Primero quisiera explicar el contexto histórico… ~ Ten seconds. Ten.
 Y(Locutora): Gracias, Alex. Son las ocho con quince en la ciudad. = Thank you, Alex. It's a quarter past eight in the city.
