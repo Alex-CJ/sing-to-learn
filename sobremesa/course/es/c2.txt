@@ -344,6 +344,45 @@ R: ¿Y qué contestó? = And what did he say?
 R: Entonces ya entendió. = Then he's understood.
 t You are Doña Carmen, meeting someone from Alex's life who speaks no Spanish. Ask Alex to pass on affectionate, blunt or untranslatable things (flaquito, provecho, mi vida, ahorita, estás en tu casa), and ask how they'll sound. Alex uses "usted". | Explain how something would sound in another culture / Check her intention / Explain a word that doesn't translate
 
+# c2-11 | Había una vez | Make up a story for a child who interrupts | pez
+can Improvise a tale, keep its music and let a listener change the plot
+scene Señor Lalo's granddaughter Ximena, six, is waiting for her mother in the restaurant. She has finished her soup, her drawing and everyone's patience.
+X(Ximena): Cuéntame un cuento. Pero uno que no me sepa. = Tell me a story. But one I don't know.
+T: Había una vez un pulpo que vendía paraguas. = Once upon a time there was an octopus who sold umbrellas.
+X(Ximena): ¿En el mar? Si en el mar ya está mojado. = In the sea? But it's already wet in the sea.
+^T: Por eso no vendía ni uno. Y cada noche contaba sus ocho paraguas, uno por brazo. = That's why he didn't sell a single one. And every night he counted his eight umbrellas, one for each arm.
+X(Ximena): Pobrecito. ¿Y estaba triste? = Poor thing. And was he sad?
+T: Tristísimo. Hasta que un día, de repente, oyó una vocecita: "¿Tiene uno para el sol?" = Terribly sad. Until one day, all of a sudden, he heard a tiny voice: "Do you have one for the sun?"
+X(Ximena): ¡Una medusa! = A jellyfish!
+^T: ¡Una medusa! ¿Quién está contando el cuento, tú o yo? = A jellyfish! Who's telling this story, you or me?
+X(Ximena): Los dos. Y la medusa era su prima. = Both of us. And the jellyfish was his cousin.
+T: Y la medusa, que efectivamente era su prima, abrió el paraguas y se puso a bailar. = And the jellyfish, who was indeed his cousin, opened the umbrella and started to dance.
+X(Ximena): ¿Y colorín colorado? = And they lived happily ever after?
+T: Y colorín colorado, este pulpo se ha mojado. = And that's the end of the tale: the octopus got wet.
+? Why doesn't the octopus sell anything? = Everybody in the sea is already wet / He's too expensive / He only has one arm
+? What happens when Ximena interrupts? = Alex builds her ideas into the story / Alex starts a new story / Alex asks her to be quiet
++ Había una vez… = Once upon a time there was … | Always "había", even for three little pigs: había una vez tres cochinitos.
++ Hasta que un día… = Until one day … | The hinge. Before it, everything in the imperfect. After it, things happen.
++ De repente… = All of a sudden … | Use it once per story. Twice and it isn't sudden any more.
++ Se puso a bailar. = He started to dance. | "Ponerse a" is a start with a jump in it.
++ Colorín colorado, este cuento se ha acabado. = And that's the end of the story. | It rhymes, so children finish it with you. Change the last word and they'll howl.
+! Music first, plot second | Children's stories live on the imperfect that rocks ("vendía, contaba, soñaba") and the preterite that wakes you ("oyó, abrió, saltó"). Repeat a line three times and change it the third time. And when the child interrupts, she's not breaking the story: "y la medusa, que efectivamente era su prima…" is the highest form of the art.
+g Todas las noches el pulpo {contaba|contó|ha contado} sus paraguas. = Every night the octopus counted his umbrellas. | Every night: imperfect, the rocking tense.
+g De repente, la puerta se {abrió|abría|abra}. = Suddenly the door opened. | "De repente" wants the preterite.
+g Y todos se pusieron {a|de|por} cantar. = And they all started to sing. | "Ponerse a" plus infinitive.
+s Open a story: Once upon a time there was a dragon who was afraid of fire. = Había una vez un dragón que le tenía miedo al fuego / Había una vez un dragón que tenía miedo del fuego / Había una vez un dragón que le tenía miedo a la lumbre / Había una vez un dragón que tenía miedo al fuego
+s The hinge: until one day, all of a sudden, the lights went out. = Hasta que un día, de repente, se apagó la luz / Hasta que un día, de repente, se apagaron las luces / Hasta que un día, de repente, se fue la luz / Hasta que un día, de repente, la luz se apagó
+X(Ximena): Otro. Ahora uno de una silla. = Another one. Now one about a chair.
+> (Open: a chair who was tired of people sitting on her) Había una vez una silla que estaba harta de que se le sentaran encima. ~ A chair with a problem, and "harta de que" with its subjunctive. Ximena has put her chin on her hands. / Hubo una vez una silla que estuvo harta. ~ The music's gone. Tales rock in the imperfect: había, estaba. / Las sillas no hablan. ~ She's six. Of course they do.
+X(Ximena): ¿Y qué hacía? = And what did she do?
+> (Every night she practised walking, when nobody saw) Todas las noches, cuando nadie la veía, practicaba caminar. ~ Habit, secret, imperfect. She's looking at your chair. / Una noche se fue. ~ You've skipped to the end. Let her want it first. / Todas las noches, cuando nadie la vio, practicó caminar. ~ Every night, so "veía" and "practicaba".
+X(Ximena): ¡Y un día se escapó con la mesa! = And one day she ran away with the table!
+> (Take her idea and raise it) Y un día se escapó con la mesa, que en realidad era un caballo disfrazado. ~ Yes, and more. That's the whole secret. / No, la mesa se quedó. ~ You won the story and lost the audience. / Bueno, si quieres. ~ She doesn't want permission. She wants a horse.
+X(Ximena): ¡Un caballo! ¿Y a dónde fueron? = A horse! And where did they go?
+> (Land it softly, and close with the rhyme) A donde nadie se sienta nunca: a una fiesta. Y colorín colorado… ~ A surprise, a dance, and the last line left for her. / Al campo. Fin. ~ "Fin" is for films. Let her say the rhyme. / A un lugar muy lejano. ~ Lovely, but which one? Every child will ask.
+X(Ximena): ¡…este cuento se ha acabado! Otro. = …that's the end of the tale! Another one.
+t You are Ximena, 6, fearless and logical. Ask Alex for a story about an animal or an object that you choose. Interrupt with objections ("pero los peces no usan zapatos"), add characters without asking, and demand to know why. Use short sentences. At the end, finish the rhyme yourself and ask for another. | Open with "había una vez" / Build a routine and break it / Accept two of her ideas / Close with a rhyme
+
 # c2-10 | ¿Quién es? | This time, you open the door | llave
 can Welcome a beginner: simplify, encourage and pass it on
 scene Five in the afternoon. Carmen's at the market. The doorbell rings. There's somebody outside with a suitcase and an address.
@@ -383,6 +422,44 @@ Y(Noor): ¿Quién toca? = Who's that ringing?
 > (It's Carmen, her hands full of shopping. Go and open.) Es Carmen. Ven, te la presento. ~ "Ven": there's a chair waiting for her. / Es doña Carmen, propietaria del inmueble. ~ Arizmendi has left his mark on you. / No sé. ¿Quién es? ~ Oh, you know exactly who it is.
 C: ¿Y tú quién eres, corazón? Pasa, pasa. Estás en tu casa. = And who are you, dear? Come in, come in. Make yourself at home.
 t You are Noor, 23, newly arrived in Mexico City with very little Spanish. Make typical beginner mistakes (yo es, yo tiene), use few words, and get lost if Alex speaks in long or complex sentences. Alex is now the experienced one. | Welcome her in simple Spanish / Correct her only by echoing / Teach her one phrase that will help
+
+# c2-12 | Ahorita | Hear what small endings really say | cafe
+can Use diminutives for warmth, distance and irony, and decode "ahorita"
+scene Noor has a notebook full of words that end in -ito. According to her, Mexicans live in a very small country. Carmen and Mateo have offered to help.
+X(Noor): El plomero me dijo "ahorita llego". Eso fue el martes. = The plumber told me "I'll be there in a minute". That was on Tuesday.
+M: Es que "ahorita" no es una hora. Es un estado de ánimo. = The thing is, "ahorita" isn't a time. It's a state of mind.
+C: "Ahora" es ahora. "Ahorita" es pronto, tarde o nunca. Y "ahoritita" es corriendo. = "Ahora" is now. "Ahorita" is soon, late or never. And "ahoritita" is on the run.
+^T: ¿Y cómo se distingue? = And how do you tell which one it is?
+C: Por la cara, corazón. = By the face, dear.
+X(Noor): ¿Y un "cafecito"? ¿Es más chico? = And a "cafecito"? Is it smaller?
+M: Al contrario. Un café te lo tomas solo. Un cafecito dura dos horas. = On the contrary. A coffee you drink alone. A "cafecito" lasts two hours.
+T: En cambio, si me dicen "hay un problemita", me siento. = Whereas if someone tells me "there's a little problem", I sit down.
+C: Y si te dicen "está carito", ya ni preguntes. = And if they tell you "it's a tiny bit expensive", don't even ask.
+^X(Noor): O sea que lo pequeño es lo que se dice, no lo que es. = So what's small is the way you say it, not the thing.
+M: Oye, qué bonito. ¿Me lo apuntas en una servilletita? = Hey, that's lovely. Would you write it on a little napkin for me?
+? What makes a "cafecito" different from a "café"? = The company and the time / The size of the cup / The price
+? What does "hay un problemita" usually announce? = A big problem / Something easy to solve / A joke
++ Ahorita voy. = I'll be right there. | From one minute to never. If it matters, ask: ¿ahorita cuándo?
++ ¿Un cafecito? = How about a coffee? | An invitation to sit down and talk. The coffee is the excuse.
++ Tantito. = Just a little. | Very Mexican: espérame tantito, súbele tantito. It makes any order gentle.
++ Hay un problemita. = There's a slight problem. | Shrinks the bad news before handing it over.
++ Está carito. = It's a bit pricey. | Irony by diminutive. It's very expensive, said with manners.
+! A small ending, a big job | "-ito" rarely measures. It asks nicely ("un favorcito"), softens a blow ("está gordito"), shows love ("mi viejito") or bites ("qué chistosito"). The word is the same, and the tone decides. Overuse sounds sugary, and on a person's work it can wound: "tu articulito" is not a compliment.
+g Espérame {tantito|tantote|tanto}, ya casi acabo. = Wait just a moment for me, I'm almost done. | "Tantito" softens the request.
+g ¿Y qué tal va tu {novelita|novela|novelón}? No te ofendas, era cariño. = And how's your little novel going? Don't be offended, I meant it fondly. | Only the diminutive needs an apology.
+g No es una casa, es un {caserón|casita|casero}: tiene doce cuartos. = It's not a house, it's a huge great place: it has twelve rooms. | "-ón" makes it big. "Casero" is a landlord.
+s Ask someone nicely to wait just a moment. = Espérame tantito / Espéreme tantito / ¿Me esperas tantito? / Espérame tantito, por favor / ¿Me espera tantito?
+s Tell a customer, with manners, that there's a slight problem with the order. = Hay un problemita con el pedido / Hay un problemita con su pedido / Tenemos un problemita con su pedido / Tenemos un problemita con el pedido
+X(Plomero): Buenas. Perdón por la tardanza. Le dije ahorita, ¿no? = Hello. Sorry I'm late. I did say "in a minute", didn't I?
+> (Tease him gently: it was a very long minute) Sí, fue un ahorita larguito. Pase, por favor. ~ You used his own weapon, with a smile. He's laughing, and he's working. / Sí, hace cuatro días. ~ Accurate. Now he's looking for a problem that costs more. / Sí, fue una horita. ~ "Una horita" is about an hour. It was four days.
+X(Plomero): A ver… Uy. Hay un problemita. = Let's see… Ooh. There's a slight problem.
+> (You know what that means. Ask how big.) ¿Problemita o problemón? ~ Two endings, one question. He takes off his cap out of respect. / Ah, qué bueno que es chiquito. ~ It isn't. That was the diminutive talking. / ¿Qué problema? ~ Fine, but you let him keep the word.
+X(Plomero): Pues… tirándole a problemón. Y la pieza está carita. = Well… more like a big one. And the part is a bit pricey.
+> (Ask what "carita" is in pesos, gently) ¿Y "carita" como cuánto viene siendo? ~ "Como cuánto viene siendo" is as soft as a cushion, and still it needs a number. / ¿Me hace un descuentote? ~ "Descuentote" is a huge discount. Funny, and he'll laugh all the way to the full price. / Eso es un robo. ~ It might be. But you've still got no water.
+X(Plomero): Ochocientos. Pero le hago una rebajita. = Eight hundred. But I'll knock a little off for you.
+> (Thank him, and seal it with a coffee) Se lo agradezco. ¿Se toma un cafecito mientras? ~ Now he'll stay until it really works. That's what "cafecito" means. / Gracias. ¿Quiere un café? ~ Perfectly polite. But you know the better word now. / ¿Rebajita de cuánto? ~ You've won. Don't audit the victory.
+X(Plomero): Uy, sí. Pero ahorita, que ahorita sí es ahorita. = Oh, yes. But in a minute. And this time a minute is a minute.
+t You are Mateo, playing a game with Alex: you say everyday sentences full of diminutives (ahorita, un favorcito, está gordito, tu trabajito, un problemita) and Alex has to say what you really mean. Then Alex must ask you for something awkward using them. React honestly when one sounds sugary or insulting. | Decode two diminutives / Use one to ask for a favour / Use one ironically / Fix one that offended someone
 
 # c2-cp | La sobremesa | The last cup of coffee | mesa
 can Play with irony and humour / Mediate, console and toast / Move between accents and registers / Find the exact word / Welcome someone else into the language

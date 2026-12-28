@@ -341,6 +341,82 @@ M: Va. ¿Y si no viene nadie? = OK. And what if nobody comes?
 M: El mole nunca sobra. = There's never mole left over.
 t You are Mateo, planning the first Thursday dinner at La Sobremesa. You have wild, impractical ideas. Alex must build on the good parts and raise doubts kindly. | Pitch an idea with "¿y si…?" / Build on one of his ideas / Raise a doubt as a question
 
+# b1-11 | Así se hace | Explain how something is done | olla
+can Explain a process step by step, warn someone and check they've followed
+scene Carmen has hurt her wrist. On Sunday she has to feed twenty people, so somebody else must learn her salsa. She points at you with the good hand.
+C: Fíjate bien, porque lo digo una sola vez. = Watch carefully, because I'm only saying this once.
+T: Estoy listo. ¿Por dónde empiezo? = I'm ready. Where do I start?
+^C: Primero se tuestan los chiles, sin aceite. = First you toast the chillies, without oil.
+T: ¿Cuánto tiempo? = For how long?
+C: Hasta que huelan. No hasta que se quemen, hasta que huelan. = Until you can smell them. Not until they burn, until you can smell them.
+T: ¿Y cómo sé que ya están? = And how do I know when they're ready?
+C: Cuando te piquen los ojos, ya están. = When your eyes sting, they're ready.
+T: Entendido. ¿Y después? = Got it. And then?
+C: Después se remojan en agua caliente y se muelen con el ajo. = Then you soak them in hot water and grind them with the garlic.
+^T: O sea, primero los tuesto y luego los remojo. = So first I toast them and then I soak them.
+C: Eso. Y que no se te olvide abrir la ventana. = That's it. And don't forget to open the window.
+? How long should the chillies toast? = Until you can smell them / Until they turn black / Ten minutes exactly
+? What happens after the toasting? = They're soaked and ground with garlic / They're fried in oil / They go straight on the plate
++ Fíjate bien. = Watch carefully. | "Fijarse" is to look on purpose. You'll hear it before every important step.
++ Primero se tuestan los chiles. = First you toast the chillies. | "Se" plus verb describes how it's done, whoever does it. Several chillies, so "tuestan".
++ Hasta que huelan. = Until you can smell them. | A moment that hasn't come yet, so subjunctive: huelan.
++ ¿Cómo sé que ya está? = How do I know when it's ready? | The best question you can ask any cook or mechanic.
++ Que no se te olvide. = Don't forget. | Literally "may it not slip your mind". Softer than an order, and just as serious.
+! Recipes without a cook | "Se corta, se fríe, se sirve": Spanish explains a process with "se", so nobody has to be the subject. Then link the steps: primero, luego, cuando esté listo, al final. And when you're the one learning, say it back with "o sea…". Carmen won't trust a silent student.
+g Las cebollas se {cortan|corta|cortar} muy finas. = The onions are cut very fine. | Several onions, so the verb is plural.
+g Espera hasta que {hierva|hierve|hervir} el agua. = Wait until the water boils. | It hasn't happened yet: "hasta que" plus subjunctive.
+g Cuando la salsa esté lista, {apaga|apagas a|apagar} el fuego. = When the sauce is ready, turn off the heat. | An instruction to a friend: apaga.
+s You've watched the first step. Ask: And then? = ¿Y después? / ¿Y luego? / ¿Y luego qué hago? / ¿Y después qué hago?
+s Ask how you know when it's ready. = ¿Cómo sé que ya está? / ¿Cómo sé que ya está listo? / ¿Cómo sé cuándo está listo? / ¿Cómo sé cuándo ya está?
+M: Mi abuela dice que ya te enseñó. A ver, explícame. ¿Qué va primero? = My grandmother says she's taught you. Go on, explain it to me. What comes first?
+> (The chillies are toasted, without oil) Primero se tuestan los chiles, sin aceite. ~ "Primero" and "se tuestan". He's already nodding like her. / Primero se tuesta los chiles, sin aceite. ~ Nearly. There are several chillies, so "se tuestan". / Los chiles. ~ Yes, but what happens to them?
+M: ¿Y cuánto los dejo? = And how long do I leave them?
+> (Until they smell) Hasta que huelan, pero sin que se quemen. ~ Two subjunctives and a warning. Carmen heard it from the hall. / Hasta que huelen. ~ It's still to come, so "huelan". / Mucho tiempo. ~ That's how kitchens burn down.
+M: ¿Y luego qué? = And then what?
+> (Soak them, then grind them with garlic) Luego se remojan en agua caliente y se muelen con el ajo. ~ Two steps in order, and nothing missing. / Luego se muelen y al final se tuestan. ~ That's the right kitchen and the wrong order. / Luego pregúntale a tu abuela. ~ You were her last student. No escape.
+M: Oye, me están llorando los ojos. = Hey, my eyes are watering.
+> (That means they're ready. The window!) Es que ya están. ¡Y que no se te olvide abrir la ventana! ~ You passed on the one step that isn't in any recipe book. / Es que ya estás. ~ "Ya estás" says that Mateo is cooked. The chillies: "ya están". / No llores. ~ Kind, but the kitchen's full of smoke.
+M: Igualito que mi abuela. Ya estás contratado. = Exactly like my grandmother. You're hired.
+t You are Mateo, a cook who has never made coffee, tea or anything simple the way Alex does it at home. Ask Alex to teach you one simple dish or drink from home, step by step. Interrupt with practical questions (how long? how do I know?) and get one step wrong on purpose. | Explain at least three steps in order / Say how to know when it's ready / Give one warning
+
+# b1-12 | Le falta una copia | Get through a government office | reloj
+can Ask how a procedure works, find out what's missing and stay friendly
+scene The restaurant's new sign needs a permit. Carmen's wrist hurts, so she sent you. Window 4. Your ticket says 87. The screen says 41.
+T: Buenos días. Vengo a tramitar un permiso para un letrero. = Good morning. I've come to apply for a permit for a sign.
+X(Señora Lupita): ¿Trae su solicitud, identificación y comprobante de domicilio? = Do you have your application, ID and proof of address?
+^T: Aquí está todo, con dos copias. = It's all here, with two copies.
+X(Señora Lupita): Muy bien. Le falta una copia. = Very good. You're one copy short.
+T: ¿Me falta una? En la página decía dos. = I'm one short? The website said two.
+X(Señora Lupita): La página dice dos, pero son tres. = The website says two, but it's three.
+T: Ah. ¿Y dónde puedo sacar una copia? = Ah. And where can I get a copy made?
+X(Señora Lupita): Enfrente, con don Chema. Pero cierra a la una. = Across the road, at don Chema's. But he closes at one.
+^T: ¿Tengo que volver a formarme? = Do I have to queue again?
+X(Señora Lupita): No, joven. Usted venga directo conmigo. = No, young man. You come straight to me.
+T: Qué amable. No me tardo. = That's very kind. I won't be long.
+? What's wrong with Alex's papers? = One copy is missing / The ID has expired / The address is wrong
+? What does Alex not have to do again? = Queue / Pay / Fill in the application
++ Vengo a tramitar un permiso. = I've come to apply for a permit. | "Vengo a" plus the reason opens any counter. "Tramitar" is everything between asking and getting.
++ Le falta una copia. = You're one copy short. | "Me falta, le falta": the thing that's missing is the subject.
++ ¿Dónde puedo sacar una copia? = Where can I get a copy made? | In Mexico you "take out" copies and photos: sacar.
++ ¿Tengo que volver a formarme? = Do I have to queue again? | "Volver a" plus verb is doing it again. "Formarse" is Mexican for joining a queue.
++ No me tardo. = I won't be long. | Said while already walking out of the door.
+! The third copy | Offices run on "trámites", and each one has a missing paper. Getting annoyed with the person at the window has never produced a stamp. A name, a "qué amable" and the right question do better: "¿Me puede decir exactamente qué me falta?" Now they're helping you.
+g ¿Qué documentos me {faltan|falta|falto}? = Which documents am I missing? | Several documents are missing: faltan.
+g Tengo que {volver a|volver|otra vez de} llenar el formato. = I have to fill in the form again. | "Volver a" plus infinitive: to do it again.
+g ¿Me puede {decir|dice|diga} qué necesito? = Can you tell me what I need? | After "puede", the plain verb.
+s Tell the clerk you've come to apply for a permit. = Vengo a tramitar un permiso / Vengo por un permiso / Vine a tramitar un permiso / Quiero tramitar un permiso
+s Ask what you're missing. = ¿Qué me falta? / ¿Me puede decir qué me falta? / ¿Qué documento me falta? / ¿Qué es lo que me falta?
+X(Señora Lupita): Ya volvió. ¿Trae la copia? = You're back. Do you have the copy?
+> (You do, and you brought one extra) Sí, y saqué una más, por si acaso. ~ "Por si acaso". She has worked here for twenty years and never seen this. / Sí, y tomé una más, por si acaso. ~ She understands, but copies are "sacar". / Sí, por fin. ~ That sigh was for the whole room.
+X(Señora Lupita): Qué precavido. Ahora falta el sello del segundo piso. = How careful of you. Now you need the stamp from the second floor.
+> (Ask if anything else is missing) ¿Me puede decir si me falta algo más? ~ Polite, and it saves you three trips. / ¿Me puede decir si falto algo más? ~ "Falto" says that you are missing. The papers: "me falta". / ¡Pero si ya vine dos veces! ~ She has met many people who had come twice.
+X(Señora Lupita): Nada más el sello. Pero el licenciado salió a comer. = Just the stamp. But the gentleman has gone to lunch.
+> (Ask what time he's back) ¿Y como a qué hora regresa? ~ "Como a qué hora" lets her answer honestly. Nobody returns at an exact time. / ¿Por qué come? ~ That's one for philosophy. / ¿A qué hora regresó? ~ That asks when he came back, and he hasn't.
+X(Señora Lupita): Como a las tres. O a las cuatro. = About three. Or four.
+> (You'll wait. Offer her a coffee.) Entonces lo espero. ¿Le traigo un café? ~ You've understood how offices work. / Entonces me voy a quejar. ~ You can. The form needs three copies. / Entonces lo espero. ¿Me trae un café? ~ Careful: you've just asked her to bring you one.
+X(Señora Lupita): Ay, joven. Présteme sus papeles, yo le consigo ese sello. = Oh, young man. Give me your papers, I'll get you that stamp.
+t You are Señora Lupita, 58, behind window 4 of a borough office in Mexico City. You're not unkind, only used to everything. Use "usted". Alex needs a permit to close the street for a party. Something is always missing: reveal the requirements one at a time and soften if Alex is friendly. | Say what you've come for / Find out exactly what's missing / Stay friendly and get a next step
+
 # b1-10 | Me dijo que… | Pass on what someone said | globo
 can Report conversations, separate fact from rumour and keep a secret
 scene Something's going on in the building. Valeria heard it from the doorman, who heard it from the plumber.

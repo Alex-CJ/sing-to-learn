@@ -338,6 +338,83 @@ I: ¡Porque tenía hambre! = Because I was hungry!
 I: ¡Lo sabía! = I knew it!
 t You are Valeria running a debate game. Give Alex an unpopular position to defend (siestas should be compulsory, cities should ban cars, phones at dinner are good). Attack it intelligently. Afterwards ask what Alex really thinks. | Concede with "si bien" or "aun suponiendo que" / Hold your line with "por mucho que" / Step out of the role and give your real opinion
 
+# c1-11 | En cristiano | Explain something complicated to someone who doesn't care yet | foco
+can Explain a technical matter with images, check understanding and not talk down
+scene The bank has explained the loan to the neighbours in forty slides. Nobody asked a question, which is a bad sign. Señor Lalo corners you on the stairs.
+X(Lalo): A ver, Alex. ¿Qué dijo el del banco? Pero en cristiano. = Come on, Alex. What did the bank man say? But in plain Spanish.
+T: En pocas palabras: entre todos compramos el edificio, y cada quien paga su pedacito. = In a nutshell: together we buy the building, and everyone pays for their little piece.
+X(Lalo): ¿Y eso de la "garantía solidaria"? Me sonó a iglesia. = And that "joint and several guarantee"? It sounded like church to me.
+^T: Imagínese una mesa con doce patas. Si una se rompe, las otras once aguantan. = Imagine a table with twelve legs. If one breaks, the other eleven hold.
+X(Lalo): ¿Y si se rompen tres? = And if three break?
+T: Ahí ya cojea. Por eso pusimos un fondo: es como el gato que uno mete debajo mientras arregla la pata. = Then it wobbles. That's why we set up a fund: it's like the jack you put under it while you fix the leg.
+X(Lalo): O sea que si yo no pago, pagan ustedes. = So if I don't pay, you lot pay.
+^T: Un tiempo, sí. Y luego nos lo devuelve, que para eso hay un papel. = For a while, yes. And then you pay us back. That's what the paper is for.
+X(Lalo): Ya. ¿Y por qué no lo dijo así el del banco? = I see. And why didn't the bank man put it like that?
+T: Porque a él le pagan por palabra. = Because he's paid by the word.
+X(Lalo): Ja. Pues ahora explíqueselo a mi mujer, que es la que firma. = Ha. Well now explain it to my wife. She's the one who signs.
+? What do the twelve legs stand for? = The households that share the debt / The floors of the building / The years of the loan
+? What is the fund for? = Covering someone who can't pay for a while / Paying the bank man / Repairing the furniture
++ En cristiano, por favor. = In plain language, please. | Colloquial and old. It means "so that I understand". Among friends, not in writing.
++ En pocas palabras… = In a nutshell … | A promise to be short. Keep it.
++ Imagínese que… = Imagine that … | The door to every good comparison. To a friend: imagínate.
++ Es como si… = It's as if … | Then the past subjunctive: es como si pagara usted la luz de todos.
++ Hasta ahí, ¿voy bien? = Am I making sense so far? | Puts the burden on you, not on the listener. "¿Me entiende?" can sting.
+! One image, then the limits | An explanation needs one picture from the listener's own life: tables, buses, pots. Then say where the picture stops working, or they'll follow it off a cliff. Check with "¿me explico?" and not with "¿entendiste?". The first asks whether you did your job, the second whether they did.
+g Es como si cada vecino {fuera|es|sea} una pata de la mesa. = It's as if each neighbour were a leg of the table. | "Como si" always takes the past subjunctive.
+g ¿Me {explico|entiendes si|explique}? = Am I making myself clear? | The fault, if there is one, is yours. Very polite.
+g Dicho de {otra|otro|una} manera, si uno falla, los demás ayudan. = Put another way, if one fails, the rest help. | "Manera" is feminine, and "another way" has no article: de otra manera.
+s Promise to be brief: in a nutshell, everyone pays a little. = En pocas palabras, todos pagan un poco / En pocas palabras, todos pagamos un poco / En pocas palabras, cada quien paga un poco / En pocas palabras: cada quien paga un poquito
+s Check that you're being clear, without blaming the listener. = ¿Me explico? / ¿Voy bien? / Hasta ahí, ¿voy bien? / ¿Me doy a entender?
+X(Doña Meche): Lalo dice que me vas a explicar lo del préstamo. Tengo la olla en la lumbre, así que rápido. = Lalo says you're going to explain the loan to me. I've got a pot on the stove, so be quick.
+> (One sentence: together you buy the building and stop paying rent) En pocas palabras: lo compramos entre todos y dejamos de pagar renta. ~ Short, and it starts with what matters to her. The pot can wait. / Se trata de un crédito mancomunado con garantía solidaria. ~ The pot is boiling over. So is she. / Es complicado, doña Meche. ~ She raised five children in two rooms. Try her.
+X(Doña Meche): ¿Y quién le debe a quién? = And who owes whom?
+> (It's as if you ran a tanda, the savings circle she knows) Es como si hiciéramos una tanda, pero con el banco. ~ She has run the street's savings circle for thirty years. She now understands more than you do. / Es como si hacemos una tanda. ~ The image is brilliant. "Como si hiciéramos". / Todos a todos. ~ That sentence has ended marriages.
+X(Doña Meche): Ah, una tanda. ¿Y si alguien se atrasa? Siempre hay uno. = Ah, a savings circle. And if someone falls behind? There's always one.
+> (There's a fund, and then they pay it back) Para eso hay un fondo: lo cubrimos un tiempo y después lo devuelve. ~ Problem, solution, limit. / No va a pasar. ~ She just told you that it always does. / Ahí la comparación ya no sirve. ~ True and honest, but you left her there without a bridge.
+X(Doña Meche): Mmm. ¿Y dónde está el truco? = Hmm. And where's the catch?
+> (Be honest: the debt lasts fifteen years) El truco es que son quince años. No se lo voy a pintar de rosa. ~ She wasn't looking for "no catch". She was looking for someone who'd say it. / No hay truco. ~ She closes the door a little. / El truco es que son muchos años. ~ How many? She'll find out, and then she'll remember this answer.
+X(Doña Meche): Eso es lo que quería oír. ¿Dónde firmo? = That's what I wanted to hear. Where do I sign?
+t You are Doña Meche, 70, sharp, busy and allergic to jargon. Ask Alex to explain something from their own job or hobby. Stop them at every technical word with "¿y eso qué es?", offer your own comparisons, some of them wrong, and ask where the catch is. | Explain it in one sentence / Use a comparison from her world / Correct a wrong comparison kindly / Admit the difficult part
+
+# c1-12 | Si mal no recuerdo | Remember the same night differently | reloj
+can Compare memories, mark how sure you are and correct someone without a fight
+scene Valeria wants the true story of the night the kitchen caught fire, in 1998. She has two witnesses. That is one too many.
+V: Entonces, ¿cómo empezó el fuego? = So how did the fire start?
+R: Si mal no recuerdo, fue con el aceite. Yo estaba en esa mesa. = If I remember rightly, it was the oil. I was at that table.
+C: Usted ni estaba, don Ramiro. Llegó cuando ya se había apagado. = You weren't even there, don Ramiro. You arrived when it was already out.
+R: Juraría que yo eché la cubeta de agua. = I could swear I threw the bucket of water.
+C: ¿Agua? ¿Al aceite? No estaríamos aquí. = Water? On oil? We wouldn't be here.
+^T: A lo mejor los dos se acuerdan de noches distintas. = Maybe you're both remembering different nights.
+C: Que yo sepa, este lugar se ha quemado una sola vez. = As far as I know, this place has burned only once.
+R: ¿Y el mantel? Porque del mantel sí me acuerdo como si fuera ayer. = And the tablecloth? Because the tablecloth I do remember as if it were yesterday.
+C: Ah, el mantel. Eso fue en la boda de mi hermana, no aquí. = Ah, the tablecloth. That was at my sister's wedding, not here.
+R: Mire nada más. Entonces apagué una boda. = Well, look at that. So I put out a wedding.
+^V: ¿Le parece si pongo que las versiones no coinciden? = Would you mind if I write that the accounts don't agree?
+C: Ponga que él contó la suya mejor. = Write that he told his better.
+? What had Ramiro mixed up? = The kitchen fire and a wedding / Two restaurants / Water and oil
+? How does Carmen know that he didn't throw water? = Water on burning oil would have been a catastrophe / There was no water that day / She has the bucket
++ Si mal no recuerdo… = If I remember rightly … | Elegant insurance. The word order is fixed.
++ Juraría que… = I could swear that … | Very sure, with a small way out. The conditional is the way out.
++ Que yo sepa… = As far as I know … | Subjunctive of "saber", frozen. It goes well with a negative: que yo sepa, no.
++ Como si fuera ayer. = As if it were yesterday. | What people say just before getting something wrong.
++ Las versiones no coinciden. = The accounts don't agree. | A journalist's diplomacy: nobody lied, the versions differ.
+! Leave the door open | Between people who love each other, a memory isn't corrected, it's compared. "No fue así" closes the door. "Yo me acuerdo de otra manera" pulls up a chair. Keep the sure words for what you saw, and mark the rest: creo, juraría, me suena que, según yo. "Según yo" in Mexico means "as I have it", and it's half a joke already.
+g Que yo {sepa|sé|supe}, nadie llamó a los bomberos. = As far as I know, nobody called the fire brigade. | A fixed phrase: que yo sepa.
+g Me acuerdo {de|en|a} ese día perfectamente. = I remember that day perfectly. | "Acordarse de". "Recordar" goes without "de".
+g Cuando llegamos, el fuego ya se {había|ha|haya} apagado. = When we arrived, the fire had already gone out. | A past before the past: había apagado.
+s Say that, as far as you know, nobody was hurt. = Que yo sepa, nadie salió herido / Que yo sepa, no hubo heridos / Que yo sepa, nadie resultó herido / Que yo sepa, nadie se lastimó
+s You could swear you locked the door. = Juraría que cerré la puerta / Juraría que cerré con llave / Juraría que cerré la puerta con llave / Yo juraría que cerré la puerta con llave
+M: ¿Te acuerdas de tu primer día aquí? Llegaste en la mañana, con lluvia. = Do you remember your first day here? You arrived in the morning, in the rain.
+> (You remember it differently: evening, and no rain) Yo me acuerdo de otra manera: fue en la tarde y no llovía. ~ You compared and didn't correct. / No, no fue así. ~ Perhaps. But the story just closed. / Yo recuerdo de otra manera. ~ Close: "me acuerdo de otra manera", or "lo recuerdo de otra manera".
+M: Juraría que estabas empapado. = I could swear you were soaked.
+> (As far as you know, that was sweat) Que yo sepa, eso era sudor. La maleta pesaba treinta kilos. ~ "Que yo sepa" with a detail nobody could invent. / Que yo sé, eso era sudor. ~ Good joke. The phrase is "que yo sepa". / Estás inventando. ~ He is, a little. Everyone does.
+M: ¿Y no te abrió mi abuela con un cuchillo en la mano? = And didn't my grandmother open the door with a knife in her hand?
+> (If you remember rightly, it was a spoon) Si mal no recuerdo, era una cuchara. Pero daba el mismo miedo. ~ You fixed the fact and left him the fun. / Si no mal recuerdo, era una cuchara. ~ You'll hear it that way in Mexico too, but the phrase to learn is "si mal no recuerdo". / Era una cuchara. ~ Correct. And a bit dry for a story about a spoon.
+M: Una cuchara. Pues yo lo he contado con cuchillo toda la vida. = A spoon. Well, I've been telling it with a knife all this time.
+> (Suggest he goes on telling it that way) Déjalo así. Las versiones no coinciden, pero la tuya es mejor. ~ Carmen's trick from the interview. He's going to frame it. / Pues es mentira. ~ It's a story. Those are different things. / Tienes que decir la verdad. ~ Only in court, and even there he'd use the knife.
+M: Trato hecho. Pero la lluvia se queda. = Deal. But the rain stays.
+t You are Don Ramiro. You and Alex are remembering the night of the tenants' assembly, and your version is grander each time: more people, more rain, a longer speech by you. Be charming and stubborn. Admit small mistakes if Alex corrects you kindly, and dig in if Alex is blunt. | Say how sure you are / Offer a different version without a fight / Give one detail that proves it / End with a version you both like
+
 # c1-10 | De eso no se habla | Talk about touchy subjects at the table | mesa
 can Disagree on politics, money or religion and protect the relationship
 scene Election week. Mateo's uncle Chuy has come for lunch, and he has brought a newspaper as a weapon.

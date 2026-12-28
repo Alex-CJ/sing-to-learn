@@ -344,6 +344,83 @@ Y(Locutora): Última palabra, diez segundos. = Last word, ten seconds.
 Y(Locutora): Gracias, Alex. Son las ocho con quince en la ciudad. = Thank you, Alex. It's a quarter past eight in the city.
 t You are the host of a lively neighbourhood radio show interviewing Alex live about an issue Alex cares about (Alex may choose the topic). Use "usted". Ask two sympathetic questions and two tough ones, and cut off long answers. | Sum up the issue in a few words / Answer a tough question honestly and bridge / Finish with a strong last line
 
+# b2-11 | Entonces quedamos en que… | Sum up a messy meeting and share out the work | dado
+can Summarise what was agreed, hand out jobs and follow up without nagging
+scene The committee has talked for two hours. There are nine ideas, four coffees and no plan. Valeria is looking at you: you're the one with the pen.
+V: A ver, ¿alguien me dice qué decidimos? = Right, can someone tell me what we decided?
+M: Pues… que hay que hacer algo. = Well… that something has to be done.
+^T: Si quieren, resumo. Quedamos en que la asamblea es el sábado a las seis. = If you like, I'll sum up. We agreed that the assembly is on Saturday at six.
+R: Eso está claro. = That much is clear.
+T: De lo demás, hay tres cosas pendientes: las sillas, el sonido y los volantes. = Of the rest, three things are still open: the chairs, the sound and the leaflets.
+M: De las sillas me encargo yo. = I'll take care of the chairs.
+^T: Perfecto. ¿Quién se encarga de los volantes? = Perfect. Who's taking care of the leaflets?
+V: Yo los escribo, pero alguien tiene que repartirlos. = I'll write them, but somebody has to hand them out.
+R: Yo conozco a todos. Déjenmelos a mí. = I know everybody. Leave them to me.
+T: Entonces Valeria los tiene para el miércoles y don Ramiro los reparte el jueves. = Then Valeria has them ready by Wednesday and don Ramiro hands them out on Thursday.
+V: ¿Y el sonido? = And the sound?
+T: Ahí nos falta alguien. Lo dejamos pendiente y lo vemos mañana. = We're short of someone there. Let's leave it open and look at it tomorrow.
+? What's still without a volunteer? = The sound / The chairs / The leaflets
+? When must the leaflets be written? = By Wednesday / By Saturday / By Thursday
++ Quedamos en que… = We agreed that … | "Quedar en" turns talk into a decision. Start the summary with it.
++ De eso me encargo yo. = I'll take care of that. | "Encargarse de". Putting "yo" last makes it a promise.
++ Déjenmelo a mí. = Leave it to me. | Said to several people. To one friend: déjamelo a mí.
++ Lo dejamos pendiente. = Let's leave it open. | An honest label for something with no answer yet.
++ ¿Para cuándo lo tienes? = When will you have it ready? | "Para" sets the deadline. "¿Para cuándo?" is the most useful question in any meeting.
+! Who, what, by when | "Hay que hacer volantes" is a wish, because nobody is in the sentence. "Valeria los tiene para el miércoles" is a plan. In a summary, turn every "hay que" into a name and a "para". And let people say "me encargo yo" themselves. They'll do it, because they said it.
+g Quedamos en que cada quien {trae|traiga a|trayendo} su silla. = We agreed that everyone brings their own chair. | "Quedar en que" reports a decision: ordinary present.
+g Los volantes tienen que estar listos {para|por|en} el miércoles. = The leaflets have to be ready by Wednesday. | A deadline takes "para".
+g ¿Quién se encarga {del|al|el} sonido? = Who's taking care of the sound? | "Encargarse de", and de + el is "del".
+s Offer to take care of the food. = Yo me encargo de la comida / De la comida me encargo yo / La comida déjenmela a mí / Me encargo yo de la comida
+s Sum up: you all agreed that the meeting is on Monday. = Quedamos en que la reunión es el lunes / Entonces quedamos en que la reunión es el lunes / Quedamos en que la junta es el lunes / Entonces, quedamos en que la junta es el lunes
+R: Oye, Alex, ¿al final en qué quedamos ayer? = Hey Alex, what did we agree yesterday in the end?
+> (Assembly on Saturday at six, and he hands out the leaflets on Thursday) Quedamos en que la asamblea es el sábado a las seis y usted reparte los volantes el jueves. ~ Date, time, name, job. He's writing it on his hand. / Quedamos que hay que hacer muchas cosas. ~ "Quedamos en que", and who does them? / Usted no hizo nada. ~ It's only Tuesday, and he's seventy-four.
+R: ¿Yo? ¿Yo dije eso? = Me? Did I say that?
+> (Remind him kindly: he said to leave it to him) Usted dijo: "Déjenmelos a mí". Y nadie conoce la calle como usted. ~ His own words, plus the reason he said them. He's standing taller. / Sí, lo tengo por escrito. ~ True, and now he feels cross-examined. / No importa, los reparto yo. ~ Now you have a fourth job and he has none.
+R: Bueno, sí. ¿Y ya los tiene Valeria? = Well, yes. And does Valeria have them yet?
+> (She has them ready by tomorrow. You'll bring them to him.) Los tiene para mañana. Yo se los llevo a su casa. ~ Deadline and handover. Nothing can get lost now. / Los tiene por mañana. ~ A deadline is "para mañana". "Por la mañana" is in the morning. / Pregúntele a ella. ~ You were the one with the pen.
+R: ¿Y el sonido, quién lo pone? = And who's doing the sound?
+> (Still open. Ask if he knows anyone.) Eso quedó pendiente. ¿No conoce a alguien que tenga una bocina? ~ Honest, and "alguien que tenga" is subjunctive because you don't know that they exist. / Nadie. Es un desastre. ~ It's one speaker, not a disaster. / Eso quedó pendiente. ¿No conoce a alguien que tiene una bocina? ~ Good idea. Someone who may not exist: "que tenga".
+R: Mi compadre tiene una de cuando era sonidero. Déjamelo a mí. = My old friend has one from his days as a street DJ. Leave it to me.
+t You are Valeria at the end of a chaotic planning meeting for the restaurant's street party. Throw out ideas without owners ("hay que conseguir hielo", "alguien debería avisar a los vecinos"). Only commit to something when Alex asks you directly, and try to push one job onto Alex. | Sum up what's been agreed / Get a name and a deadline for two jobs / Leave one thing open, and say so
+
+# b2-12 | Esto no me cuadra | Dispute a bill by phone and win calmly | celular
+can Dispute a charge, insist politely and get a promise you can use
+scene The phone bill of the restaurant is 4,800 pesos. It includes a sports channel. Carmen thinks sport is something other people do.
+X(Operador): Gracias por llamar, le atiende Iván. ¿En qué le puedo ayudar? = Thank you for calling, this is Iván. How can I help you?
+^T: Buenas tardes, Iván. Me llegó un recibo que no me cuadra. = Good afternoon, Iván. I've had a bill that doesn't add up.
+X(Operador): ¿Me permite un momento? Ya lo estoy viendo. Son cuatro mil ochocientos. = One moment, please. I can see it now. It's four thousand eight hundred.
+T: Exacto. Siempre pagamos novecientos, y aquí aparece un paquete de deportes. = Exactly. We always pay nine hundred, and there's a sports package on here.
+X(Operador): Según el sistema, usted lo contrató el día tres. = According to the system, you signed up for it on the third.
+^T: Le aseguro que nadie lo contrató. El día tres estábamos cerrados. = I assure you nobody signed up for it. On the third we were closed.
+X(Operador): Entiendo su molestia. Le puedo ofrecer un descuento del veinte por ciento. = I understand your frustration. I can offer you a twenty per cent discount.
+T: Se lo agradezco, pero no busco un descuento, sino que me quiten el cargo. = Thank you, but I'm not looking for a discount. I want the charge removed.
+X(Operador): Eso lo tiene que autorizar mi supervisora. = My supervisor has to authorise that.
+T: Muy bien. ¿Me la comunica, por favor? Mientras, ¿me da un número de reporte? = Very well. Could you put me through to her, please? Meanwhile, can you give me a report number?
+X(Operador): Claro que sí. Tome nota. = Of course. Please note it down.
+? What does Alex refuse? = A discount / A report number / Talking to the supervisor
+? What's Alex's best argument? = The restaurant was closed that day / Nobody there likes football / The bill arrived late
++ No me cuadra. = It doesn't add up. | About numbers and about stories. It questions the bill without accusing the person.
++ Le aseguro que… = I assure you that … | Firm and formal. Follow it with a fact, not with volume.
++ Se lo agradezco, pero… = Thank you, but … | Turns an offer down and keeps the line warm.
++ No busco un descuento, sino que me quiten el cargo. = I'm not looking for a discount. I want the charge removed. | "No… sino que" plus subjunctive swaps their goal for yours.
++ ¿Me da un número de reporte? = Can you give me a report number? | With a number, your call exists. Ask also for the name and write down the time.
+! Be the calm one | The operator hears shouting all day and has a script for it. There's no script for someone polite who repeats the same sentence. Say the fact, say what you want, and say it again after each offer: "Entiendo, pero lo que necesito es…" Collect three things: name, number, date.
+g No quiero cambiar el plan, {sino|pero|si no} cancelarlo. = I don't want to change the plan but cancel it. | "No A, sino B" corrects. "Pero" only adds.
+g Le pido que me {quiten|quitan|quitar} ese cargo. = I'm asking you to remove that charge. | "Pedir que" takes the subjunctive.
+g Según ustedes, lo contratamos, pero no {es cierto|está cierto|cierto es que}. = According to you we signed up for it, but that's not true. | "Es cierto".
+s Tell the operator the bill doesn't add up. = El recibo no me cuadra / Este recibo no me cuadra / Me llegó un recibo que no me cuadra / La cuenta no me cuadra / Hay algo en el recibo que no me cuadra
+s Ask to be put through to the supervisor. = ¿Me comunica con su supervisora? / ¿Me comunica con la supervisora, por favor? / ¿Me puede comunicar con su supervisora? / ¿Me puede comunicar con su supervisora, por favor? / Comuníqueme con su supervisora, por favor
+X(Supervisora): Buenas tardes, habla la supervisora. Me dicen que desea cancelar su línea. = Good afternoon, this is the supervisor. I'm told you'd like to cancel your line.
+> (No: you don't want to cancel, you want the charge removed) No, no quiero cancelar la línea, sino que me quiten un cargo. ~ "No… sino que… quiten". You corrected her in a single breath. / No, no quiero cancelar la línea, pero me quitan un cargo. ~ To correct, use "sino que", and then "quiten". / ¡Otra vez desde el principio! ~ Yes, it's maddening. She still has the button.
+X(Supervisora): Veo aquí que el paquete se activó desde su teléfono. = I see here that the package was activated from your phone.
+> (Impossible: the place was closed that day) Le aseguro que no. Ese día estábamos cerrados y no había nadie. ~ Assurance plus fact. She's stopped typing. / Usted miente. ~ She's reading a screen. Now she's reading it slower. / Puede ser. ~ And there go 3,900 pesos.
+X(Supervisora): Le puedo ofrecer tres meses del paquete sin costo. = I can offer you three months of the package free of charge.
+> (Thank her, decline and repeat what you need) Se lo agradezco, pero lo que necesito es que me quiten el cargo. ~ Same sentence, same tone, third time. This is how it's done. / Bueno, está bien. ~ In month four it'll be 4,800 again. / Lo que necesito es que me quitan el cargo. ~ The strategy is perfect. "Que me quiten".
+X(Supervisora): De acuerdo. Se lo quitamos y le llega un recibo nuevo. = All right. We'll remove it and you'll get a new bill.
+> (By when? And the report number) ¿Para cuándo me llega? ¿Y me da el número de reporte, por favor? ~ A date and a number. The promise now has legs. / ¡Por fin! ~ Fair. But without a date it's only a nice sentence. / ¿Por cuándo me llega? ~ For deadlines, "para cuándo".
+X(Supervisora): En cinco días hábiles. El número es ocho, ocho, dos. = In five working days. The number is eight, eight, two.
+t You are Iván, a phone company operator with a script. Alex calls about a charge nobody asked for. Use "usted". Offer a discount, then a free month, then say that the system doesn't allow it. Give in only when Alex has stated a fact, repeated the request calmly and asked for a supervisor or a report number. | Explain what doesn't add up / Turn down an offer that isn't what you want / Get a date, a name or a number
+
 # b2-10 | Con todo respeto | Argue hard and stay civil | balanza
 can Challenge an argument, defuse a personal attack and find common ground
 scene Señor Lalo has changed sides. The company offered him money, and he's telling the whole staircase to take it.
