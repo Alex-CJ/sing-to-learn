@@ -153,6 +153,57 @@ def load_numbers(lang):
         elif s.strip(): n, w = two(a[0]); sets[-1]['items'].append(dict(n=n, w=w, note=a[1] if len(a) > 1 else ''))
     return sets
 
+def load_detours(lang):
+    """Branching conversations, one per level, from detours.txt:
+      % level | title | English title | the situation
+      @ place                                 a moment in the talk; it opens at "start"
+      X: line = translation
+      > reply = translation ~ what it does -> next place, or !ending
+      ! ending | title | what happened
+    """
+    p, out, errs = ROOT / 'course' / lang / 'detours.txt', [], []
+    for n, raw in enumerate(p.read_text().splitlines() if p.exists() else [], 1):
+        s = raw.strip()
+        if not s: continue
+        a = [x.strip() for x in s[1:].split(' | ')]
+        if s[0] == '%': out.append(dict(id=a[0], me=CAST[lang]['T'], title=a[1], sub=a[2], scene=a[3], at={}, ends={}))
+        elif s[0] == '@': cur = out[-1]['at'][a[0]] = dict(lines=[], o=[])
+        elif s[0] == '!': out[-1]['ends'][a[0]] = dict(t=a[1], x=a[2])
+        elif s[0] == '>':
+            m = re.match(r'> (.+?) = (.+) ~ (.+) -> (!?\w+)$', s)
+            if m: cur['o'].append(dict(zip(('es', 'en', 'fb', 'to'), m.groups())))
+            else: errs.append(f'detours.txt:{n} cannot parse: {s[:90]}')
+        else:
+            m = LINE.match(s); es, en = two(m.group(4)); cur['lines'].append(dict(w=m.group(2), n=m.group(3) or CAST[lang][m.group(2)], es=es, en=en))
+    for d in out:
+        seen, todo = set(), ['start']
+        while todo:
+            k = todo.pop()
+            if k in seen: continue
+            seen.add(k)
+            if k[0] == '!':
+                if k[1:] not in d['ends']: errs.append(f"{d['id']}: no ending {k}")
+            elif k not in d['at'] or len(d['at'][k]['o']) < 2 or not d['at'][k]['lines']: errs.append(f"{d['id']}: {k} is missing or too short")
+            else: todo += [o['to'] for o in d['at'][k]['o']]
+        for k in [*d['at'], *('!' + e for e in d['ends'])]:
+            if k not in seen: errs.append(f"{d['id']}: nothing leads to {k}")
+    if errs: sys.exit('\n'.join(errs))
+    return out
+
+def detour_texts(d):
+    own = [d['title']] + [x['es'] for v in d['at'].values() for x in v['lines'] + v['o']]
+    return own + [m for x in [d['scene'], d['sub'], *[o['fb'] for v in d['at'].values() for o in v['o']], *[e['x'] for e in d['ends'].values()]] for m in CYR.findall(x)]
+
+def detour_clips(d, S):
+    """Stress marks and clip numbers for one branching conversation. Returns the clips to record, in order."""
+    out, get, mix = [], lambda t: S.get(t, t), lambda t: CYR.sub(lambda m: S.get(m.group(), m.group()), t)
+    d['title'], d['scene'] = get(d['title']), mix(d['scene'])
+    for e in d['ends'].values(): e['x'] = mix(e['x'])
+    for v in d['at'].values():
+        for x in v['lines']: x['es'] = get(x['es']); x['a'] = len(out); out.append(dict(w=x['w'], n=x['n'], t=x['es']))
+        for x in v['o']: x['es'], x['fb'] = get(x['es']), mix(x['fb']); x['a'] = len(out); out.append(dict(w='T', n=d['me'], t=x['es']))
+    return out
+
 def marks(lang):
     p = ROOT / 'course' / lang / 'stress.json'
     return json.loads(p.read_text()) if p.exists() else {}
@@ -222,4 +273,9 @@ if __name__ == '__main__':
     sets, idx = load_numbers(lang), ROOT / 'audio' / lang / 'numbers.json'
     for a, x in enumerate(x for v in sets for x in v['items']): x['w'] = S.get(x['w'], x['w']); x['a'] = a
     (out / 'numbers.json').write_text(json.dumps(curly(dict(sets=sets, clips=[x[:2] for x in json.loads(idx.read_text())] if idx.exists() else [])), ensure_ascii=False, separators=(',', ':')) + '\n')
+    detours = load_detours(lang)
+    for d in detours:
+        detour_clips(d, S); idx = ROOT / 'audio' / lang / f"detour-{d['id']}.json"
+        d['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
+    (out / 'detours.json').write_text(json.dumps(curly(detours), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")

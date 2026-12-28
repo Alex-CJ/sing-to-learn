@@ -10,7 +10,7 @@ re-recorded if the words don't come back.
 import sys, re, json, subprocess, unicodedata, difflib, pathlib, hashlib
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build import load, clips, stressed, marks, load_abc, load_numbers, ROOT
+from build import load, clips, stressed, marks, load_abc, load_numbers, load_detours, detour_clips, ROOT
 from supertonic import TTS
 from faster_whisper import WhisperModel
 
@@ -43,6 +43,7 @@ def main(lang, k, n):
     abc = load_abc(lang)
     if abc: todo.append(('a1', 'abc', [dict(w='N', n='', t=S.get(t, t)) for g in abc['groups'] for t in [x['w'] for x in g['letters'] + g['read']]]))
     todo.append(('a2', 'numbers', [dict(w='FMX'[i % 3].replace('F', 'N'), n='', t=S.get(x['w'], x['w']), digits=re.sub(r'\D', '', x['n'])) for i, x in enumerate(x for v in load_numbers(lang) for x in v['items'])]))
+    todo += [(d['id'], 'detour-' + d['id'], detour_clips(d, S)) for d in load_detours(lang)]
     for lv, id, want in todo[k::n]:
         # Clips whose speaker and words haven't changed are kept, so an edited lesson only re-records its edited lines.
         old, js = {}, out / (id + '.json')

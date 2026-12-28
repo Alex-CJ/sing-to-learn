@@ -29,7 +29,7 @@ const store = (k, v) => { try { if (v === undefined) return JSON.parse(localStor
 const G = store('sobremesa-prefs') || {};
 const keep = () => store('sobremesa-prefs', G);
 const KEY = () => 'sobremesa-' + LANG;
-const blank = () => ({ v: 1, reset: 0, done: {}, cp: {}, cards: {}, days: [], abc: [], from: null, at: null });
+const blank = () => ({ v: 1, reset: 0, done: {}, cp: {}, cards: {}, days: [], abc: [], ends: [], from: null, at: null });
 let S = blank();
 let cloud = null, saving = false, again = false;
 function merge(a, b) {
@@ -38,7 +38,7 @@ function merge(a, b) {
   o.done = { ...b.done }; for (const k in a.done) if (!o.done[k] || a.done[k].t >= o.done[k].t) o.done[k] = a.done[k];
   o.cp = { ...b.cp }; for (const k in a.cp) o.cp[k] = Math.max(o.cp[k] || 0, a.cp[k]);
   o.cards = { ...b.cards }; for (const k in a.cards) if (!o.cards[k] || a.cards[k][2] >= o.cards[k][2]) o.cards[k] = a.cards[k];
-  for (const k of ['days', 'abc']) o[k] = [...new Set([...(b[k] || []), ...(a[k] || [])])].sort().slice(-400);
+  for (const k of ['days', 'abc', 'ends']) o[k] = [...new Set([...(b[k] || []), ...(a[k] || [])])].sort().slice(-400);
   return o;
 }
 function save() { store(KEY(), S); push(); }
@@ -88,7 +88,7 @@ const nextUp = () => { const top = outline.reduce((m, v, i) => S.cp[v.id] >= PAS
 
 /* ---------- Sound ---------- */
 let files = {}; const player = new Audio(); let stopNow = null;
-const sound = l => files[l.id] ??= fetch(`audio/${LANG}/${l.id}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { delete files[l.id]; return null; });
+const sound = l => files[l.file || l.id] ??= fetch(`audio/${LANG}/${l.file || l.id}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { delete files[l.file || l.id]; return null; });
 function hush() { player.pause(); if (stopNow) { stopNow(false); stopNow = null; } tts?.stop?.(); try { speechSynthesis.cancel(); } catch {} }
 /* Resolves true when the clip has been heard, false when it was stopped or can't play. */
 async function clip(l, n, text) {
@@ -199,8 +199,8 @@ async function setLang(l) {
 /* ---------- Home ---------- */
 const isDone = l => l.cp ? S.cp[l.lv] >= PASS : !!S.done[l.id];
 function navBar() {
-  const d = due().length, on = view || 'course';
-  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['phrases', 'Phrases'], ['grammar', 'Grammar'], ['numbers', 'Numbers'], ['radio', 'Radio'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
+  const d = due().length, on = { numbers: 'practice', choices: 'practice' }[view] || view || 'course';
+  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['practice', 'Practice'], ['phrases', 'Phrases'], ['grammar', 'Grammar'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
   $('#links').innerHTML = links.map(([k, t]) => `<a href="#${LANG}/${k === 'course' ? '' : k}"${on === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   const cur = $('#links [aria-current]'); if (cur) $('#links').scrollLeft = cur.offsetLeft - 90;
   $('#lang').textContent = X.own; $('#lang').lang = LANG;
@@ -215,9 +215,10 @@ function home() {
   const n = nextUp(), done = allLessons().filter(isDone).length;
   navBar(); $('#page').hidden = true; $('#course').hidden = $('#levels').hidden = $('#hero').hidden = false;
   $('#head').textContent = X.head; $('#pitch').textContent = X.pitch; $('#fine').textContent = X.fine;
+  const mixLink = Object.keys(S.done).length ? `<span class="hint">Only five minutes? <a href="#${LANG}/mix">Take a quick mix</a></span>` : '';
   $('#resume').innerHTML = (n
-    ? `<a class="btn sun" href="#${LANG}/${n.id}">${done ? 'Continue' : 'Start the first lesson'}</a>${done ? `<span class="hint">Next: <span lang="${LANG}">${esc(n.title)}</span></span>` : `<span class="hint">${X.guess} <a href="#${LANG}/level">Find your level</a></span>${LANG === 'ru' ? '<span class="hint">Can’t read Cyrillic yet? <a href="#ru/abc">Start with the alphabet</a></span>' : ''}`}`
-    : '<p>You’ve passed the last checkpoint. The table is yours.</p>') + week();
+    ? `<a class="btn sun" href="#${LANG}/${n.id}">${done ? 'Continue' : 'Start the first lesson'}</a>${done ? `<span class="hint">Next: <span lang="${LANG}">${esc(n.title)}</span></span>${mixLink}` : `<span class="hint">${X.guess} <a href="#${LANG}/level">Find your level</a></span>${LANG === 'ru' ? '<span class="hint">Can’t read Cyrillic yet? <a href="#ru/abc">Start with the alphabet</a></span>' : ''}`}`
+    : '<p>You’ve passed the last checkpoint. The table is yours.</p>' + mixLink) + week();
   $('#levels').innerHTML = outline.map(v => { const f = v.lessons.filter(l => isDone({ ...l, lv: v.id })).length, w = S.cp[v.id] >= PASS ? 100 : f / v.lessons.length * 100; return `<a href="#${LANG}/${v.id}" data-lv="${v.id}" class="${dark(v.id) ? 'dark' : ''}" style="background:${cloth(v.id).c}" aria-label="${v.code}, ${esc(v.name)}, ${Math.round(w)} percent done">${v.code}<i style="width:${w}%"></i></a>`; }).join('');
   const cast = done < 3 ? `<section class="cast"><div class="wrap"><h2>Who you’ll be talking to</h2><ul>${X.cast.map(([w, name, line]) => `<li>${face(w, name)}<b lang="${LANG}">${esc(name)}</b><span>${esc(line)}</span></li>`).join('')}</ul></div></section>` : '';
   const abc = LANG === 'ru' && S.abc.length < 7 ? `<a class="slate" href="#ru/abc"><span class="glyphs" lang="ru" aria-hidden="true">Яж</span><span><b>${S.abc.length ? 'Finish the alphabet' : 'New to Cyrillic? Read it first'}</b><span>${S.abc.length ? `${S.abc.length} of 7 sittings done` : 'Seven short sittings, and every lesson after gets easier'}</span></span></a>` : '';
@@ -226,6 +227,7 @@ function home() {
     return `<section class="cloth${dark(v.id) ? ' dark' : ''}" id="${v.id}" style="--c:${cloth(v.id).c};${wearAttr(v.id)}"><div class="wrap">
       <div class="card"><span class="big">${v.code}</span><h2>${esc(v.name)}</h2><p>${esc(v.blurb)}</p></div>${v.id === 'a1' ? abc : ''}
       <ul class="plates">${v.lessons.filter(l => !l.cp).map(l => { const nx = n?.id === l.id; return `<li><button class="lesson${nx ? ' next' : ''}" data-id="${l.id}">${plate(l.art, v.id, S.done[l.id])}<span class="tag"><b lang="${LANG}">${esc(l.title)}</b><span>${nx ? 'Start here' : esc(l.sub)}</span></span></button></li>`; }).join('')}</ul>
+      <a class="aside" href="#${LANG}/choices-${v.id}"><svg viewBox="0 0 60 50" aria-hidden="true"><path d="M8 25C28 25 26 9 46 9M8 25C28 25 26 25 46 25M8 25C28 25 26 41 46 41"/><circle cx="8" cy="25" r="6"/><circle cx="48" cy="9" r="6"/><circle cx="48" cy="25" r="6"/><circle cx="48" cy="41" r="6"/></svg><span><b>Your choice</b><span>One ${v.code} conversation that goes where you take it</span></span></a>
       <div class="check">${platter(v.id)}<div class="note">${sc >= PASS ? `<span class="stamp">${v.code} passed, ${sc}%</span>` : ''}<h3>${v.code} checkpoint: <span lang="${LANG}">${esc(cp.title)}</span></h3><p>${esc(cp.sub)}. Pass it and you can:</p><ul>${cp.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul><button class="btn" data-id="${cp.id}">${sc >= PASS ? 'Take it again' : sc != null ? `Try again (last time ${sc}%)` : 'Take the checkpoint'}</button></div></div>
     </div></section>`;
   }).join('');
@@ -244,10 +246,11 @@ function again4(id) {
   const l = allLessons().find(x => x.id === id);
   const d = pop(`<div class="again">${plate(l.art, l.lv)}<div><h2 lang="${LANG}">${esc(l.title)}</h2><p>${esc(l.sub)}</p></div></div><div class="opts">
     <button class="opt" data-k="role"><span>Role play only<small>Straight to your side of the conversation</small></span></button>
+    <button class="opt" data-k="memory"><span>From memory<small>The same role play, with no replies to choose from</small></span></button>
     <button class="opt" data-k="listen"><span>Just listen<small>Hear the scene again, hands free</small></span></button>
     ${sample ? '<button class="opt" data-k="talk"><span>Talk with Claude<small>The same situation without a script</small></span></button>' : ''}
     <button class="opt" data-k="full"><span>Do the whole lesson again<small>Every exercise from the start</small></span></button></div>`, l.title);
-  d.querySelectorAll('[data-k]').forEach(b => b.onclick = async () => { const k = b.dataset.k; d.close(); if (k === 'talk') { try { talkTo(await lesson(id)); } catch { toast('That lesson didn’t load. Check your connection and try again.'); } } else go({ role: 'role-', listen: 'listen-', full: '' }[k] + id); });
+  d.querySelectorAll('[data-k]').forEach(b => b.onclick = async () => { const k = b.dataset.k; d.close(); if (k === 'talk') { try { talkTo(await lesson(id)); } catch { toast('That lesson didn’t load. Check your connection and try again.'); } } else go({ role: 'role-', memory: 'memory-', listen: 'listen-', full: '' }[k] + id); });
 }
 function settings() {
   const seg = (k, name, opts, now) => `<fieldset><legend>${name}</legend><div class="seg">${opts.map(([v, t]) => `<label><input type="radio" name="${k}" value="${v}"${String(now) === String(v) ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset>`;
@@ -342,7 +345,7 @@ async function open(id, only = null) {
   try { l = await lesson(id); } catch { toast('That lesson didn’t load. Check your connection and try again.'); return; }
   if (!l || me !== run) return;
   L = l; from = null; mode = only; tally = []; began = Date.now(); sound(l);
-  steps = only === 'role' ? [{ k: 'role' }, { k: 'end' }] : l.cp ? await checkpointSteps(l) : lessonSteps(l);
+  steps = only === 'role' || only === 'memory' ? [{ k: 'role' }, { k: 'end' }] : l.cp ? await checkpointSteps(l) : lessonSteps(l);
   if (me !== run) return;
   frame(id.slice(0, 2), l.cp ? l.id.slice(0, 2).toUpperCase() + ' checkpoint' : l.title);
   at = !l.cp && !only && S.at?.id === id && S.at.i < steps.length - 1 ? S.at.i : 0;
@@ -370,7 +373,7 @@ function show() {
 const next = () => { at++; show(); };
 /* Mark an exercise, explain it, and bring missed ones back before the role play. */
 function verdict(ok, title, text, s, extra = '') {
-  clink(ok); tally.push(ok);
+  clink(ok); tally.push(ok); if (s.key) { grade(s.key, ok); save(); }
   if (!ok && !L.cp && !s.again) { const i = steps.findIndex(x => x.k === 'role'); if (i > at) steps.splice(i, 0, { ...s, again: true }); }
   const b = primary('Continue', next, `<div class="verdict" role="status"><b>${esc(title)}</b>${text ? `<span>${esc(text)}</span>` : ''}</div>${extra}`, ok ? 'yes' : 'no');
   b.focus({ preventScroll: true }); return b;
@@ -541,6 +544,11 @@ const STEP = {
     primary(mode ? 'Back to the table' : n ? (n.cp ? `Take the ${n.lv.toUpperCase()} checkpoint` : 'Next lesson') : 'Back to the table', () => go(n && !mode ? n.id : lv), `<span class="left">${sample ? '<button class="btn quiet" id="tk">Talk with Claude</button>' : ''}</span>`);
     if ($('#tk')) $('#tk').onclick = () => talkTo(l);
   },
+  mixend(host) {
+    const right = tally.filter(Boolean).length; mark(); save(); clink(true); petalsFall(); const st = streak();
+    host.innerHTML = `<div class="end">${plate(X.best, 'a1', true)}<h2>${right} of ${tally.length}</h2><p class="lead">${st > 1 ? `That’s ${st} days in a row at the table.` : 'That counts as today’s visit to the table.'}</p></div>`;
+    primary('Another mix', quickMix, '<span class="left"><button class="btn quiet" id="bk">Back to the table</button></span>'); $('#bk').onclick = () => go('');
+  },
   result(host, s, l) {
     const lv = l.id.slice(0, 2), pc = Math.round(tally.filter(Boolean).length / tally.length * 100), ok = pc >= PASS;
     S.cp[lv] = Math.max(S.cp[lv] || 0, pc); mark(); save(); clink(ok); if (ok) petalsFall();
@@ -591,6 +599,7 @@ function judge(said, ans, host, s, play, prompt) {
   const b = best(said, ans), near = b.r >= .75, off = near ? all.find(x => x.x === b.x).off : null; ans = [b.x, ...ans.filter(x => x !== b.x)];
   play(); host.append(h(`<div class="models"><b>Ways to say it</b><ul lang="${LANG}">${ans.slice(0, 3).map((a, i) => `<li>${near && !i ? marked(a, off) : esc(a)}</li>`).join('')}</ul><p id="cl"></p></div>`)); down();
   const f = foot(`<div class="verdict"><b>${near ? 'So close. Look at the marked words.' : 'Compare yours with these.'}</b><span>${near ? 'A small change there can change who, when or whether.' : 'There’s more than one good way to say it.'}</span></div>${sample ? '<button class="chip" id="ck">Ask Claude about mine</button>' : ''}<button class="btn${near ? '' : ' quiet'}" id="nk">Practise it again</button><button class="btn${near ? ' quiet' : ''} go">Mine works too</button>`, near ? 'near' : '');
+  down();
   f.querySelector('.go').onclick = () => { tally.push(true); clink(true); s.on ? s.on(true) : next(); };
   f.querySelector('#nk').onclick = () => { if (s.on) return s.on(false); tally.push(false); if (!s.again) steps.splice(steps.findIndex(x => x.k === 'role'), 0, { ...s, again: true }); next(); };
   if (f.querySelector('#ck')) f.querySelector('#ck').onclick = async e => {
@@ -603,10 +612,24 @@ function judge(said, ans, host, s, play, prompt) {
 
 /* ---------- Role play: pick or say your side of the conversation ---------- */
 async function rolePlay(host, l, live) {
-  host.innerHTML = `<h2>Your turn</h2><p class="lead">You’re Alex. Choose what you’d say${canMic() ? ', or say it out loud' : ''}.</p><div class="chat"></div><div id="pick"></div>`;
+  host.innerHTML = `<h2>${mode === 'memory' ? 'From memory' : 'Your turn'}</h2><p class="lead">${mode === 'memory' ? 'You’re Alex, and this time there’s nothing to choose from.' : `You’re Alex. Choose what you’d say${canMic() ? ', or say it out loud' : ''}.`}</p><div class="chat"></div><div id="pick"></div>`;
   const chat = host.querySelector('.chat'), pick = host.querySelector('#pick'); if (l.id[0] === 'a' && !l.cp) chat.classList.add('en');
+  /* The learner's line without options: the English is shown, the words are theirs to find. */
+  const recall = r => new Promise(done => {
+    const mine = r.o[0], put = (text, ok) => { tally.push(ok); pick.innerHTML = ''; const e = bubble({ w: 'T', n: l.me || X.alex, es: text, en: mine.en, a: r.a }, l); chat.append(e); down(); return e.play(); };
+    const ask = () => {
+      pick.innerHTML = `<p class="turn">${esc(r.hint)}</p><p class="lead">“${esc(mine.en)}”</p><div id="w"></div>`;
+      const s = { on: ok => { if (ok) { tally.pop(); put(mine.es, true); done(); } else ask(); } };
+      answerBox(pick.querySelector('#w'), v => { if (weigh(v, mine.es).how === 'near') { judge(v, [mine.es], pick, s, () => clip(l, r.a, mine.es), mine.en); return; } clink(true); put(mine.es, true); primary('Continue', done, `<div class="verdict"><b>${yes()}</b></div>`, 'yes').focus({ preventScroll: true }); });
+      const tell = h('<span class="left"><button class="chip">Show me</button></span>'); act().firstElementChild.prepend(tell);
+      tell.firstChild.onclick = () => { put(mine.es, false); chat.append(h(`<p class="fbk calm">${esc(mine.fb)}</p>`)); down(); primary('Continue', done); };
+      down();
+    };
+    ask();
+  });
   for (const r of l.role) {
     if (!r.o) { const e = bubble(r, l); chat.append(e); down(); foot(''); await e.play(); if (!live()) return; continue; }
+    if (mode === 'memory') { await recall(r); if (!live()) return; continue; }
     await new Promise(done => {
       let first = true;
       const settle = (b, o) => {
@@ -676,6 +699,138 @@ Answer with JSON only: {"reply": your next line in ${X.name}, "en": its English 
     } catch { if (live()) primary('Back to the table', () => go(l.id.slice(0, 2)), '<div class="verdict"><b>The feedback didn’t come through.</b></div>'); }
   }
   turn();
+}
+
+/* ---------- Choices: one branching conversation per level. Endings found are kept in S.ends as "a1:home" ---------- */
+const detourData = () => levels.detours ??= getJSON(`data/${LANG}/detours.json`).catch(e => { delete levels.detours; throw e; });
+const found = d => Object.keys(d.ends).filter(k => S.ends.includes(`${d.id}:${k}`));
+
+/* The conversation drawn as a small map: every fork, every way on, and a plate for each ending. */
+function forkMap(d, walked = []) {
+  const row = { start: 0 }, todo = ['start'], ways = [];
+  while (todo.length) { const k = todo.shift(); for (const o of d.at[k]?.o || []) { ways.push([k, o.to]); if (row[o.to] == null) { row[o.to] = row[k] + 1; if (o.to[0] !== '!') todo.push(o.to); } } }
+  const last = Math.max(...Object.values(row)) + 1, cols = []; for (const k in row) { if (k[0] === '!') row[k] = last; (cols[row[k]] ??= []).push(k); }
+  const lanes = cols.filter(Boolean), W = 300, H = 116, spot = {};
+  lanes.forEach((c, i) => c.forEach((k, j) => { spot[k] = [14 + i * (W - 28) / (lanes.length - 1), H * (j + 1) / (c.length + 1)]; }));
+  const on = (a, b) => walked.some((k, i) => k === a && walked[i + 1] === b), have = found(d);
+  const curve = ([a, b]) => { const [x, y] = spot[a], [u, v] = spot[b], m = (x + u) / 2, bow = x === u ? 26 : 0; return `<path class="${on(a, b) ? 'on' : ''}" d="M${x} ${y}C${m + bow} ${y} ${m + bow} ${v} ${u} ${v}"/>`; };
+  const same = new Set(), only = ways.filter(w => !same.has(w.join()) && same.add(w.join()));
+  return `<svg class="map" viewBox="0 0 ${W} ${H}" aria-hidden="true">${only.sort((a, b) => on(...a) - on(...b)).map(curve).join('')}${Object.entries(spot).map(([k, [x, y]]) => k[0] === '!' ? `<circle class="end${have.includes(k.slice(1)) ? ' got' : ''}" cx="${x}" cy="${y}" r="9"/>${have.includes(k.slice(1)) ? `<circle class="rim" cx="${x}" cy="${y}" r="5"/>` : ''}` : `<circle class="${walked.includes(k) ? 'on' : ''}" cx="${x}" cy="${y}" r="5"/>`).join('')}</svg>`;
+}
+const endCount = d => { const n = found(d).length, m = Object.keys(d.ends).length; return n === m ? `All ${m} endings found` : n ? `${n} of ${m} endings found` : `${m} endings to find`; };
+
+/* Everything to do between lessons, in one place. */
+async function practice() {
+  const at = run, any = allLessons().some(l => !l.cp && S.done[l.id]);
+  const tile = (to, name, line, art) => `<li><a href="#${LANG}/${to}">${art}<span><b>${name}</b><span>${line}</span></span></a></li>`, glyph = t => `<span class="digits" aria-hidden="true">${t}</span>`;
+  const draw = forks => page('practice', `<h1>Practice</h1><p class="lead">Short things to do between lessons.</p><ul class="tiles">
+    ${tile('replies', 'Quick replies', 'Someone speaks, the clock runs, you answer', `<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="33" r="21"/><path d="M30 33V20M30 33l9 6M24 6h12M30 6v6"/></svg>`)}
+    ${tile('numbers', 'Numbers by ear', 'Prices, times and phone numbers', glyph('19:30'))}
+    ${tile('radio', 'Radio', 'The scenes back to back, hands free', `<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="7" y="20" width="46" height="31" rx="6"/><circle cx="22" cy="36" r="8"/><path d="M38 30h8M38 37h8M38 44h8M16 20L42 7"/></svg>`)}
+    ${any ? tile('mix', 'Quick mix', 'Seven exercises, about five minutes', `<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 18h10c14 0 12 24 26 24h8M8 42h10c14 0 12-24 26-24h8M45 11l8 7-8 7M45 35l8 7-8 7"/></svg>`) : ''}</ul>
+    <h2 class="sec">Your choice</h2><p class="lead">One conversation for each level, with no wrong answers. What you say decides where it goes, so play it again and say something else.</p>${forks}`);
+  draw('<p class="loading">Setting the table…</p>');
+  let all; try { all = await detourData(); } catch { if (at === run && view === 'practice') draw('<p class="lead">The conversations didn’t load. Check your connection and open this page again.</p>'); return; }
+  if (at !== run || view !== 'practice') return;
+  const y = scrollY; draw(forkList(all)); scrollTo(0, y);
+}
+
+/* ---------- Quick replies: a line from a scene, a clock, and three things you could say ---------- */
+async function replies() {
+  const me = ++run, live = () => me === run; view = null; let i = 0, good = 0, fast = 0, stopClock = () => {}; const missed = [], SECS = 9;
+  const lv = nextUp()?.lv || 'c2', done = allLessons().filter(isDone), pool = done.length ? done : allLessons().filter(l => l.lv === lv).slice(0, 3), ids = shuffle(pool).slice(0, 10);
+  L = { id: ids[0].id, clips: [] }; mode = 'replies'; frame(ids[0].lv, 'Quick replies'); from = 'practice'; const host = sheet(), track = P.querySelector('.track i');
+  let turns; try { turns = shuffle((await Promise.all(ids.map(x => lesson(x.id)))).flatMap(l => l.role.flatMap((r, j) => r.o && l.role[j - 1]?.es ? [{ l, q: l.role[j - 1], r }] : []))).slice(0, 10); }
+  catch { toast('The replies didn’t load. Check your connection and try again.'); return; }
+  if (!live()) return;
+  const timed = () => G.clock !== false;
+  function end() {
+    mark(); save(); clink(true); if (good >= 8) petalsFall(); track.style.width = '100%';
+    host.innerHTML = `<div class="end"><p class="bigglyphs">${good} of ${turns.length}</p><h2>${good >= 9 ? 'Quick as a local' : good >= 6 ? 'You keep up' : 'It gets faster with practice'}</h2><p class="lead">${fast ? `You answered ${fast} of them in under four seconds.` : ''}${missed.length ? ' Hear these once more:' : ''}</p></div>${missed.length ? `<ul class="moves">${missed.map((x, j) => `<li><button class="sound" data-j="${j}" aria-label="Play the exchange">${I.play}</button><div><p lang="${LANG}">${esc(x.q.es)}</p><b lang="${LANG}">${esc(x.r.o[0].es)}</b><span>${esc(x.r.o[0].en || '')}</span></div></li>`).join('')}</ul>` : ''}`;
+    host.querySelectorAll('[data-j]').forEach(b => b.onclick = async () => { const x = missed[b.dataset.j], t = run; if (await clip(x.l, x.q.a, x.q.es) && t === run) clip(x.l, x.r.a, x.r.o[0].es); });
+    primary('Ten more', replies, '<span class="left"><button class="btn quiet" id="bk">Back to practice</button></span>'); $('#bk').onclick = () => go('practice');
+  }
+  async function step() {
+    stopClock(); if (i >= turns.length) return end();
+    const x = turns[i++], { l, q, r } = x, mine = i; track.style.width = (i - 1) / turns.length * 100 + '%'; P.querySelector('.stage').scrollTop = 0; L = l; latMark(); sound(l);
+    host.innerHTML = `<p class="scene small">${esc(l.scene)}</p><div class="chat"></div><p class="turn">${esc(r.hint)}</p><div class="clock"${timed() ? '' : ' hidden'}><i></i></div><div id="opts"></div>`;
+    const e = bubble(q, l, true); host.querySelector('.chat').append(e); let over = false, t0 = 0;
+    const settle = (o, b) => {
+      if (over || !live()) return; over = true; stopClock(); const ok = o === r.o[0], took = (Date.now() - t0) / 1000; good += ok; if (ok && t0 && took < 4) fast++; if (!ok) missed.push(x); clink(ok);
+      host.querySelectorAll('#opts .opt').forEach(y => { y.disabled = true; if (y.o === r.o[0]) y.classList.add('right'); }); if (b && !ok) b.classList.add('wrong');
+      host.querySelector('.clock').hidden = true; const shown = bubble(q, l); shown.querySelector('.bub').classList.add('open'); e.replaceWith(shown);
+      primary('Continue', step, `<div class="verdict" role="status"><b>${ok ? yes() : o ? 'Not that one.' : 'Out of time.'}</b><span>${esc((o || r.o[0]).fb)}</span></div>`, ok ? 'yes' : 'no').focus({ preventScroll: true }); clip(l, r.a, r.o[0].es);
+    };
+    shuffle(r.o).forEach(o => { const b = h(`<button class="opt" lang="${LANG}"><span>${esc(o.es)}${sounds(o.es)}</span></button>`); b.o = o; b.onclick = () => settle(o, b); (host.querySelector('.opts') || host.querySelector('#opts').appendChild(h('<div class="opts"></div>'))).append(b); });
+    foot(`<span class="left"><button class="chip" id="ck" aria-pressed="${timed()}">Clock</button><button class="chip" id="sl" aria-pressed="${!!G.slow}">Slower</button></span>${canMic() ? `<span id="heard">Tap or say one</span><button class="mic" aria-label="Speak your answer">${I.mic}</button>` : ''}`);
+    /* The clock starts when the other person stops talking, and waits while the microphone is on. */
+    const tick = () => { stopClock(); t0 = Date.now(); if (!timed()) return; const bar = host.querySelector('.clock i'); bar.style.transition = 'none'; bar.style.width = '100%'; bar.offsetWidth; bar.style.transition = `width ${SECS}s linear`; bar.style.width = '0'; const n = setTimeout(() => { if (live() && mine === i) settle(null); }, SECS * 1000); stopClock = () => { clearTimeout(n); bar.style.transition = 'none'; }; };
+    $('#ck').onclick = c => { G.clock = !timed(); keep(); c.target.setAttribute('aria-pressed', timed()); host.querySelector('.clock').hidden = !timed(); if (timed()) tick(); else stopClock(); };
+    $('#sl').onclick = c => { G.slow = !G.slow; keep(); player.playbackRate = G.slow ? .75 : 1; c.target.setAttribute('aria-pressed', G.slow); };
+    const m = act().querySelector('.mic'), out = act().querySelector('#heard');
+    if (m) wireMic(m, v => { stopClock(); out.textContent = v; }, v => { if (!live() || over) return; const b = v && best(v, r.o.map(o => o.es)); if (b && b.r > .55) settle(r.o.find(o => o.es === b.x), [...host.querySelectorAll('#opts .opt')].find(y => y.o.es === b.x)); else { out.textContent = 'Try once more'; tick(); } });
+    await e.play(); if (live() && mine === i && !over) tick();
+  }
+  host.innerHTML = `<div class="opening wide">${platter(ids[0].lv)}<div><h2>Quick replies</h2><p class="scene">You’ll hear one line, without the text. When it ends, you have ${SECS} seconds to answer. Ten lines${done.length ? ' from lessons you’ve done' : ' from your first lessons'}.</p></div></div><p class="lead">In a real conversation nobody waits while you build the perfect sentence. If the clock gets in your way, you can switch it off.</p>`;
+  primary('Start', step);
+}
+
+const forkList = all => `<ul class="forks">${all.map(d => `<li><a href="#${LANG}/choices-${d.id}" class="${dark(d.id) ? 'dark' : ''}" style="${wearAttr(d.id)}"><span class="napkin">${forkMap(d)}<b lang="${LANG}">${esc(d.title)}</b><span>${esc(d.sub)}</span><em>${d.id.toUpperCase()}. ${endCount(d)}</em></span></a></li>`).join('')}</ul>`;
+
+async function playChoice(id) {
+  const me = ++run, live = () => me === run; let d; try { d = (await detourData()).find(x => x.id === id); } catch { toast('That conversation didn’t load. Check your connection.'); return; }
+  if (!live() || !d) return;
+  view = null; const l = { ...d, file: 'detour-' + id, dlg: [] }; L = l; sound(l); frame(id, d.title); from = 'practice'; mode = 'choices';
+  let path = [], tok = 0; const host = sheet(), track = P.querySelector('.track i');
+  const chips = () => `<span class="left"><button class="chip" data-t="en" aria-pressed="${host.classList.contains('show-en')}">English</button><button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
+  const wire = () => act().querySelectorAll('[data-t]').forEach(c => c.onclick = () => { if (c.dataset.t === 'en') G.en = host.classList.toggle('show-en'); else { G.slow = !G.slow; player.playbackRate = G.slow ? .75 : 1; } c.setAttribute('aria-pressed', c.dataset.t === 'en' ? G.en : G.slow); keep(); });
+  host.classList.toggle('show-en', G.en ?? id[0] === 'a');
+  const say = o => bubble({ w: 'T', n: d.me, es: o.es, en: o.en, a: o.a }, l);
+
+  /* Lay out everything said so far without playing it, for when someone goes back to a fork. */
+  function begin() {
+    host.innerHTML = `<h2 lang="${LANG}">${esc(d.title)}</h2><p class="lead">${esc(d.scene)}</p><div class="chat"></div><div id="pick"></div>`;
+    const chat = host.querySelector('.chat'); path.forEach(({ k, o }) => { d.at[k].lines.forEach(x => chat.append(bubble(x, l))); chat.append(say(o)); });
+    place(path.length ? path.at(-1).o.to : 'start');
+  }
+  async function place(k) {
+    const t = ++tok, ok = () => live() && t === tok; if (k[0] === '!') return finish(k.slice(1));
+    const chat = host.querySelector('.chat'), pick = host.querySelector('#pick'), v = d.at[k]; pick.innerHTML = ''; track.style.width = Math.min(90, path.length * 18 + 6) + '%';
+    for (const x of v.lines) { const e = bubble(x, l); chat.append(e); foot(chips()); wire(); down(); const heard = await e.play(); if (!ok()) return; await wait(heard ? 200 : 500); if (!ok()) return; }
+    const taken = o => S.ends.includes(`${d.id}~${k}~${o.to}`);
+    pick.innerHTML = `<p class="turn">What do you say?</p><div class="opts" lang="${LANG}"></div>`;
+    const choose = async o => {
+      if (!ok()) return; tok++; hush(); path.push({ k, o }); pick.innerHTML = ''; if (!taken(o)) { S.ends.push(`${d.id}~${k}~${o.to}`); store(KEY(), S); }
+      const e = say(o); chat.append(e, h(`<p class="fbk calm">${esc(o.fb)}</p>`)); clink(true); down(); e.play();
+      primary('Continue', () => { hush(); place(o.to); }, chips()).focus({ preventScroll: true }); wire();
+    };
+    const btns = shuffle(v.o).map(o => { const b = h(`<button class="opt${taken(o) ? ' been' : ''}"><span>${esc(o.es)}${sounds(o.es)}<small lang="en">${esc(o.en)}</small></span></button>`); b.onclick = () => choose(o); pick.querySelector('.opts').append(b); return o; });
+    foot(`${chips()}${canMic() ? `<span id="heard">Tap or say one</span><button class="mic" aria-label="Speak your answer">${I.mic}</button>` : ''}`); wire();
+    const m = act().querySelector('.mic'), out = act().querySelector('#heard');
+    if (m) wireMic(m, x => { out.textContent = x; }, x => { if (!x || !ok()) return; const b = best(x, btns.map(o => o.es)); if (b.r > .55) choose(btns.find(o => o.es === b.x)); else out.textContent = `I heard “${x}”. Try once more.`; });
+    down();
+  }
+  function finish(k) {
+    const e = d.ends[k], fresh = !S.ends.includes(`${d.id}:${k}`); if (fresh) S.ends.push(`${d.id}:${k}`); mark(); save(); track.style.width = '100%';
+    clink(true); if (fresh) petalsFall(); const have = found(d), all = Object.entries(d.ends);
+    host.innerHTML = `<div class="ending">${forkMap(d, [...path.map(p => p.k), '!' + k])}<h2>${esc(e.t)}</h2><p>${esc(e.x)}</p></div><p class="turn">${endCount(d)}</p><ul class="finds">${all.map(([x, v]) => `<li class="${have.includes(x) ? 'got' : ''}">${have.includes(x) ? esc(v.t) : 'Not found yet'}</li>`).join('')}</ul><p class="turn">Go back and say something else</p><div class="opts back"></div>`;
+    path.forEach((p, i) => { const line = d.at[p.k].lines.at(-1), b = h(`<button class="opt">${face(line.w, line.n)}<span><span lang="${LANG}">${esc(line.es)}</span><small>You said: <span lang="${LANG}">${esc(p.o.es)}</span></small></span></button>`); b.onclick = () => { path = path.slice(0, i); begin(); }; host.querySelector('.back').append(b); });
+    P.querySelector('.stage').scrollTop = 0; primary('Back to practice', () => go('practice'), '<span class="left"><button class="btn quiet" id="over">From the start</button></span>'); $('#over').onclick = () => { path = []; begin(); };
+  }
+  host.innerHTML = `<div class="opening wide">${platter(id)}<div><h2 lang="${LANG}">${esc(d.title)}</h2><p class="scene">${esc(d.scene)}</p></div></div><p class="lead">Every reply is a good one. Pick the one that sounds like you.</p>`;
+  primary('Start', begin);
+}
+
+/* ---------- A quick mix: seven exercises from lessons already done, starting with phrases that are due ---------- */
+async function quickMix() {
+  const me = ++run, ids = shuffle(allLessons().filter(l => !l.cp && S.done[l.id]).map(l => l.id)); if (!ids.length) return go('');
+  let ls; const cards = due().filter(k => S.done[k.split(':')[0]]).slice(0, 3);
+  try { ls = await Promise.all(Array.from({ length: 5 }, (_, i) => lesson(ids[i % ids.length]))); cards.forEach((k, i) => { cards[i] = { key: k, l: lesson(k.split(':')[0]) }; }); for (const c of cards) { c.l = await c.l; c.p = c.l.ph[c.key.split(':')[1]]; } }
+  catch { toast('The mix didn’t load. Check your connection and try again.'); return; }
+  if (me !== run) return;
+  const ph = i => cards[i]?.p ? { p: cards[i].p, l: cards[i].l, key: cards[i].key } : { p: shuffle(ls[i % 5].ph)[0], l: ls[i % 5] }, one = a => shuffle(a)[0];
+  steps = [{ k: 'hear', ...ph(0) }, { k: 'gap', g: one(ls[0].gap), l: ls[0] }, { k: 'build', d: one(ls[1].dlg.filter(d => d.build)), l: ls[1] }, { k: 'dict', ...ph(1) }, { k: 'order', l: ls[2] }, { k: 'gap', g: one(ls[3].gap), l: ls[3] }, { k: 'say', s: one(ls[4].say), l: ls[4] }, { k: 'mixend' }];
+  L = { id: ids[0], clips: [] }; mode = 'mix'; from = null; at = 0; tally = []; began = Date.now(); frame(ids[0].slice(0, 2), 'Quick mix'); from = 'practice'; show();
 }
 
 /* ---------- Leftovers: phrases come back after 1, 3, 7, 16 and 35 days ---------- */
@@ -846,11 +1001,16 @@ async function route() {
   if (k === 'radio') return radio();
   if (k === 'level') return findLevel();
   if (x = k.match(/^numbers-(prices|times|phones|mix)$/)) return numberRound(x[1]);
+  if (x = k.match(/^choices-([abc][12])$/)) return playChoice(x[1]);
+  if (x = k.match(/^memory-([abc][12]-\d\d)$/)) return open(x[1], 'memory');
+  if (k === 'mix') return quickMix();
+  if (k === 'replies') return replies();
   if (k === 'leftovers') return leftovers();
   const was = !P.hidden; if (was) close(); else { run++; hush(); }
   if (k === 'phrases') return phrases();
   if (k === 'grammar') return grammar();
   if (k === 'numbers') return numbers();
+  if (k === 'practice' || k === 'choices') return practice();
   if (k === 'abc' && LANG === 'ru') return alphabet();
   home(); const el = k && document.getElementById(k); if (el) el.scrollIntoView(); else if (!was) scrollTo(0, 0);
 }

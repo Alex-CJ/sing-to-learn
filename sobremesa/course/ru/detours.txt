@@ -1,0 +1,218 @@
+% a1 | Чей это кот? | A cat you don't know is sitting in your kitchen | You go to the kitchen for tea. Marquis is asleep on the router, as always. So who's this other cat, on your chair?
+@ start
+R: Добрый вечер, Алекс! Это ваш кот? = Good evening, Alex! Is this your cat?
+> Нет, это не мой кот. А ваш? = No, it's not my cat. Is it yours? ~ A short answer and "А ваш?" back. Now it's his turn. -> his
+> Ой, какой красивый! Как его зовут? = Oh, how beautiful! What's his name? ~ You answered the cat, not the question. Cat people will love you. -> name
+> Я не знаю. Кто это? = I don't know. Who is it? ~ In Russian animals are "кто", so this is exactly right. -> name
+@ his
+R: Мой? Нет. У меня только шахматы и радио. = Mine? No. I only have chess and a radio.
+R: Смотрите, тут есть номер. = Look, there's a number here.
+> Можно позвонить? = Can we call? ~ "Можно" plus a verb. The most useful question in Russian. -> call
+> Сначала молоко. Он хочет есть. = Milk first. He's hungry. ~ "Хочет есть": he wants to eat. You've read his face. -> milk
+@ name
+R: Тут написано: «Батон». Его зовут Батон! = It says "Baton" here. His name is Baton, like the loaf!
+> Привет, Батон! Хочешь молоко? = Hello, Baton! Do you want some milk? ~ Everyone says "ты" to a cat. Even Boris Arkadyevich. -> milk
+> А номер телефона есть? = And is there a phone number? ~ "Есть" at the end asks if something exists. The practical road. -> call
+@ milk
+R: Он уже спит. Ему здесь нравится. = He's asleep already. He likes it here.
+> Мне он тоже нравится. Можно, он будет спать здесь? = I like him too. Can he sleep here? ~ "Можно?" again, and this time for a big favour. -> stay
+> Да, но он не наш. Давайте позвоним. = Yes, but he isn't ours. Let's call. ~ "Давайте" is "let's" for people you call "вы". -> call
+@ call
+Y(Хозяйка): Алло? Кто это? = Hello? Who's this?
+> Здравствуйте, это Алекс. Ваш кот у нас. = Hello, this is Alex. Your cat is at our place. ~ "У нас" is at ours. Four words and she can breathe again. -> owner
+> Добрый вечер. У вас есть рыжий кот? = Good evening. Do you have a ginger cat? ~ "У вас есть…?" is how Russian asks "do you have". Careful and polite. -> owner
+@ owner
+Y(Хозяйка): Батон! Спасибо большое! Где вы? = Baton! Thank you so much! Where are you?
+> Мы на Васильевском острове, рядом с метро. = We're on Vasilyevsky Island, near the metro. ~ "Рядом с метро" is the best landmark there is. -> !home
+> Всё хорошо! Он ест колбасу. = Everything's fine! He's eating sausage. ~ You calmed her down before giving the address. She's laughing now. -> !sausage
+@ stay
+R: Нина Павловна говорит: один кот в квартире, и точка. = Nina Pavlovna says: one cat in the flat, full stop.
+> Только одна ночь! Он очень тихий. = Only one night! He's very quiet. ~ "Только одна ночь" makes the request small. -> !night
+> Хорошо. Тогда давайте позвоним. = All right. Then let's call. ~ "Тогда" shows you've listened and changed your mind. -> call
+! home | Home before tea | She comes in ten minutes, in slippers and a winter coat. She leaves you a jar of jam. Baton leaves you a lot of ginger hair.
+! sausage | A guest for tea | She comes, she sees Baton with his nose in Boris Arkadyevich's sausage, and she sits down too. It's a long evening.
+! night | One night only | Nina Pavlovna says "one night". In the morning Baton is asleep on her feet, Marquis is asleep on Baton, and nobody mentions it.
+
+% a2 | Чужая посылка | A delivery that isn't yours, and a man in a hurry | The bell rings, twice. That's your number of rings. A courier with eleven more parcels is holding a box as big as a fridge.
+@ start
+X(Курьер): Здравствуйте. Алекс? Распишитесь, пожалуйста. = Hello. Alex? Sign here, please.
+> Да, это я. Но я ничего не жду. = Yes, that's me. But I'm not expecting anything. ~ "Ничего не" is two no's in a row, and Russian needs both. -> nothing
+> Подождите. А от кого это? = Wait. Who is it from? ~ You don't sign before you ask. Wise. -> from
+> Конечно. Где расписаться? = Of course. Where do I sign? ~ A question word and a bare verb: quick and natural. Now it's your problem. -> signed
+@ nothing
+X(Курьер): Тут написано: Алекс, третий этаж. Я спешу, честное слово. = It says Alex, third floor. I'm in a hurry, honestly.
+> Можно посмотреть адрес? = Can I have a look at the address? ~ "Можно посмотреть" gets you anything in Russia, once. -> label
+> Понимаю, но это не моё. = I understand, but it isn't mine. ~ "Понимаю, но" keeps a no polite. -> stuck
+@ from
+X(Курьер): Из мебельного магазина. По-моему, это кровать. = From a furniture shop. I think it's a bed.
+> Кровать? Это, наверное, не мне. = A bed? It's probably not for me. ~ "Наверное" is your polite "probably". "Мне": for me. -> label
+> У меня уже есть кровать. А вот соседка только что переехала. = I've already got a bed. But a neighbour has just moved in. ~ "Только что" is "just now". A clue that solves it. -> neighbour
+@ label
+X(Курьер): Так… Александра. Третий этаж, но дом двадцать. = So… Aleksandra. Third floor, but building twenty.
+> Дом двадцать напротив. Давайте я вам помогу. = Number twenty is across the street. Let me help you. ~ "Давайте я" offers your hands before anyone asks. -> across
+> А, понятно! Ничего страшного, бывает. = Ah, I see! No harm done, it happens. ~ "Бывает" forgives everything in one word. -> !tea
+@ stuck
+X(Курьер): Если я её не отдам, мне придётся платить самому. = If I don't hand it over, I'll have to pay for it myself.
+> Давайте вместе позвоним в магазин. = Let's call the shop together. ~ "Вместе" puts you on his side of the box. -> label
+> Ладно, оставьте здесь. Я найду, чья она. = All right, leave it here. I'll find out whose it is. ~ Generous. Also, there's now a bed on the landing. -> signed
+@ signed
+C: Алекс… а почему у нас на лестнице кровать? = Alex… why is there a bed on our staircase?
+> Это для другой Алекс. Поможете мне её найти? = It's for another Alex. Will you help me find her? ~ A future-tense question is a warm way to ask for help. -> neighbour
+> Это долгая история. Чай есть? = It's a long story. Is there any tea? ~ With Nina Pavlovna there's always tea for a long story. -> !stairs
+@ neighbour
+C: Это, наверное, девушка из дома напротив. Саша. Она спит на полу, бедная. = That must be the girl from the building opposite. Sasha. She's sleeping on the floor, poor thing.
+> На полу? Пойдёмте к ней прямо сейчас! = On the floor? Let's go and see her right now! ~ "Пойдёмте" gets a "вы" person off their chair. -> across
+> Ну, сегодня она будет спать хорошо. = Well, tonight she'll sleep well. ~ "Будет спать": the easy future, for good news. -> across
+@ across
+Y(Саша): Моя кровать! Я неделю сплю на полотенце. А вы тоже Алекс? = My bed! I've been sleeping on a towel for a week. Are you Alex too?
+> Да! Нас двое, и почта нас путает. = Yes! There are two of us, and the post mixes us up. ~ "Нас двое" is how Russian counts people. A joke for two. -> !alex
+> Да. Хотите, я помогу её собрать? = Yes. Shall I help you put it together? ~ "Хотите, я…" is a complete offer. You've just lost your evening. -> !screws
+! tea | Two sugars | He puts the box down, breathes out for the first time today and asks if that's tea he smells. He's late for all eleven parcels. He says it was worth it.
+! stairs | The bed on the stairs | By nine o'clock four neighbours are sitting on it with tea. The owner finds it by following the laughter.
+! alex | The two Alexes | From that day on, your post always arrives. Sometimes at her place.
+! screws | Three screws left over | It takes four hours. There are three screws left over and nobody talks about them.
+
+% b1 | Два приглашения | You've said yes to two people for the same night | You promised Lena you'd come to the opening of her exhibition. An hour ago you also told Kostya you'd help him move his mother that evening. Lena is calling.
+@ start
+V: Привет! Я поставила тебе стул в первом ряду. Ты во сколько будешь? = Hi! I've put a chair for you in the front row. What time will you be there?
+> Лен, мне надо тебе кое-что сказать. Мне очень неловко. = Lena, I have to tell you something. I feel really awkward. ~ "Кое-что" and "неловко": she already knows it's something. -> honest
+> Слушай… а во сколько начало? = Listen… what time does it start? ~ You bought ten seconds. "Слушай" is good for that. -> stall
+> К семи. Правда, может быть, уйду пораньше. = By seven. Though I may leave a bit early. ~ That little "правда" means "although", and it does a lot of hiding. -> early
+@ honest
+V: Так. Что случилось? = Right. What's happened?
+> Костя попросил помочь в тот же день. Мне не пришло в голову посмотреть в календарь. = Kostya asked me to help the same day. It didn't occur to me to look at the calendar. ~ "Не пришло в голову": it didn't come into my head. The fact, with no story around it. -> hurt
+> Я не умею говорить «нет». Это болезнь, честное слово. = I can't say no. It's an illness, honestly. ~ Funny, and true. But she still needs to hear what happened. -> joke
+@ stall
+V: В семь. А почему у тебя такой голос? = At seven. Why do you sound like that?
+> Потому что вышла накладка. Костя ждёт меня в тот же вечер. = Because there's been a mix-up. Kostya's expecting me the same evening. ~ "Вышла накладка" is the everyday word for a double booking. -> hurt
+> Какой «такой»? = Like what? ~ A question for a question. She isn't fooled. -> caught
+@ early
+V: Пораньше? Алекс, это моя первая выставка. Что у тебя потом? = Early? Alex, it's my first exhibition. What have you got afterwards?
+> Ты права. Давай я объясню всё нормально. = You're right. Let me explain everything properly. ~ You turned back in time. "Нормально" here means "the way I should have". -> honest
+> Да так, ничего важного. = Oh, nothing important. ~ Careful. Kostya's mother wouldn't enjoy hearing that. -> caught
+@ caught
+V: Костя мне только что написал, что ты в этот вечер таскаешь с ним шкаф. = Kostya's just written that you're carrying a wardrobe with him that evening.
+> Мне стыдно. Надо было сразу тебе сказать. = I'm ashamed. I should have told you straight away. ~ "Надо было" plus a verb: I should have. No excuse comes after it. -> hurt
+> Вот болтун! Ладно… да. Помоги мне придумать, что делать. = What a chatterbox! OK… yes. Help me work out what to do. ~ You turned the fight into a puzzle, and Lena can't resist one. -> plan
+@ joke
+V: Ха. Это правда. Но лучше бы мне узнать об этом сразу. = Ha. That's true. But I'd rather have heard about it straight away.
+> Да, ты права. Как мне это исправить? = Yes, you're right. How can I put it right? ~ "Исправить" offers a repair instead of an excuse. -> plan
+> Я знаю. Не хотелось тебя расстраивать, и вот результат. = I know. I didn't want to upset you, and here's the result. ~ "Не хотелось" is softer than "не хотел". You said the feeling under the mistake. -> hurt
+@ hurt
+V: Если честно, мне немножко обидно. = To be honest, I'm a little hurt.
+> Понимаю. Ты для меня важнее любого шкафа. = I understand. You matter more to me than any wardrobe. ~ "Важнее любого" plus the genitive. The strangest compliment she's had all year, and she'll keep it. -> choose
+> А если успеть и туда и туда? У меня есть идея. = What if I manage both? I've got an idea. ~ "И туда и туда": to both places. You brought a way out with you. -> plan
+@ choose
+V: Только не бросай Костю. У его мамы пятый этаж без лифта. = Just don't let Kostya down. His mum's on the fifth floor with no lift.
+> Тогда приходи на следующий день на завтрак. Только мы вдвоём, и ты мне всё расскажешь. = Then come to breakfast the day after. Just the two of us, and you'll tell me everything. ~ "Вдвоём" is just the two of us. Something smaller, and all hers. -> !breakfast
+> Точно? А если ты откроешь мне выставку ночью, после всех? = Are you sure? What if you open the exhibition for me at night, after everyone's gone? ~ You asked first. Then you had the best idea of the evening. -> !night
+@ plan
+V: Подожди. Косте нужны руки, так? А у меня двадцать гостей и грузовик от музея. = Wait. Kostya needs hands, right? And I've got twenty guests and the museum's lorry.
+> Ты гений! Только давай сначала спросим Костю. = You're a genius! Only let's ask Kostya first. ~ "Только давай сначала" slows a good idea down just enough. -> !both
+> Ты правда готова на это в день своей выставки? = Are you really willing to do that on the day of your own exhibition? ~ You checked that the gift was free. -> !both
+! breakfast | Just the two of you | Syrniki, two coffees and no phones. She tells you about every single guest, with voices. It's better than the opening, she says.
+! night | The exhibition at midnight | She switches on one lamp and walks you from frame to frame. You smell of old wardrobes. Nobody else will ever see it like this.
+! both | Twenty people and a wardrobe | At six the whole opening carries a wardrobe down five floors, in evening dress. At seven Kostya's mother cuts the ribbon.
+
+% b2 | Скрипка в одиннадцать | Your upstairs neighbour practises at night. Tonight you go up | Eleven at night. The same eight bars for the ninth time. You have to be up at six. You climb the stairs in your slippers and knock.
+@ start
+X(Сосед): Да? Если вы насчёт воды, её уже включили. = Yes? If it's about the water, it's back on.
+> Нет, я насчёт музыки. У вас есть минутка? = No, it's about the music. Do you have a minute? ~ "Насчёт" puts the subject on the table. "Минутка" keeps it small. -> music
+> Вы прекрасно играете. Дело только во времени. = You play beautifully. It's only a matter of the time. ~ "Дело в" plus the reason. You separated the person from the problem. -> praise
+> Вы вообще знаете, который час? = Do you have any idea what time it is? ~ With "вообще" it's no longer a question. He heard the accusation. -> clash
+@ music
+X(Сосед): Мешаю? Мне за два года никто ни слова не сказал. = Am I disturbing you? In two years nobody's said a word to me.
+> Поэтому и говорю. Лучше от меня, чем от участкового. = That's why I'm telling you. Better from me than from the local policeman. ~ "Поэтому и" shows the favour behind the complaint. -> exam
+> Странно. Вас слышно на всех трёх этажах. = Strange. You can be heard on all three floors. ~ True, and it leaves him standing there alone with it. -> clash
+@ praise
+X(Сосед): Спасибо. Понимаете, у меня в пятницу прослушивание, а днём я работаю. = Thank you. You see, I've got an audition on Friday, and I work during the day.
+> Тогда всё ясно. Это в оркестр? = That explains it. Is it for an orchestra? ~ You got curious before you got practical. -> exam
+> Я понимаю. И всё-таки мне вставать в шесть. = I understand. And still, I have to be up at six. ~ "И всё-таки" holds both reasons at once. "Мне вставать": I have to get up. -> deal
+@ clash
+X(Сосед): Послушайте, я у себя дома и делаю что хочу. = Listen, I'm in my own home and I do what I like.
+> Вы правы, неудачное начало. Давайте попробуем ещё раз. = You're right, a poor start. Let's try again. ~ It costs you nothing and he has no answer to it. -> praise
+> До двадцати трёх. Дальше по закону тишина. = Until eleven. After that the law says silence. ~ Correct. He goes to look for the law. You go to look for earplugs. -> rules
+@ rules
+X(Сосед): Вы мне что, угрожаете? = Are you threatening me, or what?
+> Ни в коем случае. Просто хочется, чтобы мы сами договорились. = Not at all. I'd just like us to sort it out ourselves. ~ "Хочется, чтобы" plus past tense: firm and still friendly. -> deal
+> Предупреждаю. Спокойной ночи. = I'm giving you notice. Good night. ~ You won. Listen to how quiet the staircase is. -> !cold
+@ exam
+X(Сосед): Я пятнадцать лет ждал этого прослушивания. И на одном и том же такте дрожит рука. = I've waited fifteen years for this audition. And my hand shakes at the very same bar.
+> На том, который повторяется? Я его уже наизусть знаю. У вас почти получилось. = The one that repeats? I know it by heart by now. You've nearly got it. ~ Nine nights through the ceiling have made you an expert. -> friend
+> А нет другого места, где можно было бы заниматься? = Isn't there another place where you could practise? ~ "Можно было бы" is as soft as Russian gets. -> deal
+@ deal
+X(Сосед): И что вы предлагаете? Молчать до пятницы я не могу. = So what do you suggest? I can't stay silent until Friday.
+> До десяти играйте сколько угодно. А в пятницу хоть всю ночь. = Until ten, play as much as you like. And on Friday, all night if you want. ~ "Хоть всю ночь" is a gift. You put it right after the limit. -> !mute
+> Внизу у нас большая кухня, и после десяти она пустая. Поговорю с хозяйкой. = Downstairs we've got a big kitchen, and after ten it's empty. I'll talk to the landlady. ~ You went looking for a third option. It usually exists. -> !kitchen
+@ friend
+X(Сосед): Можно вас попросить? Послушайте один раз. При людях мне страшнее. = Can I ask you something? Listen to it once. I'm more scared with people there.
+> Один раз. И потом оба идём спать. = Once. And then we both go to bed. ~ A yes with an edge to it. -> !bravo
+> При одном условии: вы зовёте меня в пятницу. = On one condition: you invite me on Friday. ~ "При одном условии" is how a deal begins. -> !bravo
+! cold | The law wins | He never plays after eleven again. He never says good morning again, either.
+! mute | With the mute on | He plays until ten, with a mute. On Friday night the whole staircase hears him, and nobody knocks.
+! kitchen | Violin after washing-up | Nina Pavlovna says yes before you finish the sentence. By Thursday all five neighbours find a reason to need a glass of water at ten.
+! bravo | The ninth bar | He gets through it. You clap in your slippers. On Friday there are two people in the front row who know exactly where to hold their breath.
+
+% c1 | Чужая идея | In a meeting, someone presents your idea as their own | You told Marina about it over coffee on Tuesday: a night tour of the courtyards, lit only by the residents' own lamps. On Thursday, in front of the director, she says "мне тут пришла в голову мысль".
+@ start
+Y(Марина): Мне тут пришла в голову мысль: ночная экскурсия по дворам, а свет только от ламп самих жильцов. = I've just had a thought: a night tour of the courtyards, lit only by the residents' own lamps.
+> Как хорошо, что ты вернулась к нашему вторничному разговору. = How good that you've come back to our conversation on Tuesday. ~ Friendly, precise, dated. Everyone heard "вторничному". -> named
+> Любопытно. А как ты это себе представляешь? = Interesting. And how do you picture it? ~ You gave her the rope politely. -> rope
+> Вообще-то это моя идея. = Actually, that's my idea. ~ True, and "вообще-то" has teeth. The room has gone very quiet. -> blunt
+@ named
+Y(Марина): Ну да… мы что-то такое обсуждали. У Алекса было нечто похожее. = Well, yes… we did discuss something of the sort. Alex had something similar.
+> Мягко говоря, похожее. Но мне интересно, как это видишь ты. = Similar, to put it mildly. But I'm curious how you see it. ~ "Мягко говоря" softens the blade without putting it away. -> director
+> Скажем так: семечко моё, а поливаешь ты. = Let's put it this way: the seed's mine, and you're watering it. ~ A picture that credits you both. The director smiled. -> director
+@ rope
+Y(Марина): Ну… подробно я ещё не продумывала. Только сейчас осенило. = Well… I haven't thought it through in detail. It's only just struck me.
+> Если позволите, я над этим уже недели две думаю. = If I may, I've been thinking about this for a couple of weeks. ~ "Если позволите", and "недели две" with the number after: about two. Then you simply know more. -> director
+> Надо же. А во вторник мы это обсуждали довольно подробно. = Fancy that. And on Tuesday we discussed it in quite some detail. ~ "Надо же" is one of the coldest things you can say warmly. -> named
+@ blunt
+X(Директор): Одну минуту. Так чья же это идея? = One minute. So whose idea is it?
+> Простите, прозвучало резче, чем хотелось. Мы обсуждали это вместе во вторник. = Sorry, that came out sharper than I meant. We discussed it together on Tuesday. ~ You corrected the tone and kept the fact. -> director
+> Моя. Эскизы у меня в почте, с датой. = Mine. The sketches are in my email, with a date. ~ Beyond dispute. Marina is studying the table. -> !proof
+@ director
+X(Директор): Мне, в общем-то, всё равно, кто сказал первым. Кто это сделает? = I don't much mind who said it first. Who's going to do it?
+> Вдвоём. На мне лампы, на Марине пресса. = The two of us. I'll take the lamps, Marina takes the press. ~ "На мне" is my job, "на Марине" hers. You shared it out, and you did the sharing. -> after
+> Я возьмусь. И хорошо бы Марина взяла на себя прессу. = I'll take it on. And it would be good if Marina took charge of the press. ~ "Хорошо бы" plus past tense: an order in evening dress. -> after
+@ after
+Y(Марина): Слушай, Алекс… на совещании я некрасиво поступила. = Listen, Alex… I didn't behave well in the meeting.
+> Было неприятно, не скрою. Но спасибо, что сказала сама. = It was unpleasant, I won't hide it. But thank you for saying so yourself. ~ "Не скрою" is honest without being loud. You didn't pretend it was nothing. -> !lamps
+> Проехали. В следующий раз с тебя ссылка, с меня идея. = Water under the bridge. Next time the credit's on you, and the idea's on me. ~ "Проехали" closes the subject. "С тебя… с меня…" is a joke with a contract inside. -> !contract
+! proof | Dated and signed | The project is yours. You work on it alone, and at the opening Marina gives you a very small nod. You were right, and it was a little lonely.
+! lamps | Forty-one lamps | The residents carry their own lamps down into the courtyards at dusk. On the poster there are two names, in the same size type.
+! contract | In writing | She sends you a contract as a joke: one clause, two signatures. You frame it. You go on to do three more tours together.
+
+% c2 | Приехала сестра | Nina Pavlovna's older sister says nothing directly. Neither can you | Zinaida Pavlovna, Nina's sister, is visiting from Moscow. She looks at your cup, your slippers and the shelf you put up. Everything she says is a compliment, and none of it is.
+@ start
+Y(Зинаида Павловна): А, так это вы и есть тот самый Алекс. Я вас представляла… посолиднее. = Ah, so you're that very Alex. I'd pictured you… more substantial.
+> Нина Павловна преувеличивает из любви к искусству. = Nina Pavlovna exaggerates, for the love of art. ~ You put her sister between you as a shield, and quoted the theatre while you were at it. -> sister
+> За столом я выгляжу гораздо солиднее, вот увидите. = I look far more substantial at the table, you'll see. ~ You laughed first, so there's nothing left to hit. -> laugh
+> А я вас, признаться, построже. = And I pictured you, I confess, rather stricter. ~ Same coin, returned: "построже" for "посолиднее". She turns it over to see if it's real. -> duel
+@ sister
+Y(Зинаида Павловна): Ниночка у нас всегда была… щедрая. Ко всем. Даже к борщу: сахару туда! = Our Ninochka was always… generous. To everyone. Even to borscht: in goes the sugar!
+> Это вы сейчас про сахар или про меня? = Do you mean the sugar or me just now? ~ You named both insults and kept your spoon in your hand. -> laugh
+> А ваш борщ она вспоминает каждый раз, как встаёт к плите. = And she brings up your borscht every time she goes to the stove. ~ A truth she wasn't expecting. Her hand has stopped over the bread. -> soft
+@ laugh
+Y(Зинаида Павловна): Ишь ты, за словом в карман не лезет. А полку тоже вы вешали? Оно и видно. = Well now, never lost for words. And did you put the shelf up too? One can tell.
+> Обеими левыми руками, к вашим услугам. = With both left hands, at your service. ~ You signed the shelf yourself. -> soft
+> Видно, да. Мне это и нравится: сразу ясно, что здесь живут. = One can, yes. That's what I like about it: it's clear at once that people live here. ~ You took "видно" and gave it back clean. -> soft
+@ duel
+Y(Зинаида Павловна): Это я-то строгая? Бог с вами. Я такая же, как сестра, только готовлю лучше. = Me, strict? Heavens, no. I'm just like my sister, only I cook better.
+> Это ещё надо проверить. На кухне, при свидетелях. = That remains to be seen. In the kitchen, before witnesses. ~ A glove dropped very softly. -> kitchen
+> Она говорит ровно то же са́мое, слово в слово. = She says exactly the same thing, word for word. ~ You told her they're alike. It's the thing they never say. -> soft
+@ soft
+Y(Зинаида Павловна): Одиннадцать лет рецепт не спрашивает. Можно подумать, я бы с неё денег взяла. = Eleven years she hasn't asked for the recipe. You'd think I'd have charged her for it.
+> А может, она одиннадцать лет ждёт, когда вы сами предложите. = Or maybe she's been waiting eleven years for you to offer. ~ You translated one silence into another. -> bridge
+> Жаль. В проигрыше-то остался борщ. = A pity. It's the borscht that's lost out. ~ That "-то" points at the only innocent party. No one's to blame, and something's still missing. -> bridge
+@ kitchen
+C: И о чём это вы тут шепчетесь? = And what are you two whispering about?
+> Зинаида Павловна сегодня готовит. А я так, конспектирую. = Zinaida Pavlovna's cooking today. And me, I'm just taking notes. ~ "А я так" shrinks you to the size of a fly on the wall. You lit the match and stepped back. -> !duel
+> О том, что вы друг по другу скучаете, но первой ни одна не признается. = About how you miss each other, but neither will be the first to admit it. ~ One direct sentence after an hour of indirect ones. It lands like a plate. -> !eleven
+@ bridge
+Y(Зинаида Павловна): Мда. И часто вы лезете не в своё дело? = Hmm. And do you often poke your nose into other people's business?
+> Только когда оно немножко и моё. = Only when it's a little bit mine too. ~ Five words. She moves her chair to make room for you. -> !eleven
+> Так стены тонкие. Родню и через стенку слышно. = Well, the walls are thin. You can hear family through them. ~ You said "родню" and counted yourself in. She let you. -> !recipe
+! duel | Two pots | Two sisters, two pots, one stove. Nobody wins. You eat both and are asked eleven times which is better. You say "оба хуже" and they finally laugh at the same moment.
+! eleven | Eleven years | Nina Pavlovna looks at the floor, then at her sister. "Зин, подай сахар", she says. It's the longest apology you've ever heard.
+! recipe | Page one | Before she leaves, Zinaida Pavlovna writes something on the back of a train ticket and slips it under your cup. It's the recipe. It says "на двоих", for the two of you.
