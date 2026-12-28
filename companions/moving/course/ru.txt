@@ -1,0 +1,104 @@
+% Like es.txt, except: "o id | who or what | order to give, with the thing in it | English" and "z id | where to | where it is = English".
+# kitchen | A1 | Кухня = The kitchen | Start here. Short instructions, everyday things.
+o cup | чашка | Поставь чашку | cup
+o pot | кастрюля | Поставь кастрюлю | pot
+o plant | цветок | Поставь цветок | plant
+o cat | кот | Посади кота | cat
+o bread | хлеб | Положи хлеб | bread
+o bottle | бутылка | Поставь бутылку | bottle
+o basket | корзина | Поставь корзину | basket
+o book | книга | Положи книгу | book
+z table.on | на стол | на столе = on the table
+z table.under | под стол | под столом = under the table
+z fridge.on | на холодильник | на холодильнике = on top of the fridge
+z fridge.by | рядом с холодильником | рядом с холодильником = next to the fridge
+z shelf | на полку | на полке = on the shelf
+z stove | на плиту | на плите = on the stove
+z chair | на стул | на стуле = on the chair
+z sill | на окно | на окне = in the window
+- bread table.on | Сначала хлеб. Положи хлеб на стол, пожалуйста. = First, the bread. Put the bread on the table, please.
+- pot stove | Кастрюлю поставь на плиту. = Put the pot on the stove.
+- plant sill | Поставь цветок на окно. Там солнце. = Put the plant in the window. There’s sun there.
+- cup shelf | Чашку — на полку. Осторожно! = The cup goes on the shelf. Careful!
+- basket fridge.by | Поставь корзину рядом с холодильником. = Put the basket next to the fridge.
+- cat chair | Ой, кот! Посади кота на стул. Это его место. = Oh, the cat! Put the cat on the chair. That’s his place.
+- bottle table.under | Бутылку? Пока поставь под стол. = The bottle? Put it under the table for now.
+- book fridge.on | А книгу положи на холодильник. Всё, готово! = And put the book on top of the fridge. That’s it, done!
+
+# living | A2 | Гостиная = The living room | Longer instructions, two cushions, and a dog who won’t help.
+o red | красная подушка | Положи красную подушку | red cushion
+o blue | синяя подушка | Положи синюю подушку | blue cushion
+o guitar | гитара | Положи гитару | guitar
+o dog | собака | Посади собаку | dog
+o box | коробка | Поставь коробку | box
+o radio | радио | Поставь радио | radio
+o vase | ваза | Поставь вазу | vase
+o ball | мяч | Положи мяч | ball
+z sofa.on | на диван | на диване = on the sofa
+z sofa.behind | за диван | за диваном = behind the sofa
+z wall | над диваном | над диваном = above the sofa
+z rug | на ковёр | на ковре = on the rug
+z coffee.on | на столик | на столике = on the coffee table
+z coffee.under | под столик | под столиком = under the coffee table
+z lamp | рядом с лампой | рядом с лампой = next to the lamp
+z door | к двери | у двери = by the door
+- red sofa.on | Красную подушку положи на диван. Нет, не синюю, подожди. = Put the red cushion on the sofa. No, not the blue one, wait.
+- blue rug | А синюю — на ковёр. Я люблю сидеть на полу. = And the blue one on the rug. I like sitting on the floor.
+- vase coffee.on | Если не тяжело, поставь вазу на столик. = If it isn’t heavy, put the vase on the coffee table.
+- guitar wall | Гитару мы повесим над диваном. = We’ll hang the guitar above the sofa.
+- box sofa.behind | Какая некрасивая коробка! Спрячь её за диван. = What an ugly box! Hide it behind the sofa.
+- radio lamp | Радио поставь рядом с лампой, там есть розетка. = Put the radio next to the lamp, there’s a socket there.
+- ball coffee.under | Мяч закатился под столик. Пусть там и лежит. = The ball has rolled under the coffee table. Let it stay there.
+- dog door | А собаку посади к двери: она уже хочет гулять. = And put the dog by the door: she wants a walk now.
+
+# bedroom | A2 | Спальня = The bedroom | Small things in particular places: in, between, behind.
+o shoes | туфли | Поставь туфли | shoes
+o hat | шляпа | Положи шляпу | hat
+o suitcase | чемодан | Поставь чемодан | suitcase
+o shirt | рубашка | Положи рубашку | shirt
+o glasses | очки | Положи очки | glasses
+o umbrella | зонт | Поставь зонт | umbrella
+o teddy | плюшевый мишка | Посади плюшевого мишку | teddy bear
+o phone | телефон | Положи телефон | phone
+z bed.on | на кровать | на кровати = on the bed
+z bed.under | под кровать | под кроватью = under the bed
+z night | на тумбочку | на тумбочке = on the bedside table
+z drawer | в ящик | в ящике = in the drawer
+z ward.in | в шкаф | в шкафу = in the wardrobe
+z ward.on | на шкаф | на шкафу = on top of the wardrobe
+z between | между окном и шкафом | между окном и шкафом = between the window and the wardrobe
+z curtain | за занавеску | за занавеской = behind the curtain
+- suitcase ward.on | Чемодан уже пустой. Поставь его на шкаф. = The suitcase is empty now. Put it on top of the wardrobe.
+- shirt ward.in | Повесь рубашку в шкаф, пока она не помялась. = Hang the shirt in the wardrobe before it gets creased.
+- shoes bed.under | Туфли не на кровать, а под кровать! = The shoes don’t go on the bed, but under the bed!
+- phone drawer | Убери телефон в ящик. Сегодня мы никому не отвечаем. = Put the phone away in the drawer. We’re not answering anyone today.
+- glasses night | Очки оставь на тумбочке: я ищу их каждое утро. = Leave the glasses on the bedside table: I look for them every morning.
+- umbrella between | Зонт как раз поместится между окном и шкафом. = The umbrella will just fit between the window and the wardrobe.
+- hat curtain | Кто-то идёт? Спрячь шляпу за занавеску! Это подарок. = Is someone coming? Hide the hat behind the curtain! It’s a present.
+- teddy bed.on | А мишку посади на кровать. Только никому не говори. = And sit the teddy on the bed. Just don’t tell anyone.
+
+# patio | B1 | Двор = The courtyard | Real speech: reasons, changes of mind and things you shouldn’t do.
+o bike | велосипед | Поставь велосипед | bicycle
+o can | лейка | Поставь лейку | watering can
+o kite | воздушный змей | Положи воздушного змея | kite
+o bucket | ведро | Поставь ведро | bucket
+o lantern | фонарь | Поставь фонарь | lantern
+o hen | курица | Посади курицу | hen
+o broom | метла | Поставь метлу | broom
+o pumpkin | тыква | Положи тыкву | pumpkin
+z tree.under | под дерево | под деревом = under the tree
+z tree.in | на ветки | на ветках = in the branches
+z bench.on | на скамейку | на скамейке = on the bench
+z bench.behind | за скамейку | за скамейкой = behind the bench
+z fountain.in | в фонтан | в фонтане = in the fountain
+z wall | на стену | на стене = on the wall
+z gate | перед дверью | перед дверью = in front of the door
+z steps | к лестнице | у лестницы = by the steps
+- bike tree.under | В такую жару лучше поставить велосипед под дерево. = In this heat it’s better to put the bicycle under the tree.
+- lantern wall | Раньше фонарь стоял у двери, но на стене от него больше света. = The lantern used to stand by the door, but it gives more light on the wall.
+- can fountain.in | Поставь лейку в фонтан, пусть пока наполняется. = Put the watering can in the fountain, let it fill up meanwhile.
+- pumpkin steps | Тыква ужасно тяжёлая, так что оставь её у лестницы. = The pumpkin is terribly heavy, so leave it by the steps.
+- kite tree.in | Воздушный змей? Застрял на ветках. Ну и пусть висит, красиво же! = The kite? It’s stuck in the branches. Well, let it hang there, it’s pretty!
+- broom bench.behind | Не оставляй метлу на виду. Лучше убери её за скамейку. = Don’t leave the broom in plain sight. Better put it away behind the bench.
+- bucket gate | Поставь ведро перед дверью, чтобы никто не заходил с грязными ногами. = Put the bucket in front of the door, so nobody comes in with dirty feet.
+- hen bench.on | Курицу с места не сдвинуть. Пусть сидит на скамейке. = There’s no moving that hen. Let her sit on the bench.

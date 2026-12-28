@@ -21,7 +21,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
 
 /* The hall */
 .hall{position:relative;overflow:hidden;padding-bottom:44px}
-.hall>svg{position:absolute;inset:clamp(150px,19vw,210px) 0 0;width:100%;height:calc(100% - clamp(150px,19vw,210px))}
+.hall>svg{position:absolute;inset:clamp(180px,19vw,210px) 0 0;width:100%;height:calc(100% - clamp(180px,19vw,210px))}
 .hall .in{position:relative}
 .hall .top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 0 26px}
 .hall h1{font-size:clamp(31px,5vw,56px);max-width:15em}

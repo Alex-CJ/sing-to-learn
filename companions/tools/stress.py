@@ -58,6 +58,6 @@ def marks(texts, cache):
                 v = out if ']' in out else out + ']'
             old[t] = v
             for w in WORD.findall(v):
-                if w.lower() not in ("нибудь", "было", "обо", "кое", "нибу\u0301дь") and ACC not in w and 'ё' not in w.lower() and nvow(w) > 1: print('no stress on', w, 'in', t)
+                if w.lower() not in ("перед", "нибудь", "было", "обо", "кое", "нибу\u0301дь") and ACC not in w and 'ё' not in w.lower() and nvow(w) > 1: print('no stress on', w, 'in', t)
         cache.write_text(json.dumps(old, ensure_ascii=False, indent=0))
     return old

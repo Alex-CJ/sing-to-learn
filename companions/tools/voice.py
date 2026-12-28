@@ -18,7 +18,7 @@ def spoken(t, lang):
     for a, b in {'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican', '…': '...', '1940': 'mil novecientos cuarenta'}.items(): t = t.replace(a, b)
     t = re.sub(r'xc(?=[eiéí])', 'x', t); t = re.sub(r'sc(?=[eiéí])', 's', t)
     t = re.sub(r'c(?=[eiéí])', 's', t); t = re.sub(r'C(?=[eiéí])', 'S', t); t = t.replace('z', 's').replace('Z', 'S')
-    return re.sub(r'["“”«»]', '', t).replace('—', ',').strip()
+    return re.sub(r'([.,?!¿¡])\s*,', r'\1', re.sub(r'["“”«»]', '', t).replace('—', ',')).strip(' ,')
 
 def norm(t, lang):
     if lang == 'ru': return re.sub(r'[^а-яa-z0-9]', '', t.lower().replace('ё', 'е').replace('\u0301', ''))

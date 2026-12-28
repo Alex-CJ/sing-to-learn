@@ -29,8 +29,8 @@ const Kit = {
 const Clips = {
   files: {}, el: new Audio(), stop: () => {},
   load(f) { return this.files[f] ??= fetch(`audio/${f}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { delete this.files[f]; return null; }); },
-  async play(f, [o, n], rate = 1) {
-    this.stop(); let live = true, end; this.stop = () => { live = false; this.el.pause(); end?.(false); };
+  async play(f, clip, rate = 1) {
+    this.stop(); if (!clip) return false; const [o, n] = clip; let live = true, end; this.stop = () => { live = false; this.el.pause(); end?.(false); };
     const buf = await this.load(f); if (!buf || !live) return false;
     const url = URL.createObjectURL(new Blob([buf.slice(o, o + n)], { type: 'audio/mpeg' })), el = this.el;
     try { return await new Promise((ok, no) => { end = ok; el.onended = () => ok(true); el.onerror = no; el.src = url; el.preservesPitch = true; el.playbackRate = rate; el.play().catch(no); }); }
