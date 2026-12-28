@@ -63,5 +63,9 @@ if __name__ == '__main__':
         if ACC in w or k in FIX or sum(c in VOW for c in w) < 2 or 'ё' in k or len(seen.get(k, {})) != 1: return w
         return ''.join(w[i] if c != ACC else c for i, c in _walk(next(iter(seen[k]))))
     out = {t: WORD.sub(fill, v) for t, v in out.items()}
+    # "In my opinion" is по-мо́ему, although "to my" is моему́.
+    out = {t: re.sub(r'([Пп]о-)(мо|тво|сво)ему́', r'\1\2́ему', v) for t, v in out.items()}
+    # A question about someone getting off is выхо́дите; the order is выходи́те.
+    out = {t: re.sub(r'(ы)ходи́те(?=[^.!?]*\?)', r'\1хо́дите', v) for t, v in out.items()}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=0))
     print(len(out), 'texts')

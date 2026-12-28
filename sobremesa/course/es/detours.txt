@@ -118,7 +118,7 @@ V: A ver. Mateo necesita gente en las mesas, ¿no? Y yo tengo veinte invitados c
 @ start
 X(Vecino): ¿Sí? Si viene por lo del agua, ya lo arreglaron. = Yes? If you've come about the water, they've fixed it.
 > No, vengo por la música. ¿Tiene un minuto? = No, I've come about the music. Do you have a minute? ~ Subject on the table, and a request for time instead of a complaint. -> music
-> Toca usted muy bien. El problema es la hora. = You play very well. The problem is the time. ~ You separated the person from the problem in ten words. -> praise
+> Toca usted muy bien. El problema es la hora. = You play very well. The problem is the time. ~ You separated the person from the problem in nine words. -> praise
 > ¿Sabe qué hora es? = Do you know what time it is? ~ A question that isn't a question. He heard the accusation. -> clash
 @ music
 X(Vecino): ¿Le molesta? Nadie me había dicho nada en dos años. = Does it bother you? Nobody's said anything to me in two years.
@@ -211,8 +211,203 @@ C: ¿Qué tanto secretean ustedes dos? = What are you two whispering about?
 > Que se extrañan, pero ninguna lo va a decir primero. = That you miss each other, but neither of you is going to say it first. ~ One direct sentence after an hour of indirect ones. It lands like a plate. -> !eleven
 @ bridge
 Y(Doña Chole): Mmm. Y tú, ¿siempre te metes en lo que no te importa? = Mmm. And do you always poke your nose into what doesn't concern you?
-> Solo cuando sí me importa. = Only when it does concern me. ~ Four words. She moves her chair to make room for you. -> !eleven
+> Solo cuando sí me importa. = Only when it does concern me. ~ Five words. She moves her chair to make room for you. -> !eleven
 > Es que aquí las paredes son muy delgadas, y la familia también se oye. = The walls are very thin here, and you can hear family through them. ~ You said "family" and counted yourself in. She let you. -> !recipe
 ! duel | Two pots | Two sisters, two pots, one stove. Nobody wins. You eat both and you're asked eleven times which is better. You say "ay, no sé", with the subjunctive in your eyes.
 ! eleven | Eleven years | Carmen looks at the floor, then at her sister. "Pásame la canela", she says. It's the longest apology you've ever heard.
 ! recipe | Page one | Before she leaves, Chole writes something on the back of a napkin and puts it under your plate. "Se la das cuando me vaya." It's the recipe. It says "for the two of you".
+
+% a1b | Esto no es mi sopa | The waiter brings the wrong plate | Sunday, two o'clock. You're in a small fonda and you asked for soup. The waiter puts down an enormous plate of green enchiladas and smiles.
+@ start
+X(Mesero): Aquí están sus enchiladas. ¡Buen provecho! = Here are your enchiladas. Enjoy your meal!
+> Disculpe, yo quiero una sopa. = Excuse me, I want a soup. ~ "Disculpe" gets attention politely. Then just say what you want. -> soup
+> ¿Enchiladas? Mmm… ¿pican mucho? = Enchiladas? Mmm… are they very hot? ~ Two words, "pican mucho". The most important question in Mexico. -> hot
+> Gracias. ¿Para quién son? = Thank you. Who are they for? ~ "¿Para quién?" helps him find his own mistake. -> whose
+@ soup
+X(Mesero): ¡Ay, perdón! La sopa es para usted. ¿Y las enchiladas? = Oh, sorry! The soup is for you. And the enchiladas?
+> No sé. ¿Son para la señora? = I don't know. Are they for the lady? ~ You looked round the room for him. -> lady
+> Está bien. Quiero las dos cosas. = It's fine. I want both things. ~ "Las dos cosas": both. A brave sentence. -> both
+@ hot
+X(Mesero): No, no pican. Bueno… un poco. = No, they aren't hot. Well… a little.
+> Un poco está bien. Quiero probar. = A little is fine. I want to try. ~ "Quiero probar" opens every door in a Mexican kitchen. -> try
+> Entonces no, gracias. Mejor la sopa. = Then no, thank you. The soup is better. ~ "Mejor" plus what you'd rather have. A no with a yes inside. -> soup
+@ whose
+Y(Señora): ¡Joven! Esas son mis enchiladas. = Excuse me! Those are my enchiladas.
+> Perdón, señora. Aquí tiene. = Sorry, madam. Here you are. ~ "Aquí tiene" is what you say when you hand something over. -> lady
+> Son muy bonitas, señora. ¿Son buenas? = They're very pretty, madam. Are they good? ~ A compliment to a plate. She's delighted. -> lady
+@ lady
+Y(Señora): ¿Usted come aquí solo? Venga, hay lugar en mi mesa. = Are you eating here alone? Come, there's room at my table.
+> ¡Muchas gracias! Me llamo Alex. = Thank you very much! My name is Alex. ~ Thank her, say your name, sit down. That's the whole art. -> !table
+> Gracias, pero hoy no puedo. ¡Buen provecho! = Thank you, but I can't today. Enjoy your meal! ~ "Hoy no puedo" is a soft no. It leaves another day open. -> !wave
+@ both
+X(Mesero): ¿Las dos? ¿Está seguro? El plato es muy grande. = Both? Are you sure? It's a very big plate.
+> Sí. Tengo mucha hambre. = Yes. I'm very hungry. ~ "Tengo hambre": you have hunger. Today you have a lot of it. -> !full
+> No, pero quiero aprender. = No, but I want to learn. ~ The best answer anyone has given him all week. -> try
+@ try
+X(Mesero): ¿Y? ¿Le gustan? = So? Do you like them?
+> ¡Me gustan mucho! ¿Qué tiene la salsa? = I like them a lot! What's in the sauce? ~ "Me gustan", because there are several of them. And a question for the cook. -> !cook
+> ¡Agua, por favor! = Water, please! ~ Short, clear, urgent. -> !full
+! table | A place at the table | Her name is Lupita and she comes every Sunday. Now you do, too.
+! wave | See you next Sunday | She waves her fork at you when you leave. The waiter gives you a sweet and says the soup was free.
+! full | Everything, including the bread | You eat all of it. Then you walk home very, very slowly.
+! cook | The secret of the sauce | The cook comes out to tell you. You understand three words: tomate, chile and amor.
+
+% a2b | Bájate aquí | You fell asleep on the bus | You wake up. The bus is nearly empty, it's getting dark, and none of these streets are yours. The driver is looking at you in the mirror.
+@ start
+X(Chofer): Joven, ya casi llegamos a la última parada. ¿A dónde iba? = We're almost at the last stop. Where were you going?
+> ¡Me quedé dormido! Iba a la Roma. = I fell asleep! I was going to Roma. ~ "Me quedé dormido" for the accident, "iba" for the plan that failed. -> asleep
+> ¿Dónde estamos? No conozco este lugar. = Where are we? I don't know this place. ~ "Conocer" is for places and people. Calm and clear. -> where
+> A la última parada. = To the last stop. ~ A small lie, to save your pride. He knows. -> lie
+@ asleep
+X(Chofer): Uy, la Roma quedó muy atrás. Como una hora. = Ooh, Roma is a long way back. About an hour.
+> ¡Una hora! ¿Hay otro camión de regreso? = An hour! Is there another bus back? ~ "De regreso" is the way back. "Camión" is a bus here. -> back
+> ¡No puede ser! ¿Por qué no me despertó? = It can't be! Why didn't you wake me? ~ Honest. He's a little hurt, and he has an answer. -> wake
+@ where
+X(Chofer): En Xochimilco. Aquí hay canales y flores. Turistas de noche, pocos. = In Xochimilco. There are canals and flowers here. Not many tourists at night.
+> ¡Qué bien! Siempre quise venir. = Great! I always wanted to come. ~ "Siempre quise": I always wanted to. You turned a mistake into a trip. -> walk
+> ¿Y cómo regreso a la Roma? = And how do I get back to Roma? ~ "¿Cómo regreso a…?" is the sentence that gets you home. -> back
+@ lie
+X(Chofer): ¿Ah, sí? ¿Y qué va a hacer ahí? Solo hay un puesto de elotes. = Oh really? And what are you going to do there? There's only a corn stand.
+> Pues… voy a comer un elote. = Well… I'm going to eat some corn. ~ You have a plan now. "Voy a" makes it real. -> walk
+> La verdad, me dormí. = The truth is, I fell asleep. ~ "La verdad" and he laughs out loud. -> asleep
+@ wake
+X(Chofer): Es que dormía muy a gusto. Me dio pena. = You were sleeping so nicely. I felt bad.
+> Ay, gracias. Es que trabajé mucho ayer. = Oh, thank you. I worked a lot yesterday. ~ "Es que" explains without fighting. You're friends now. -> back
+> Tiene razón. Dormí muy bien, de hecho. = You're right. I slept very well, in fact. ~ "De hecho": in fact. You can't be angry with this man. -> back
+@ back
+X(Chofer): Mire, yo regreso en veinte minutos. Si me espera, lo llevo. = Look, I'm going back in twenty minutes. If you wait for me, I'll take you.
+> Lo espero. ¿Le traigo un café? = I'll wait. Shall I bring you a coffee? ~ "¿Le traigo…?" offers something back. Perfectly done. -> !front
+> Muchas gracias, pero voy a caminar un poco. = Thank you very much, but I'm going to walk a little. ~ A thank-you, a "pero" and a decision. -> walk
+@ walk
+Y(Vendedora): ¡Elotes, esquites! ¿Con todo, joven? = Corn on the cob, corn in a cup! With everything?
+> Con todo. ¿Desde cuándo vende aquí? = With everything. How long have you been selling here? ~ "¿Desde cuándo?" plus the present. A question that starts a story. -> !story
+> Sin chile, por favor. Hoy ya tuve muchas sorpresas. = No chilli, please. I've had enough surprises today. ~ "Ya tuve" and a joke. She adds extra cheese. -> !cheese
+! front | The seat behind the driver | He drives, you talk. He tells you every street from Xochimilco to your door. This time you don't sleep for a minute.
+! story | Thirty-one years of corn | Since she was nineteen. She tells you about the lake, the flood and the man who still pays with flowers. You miss two more buses.
+! cheese | The best mistake of the week | You eat it on a wall beside the canal. A boat goes by with nobody in it but a dog. You get home at eleven, and you're glad.
+
+% b1b | El secreto de Mateo | You heard something you weren't meant to hear | You came down for a glass of water. Mateo was on the phone in the kitchen: "I haven't told Carmen that I'm leaving." He turns round and sees you.
+@ start
+M: Alex… ¿desde cuándo estás ahí? = Alex… how long have you been there?
+> Desde "no le he dicho a Carmen". = Since "I haven't told Carmen". ~ You quoted him exactly. Now neither of you has to pretend. -> heard
+> Acabo de llegar. ¿Todo bien? = I've just got here. Is everything OK? ~ You left him the choice: talk, or not. -> open
+> Yo no oí nada, te lo juro. = I didn't hear anything, I swear. ~ Kind, and nobody has ever sworn that without having heard everything. -> swear
+@ heard
+M: Me ofrecieron trabajo en un barco. De cocinero, seis meses. Empiezo en enero. = I've been offered a job on a ship. As a cook, for six months. I start in January.
+> ¡Felicidades! Te lo mereces. ¿Y cómo te sientes? = Congratulations! You deserve it. And how do you feel? ~ First the joy, then the question. Most people forget one of the two. -> feel
+> ¿Y cuándo pensabas decírselo a Carmen? = And when were you planning to tell Carmen? ~ "Pensabas" in the past carries a small reproach. He heard it. -> carmen
+@ open
+M: Más o menos. ¿Te puedo contar algo sin que se lo digas a nadie? = More or less. Can I tell you something without you telling anyone?
+> Claro. Siéntate, te hago un té. = Of course. Sit down, I'll make you some tea. ~ You didn't promise with words. You promised with a kettle. -> heard
+> Depende. Si es algo grave, no te lo puedo prometer. = It depends. If it's something serious, I can't promise. ~ Honest before it's too late. He respects it. -> heard
+@ swear
+M: Alex. Te pusiste rojo como un jitomate. = Alex. You went as red as a tomato.
+> Bueno, sí. Oí un poquito. Perdón. = OK, yes. I heard a little bit. Sorry. ~ "Un poquito" is doing heroic work here. -> heard
+> Es que hace calor aquí. = It's just hot in here. ~ It's eleven at night in December. He starts laughing, and that helps him start. -> heard
+@ feel
+M: Feliz. Y como si estuviera traicionando a mi familia. = Happy. And as if I were betraying my family.
+> Irse no es lo mismo que abandonar. = Leaving isn't the same as abandoning. ~ One short sentence he'll take with him in the suitcase. -> carmen
+> ¿Qué es lo que más miedo te da? = What scares you most? ~ "Lo que más miedo te da" goes under the first answer. Good listeners ask twice. -> fear
+@ fear
+M: Que me diga "qué bueno, mijo", y que luego la oiga llorar. = That she'll say "good for you, dear", and then I'll hear her crying.
+> Va a llorar. Y también va a estar orgullosísima. = She will cry. And she'll be so proud, too. ~ You didn't take the sad part away. You put something next to it. -> carmen
+> A lo mejor necesita llorar con alguien. Que sea contigo. = Maybe she needs to cry with someone. Let it be with you. ~ "Que sea contigo", subjunctive: a wish for both of them. -> carmen
+@ carmen
+M: ¿Y si se lo dices tú? Tú hablas bonito. = What if you tell her? You're good with words.
+> No, Mateo. Esto lo tiene que oír de ti. = No, Mateo. She has to hear this from you. ~ A no that treats him as the man he is. -> !morning
+> Si quieres, te acompaño. Pero hablas tú. = I'll come with you, if you like. But you do the talking. ~ You divided the job fairly: his words, your shoulder. -> !together
+> ¿Y si se lo dices como mejor sabes? Cocinando. = What if you tell her the way you do best? By cooking. ~ You found the language he's actually fluent in. -> !mole
+! morning | Six in the morning | He tells her before the market, alone, by the stove. When you come down there are two cups on the table and nobody is talking. It's a good silence.
+! together | The three of you | You say nothing at all. You only hold the tray. Later Carmen says you were a great help, and she means it.
+! mole | Her own recipe | He makes her mole without a word. She takes one spoonful and puts the spoon down. "¿Cuándo te vas?", she asks. It was missing nothing.
+
+% b2b | La reseña | Someone has written something nasty about Carmen's restaurant | One star. "Slow service, cold soup, and an old woman who lectures you about the tortillas." Carmen has read it nine times and wants to answer it. Now.
+@ start
+C: Escribe, Alex: "Señor, usted no sabe comer". Con signos de admiración. = Write this, Alex: "Sir, you don't know how to eat". With exclamation marks.
+> Lo escribo, pero no lo mandamos hasta mañana. = I'll write it, but we won't send it until tomorrow. ~ You took the anger seriously and the button away. -> tomorrow
+> Antes de contestar, ¿hay algo de cierto en lo que dice? = Before we answer, is there any truth in what he says? ~ The bravest question in the kitchen. She has put the knife down. -> truth
+> ¿Cuántos signos de admiración? = How many exclamation marks? ~ You're on her side completely. This is going to be fun, and expensive. -> war
+@ tomorrow
+C: Mañana ya se me va a haber pasado el coraje. = By tomorrow I won't be angry any more.
+> De eso se trata. = That's the idea. ~ Four words. She sees it, and she hates that she sees it. -> truth
+> Entonces hoy lo escribimos con coraje y mañana lo corregimos con café. = Then today we write it with anger and tomorrow we correct it with coffee. ~ A method. Many good letters have been written this way. -> draft
+@ truth
+C: La sopa sí estaba fría. Ese día se nos descompuso la estufa. Pero no tenía por qué ponerlo así. = The soup was cold, yes. The stove broke down that day. But he had no reason to put it like that.
+> Pues digamos justo eso: que tenía razón en la sopa y no en el tono. = Then let's say exactly that: that he was right about the soup and not about the tone. ~ You split the review in two and kept the useful half. -> draft
+> ¿Y si lo invitamos a probarla caliente? = What if we invite him to try it hot? ~ The most Carmen idea possible, and it came from you. -> invite
+@ war
+C: Tres. No, cinco. Y pon que su mamá estaría muy decepcionada. = Three. No, five. And put that his mother would be very disappointed.
+> Listo. Se lo leo en voz alta antes de mandarlo. = Done. I'll read it out loud before we send it. ~ Nothing cools a letter down like hearing it. Clever. -> draft
+> Enviado. = Sent. ~ One word. There's no going back. -> !famous
+@ draft
+C: Léemelo como si tú fueras él. = Read it to me as if you were him.
+> "Lamento que su sopa llegara fría. Lo de las tortillas, en cambio, lo sostengo." = "I'm sorry your soup arrived cold. What I said about the tortillas, however, I stand by." ~ "Lamento que" plus subjunctive for the apology, "lo sostengo" for the pride. It's her, in writing. -> !tortillas
+> Suena a que nos dolió. Y a que nos importa. = It sounds as if it hurt us. And as if we care. ~ You told her how it lands. She takes one word out. It's the right one. -> invite
+@ invite
+C: ¿Y si viene y me vuelve a poner una estrella? = And what if he comes and gives me one star again?
+> Habrá comido bien, por lo menos. = At least he'll have eaten well. ~ "Habrá comido", the future perfect, used as a shrug. -> !stove
+> Entonces le doy la razón yo, delante de usted. = Then I'll tell him he's right, in front of you. ~ A joke that only works because you never would. -> !stove
+! famous | Five exclamation marks | By midnight four thousand people have shared it. On Saturday there's a queue round the corner, and everybody asks to be lectured about the tortillas.
+! tortillas | She stands by it | He changes it to three stars and adds: "She was right about the tortillas". Carmen prints it and hangs it by the till.
+! stove | A second bowl | He comes on a Tuesday, alone. He's a widower, and he orders for one as if it were a mistake. Carmen brings the soup herself and it is boiling. He never writes another review. He comes every Tuesday.
+
+% c1b | El brindis ajeno | At a wedding, they hand you the microphone by mistake | Valeria's cousin's wedding. A hundred and forty guests. The host says "and now, a great friend of the groom" and looks at you. You met the groom two hours ago, in the queue for the toilet.
+@ start
+X(Maestro de ceremonias): ¡Un aplauso! Adelante, el micrófono es suyo. = A round of applause! Go ahead, the microphone is yours.
+> Me temo que se han equivocado de amigo. Pero ya que estoy aquí… = I'm afraid you've got the wrong friend. But since I'm here… ~ The truth in one line, and "ya que estoy" keeps the floor. They're laughing already. -> honest
+> Conozco a Rodrigo desde hace… bueno, parece toda una vida. = I've known Rodrigo for… well, it feels like a lifetime. ~ Technically not a lie. The groom has gone pale. -> bluff
+> Permítanme cederle la palabra a quien sí lo conoce. = Allow me to give the floor to someone who does know him. ~ "Ceder la palabra": you got out like a diplomat. But who are you pointing at? -> cede
+@ honest
+X(Novio): ¡Es el del baño! = It's the one from the toilet queue!
+> Así es. Y en siete minutos de fila me habló cinco de ella. = That's right. And in a seven-minute queue he talked about her for five. ~ A tiny, true detail. It's worth more than twenty years of friendship. -> detail
+> Las grandes amistades empiezan donde pueden. = Great friendships start where they can. ~ A maxim, dead serious. You could stop here and be a legend. -> detail
+@ bluff
+X(Novio): ¿Ah, sí? Cuéntales entonces cómo nos conocimos. = Oh yes? Then tell them how we met.
+> Había una fila larga, él estaba nervioso y yo tenía prisa. = There was a long queue, he was nervous and I was in a hurry. ~ Every word is true. Half the room thinks it was a border crossing. -> detail
+> Está bien, confieso: hace dos horas. Pero me bastaron. = All right, I confess: two hours ago. But they were enough. ~ "Me bastaron" turns the confession into the compliment. -> detail
+@ cede
+Y(Abuela): A mí no me mires, muchacho. Yo ya lloré. = Don't look at me, my dear. I've already cried.
+> Entonces díganos nomás una cosa: ¿qué se necesita para durar? = Then just tell us one thing: what does it take to last? ~ You turned a panic into an interview, and handed it to the one person who knows. -> grandma
+> Con su permiso, señora: lo intento yo y usted me corrige. = With your permission, madam: I'll try, and you correct me. ~ You asked for a chaperone. The room is yours. -> detail
+@ grandma
+Y(Abuela): Cincuenta y dos años, y nunca nos dormimos enojados. Hubo noches en que no dormimos. = Fifty-two years, and we never went to sleep angry. There were nights when we didn't sleep.
+> No hay nada que yo pueda agregar a eso. Salud. = There's nothing I can add to that. Cheers. ~ Knowing when to stop is the hardest part of a toast. -> !grandma
+> Que tengan, pues, muchas noches de sueño y las otras, en buena compañía. = May you have many nights of sleep, then, and the others in good company. ~ You picked up her line and turned it into a wish, with "que" and the subjunctive. -> !grandma
+@ detail
+X(Novio): Bueno, ¿y qué te dije de ella? = So, what did I say to you about her?
+> Que se ríe antes de llegar al final de los chistes. Y que por eso los cuenta mal. = That she laughs before she gets to the end of a joke. And that's why she tells them badly. ~ She's laughing now, before the end. The whole room can see that it's true. -> !laugh
+> Eso se lo dices tú, que para eso tienes el micrófono al lado. = You tell her that yourself, you've got the microphone right beside you. ~ "Que para eso" does the pushing. You gave the moment back to its owner. -> !groom
+! grandma | The only toast anyone remembers | Forty people write it down. She's asked for it at the next three weddings and charges a slice of cake.
+! laugh | Before the end of the joke | You're in eleven of the wedding photos. In the album, under your name, it says "amigo de toda la vida".
+! groom | He'd written nothing down | He takes the microphone and can't speak. Then he can. You go back to your seat and nobody notices, which is how it should be.
+
+% c2b | Lo que no dice la carta | A letter to translate, and the reader won't like it | Don Ramiro has had a letter from the daughter he hasn't spoken to in nine years. It's in English. He has asked you to read it to him in Spanish. It says "I'm not angry any more. I just got used to it".
+@ start
+R: Bueno, léemela. Sin adornos, que para adornos ya estoy yo. = Go on, read it to me. No trimmings. If it's trimmings we want, there's me.
+> "Ya no estoy enojada. Nada más me acostumbré." = "I'm not angry any more. I just got used to it." ~ Word for word. You trusted him to be able to take it. -> exact
+> Dice que ya no está enojada, don Ramiro. = She says she isn't angry any more, don Ramiro. ~ True, and half. He's a reader of novels: he can hear a missing sentence. -> half
+> Antes de leérsela, ¿qué le gustaría que dijera? = Before I read it to you, what would you like it to say? ~ "Qué le gustaría que dijera": a door into the nine years. He looks out of the window. -> wish
+@ exact
+R: "Me acostumbré." Caray. Eso no lo escribe uno de coraje. Eso se escribe despacio. = "I got used to it." Good grief. You don't write that in anger. You write that slowly.
+> En inglés suena todavía más tranquilo. Y por eso pesa más. = In English it sounds even calmer. And that's why it's heavier. ~ You translated the temperature as well as the words. -> why
+> Pero la escribió. Nadie le escribe a lo que ya se le olvidó. = But she did write it. Nobody writes to something they've already forgotten. ~ You pointed at the envelope instead of the sentence. -> why
+@ half
+R: ¿Y qué más? Ahí hay un punto y seguido, muchacho, que lo estoy viendo desde aquí. = And what else? There's another sentence after that full stop, my friend, I can see it from here.
+> Tiene razón. "Nada más me acostumbré." Perdóneme, quise ahorrárselo. = You're right. "I just got used to it." Forgive me, I wanted to spare you that. ~ "Quise ahorrárselo": you confess the kindness as if it were a fault. It was a little of both. -> exact
+> Hay otra frase, y no supe cómo decirla sin que doliera. = There's another sentence, and I didn't know how to say it without it hurting. ~ A translator's oldest problem, admitted aloud. -> exact
+@ wish
+R: Que me gritara. Los gritos se contestan. = That she'd shout at me. You can answer shouting.
+> No grita. Y me parece que le deja a usted la puerta sin llave. = She doesn't shout. And I think she's leaving the door unlocked for you. ~ You read him the tone before the text. Now he can bear the text. -> exact
+> Pues esto es más difícil de contestar. ¿Se la leo? = Well, this is harder to answer. Shall I read it to you? ~ You warned him and asked permission. He takes his glasses off to listen. -> exact
+@ why
+R: Nueve años, y todo por no querer decir "me equivoqué". Cinco sílabas, fíjate. Las conté. = Nine years, and all because I wouldn't say "I was wrong". Five syllables, imagine. I've counted them.
+> Pues en inglés son tres. Le sale más barato. = Well, in English it's three. You get it cheaper. ~ A joke at the exact edge of the cliff. He laughs, and that's how he gets down. -> reply
+> Entonces ya tiene la carta. Lo demás es la fecha y la firma. = Then you've already got your letter. The rest is the date and the signature. ~ You edited nine years down to one line. He'd have cut more. -> reply
+@ reply
+R: ¿Y si ya no quiere saber? Uno también se acostumbra a que le escriban tarde. = And if she no longer wants to know? One gets used to being written to too late, as well.
+> Entonces sabrá que usted lo intentó en su idioma. Escriba, y yo se la corrijo. = Then she'll know you tried in her language. Write, and I'll correct it for you. ~ Not a promise about her. A promise about you. -> !english
+> Mándesela en español. Ella sabrá qué hacer con el acento. = Send it to her in Spanish. She'll know what to do with the accent. ~ She learnt that voice before she learnt to read. You remembered whose language it is. -> !spanish
+> No se la mande. Llámela y dígale las cinco sílabas. = Don't send it. Call her and say the five syllables. ~ You closed the dictionary. Some things don't survive the post. -> !call
+! english | Three syllables | "I was wrong", he writes, in the handwriting of a man of eighty. You find one mistake, further down. You leave it in.
+! spanish | With the accent on | She answers in Spanish, with errors, eleven days later. He corrects none of them. It's the first time you've seen him let a comma go.
+! call | It rings four times | You go out to the stairs and close the door. You hear nothing for a long while. Then you hear him laugh, and then you go and buy bread, because it's going to be a long call.

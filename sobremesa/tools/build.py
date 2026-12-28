@@ -155,7 +155,7 @@ def load_numbers(lang):
 
 def load_detours(lang):
     """Branching conversations, one per level, from detours.txt:
-      % level | title | English title | the situation
+      % level, with a letter after the first one (a1, a1b) | title | English title | the situation
       @ place                                 a moment in the talk; it opens at "start"
       X: line = translation
       > reply = translation ~ what it does -> next place, or !ending
@@ -188,7 +188,7 @@ def load_detours(lang):
         for k in [*d['at'], *('!' + e for e in d['ends'])]:
             if k not in seen: errs.append(f"{d['id']}: nothing leads to {k}")
     if errs: sys.exit('\n'.join(errs))
-    return out
+    return sorted(out, key=lambda d: d['id'])
 
 def detour_texts(d):
     own = [d['title']] + [x['es'] for v in d['at'].values() for x in v['lines'] + v['o']]

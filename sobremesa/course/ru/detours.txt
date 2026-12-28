@@ -72,7 +72,7 @@ Y(Саша): Моя кровать! Я неделю сплю на полотен
 ! alex | The two Alexes | From that day on, your post always arrives. Sometimes at her place.
 ! screws | Three screws left over | It takes four hours. There are three screws left over and nobody talks about them.
 
-% b1 | Два приглашения | You've said yes to two people for the same night | You promised Lena you'd come to the opening of her exhibition. An hour ago you also told Kostya you'd help him move his mother that evening. Lena is calling.
+% b1 | Два приглашения | You've said yes to two people for the same night | You promised Lena you'd come to the opening of her exhibition. An hour ago you also told Kostya you'd help his aunt move house that evening. Lena is calling.
 @ start
 V: Привет! Я поставила тебе стул в первом ряду. Ты во сколько будешь? = Hi! I've put a chair for you in the front row. What time will you be there?
 > Лен, мне надо тебе кое-что сказать. Мне очень неловко. = Lena, I have to tell you something. I feel really awkward. ~ "Кое-что" and "неловко": she already knows it's something. -> honest
@@ -89,7 +89,7 @@ V: В семь. А почему у тебя такой голос? = At seven. W
 @ early
 V: Пораньше? Алекс, это моя первая выставка. Что у тебя потом? = Early? Alex, it's my first exhibition. What have you got afterwards?
 > Ты права. Давай я объясню всё нормально. = You're right. Let me explain everything properly. ~ You turned back in time. "Нормально" here means "the way I should have". -> honest
-> Да так, ничего важного. = Oh, nothing important. ~ Careful. Kostya's mother wouldn't enjoy hearing that. -> caught
+> Да так, ничего важного. = Oh, nothing important. ~ Careful. Kostya's aunt wouldn't enjoy hearing that. -> caught
 @ caught
 V: Костя мне только что написал, что ты в этот вечер таскаешь с ним шкаф. = Kostya's just written that you're carrying a wardrobe with him that evening.
 > Мне стыдно. Надо было сразу тебе сказать. = I'm ashamed. I should have told you straight away. ~ "Надо было" plus a verb: I should have. No excuse comes after it. -> hurt
@@ -103,7 +103,7 @@ V: Если честно, мне немножко обидно. = To be honest, 
 > Понимаю. Ты для меня важнее любого шкафа. = I understand. You matter more to me than any wardrobe. ~ "Важнее любого" plus the genitive. The strangest compliment she's had all year, and she'll keep it. -> choose
 > А если успеть и туда и туда? У меня есть идея. = What if I manage both? I've got an idea. ~ "И туда и туда": to both places. You brought a way out with you. -> plan
 @ choose
-V: Только не бросай Костю. У его мамы пятый этаж без лифта. = Just don't let Kostya down. His mum's on the fifth floor with no lift.
+V: Только не бросай Костю. У его тёти пятый этаж без лифта. = Just don't let Kostya down. His aunt's on the fifth floor with no lift.
 > Тогда приходи на следующий день на завтрак. Только мы вдвоём, и ты мне всё расскажешь. = Then come to breakfast the day after. Just the two of us, and you'll tell me everything. ~ "Вдвоём" is just the two of us. Something smaller, and all hers. -> !breakfast
 > Точно? А если ты откроешь мне выставку ночью, после всех? = Are you sure? What if you open the exhibition for me at night, after everyone's gone? ~ You asked first. Then you had the best idea of the evening. -> !night
 @ plan
@@ -112,7 +112,7 @@ V: Подожди. Косте нужны руки, так? А у меня два
 > Ты правда готова на это в день своей выставки? = Are you really willing to do that on the day of your own exhibition? ~ You checked that the gift was free. -> !both
 ! breakfast | Just the two of you | Syrniki, two coffees and no phones. She tells you about every single guest, with voices. It's better than the opening, she says.
 ! night | The exhibition at midnight | She switches on one lamp and walks you from frame to frame. You smell of old wardrobes. Nobody else will ever see it like this.
-! both | Twenty people and a wardrobe | At six the whole opening carries a wardrobe down five floors, in evening dress. At seven Kostya's mother cuts the ribbon.
+! both | Twenty people and a wardrobe | At six the whole opening carries a wardrobe down five floors, in evening dress. At seven Kostya's aunt cuts the ribbon.
 
 % b2 | Скрипка в одиннадцать | Your upstairs neighbour practises at night. Tonight you go up | Eleven at night. The same eight bars for the ninth time. You have to be up at six. You climb the stairs in your slippers and knock.
 @ start
@@ -216,3 +216,198 @@ Y(Зинаида Павловна): Мда. И часто вы лезете не
 ! duel | Two pots | Two sisters, two pots, one stove. Nobody wins. You eat both and are asked eleven times which is better. You say "оба хуже" and they finally laugh at the same moment.
 ! eleven | Eleven years | Nina Pavlovna looks at the floor, then at her sister. "Зин, подай сахар", she says. It's the longest apology you've ever heard.
 ! recipe | Page one | Before she leaves, Zinaida Pavlovna writes something on the back of a train ticket and slips it under your cup. It's the recipe. It says "на двоих", for the two of you.
+
+% a1b | Это не мой суп | The wrong plate arrives | Sunday, two o'clock, a small stolovaya. You asked for soup. The waitress puts down a mountain of pelmeni and smiles.
+@ start
+Y(Официантка): Вот ваши пельмени. Приятного аппетита! = Here are your pelmeni. Enjoy your meal!
+> Извините, я хочу суп. = Excuse me, I want soup. ~ "Извините" gets attention politely. Then just say what you want. -> soup
+> Пельмени? А с чем они? = Pelmeni? And what's in them? ~ "С чем?" means "with what?". The best question for anything wrapped in dough. -> filling
+> Спасибо! А чьи они? = Thank you! And whose are they? ~ "Чьи" for several things. You helped her find the mistake. -> whose
+@ soup
+Y(Официантка): Ой, извините! Суп ваш. А пельмени чьи? = Oh, sorry! The soup is yours. And whose are the pelmeni?
+> Не знаю. Может быть, там? = I don't know. Maybe over there? ~ "Может быть" and a look round the room. That's a whole conversation. -> old
+> Хорошо, я хочу и суп, и пельмени. = All right, I want both the soup and the pelmeni. ~ "И… и…" is "both… and". A brave sentence. -> both
+@ filling
+Y(Официантка): С мясом. А эти с картошкой. Вкусно! = With meat. And these are with potato. Delicious!
+> Можно попробовать? = Can I try? ~ "Можно" again. It opens every kitchen in Russia. -> try
+> Спасибо, но сегодня только суп. = Thank you, but only soup today. ~ A thank-you, a "но" and what you want. A kind no. -> soup
+@ whose
+R: Простите, пельмени мои! = Excuse me, the pelmeni are mine!
+> Борис Аркадьевич! И вы здесь? Вот, пожалуйста. = Boris Arkadyevich! You're here too? Here you are. ~ "Вот, пожалуйста" is what you say when you hand something over. -> old
+> Извините! А они вкусные? = Sorry! Are they good? ~ You're holding a man's lunch and asking for a review. He respects that. -> old
+@ old
+R: Алекс! А где ваша компания? Садитесь ко мне. = Alex! Where's your company? Sit down with me.
+> С удовольствием! Здесь хорошо. = With pleasure! It's nice here. ~ Your warm yes from the very first lesson, in the wild. -> !table
+> Спасибо, но я спешу. Приятного аппетита! = Thank you, but I'm in a hurry. Enjoy your meal! ~ "Я спешу" is a soft way out, and you left him a kind word. -> !wave
+@ both
+Y(Официантка): Всё вместе? Это очень много! = All together? That's a lot!
+> Да, я очень хочу есть! = Yes, I'm very hungry! ~ "Хочу есть" is how Russian is hungry. Today you're very. -> !full
+> Ничего, мне всё интересно. = That's all right, I'm curious about everything. ~ The best answer she's had all week. -> try
+@ try
+Y(Официантка): Ну как? Нравится? = Well? Do you like them?
+> Очень! А что в соусе? = Very much! And what's in the sauce? ~ Yes, and a question for the cook. -> !cook
+> Да! Ещё, пожалуйста! = Yes! More, please! ~ "Ещё" is the highest praise there is. -> !full
+! table | A place at the table | He comes every Sunday and always takes the table by the radiator. Now it has two chairs.
+! wave | See you at home | He waves his fork at you. In the evening there's a jar on the kitchen table with your name on it, and four pelmeni inside.
+! full | Everything, including the bread | You eat all of it. Then you walk home very, very slowly.
+! cook | The secret of the sauce | The cook comes out to tell you. You understand three words: сметана, укроп and любовь.
+
+% a2b | Конечная | You fell asleep on the tram | You wake up. The tram is empty, it's getting dark, and there's a forest outside the window. The driver gets up from the front seat and puts on a familiar jacket.
+@ start
+M: Алекс?! Конечная! Ты почему здесь? = Alex?! It's the last stop! Why are you here?
+> Костя! Меня усыпил твой трамвай. = Kostya! Your tram put me to sleep. ~ You blamed the tram. He's flattered. -> asleep
+> А где мы? Я не знаю этого места. = Where are we? I don't know this place. ~ After "не знаю" the place goes into the genitive. Calm and clear. -> where
+> Мне сюда и надо. = This is just where I need to be. ~ A small lie, to save your pride. He knows. -> lie
+@ asleep
+M: Да, он всех усыпляет. До дома теперь час. = Yes, it puts everyone to sleep. It's an hour to home now.
+> Целый час! А когда ты едешь обратно? = A whole hour! And when are you going back? ~ "Обратно" is the way back. "Целый" makes the hour longer. -> back
+> Почему ты меня не разбудил? = Why didn't you wake me? ~ Honest. He's a little hurt, and he has an answer. -> wake
+@ where
+M: Это Стрельна. Тут дворец, парк и море. Вечером никого. = This is Strelna. There's a palace, a park and the sea. In the evening there's nobody.
+> Море? Я хочу посмотреть! = The sea? I want to have a look! ~ You turned a mistake into a trip. -> walk
+> А как доехать до дома? = And how do I get home? ~ "Как доехать до…?" is the sentence that gets you home from anywhere. -> back
+@ lie
+M: Да? И что ты тут будешь делать? Тут только парк и бабушка с пирожками. = Really? And what are you going to do here? There's only a park and an old lady with pies.
+> Буду есть пирожки. = I'm going to eat pies. ~ You have a plan now. "Буду" plus a verb makes it real. -> walk
+> Ладно, шучу. Мне снился дом. = OK, I'm joking. I was dreaming of home. ~ "Мне снился": it dreamed itself to me. He laughs so hard that the tram rings. -> asleep
+@ wake
+M: Тебе так хорошо спалось. Мне было жалко. = You were sleeping so well. I felt sorry to.
+> Спасибо. Вчера у меня был трудный день. = Thank you. I had a hard day yesterday. ~ "У меня был" for a day you had. Now he gets it. -> back
+> Ты прав. Это был лучший сон за месяц. = You're right. It was the best sleep in a month. ~ You can't be angry with this man. -> back
+@ back
+M: Я поеду назад через двадцать минут. Подождёшь? = I'm going back in twenty minutes. Will you wait?
+> Конечно. Принести тебе чай? = Of course. Shall I bring you some tea? ~ A bare verb as an offer. Short, and very Russian. -> !front
+> Нет, я лучше погуляю у моря. = No, I'd rather take a walk by the sea. ~ "Я лучше" plus a verb is "I'd rather". A decision without a fight. -> walk
+@ walk
+Y(Бабушка): Пирожки горячие! С капустой, с яблоком! = Hot pies! Cabbage, apple!
+> Один с капустой, пожалуйста. Давно вы здесь работаете? = One with cabbage, please. Have you worked here long? ~ "Давно вы…?" with the present tense. A question that starts a story. -> !story
+> С яблоком. Мне сегодня нужно что-нибудь сладкое. = Apple. I need something sweet today. ~ "Что-нибудь" is something, anything. She gives you two. -> !pie
+! front | The seat behind the driver | He drives, you talk. He tells you every stop from the sea to your door. This time you don't sleep for a minute.
+! story | Thirty-one years of pies | Since the tram had wooden seats. She tells you about the palace, the war and the driver who always pays with a song. You know that driver.
+! pie | The best mistake of the week | You eat it on a rock by the gulf. A dog comes to look at the sunset, too. You get home at eleven, and you're glad.
+
+% b1b | Костя уезжает? | You heard something you weren't meant to hear | You came to the kitchen for a glass of water. Kostya was on the phone: "Нина Павловна ещё не знает, что я уезжаю". He turns round and sees you.
+@ start
+M: Алекс… ты давно тут стоишь? = Alex… have you been standing there long?
+> С момента «ещё не знает». = Since "doesn't know yet". ~ You quoted him exactly. Now neither of you has to pretend. -> heard
+> Только что из комнаты. Всё в порядке? = Straight from my room, just now. Is everything OK? ~ You left him the choice: talk, or not. -> open
+> Я ничего не слышу и не понимаю по-русски. = I can't hear anything and I don't understand Russian. ~ In perfect Russian. He'd laugh if he weren't so pale. -> swear
+@ heard
+M: Мне предложили водить туристический поезд на Байкале. На полгода. С января. = I've been offered a job driving a tourist train at Baikal. For six months. From January.
+> Поздравляю! Это же твоя мечта. А что ты чувствуешь? = Congratulations! But that's your dream. And how do you feel? ~ First the joy, then the question. Most people forget one of the two. -> feel
+> И когда ты собирался сказать Нине Павловне? = And when were you going to tell Nina Pavlovna? ~ "Собирался" carries a small reproach. He heard it. -> nina
+@ open
+M: Не совсем. Можно, я тебе кое-что расскажу? Только никому. = Not quite. Can I tell you something? But not a word to anyone.
+> Садись. Я поставлю чайник. = Sit down. I'll put the kettle on. ~ You didn't promise with words. You promised with a kettle. -> heard
+> Если это серьёзно, обещать не могу. Но рассказывай. = If it's serious, I can't promise. But tell me. ~ Honest before it's too late. He respects it. -> heard
+@ swear
+M: Алекс. У тебя уши красные. = Alex. Your ears are red.
+> Ладно. Кое-что до меня долетело. Извини. = OK. Something did reach my ears. Sorry. ~ "До меня долетело": it flew over to me. Heroic work from one little verb. -> heard
+> Это от чая. = It's from the tea. ~ There's no tea. He starts laughing, and that helps him begin. -> heard
+@ feel
+M: Радость. И как будто я бросаю семью. = Joy. And as if I were walking out on my family.
+> Уехать и бросить — это разные глаголы. = To leave and to abandon are different verbs. ~ Grammar as comfort. He'll take this sentence with him in the suitcase. -> nina
+> А чего ты боишься больше всего? = And what are you most afraid of? ~ "Бояться" takes the genitive: "чего". Good listeners ask twice. -> fear
+@ fear
+M: Что она скажет: «Ну и правильно», а потом будет плакать за стенкой. = That she'll say "Quite right too", and then cry on the other side of the wall.
+> Будет. И будет страшно гордиться тобой. = She will. And she'll be terribly proud of you. ~ You didn't take the sad part away. You put something next to it. -> nina
+> Может, ей надо с кем-то поплакать. Пусть это будешь ты. = Maybe she needs someone to cry with. Let it be you. ~ "Пусть это будешь ты": let it be you. A wish for both of them. -> nina
+@ nina
+M: Слушай, а скажи ей ты? У тебя хорошо получается. = Listen, why don't you tell her? You're good at it.
+> Нет, Костя. Это она должна услышать от тебя. = No, Kostya. She has to hear this from you. ~ A no that treats him as the man he is. -> !morning
+> Хочешь, я постою рядом. Но говорить будешь ты. = I'll stand next to you, if you like. But you'll do the talking. ~ You divided the job fairly: his words, your shoulder. -> !together
+> А ты прокати её на трамвае и скажи на её остановке. = Take her for a ride on your tram, and tell her at her stop. ~ You found the language he's actually fluent in. -> !tram
+! morning | Six in the morning | He tells her before his shift, alone, by the stove. When you come in there are two cups on the table and nobody is talking. It's a good silence.
+! together | The three of you | You say nothing at all. You only hold the teapot. Later Nina Pavlovna says you were a great help, and she means it.
+! tram | The last stop | They go all the way round twice. At the theatre she gets up, buttons his jacket and says: "Шапку возьми. Там холодно." You hear it from three neighbours before lunch.
+
+% b2b | Одна звезда | Someone has written something nasty about Timur's bakery | One star. "Waited twenty minutes, the bun was burnt, and the lad behind the counter was reading an anatomy book." Timur has read it nine times and wants to answer it. Now.
+@ start
+I: Пиши, Алекс: «Уважаемый! У вас нет вкуса». С восклицательным знаком. = Write this, Alex: "Dear sir! You have no taste". With an exclamation mark.
+> Напишу. Но отправим завтра. = I'll write it. But we'll send it tomorrow. ~ You took the anger seriously and the button away. -> tomorrow
+> Прежде чем отвечать: он хоть в чём-то прав? = Before we answer: is he right about anything at all? ~ "Хоть в чём-то" leaves Timur room to say yes. The bravest question in the bakery. -> truth
+> Сколько восклицательных знаков? = How many exclamation marks? ~ You're on his side completely. This is going to be fun, and expensive. -> war
+@ tomorrow
+I: Завтра я уже успокоюсь! = By tomorrow I'll have calmed down!
+> На это и расчёт. = That's the idea. ~ Four words. He sees it, and he hates that he sees it. -> truth
+> Вот и отлично: сегодня пишем со злости, завтра правим за чаем. = Perfect: today we write in anger, tomorrow we edit over tea. ~ A method. Many good letters have been written this way. -> draft
+@ truth
+I: Булочка подгорела, да. Я готовился к экзамену. Но зачем же так писать! = The bun was burnt, yes. I was studying for an exam. But why write it like that!
+> Так и скажем: насчёт булочки вы правы, насчёт тона нет. = Then that's what we'll say: you're right about the bun, but not about the tone. ~ You split the review in two and kept the useful half. -> draft
+> А давай позовём его на новую булочку? = What if we invite him for a new bun? ~ "А давай" makes a wild idea sound like a small one. -> invite
+@ war
+I: Три. Нет, пять. И добавь, что его маме было бы стыдно. = Three. No, five. And add that his mother would be ashamed.
+> Готово. Сейчас прочту вслух, прежде чем отправить. = Done. I'll read it out loud before sending it. ~ Nothing cools a letter down like hearing it. Clever. -> draft
+> Ушло. = It's gone. ~ One word. There's no going back. -> !famous
+@ draft
+I: Прочитай так, как будто ты — это он. = Read it as if you were him.
+> «Жаль, что булочка вам досталась горелая. А вот анатомию я не брошу». = "I'm sorry you got a burnt bun. But I won't be giving up anatomy." ~ "Досталась" makes it bad luck, "а вот" makes the turn. It's him, in writing. -> !anatomy
+> Слышно, что нас задело. И что нам не всё равно. = You can hear that it hurt us. And that we care. ~ You told him how it lands. He takes one word out. It's the right one. -> invite
+@ invite
+I: А если он придёт и опять поставит одну звезду? = And what if he comes and gives us one star again?
+> Ну, хотя бы поест по-человечески. = Well, at least he'll have a decent meal. ~ "По-человечески": the way a person should. Say it with a shrug. -> !second
+> Тогда я лично перейду на его сторону. = Then I'll personally go over to his side. ~ A joke that only works because you never would. -> !second
+! famous | Five exclamation marks | By midnight four thousand people have shared it. On Saturday there's a queue round the corner, and everybody wants a bun with an insult.
+! anatomy | The bones of the hand | He changes it to four stars: "Asked the lad about my wrist. He was right." Timur prints it and hangs it above the till.
+! second | A second bun | He comes on a Tuesday, alone. He's a retired surgeon and he's come about the anatomy book. The bun goes cold while they talk. Now Timur has an examiner every Tuesday, and the buns burn again.
+
+% c1b | Слово другу жениха | At a wedding, they hand you the microphone by mistake | The wedding of a colleague's cousin. A hundred and twenty guests. The host announces "а теперь слово лучшему другу жениха" and looks at you. You met the groom two hours ago, in the cloakroom queue.
+@ start
+X(Ведущий): Поприветствуем! Прошу, микрофон ваш. = A warm welcome! Please, the microphone is yours.
+> Боюсь, вы ошиблись другом. Но раз уж микрофон у меня… = I'm afraid you've got the wrong friend. But since I've got the microphone… ~ The truth in one line, and "раз уж" keeps the floor. They're laughing already. -> honest
+> Мы с Антоном знакомы… кажется, целую вечность. = Anton and I have known each other for… an eternity, it seems. ~ With that "кажется" it's technically not a lie. The groom has gone pale. -> bluff
+> Позвольте передать слово тому, кто знает его по-настоящему. = Allow me to hand over to someone who really knows him. ~ "Передать слово": you got out like a diplomat. But who are you pointing at? -> cede
+@ honest
+X(Жених): Это же человек из гардероба! = It's the person from the cloakroom!
+> Он самый. За семь минут в очереди Антон пять говорил о ней. = The very one. In seven minutes of queuing, Anton talked about her for five. ~ A tiny, true detail. It's worth more than twenty years of friendship. -> detail
+> Большая дружба начинается где придётся. = Great friendship starts wherever it can. ~ "Где придётся": wherever it happens to. Said dead seriously. You could stop here and be a legend. -> detail
+@ bluff
+X(Жених): Правда? Ну расскажи всем, как мы познакомились. = Really? Then tell everyone how we met.
+> Была длинная очередь, холодно, он нервничал и держал чужое пальто. = There was a long queue, it was cold, he was nervous and holding somebody else's coat. ~ Every word is true. Half the room thinks it was a border crossing. -> detail
+> Признаюсь: два часа назад. Но мне хватило. = I confess: two hours ago. But it was enough for me. ~ "Мне хватило" turns the confession into the compliment. -> detail
+@ cede
+Y(Бабушка): На меня не смотрите, я уже отплакала. = Don't look at me, I've done my crying.
+> Тогда скажите только одно: что нужно, чтобы прожить вместе полвека? = Then tell us just one thing: what does it take to live together for half a century? ~ You turned a panic into an interview, and handed it to the one person who knows. -> grandma
+> С вашего позволения, я начну, а вы меня поправите. = With your permission, I'll begin, and you'll correct me. ~ You asked for a chaperone. The room is yours. -> detail
+@ grandma
+Y(Бабушка): Пятьдесят два года, и ни разу не ложились спать в ссоре. Бывало, что и не ложились. = Fifty-two years, and we never once went to bed in the middle of a quarrel. Sometimes we didn't go to bed.
+> К этому мне добавить нечего. Горько! = I have nothing to add to that. Gorko! ~ "Мне добавить нечего", and then the one word the whole room was waiting to shout. -> !grandma
+> Так пусть у вас будет много спокойных ночей, а беспокойные пусть будут на двоих. = Then may you have many quiet nights, and may the restless ones be shared by two. ~ You picked up her line and turned it into a wish, with "пусть". -> !grandma
+@ detail
+X(Жених): Ну и что же я тебе про неё сказал? = So what did I say to you about her?
+> Что она смеётся раньше, чем закончит анекдот. И поэтому ни одного не дорассказала. = That she laughs before she finishes a joke. And that's why she's never got to the end of one. ~ "Дорассказать": to tell all the way to the end. She's laughing now, too early. The whole room can see that it's true. -> !laugh
+> А вот это скажи ей сам. Микрофон как раз рядом. = Now that you can tell her yourself. The microphone happens to be right here. ~ "А вот это" does the pushing. You gave the moment back to its owner. -> !groom
+! grandma | The only toast anyone remembers | Forty people write it down. She's asked for it at the next three weddings and charges a slice of cake.
+! laugh | Before the end of the joke | You're in eleven of the wedding photos. In the album, under your name, it says "друг детства".
+! groom | He'd written nothing down | He takes the microphone and can't speak. Then he can. You go back to your seat and nobody notices, which is how it should be.
+
+% c2b | Чего нет в письме | A letter to translate, and the reader won't like it | Boris Arkadyevich has had a letter from the daughter he hasn't spoken to in nine years. It's in English. He has asked you to read it to him in Russian. It says "I'm not angry any more. I just got used to it".
+@ start
+R: Ну, читайте. Только без украшательств. Радисту нужен текст, а не музыка. = Well, read it. Only no embellishments. A radio man needs the text, not the music.
+> «Я больше не сержусь. Я просто привыкла». = "I'm not angry any more. I just got used to it." ~ Word for word. You trusted him to be able to take it. -> exact
+> Она пишет, что больше не сердится. = She writes that she isn't angry any more. ~ True, and half. He spent thirty years listening for what was missing between two signals. -> half
+> А что бы вы хотели там услышать? = And what would you like to hear in it? ~ "Что бы вы хотели": a door into the nine years. He looks out of the window. -> wish
+@ exact
+R: «Привыкла». М-да. Такое сгоряча не пишут. Такое пишут с третьего черновика. = "Got used to it." Hm, yes. You don't write that in the heat of the moment. You write that on the third draft.
+> По-английски это звучит ещё спокойнее. Оттого и тяжелее. = In English it sounds even calmer. And that's what makes it heavier. ~ You translated the temperature as well as the words. -> why
+> Но ведь написала. К чему привыкли, о том не пишут. = But she did write. People don't write about what they're used to. ~ You pointed at the envelope instead of the sentence. -> why
+@ half
+R: И? Там дальше ещё одна фраза. Я отсюда вижу точку. = And? There's another sentence after that. I can see the full stop from here.
+> Вы правы. «Я просто привыкла». Простите, хотелось вас поберечь. = You're right. "I just got used to it." Forgive me, I wanted to spare you. ~ "Хотелось вас поберечь": you confess the kindness as if it were a fault. It was a little of both. -> exact
+> Есть. И я не знаю, как перевести её так, чтобы не было больно. = There is. And I don't know how to translate it so that it doesn't hurt. ~ A translator's oldest problem, admitted aloud. -> exact
+@ wish
+R: Крик. На крик хотя бы можно ответить. = Shouting. At least you can answer shouting.
+> Она не кричит. Но дверь, по-моему, не заперта. = She isn't shouting. But the door, I think, isn't locked. ~ You read him the tone before the text. Now he can bear the text. -> exact
+> Тогда тут сложнее. Читать? = Then this is harder. Shall I read it? ~ One bare verb, and it asks permission. He takes his glasses off to listen. -> exact
+@ why
+R: Девять лет. А всего-то надо было передать: «Я был неправ». Четыре слога. Морзянкой и того быстрее. = Nine years. And all I had to transmit was "I was wrong". Four syllables. Even quicker in Morse.
+> По-английски вообще три. Экономия. = In English it's only three. Economical. ~ A joke at the exact edge of the cliff. He laughs, and that's how he gets down. -> reply
+> Значит, радиограмма готова. Осталось поставить дату и подпись. = Then the radiogram's ready. It only needs the date and the signature. ~ You edited nine years down to one line. He'd have cut more. -> reply
+@ reply
+R: А если на том конце уже не слушают? = And what if nobody's listening at the other end any more?
+> Тогда она хотя бы узнает, что вы вышли на её волну. Пишите, а я поправлю. = Then at least she'll know that you tuned to her wavelength. You write, I'll correct. ~ Not a promise about her. A promise about you, in his own trade's words. -> !english
+> Пишите по-русски. Она этот голос узнает по почерку. = Write in Russian. She'll know that voice by its handwriting. ~ In Morse, "почерк" is how you recognise the hand on the key. You remembered whose language it is. -> !russian
+> Не пишите. Позвоните и скажите свои четыре слога. = Don't write. Ring her up and say your four syllables. ~ You closed the dictionary. Some things don't survive the post. -> !call
+! english | Three syllables | "I was wrong", he prints, in the square capitals of a man who took down storms. You find one mistake, further down. You leave it in.
+! russian | By the handwriting | She answers in Russian, with errors, eleven days later. He corrects none of them. It's the first time you've seen him let a comma go.
+! call | Four long rings | You go out into the corridor and close the door. You hear nothing for a long while. Then you hear him laugh, and then you go and buy bread, because it's going to be a long call.

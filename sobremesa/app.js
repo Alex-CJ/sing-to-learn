@@ -227,7 +227,7 @@ function home() {
     return `<section class="cloth${dark(v.id) ? ' dark' : ''}" id="${v.id}" style="--c:${cloth(v.id).c};${wearAttr(v.id)}"><div class="wrap">
       <div class="card"><span class="big">${v.code}</span><h2>${esc(v.name)}</h2><p>${esc(v.blurb)}</p></div>${v.id === 'a1' ? abc : ''}
       <ul class="plates">${v.lessons.filter(l => !l.cp).map(l => { const nx = n?.id === l.id; return `<li><button class="lesson${nx ? ' next' : ''}" data-id="${l.id}">${plate(l.art, v.id, S.done[l.id])}<span class="tag"><b lang="${LANG}">${esc(l.title)}</b><span>${nx ? 'Start here' : esc(l.sub)}</span></span></button></li>`; }).join('')}</ul>
-      <a class="aside" href="#${LANG}/choices-${v.id}"><svg viewBox="0 0 60 50" aria-hidden="true"><path d="M8 25C28 25 26 9 46 9M8 25C28 25 26 25 46 25M8 25C28 25 26 41 46 41"/><circle cx="8" cy="25" r="6"/><circle cx="48" cy="9" r="6"/><circle cx="48" cy="25" r="6"/><circle cx="48" cy="41" r="6"/></svg><span><b>Your choice</b><span>One ${v.code} conversation that goes where you take it</span></span></a>
+      <a class="aside" href="#${LANG}/choices-${v.id}${S.ends.some(e => e.startsWith(v.id + ':')) ? 'b' : ''}"><svg viewBox="0 0 60 50" aria-hidden="true"><path d="M8 25C28 25 26 9 46 9M8 25C28 25 26 25 46 25M8 25C28 25 26 41 46 41"/><circle cx="8" cy="25" r="6"/><circle cx="48" cy="9" r="6"/><circle cx="48" cy="25" r="6"/><circle cx="48" cy="41" r="6"/></svg><span><b>Your choice</b><span>Two ${v.code} conversations that go where you take them</span></span></a>
       <div class="check">${platter(v.id)}<div class="note">${sc >= PASS ? `<span class="stamp">${v.code} passed, ${sc}%</span>` : ''}<h3>${v.code} checkpoint: <span lang="${LANG}">${esc(cp.title)}</span></h3><p>${esc(cp.sub)}. Pass it and you can:</p><ul>${cp.can.map(c => `<li>${esc(c)}</li>`).join('')}</ul><button class="btn" data-id="${cp.id}">${sc >= PASS ? 'Take it again' : sc != null ? `Try again (last time ${sc}%)` : 'Take the checkpoint'}</button></div></div>
     </div></section>`;
   }).join('');
@@ -656,7 +656,7 @@ const roleName = l => (l.talk.brief.match(/^You(?:'re| are) (?:both )?(?:the |a 
 async function talkTo(l) {
   const me = ++run; hush(); const live = () => me === run;
   frame(l.id.slice(0, 2), l.title); P.querySelector('.track').style.visibility = 'hidden'; L = l;
-  const host = sheet(), log = [], met = l.talk.goals.map(() => false), who = roleName(l), first = l.role.find(r => r.w)?.w, w = X.who[Object.keys(X.who).find(k => who.includes(k))] || (first === 'Y' ? 'Y' : 'X');
+  const host = sheet(), log = [], met = l.talk.goals.map(() => false), who = roleName(l), first = l.role.find(r => r.w)?.w, w = l.face || X.who[Object.keys(X.who).find(k => who.includes(k))] || (first === 'Y' ? 'Y' : 'X');
   host.innerHTML = `<h2>Talk it through</h2><p class="lead">No script. Claude is ${esc(who)} and you’re yourself, or Alex if you like. Mistakes are fine, and corrections stay on the side.</p><ul class="goals">${l.talk.goals.map(g => `<li>${esc(g)}</li>`).join('')}</ul><div class="chat"></div><div id="w" style="margin-top:20px"></div>`;
   const chat = host.querySelector('.chat'); if (l.id[0] === 'a') chat.classList.add('en');
   const code = l.id.slice(0, 2).toUpperCase();
@@ -728,7 +728,7 @@ async function practice() {
     ${tile('numbers', 'Numbers by ear', 'Prices, times and phone numbers', glyph('19:30'))}
     ${tile('radio', 'Radio', 'The scenes back to back, hands free', `<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="7" y="20" width="46" height="31" rx="6"/><circle cx="22" cy="36" r="8"/><path d="M38 30h8M38 37h8M38 44h8M16 20L42 7"/></svg>`)}
     ${any ? tile('mix', 'Quick mix', 'Seven exercises, about five minutes', `<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 18h10c14 0 12 24 26 24h8M8 42h10c14 0 12-24 26-24h8M45 11l8 7-8 7M45 35l8 7-8 7"/></svg>`) : ''}</ul>
-    <h2 class="sec">Your choice</h2><p class="lead">One conversation for each level, with no wrong answers. What you say decides where it goes, so play it again and say something else.</p>${forks}`);
+    <h2 class="sec">Your choice</h2><p class="lead">Two conversations for each level, with no wrong answers. What you say decides where it goes, so go back and say something else.</p>${forks}`);
   draw('<p class="loading">Setting the table…</p>');
   let all; try { all = await detourData(); } catch { if (at === run && view === 'practice') draw('<p class="lead">The conversations didn’t load. Check your connection and open this page again.</p>'); return; }
   if (at !== run || view !== 'practice') return;
@@ -775,12 +775,12 @@ async function replies() {
   primary('Start', step);
 }
 
-const forkList = all => `<ul class="forks">${all.map(d => `<li><a href="#${LANG}/choices-${d.id}" class="${dark(d.id) ? 'dark' : ''}" style="${wearAttr(d.id)}"><span class="napkin">${forkMap(d)}<b lang="${LANG}">${esc(d.title)}</b><span>${esc(d.sub)}</span><em>${d.id.toUpperCase()}. ${endCount(d)}</em></span></a></li>`).join('')}</ul>`;
+const forkList = all => `<ul class="forks">${all.map(d => `<li><a href="#${LANG}/choices-${d.id}" class="${dark(d.id.slice(0, 2)) ? 'dark' : ''}" style="${wearAttr(d.id.slice(0, 2))}"><span class="napkin">${forkMap(d)}<b lang="${LANG}">${esc(d.title)}</b><span>${esc(d.sub)}</span><em>${d.id.slice(0, 2).toUpperCase()}. ${endCount(d)}</em></span></a></li>`).join('')}</ul>`;
 
 async function playChoice(id) {
   const me = ++run, live = () => me === run; let d; try { d = (await detourData()).find(x => x.id === id); } catch { toast('That conversation didn’t load. Check your connection.'); return; }
   if (!live() || !d) return;
-  view = null; const l = { ...d, file: 'detour-' + id, dlg: [] }; L = l; sound(l); frame(id, d.title); from = 'practice'; mode = 'choices';
+  view = null; const l = { ...d, file: 'detour-' + id, dlg: [] }; L = l; sound(l); frame(id.slice(0, 2), d.title); from = 'practice'; mode = 'choices';
   let path = [], tok = 0; const host = sheet(), track = P.querySelector('.track i');
   const chips = () => `<span class="left"><button class="chip" data-t="en" aria-pressed="${host.classList.contains('show-en')}">English</button><button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
   const wire = () => act().querySelectorAll('[data-t]').forEach(c => c.onclick = () => { if (c.dataset.t === 'en') G.en = host.classList.toggle('show-en'); else { G.slow = !G.slow; player.playbackRate = G.slow ? .75 : 1; } c.setAttribute('aria-pressed', c.dataset.t === 'en' ? G.en : G.slow); keep(); });
@@ -815,9 +815,11 @@ async function playChoice(id) {
     clink(true); if (fresh) petalsFall(); const have = found(d), all = Object.entries(d.ends);
     host.innerHTML = `<div class="ending">${forkMap(d, [...path.map(p => p.k), '!' + k])}<h2>${esc(e.t)}</h2><p>${esc(e.x)}</p></div><p class="turn">${endCount(d)}</p><ul class="finds">${all.map(([x, v]) => `<li class="${have.includes(x) ? 'got' : ''}">${have.includes(x) ? esc(v.t) : 'Not found yet'}</li>`).join('')}</ul><p class="turn">Go back and say something else</p><div class="opts back"></div>`;
     path.forEach((p, i) => { const line = d.at[p.k].lines.at(-1), b = h(`<button class="opt">${face(line.w, line.n)}<span><span lang="${LANG}">${esc(line.es)}</span><small>You said: <span lang="${LANG}">${esc(p.o.es)}</span></small></span></button>`); b.onclick = () => { path = path.slice(0, i); begin(); }; host.querySelector('.back').append(b); });
-    P.querySelector('.stage').scrollTop = 0; primary('Back to practice', () => go('practice'), '<span class="left"><button class="btn quiet" id="over">From the start</button></span>'); $('#over').onclick = () => { path = []; begin(); };
+    P.querySelector('.stage').scrollTop = 0; primary('Back to practice', () => go('practice'), `<span class="left"><button class="btn quiet" id="over">From the start</button>${sample ? '<button class="btn quiet" id="tk">Without a script</button>' : ''}</span>`); $('#over').onclick = () => { path = []; begin(); };
+    /* The same scene as an open conversation, played by whoever speaks first. */
+    const one = d.at.start.lines[0]; if ($('#tk')) $('#tk').onclick = () => talkTo({ ...d, id: id.slice(0, 2), face: one.w, role: d.at.start.lines, talk: { brief: `You are ${bare(one.n)}. The situation, told to the learner: ${bare(d.scene)} Your first line in the original scene was "${bare(one.es)}". Let the learner take the story wherever they like.`, goals: ['Answer the first thing they say', 'Say what you want or how you feel', 'Bring it to an ending you like'] } });
   }
-  host.innerHTML = `<div class="opening wide">${platter(id)}<div><h2 lang="${LANG}">${esc(d.title)}</h2><p class="scene">${esc(d.scene)}</p></div></div><p class="lead">Every reply is a good one. Pick the one that sounds like you.</p>`;
+  host.innerHTML = `<div class="opening wide">${platter(id.slice(0, 2))}<div><h2 lang="${LANG}">${esc(d.title)}</h2><p class="scene">${esc(d.scene)}</p></div></div><p class="lead">Every reply is a good one. Pick the one that sounds like you.</p>`;
   primary('Start', begin);
 }
 
@@ -1001,7 +1003,7 @@ async function route() {
   if (k === 'radio') return radio();
   if (k === 'level') return findLevel();
   if (x = k.match(/^numbers-(prices|times|phones|mix)$/)) return numberRound(x[1]);
-  if (x = k.match(/^choices-([abc][12])$/)) return playChoice(x[1]);
+  if (x = k.match(/^choices-([abc][12]b?)$/)) return playChoice(x[1]);
   if (x = k.match(/^memory-([abc][12]-\d\d)$/)) return open(x[1], 'memory');
   if (k === 'mix') return quickMix();
   if (k === 'replies') return replies();

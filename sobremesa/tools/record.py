@@ -43,7 +43,7 @@ def main(lang, k, n):
     abc = load_abc(lang)
     if abc: todo.append(('a1', 'abc', [dict(w='N', n='', t=S.get(t, t)) for g in abc['groups'] for t in [x['w'] for x in g['letters'] + g['read']]]))
     todo.append(('a2', 'numbers', [dict(w='FMX'[i % 3].replace('F', 'N'), n='', t=S.get(x['w'], x['w']), digits=re.sub(r'\D', '', x['n'])) for i, x in enumerate(x for v in load_numbers(lang) for x in v['items'])]))
-    todo += [(d['id'], 'detour-' + d['id'], detour_clips(d, S)) for d in load_detours(lang)]
+    todo += [(d['id'][:2], 'detour-' + d['id'], detour_clips(d, S)) for d in load_detours(lang)]
     for lv, id, want in todo[k::n]:
         # Clips whose speaker and words haven't changed are kept, so an edited lesson only re-records its edited lines.
         old, js = {}, out / (id + '.json')
