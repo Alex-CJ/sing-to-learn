@@ -67,5 +67,11 @@ if __name__ == '__main__':
     out = {t: re.sub(r'([Пп]о-)(мо|тво|сво)ему́', r'\1\2́ему', v) for t, v in out.items()}
     # A question about someone getting off is выхо́дите; the order is выходи́те.
     out = {t: re.sub(r'(ы)ходи́те(?=[^.!?]*\?)', r'\1хо́дите', v) for t, v in out.items()}
+    # что́-нибудь, что́-то, ке́м-то keep the stress on the first part, and кое-что́ on the second.
+    one = lambda w: w if ACC in w or 'ё' in w or sum(c in VOW for c in w) != 1 else ''.join(c + ACC if c in VOW else c for c in w)
+    def pair(v):
+        v = re.sub(r'([А-Яа-яЁё\u0301]+)-(нибу\u0301?дь|либо|то)(?![А-Яа-яЁё\u0301])', lambda m: one(m[1]) + '-' + m[2].replace(ACC, ''), v)
+        return re.sub(r'([Кк])о\u0301?е-([А-Яа-яЁё\u0301]+)', lambda m: m[1] + 'ое-' + one(m[2]), v)
+    out = {t: pair(v) for t, v in out.items()}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=0))
     print(len(out), 'texts')
