@@ -1,0 +1,121 @@
+% "# id | level | title = English | rule". Then one sentence per line: "- text with [right|wrong|wrong|wrong] = English | from which word | why".
+
+# presente | A1 | Hablo, comes, vive = Everyday verbs | Drop the last two letters and add an ending that says who. Verbs in -ar take o, as, a, amos, an. Verbs in -er take o, es, e, emos, en. Verbs in -ir match -er, except for nosotros: vivimos.
+- Yo [trabajo|trabaja|trabajas|trabajan] en un banco. = I work in a bank. | trabajar | Yo always ends in -o here.
+- ¿Tú [comes|come|como|comen] carne? = Do you eat meat? | comer | With tú, -er verbs end in -es.
+- Mi hermana [vive|vivo|vives|viven] en Oaxaca. = My sister lives in Oaxaca. | vivir | One other person: -e.
+- Nosotros [hablamos|hablan|hablemos|hablo] español en casa. = We speak Spanish at home. | hablar | We, with an -ar verb: -amos.
+- Los niños [beben|bebe|bebemos|beban] leche. = The children drink milk. | beber | Several people: -en.
+- Ana y yo [vivimos|vivemos|viven|vivo] juntos. = Ana and I live together. | vivir | “Ana and I” is we, and -ir verbs take -imos.
+- ¿Ustedes [estudian|estudia|estudias|estudiamos] aquí? = Do you all study here? | estudiar | Ustedes takes the same ending as ellos: -an.
+- El tren [llega|llego|llegas|llegan] a las ocho. = The train arrives at eight. | llegar | The train is one thing: -a.
+
+# serestar | A1 | Soy o estoy = Two words for “to be” | Ser says what something is: identity, origin, job, time. Estar says how or where it is right now: place, mood, state.
+- Yo [soy|estoy|es|está] de Colombia. = I’m from Colombia. | ser / estar | Where you come from is part of who you are: ser.
+- El baño [está|es|son|están] al fondo. = The toilet is at the back. | ser / estar | Where something is takes estar.
+- Hoy [estoy|soy|es|está] muy cansada. = I’m very tired today. | ser / estar | A state you’re in now: estar.
+- Mi madre [es|está|son|estás] doctora. = My mother is a doctor. | ser / estar | A job is identity: ser.
+- La sopa [está|es|son|están] fría. = The soup is cold. | ser / estar | It wasn’t always cold. That’s a state: estar.
+- [Son|Están|Es|Está] las tres de la tarde. = It’s three in the afternoon. | ser / estar | Time takes ser, and three o’clock is plural.
+- Mis amigos [están|son|está|es] en la playa. = My friends are at the beach. | ser / estar | Place, several people: están.
+- La fiesta [es|está|son|están] en mi casa. = The party is at my house. | ser / estar | The trap: when an event takes place somewhere, use ser.
+
+# yo | A1 | Tengo, hago, voy = The odd ones with yo | Many common verbs behave, except with yo. Several add a g: tengo, hago, salgo, pongo, vengo. A few just go their own way: voy, doy, sé.
+- [Tengo|Teno|Tieno|Tiene] dos hermanos. = I have two brothers. | tener | Tener adds a g with yo.
+- Yo [hago|hazo|hace|haco] la comida los domingos. = I make the food on Sundays. | hacer | Hacer: yo hago, tú haces.
+- Mañana [voy|vo|va|iro] al dentista. = Tomorrow I’m going to the dentist. | ir | Ir looks nothing like itself: voy, vas, va, vamos, van.
+- [Salgo|Salo|Sale|Salgue] de casa a las siete. = I leave home at seven. | salir | Another one with a g.
+- No [sé|sabo|sabe|se] la respuesta. = I don’t know the answer. | saber | Yo sé, with an accent. The rest is regular: sabes, sabe.
+- [Vengo|Veno|Vieno|Viene] del trabajo. = I’m coming from work. | venir | Venir works like tener: vengo, vienes, viene.
+- Siempre [pongo|pono|pone|ponco] la mesa. = I always set the table. | poner | Poner: pongo, pones, pone.
+- No [conozco|conoco|conozo|conoce] a tu primo. = I don’t know your cousin. | conocer | Verbs in -cer often take -zco with yo.
+
+# cambio | A2 | Quiero, puedo, pido = Verbs that change inside | When the stress falls on the stem, the vowel stretches: e becomes ie, o becomes ue, or e becomes i. With nosotros the stress moves off, so nothing changes: queremos, podemos.
+- ¿[Quieres|Queres|Quieras|Quieren] un café, Ana? = Do you want a coffee, Ana? | querer | Stressed stem: e becomes ie.
+- No [puedo|podo|puede|pudo] dormir. = I can’t sleep. | poder | o becomes ue. (Pudo is “he could”, in the past.)
+- Nosotros [queremos|quieremos|quieren|quiremos] pagar. = We want to pay. | querer | With nosotros the stem isn’t stressed, so it stays as it is.
+- Ella siempre [pide|pede|piede|pida] lo mismo. = She always orders the same thing. | pedir | Pedir changes e to i: pido, pides, pide.
+- La película [empieza|empeza|empiece|empeze] a las nueve. = The film starts at nine. | empezar | e becomes ie.
+- ¿A qué hora [vuelves|volves|vuelvas|vueles] a casa? = What time do you get back home? | volver | o becomes ue. (Vueles is from volar, to fly.)
+- Nosotros [dormimos|duermimos|duermen|dormemos] ocho horas. = We sleep eight hours. | dormir | No change with nosotros, and -ir verbs take -imos.
+- Los niños [juegan|jugan|jogan|juegen] en el patio. = The children play in the courtyard. | jugar | The only verb where u becomes ue.
+
+# preterito | A2 | Hablé, comí, viví = It happened, once | Use this past for things that happened and finished. Verbs in -ar: é, aste, ó, amos, aron. Verbs in -er and -ir: í, iste, ió, imos, ieron. Mind the accents: hablo is “I speak”, habló is “she spoke”.
+- Ayer [compré|compró|compro|compre] pan. = Yesterday I bought bread. | comprar | Yo, -ar: -é.
+- ¿[Comiste|Comistes|Comió|Comes] en casa ayer? = Did you eat at home yesterday? | comer | Tú: -iste, with no s at the end.
+- Mi abuelo [nació|nací|nacía|nace] en 1940. = My grandfather was born in 1940. | nacer | One person, -er: -ió.
+- Anoche [salimos|salemos|salieron|salíamos] a bailar. = Last night we went out dancing. | salir | We: -imos, the same as in the present.
+- Ellos [llegaron|llegan|llegarán|llegarón] tarde a la boda. = They arrived late at the wedding. | llegar | Several people, finished: -aron.
+- La semana pasada Luis me [llamó|llamo|llamé|llama] dos veces. = Last week Luis called me twice. | llamar | The accent carries the meaning: llamo is “I call”.
+- Yo [llegué|llegé|llegó|llego] primero. = I arrived first. | llegar | Before é, g is written gu so that it keeps its hard sound.
+- Los vecinos [vendieron|vendaron|venden|vendarán] la casa en mayo. = The neighbours sold the house in May. | vender | Vender: -ieron. (Vendaron is “they bandaged”.)
+
+# irregular | A2 | Fui, hice, tuve = The past that breaks the rules | A handful of very common verbs change their stem and share one set of endings without accents: e, iste, o, imos, ieron. Ser and ir have the same past, fui, and only the sentence tells you which.
+- El sábado [fui|fue|iba|fuí] al cine. = On Saturday I went to the cinema. | ir | Yo fui, él fue. No accent.
+- ¿Qué [hiciste|haciste|hizo|hicistes] el domingo? = What did you do on Sunday? | hacer | The stem is hic-.
+- Ella no [dijo|dijió|deció|dije] nada. = She didn’t say anything. | decir | Stem dij-. Él, ella: -o, without an accent.
+- [Tuve|Tení|Tuvo|Tenió] que salir corriendo. = I had to run out. | tener | Yo tuve, él tuvo.
+- Mis padres [vinieron|venieron|vienen|vinaron] en tren. = My parents came by train. | venir | Stem vin-.
+- No [pude|podí|pudo|puede] abrir la puerta. = I couldn’t open the door. | poder | Yo pude, él pudo.
+- ¿Dónde [pusiste|poniste|puso|pusistes] las llaves? = Where did you put the keys? | poner | Stem pus-.
+- Ellos no me [dijeron|dijieron|decieron|dicen] la verdad. = They didn’t tell me the truth. | decir | After j the ending is -eron, without an i.
+
+# dospasados | B1 | Llovía cuando salí = Two pasts at work | The imperfect (hablaba, comía) paints the background: what was going on, how things used to be. The preterite (hablé, comí) moves the story on: what happened.
+- Cuando era niña, [vivía|viví|vivió|vivo] en el campo. = When I was a girl, I lived in the country. | vivir | A whole period of life, as background: imperfect.
+- [Llovía|Llovió|Llueve|Llovería] cuando salí de casa. = It was raining when I left home. | llover | It was already going on: imperfect.
+- Estaba cenando cuando [sonó|sonaba|suena|sonara] el teléfono. = I was having dinner when the phone rang. | sonar | The event that interrupts: preterite.
+- Todos los veranos [íbamos|fuimos|vamos|iríamos] a la playa. = Every summer we used to go to the beach. | ir | A habit in the past: imperfect.
+- Ayer [conocí|conocía|conozco|conocería] a mi jefa nueva. = Yesterday I met my new boss. | conocer | Conocí is “I met”. Conocía would be “I knew”.
+- La casa [era|fue|está|estuvo] grande y tenía un jardín. = The house was big and had a garden. | ser | Describing how it was: imperfect.
+- De repente, el perro [saltó|saltaba|salta|saltaría] la valla. = Suddenly, the dog jumped the fence. | saltar | “De repente” announces an event: preterite.
+- No [quería|quise|quiero|querría] ir, pero al final fui. = I didn’t want to go, but in the end I went. | querer | A feeling in the background: imperfect. “No quise ir” means you refused.
+
+# pronombres | B1 | Se lo doy = It, him, to her | Lo and la replace a thing or a person. Le means “to him, to her, to you”. When both come together, le turns into se: se lo doy. They go before the verb, or on the end of an infinitive.
+- ¿La llave? No [la|lo|le|se] encuentro. = The key? I can’t find it. | lo, la, le | La llave is feminine: la.
+- [Le|La|Lo|Se] escribí una carta a mi abuela. = I wrote my grandmother a letter. | lo, la, le | The letter goes to her: le.
+- ¿El libro? Ya [se lo|le lo|lo le|se le] di a Marta. = The book? I already gave it to Marta. | le + lo | Le lo doesn’t exist. Le becomes se.
+- A mis padres [les|los|le|se] gusta bailar. = My parents like dancing. | gustar | “It pleases them”: les, for several people.
+- ¿Los boletos? [Los|Les|Las|Lo] compré ayer. = The tickets? I bought them yesterday. | los, las, les | Los boletos: masculine and plural.
+- Quiero [verte|te ver|verle te|vertes] mañana. = I want to see you tomorrow. | ver + te | The pronoun hangs on the end of the infinitive.
+- ¿Me [lo|la|le|se] explicas otra vez? = Will you explain it to me again? | lo, la, le | “It”, for a whole idea, is lo.
+- Dí[selo|lelo|selos|lose] a tu hermano. = Tell it to your brother. | decir + le + lo | On an order the pronouns stick to the end, and le becomes se: díselo.
+
+# porpara | B1 | Por y para = One “for” isn’t enough | Para points forward: purpose, destination, deadline, the person who gets it. Por looks back or passes through: cause, exchange, duration, route.
+- Este regalo es [para|por] ti. = This present is for you. | por / para | The person who gets it: para.
+- Gracias [por|para] tu ayuda. = Thanks for your help. | por / para | The reason you’re grateful: por.
+- Estudio español [para|por] viajar. = I study Spanish in order to travel. | por / para | A purpose, before an infinitive: para.
+- Pagué veinte pesos [por|para] el café. = I paid twenty pesos for the coffee. | por / para | An exchange: por.
+- Lo necesito [para|por] el lunes. = I need it by Monday. | por / para | A deadline: para.
+- Caminamos [por|para] el parque. = We walked through the park. | por / para | Moving through a place: por.
+- El vuelo se canceló [por|para] la nieve. = The flight was cancelled because of the snow. | por / para | A cause: por.
+- [Para|Por] ser tan pequeño, habla muy bien. = For someone so small, he talks very well. | por / para | Compared with what you’d expect: para.
+
+# subjuntivo | B1 | Quiero que vengas = Wishes, doubts, feelings | After que, if the first part is a wish, a doubt or a feeling about someone else, the verb swaps its vowel: -ar verbs take e (hable), -er and -ir verbs take a (coma, viva).
+- Quiero que [vengas|vienes|venes|venías] a mi fiesta. = I want you to come to my party. | venir | A wish about someone else. Start from vengo: venga, vengas.
+- Espero que [estés|estás|eres|seas] bien. = I hope you’re well. | estar | A hope: subjunctive of estar.
+- No creo que [llueva|llueve|lloverá|llovía] hoy. = I don’t think it will rain today. | llover | “No creo que” is a doubt.
+- Es importante que [comas|comes|comer|comías] algo. = It’s important that you eat something. | comer | Judging what someone should do: subjunctive.
+- Creo que Ana [tiene|tenga|tuviera|tienes] razón. = I think Ana is right. | tener | Here you’re stating what you believe, so no subjunctive.
+- Me alegra que [puedas|puedes|podes|podrás] venir. = I’m glad you can come. | poder | A feeling about it: subjunctive.
+- Llámame cuando [llegues|llegas|llegarás|llegaste] a casa. = Call me when you get home. | llegar | Cuando plus something that hasn’t happened yet: subjunctive.
+- Ojalá [haga|hace|hará|hacía] sol mañana. = I hope it’s sunny tomorrow. | hacer | Ojalá always takes the subjunctive.
+
+# si | B2 | Si tuviera tiempo = If things were different | Unreal now: si + imperfect subjunctive, then the conditional. Si tuviera tiempo, iría. Unreal past: si hubiera tenido, habría ido. A real possibility stays simple: si tengo tiempo, voy.
+- Si [tuviera|tendría|tengo|tenga] dinero, viajaría más. = If I had money, I’d travel more. | tener | Never the conditional straight after this si.
+- Si fuera más joven, [aprendería|aprendiera|aprenderé|aprendo] a surfear. = If I were younger, I’d learn to surf. | aprender | The result takes the conditional: -ía.
+- Si [llueve|lloviera|llueva|llovería] mañana, nos quedamos en casa. = If it rains tomorrow, we’ll stay at home. | llover | A real possibility: plain present. Si doesn’t take the present subjunctive.
+- Si lo [hubiera|habría|había|haya] sabido, te habría llamado. = If I’d known, I’d have called you. | haber | Unreal past: hubiera + sabido.
+- Yo que tú, no lo [haría|hiciera|hago|haré] así. = If I were you, I wouldn’t do it like that. | hacer | “Yo que tú” gives advice with the conditional.
+- Habla como si [fuera|es|sea|sería] el dueño. = He talks as if he were the owner. | ser | Como si always takes the imperfect subjunctive.
+- ¿Qué [harías|hicieras|harás|haces] si ganaras la lotería? = What would you do if you won the lottery? | hacer | Unreal result: conditional.
+- Me [gustaría|gustara|gustará|guste] que me ayudaras. = I’d like you to help me. | gustar | A polite wish in the conditional, then the past subjunctive.
+
+# matices | C1 | Aunque sea tarde = Known, or not yet | Often both forms are right and they mean different things. The indicative gives a fact. The subjunctive says it’s unknown, unreal, or not the point.
+- Busco a alguien que [sepa|sabe|sabrá|sabía] ruso. ¿Conoces a alguien? = I’m looking for someone who knows Russian. Do you know anyone? | saber | You don’t know whether this person exists: subjunctive.
+- Tengo una vecina que [sabe|sepa|supiera|saber] ruso. = I have a neighbour who knows Russian. | saber | She exists, so it’s a fact: indicative.
+- Por mucho que [insistas|insistes|insistirás|insististe], no te lo voy a decir. = However much you insist, I’m not going to tell you. | insistir | However much it may turn out to be: subjunctive.
+- Me fui antes de que [empezara|empezó|empezaba|empiece] la pelea. = I left before the fight started. | empezar | Antes de que always takes the subjunctive, here in the past.
+- No es que no [quiera|quiero|querré|quería], es que no puedo. = It’s not that I don’t want to, it’s that I can’t. | querer | “No es que” sets an idea aside: subjunctive.
+- El hecho es que nadie [vino|viniera|venga|viniese] a la reunión. = The fact is that nobody came to the meeting. | venir | A plain fact: indicative.
+- De haberlo [sabido|sabiendo|saber|supe], no habría dicho nada. = Had I known, I wouldn’t have said anything. | saber | “De haber” + participle stands in for “si hubiera”.
+- Que yo [sepa|sé|sabe|supe], la tienda sigue abierta. = As far as I know, the shop is still open. | saber | A set phrase: que yo sepa.

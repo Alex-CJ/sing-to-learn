@@ -1,0 +1,121 @@
+% The format is described at the top of es.txt.
+
+# rod | A1 | Мой, моя, моё = Every noun has a gender | Look at the last letter. A consonant is masculine: мой дом. -а and -я are feminine: моя мама. -о and -е are neuter: моё окно. Words in -ь can be either, so learn those one by one.
+- Это [мой|моя|моё|мои] брат. = This is my brother. | мой | Брат ends in a consonant: masculine.
+- Где [моя|мой|моё|мои] сумка? = Where’s my bag? | мой | Сумка ends in -а: feminine.
+- Это [моё|мой|моя|мои] место. = This is my seat. | мой | Место ends in -о: neuter.
+- Вот [мои|мой|моя|моё] ключи. = Here are my keys. | мой | Several keys: мои.
+- Какая [красивая|красивый|красивое|красивые] улица! = What a beautiful street! | красивый | Улица is feminine: -ая.
+- У вас [новое|новый|новая|новые] пальто? = Is that a new coat? | новый | Пальто is neuter, and it never changes.
+- Мой папа очень [добрый|добрая|доброе|добрые]. = My dad is very kind. | добрый | The trap: папа ends in -а, but he’s a man. Masculine.
+- Сегодня [холодная|холодный|холодное|холодно] ночь. = It’s a cold night tonight. | холодный | Ночь is one of the feminine words in -ь.
+
+# glagol | A1 | Я говорю, ты знаешь = Verbs in the present | Two families. The е family: знаю, знаешь, знает, знаем, знаете, знают. The и family: говорю, говоришь, говорит, говорим, говорите, говорят.
+- Я не [знаю|знаешь|знает|знать], где он. = I don’t know where he is. | знать | Я ends in -ю or -у.
+- Ты [говоришь|говорешь|говорит|говорю] по-русски? = Do you speak Russian? | говорить | Говорить is in the и family: -ишь.
+- Мама [работает|работаю|работают|работаит] в школе. = Mum works at a school. | работать | One person, е family: -ет.
+- Мы [живём|живёт|живут|живим] в Казани. = We live in Kazan. | жить | Жить grows a в: живу, живёшь, живём.
+- Они [смотрят|смотрют|смотрит|смотреть] футбол. = They’re watching football. | смотреть | Смотреть looks like the е family but belongs to the и family: -ят.
+- Вы [понимаете|понимаешь|понимаем|понимаите] меня? = Do you understand me? | понимать | Вы: -ете.
+- Дети [хотят|хочут|хочет|хотим] есть. = The children are hungry. | хотеть | Хотеть mixes the families: хочу, хочешь, хочет, but хотим, хотите, хотят.
+- Я [люблю|любю|любит|любишь] чай с лимоном. = I love tea with lemon. | любить | After б, п, в, м an л slips in with я: люблю.
+
+# gde | A1 | В Москве, на работе = Where something is | For where, use в (in) or на (on, at) and the ending -е: в Москве, на столе. Words in -ия and -ие take -ии. Words in -ь that are feminine take -и.
+- Я живу в [Москве|Москва|Москву|Москвы]. = I live in Moscow. | Москва | Where? -е.
+- Книга на [столе|стол|стола|столу]. = The book is on the table. | стол | A masculine word just adds -е.
+- Мы были в [России|Россие|Россия|Россию]. = We were in Russia. | Россия | Words in -ия take -ии.
+- Папа сейчас на [работе|работа|работу|работы]. = Dad is at work now. | работа | Some places take на: на работе, на почте, на вокзале.
+- Ключи в [сумке|сумка|сумку|сумки]. = The keys are in the bag. | сумка | Where are they? -е.
+- Дети играют в [саду|саде|сад|сада]. = The children are playing in the garden. | сад | A few short words take a stressed -у: в саду, в лесу, на мосту.
+- Он сидит на [площади|площаде|площадь|площадью]. = He’s sitting in the square. | площадь | Feminine words in -ь take -и.
+- Я читаю о [войне|война|войну|войны]. = I’m reading about the war. | война | О (about) takes the same ending as “where”.
+
+# vin | A1 | Хочу воду = What you see, want and buy | The thing the action lands on changes only if it’s feminine (-а to -у, -я to -ю) or a living male (брат, брата). The same ending answers “where to?”: в школу.
+- Я хочу [воду|вода|воде|водой]. = I want water. | вода | Feminine: -а becomes -у.
+- Мы ждём [автобус|автобуса|автобусу|автобусе]. = We’re waiting for the bus. | автобус | A thing, masculine: no change.
+- Я вижу твоего [брата|брат|брату|братом]. = I can see your brother. | брат | A living male takes -а.
+- Она читает [газету|газета|газете|газеты]. = She’s reading a newspaper. | газета | -а becomes -у.
+- Летом мы едем в [Италию|Италии|Италия|Италие]. = In summer we’re going to Italy. | Италия | Where to? The same ending as for an object: -ю.
+- Вы знаете мою [тётю|тётя|тёти|тёте]? = Do you know my aunt? | тётя | -я becomes -ю.
+- Утром дети идут в [школу|школе|школа|школы]. = In the morning the children go to school. | школа | On the way there: в школу. Already there: в школе.
+- Я каждый день пью [молоко|молока|молоку|молоке]. = I drink milk every day. | молоко | Neuter words don’t change.
+
+# rodit | A2 | Нет времени = Of, from, without, none | After нет, у, из, без, для and от, and to say “of”. Masculine and neuter take -а or -я, feminine takes -ы or -и: нет хлеба, у мамы.
+- У меня нет [брата|брат|брату|братом]. = I don’t have a brother. | брат | Нет always takes this case.
+- Чай без [сахара|сахар|сахару|сахаром], пожалуйста. = Tea without sugar, please. | сахар | Без takes it too: -а.
+- Мы были у [бабушки|бабушка|бабушке|бабушку]. = We were at Grandma’s. | бабушка | After к and other “hard throat” letters you write -и, never -ы.
+- Она приехала из [Москвы|Москва|Москве|Москву]. = She came from Moscow. | Москва | Из, from: -ы.
+- Это машина моего [отца|отец|отцу|отеца]. = This is my father’s car. | отец | “Of my father”. The е drops out: отца.
+- Это подарок для [сестры|сестра|сестре|сестрой]. = This is a present for my sister. | сестра | Для, for: -ы.
+- У нас нет [времени|время|времю|времена]. = We don’t have time. | время | Words in -мя are odd ones: времени.
+- Дайте, пожалуйста, стакан [воды|вода|воду|воде]. = A glass of water, please. | вода | A glass “of” water: -ы.
+
+# chisla | A2 | Два часа, пять часов = Counting things | After 2, 3 and 4 use the “of” form in the singular: два часа. From 5 to 20 use the “of” form in the plural: пять часов. 21 starts again like 1: двадцать один час.
+- Сейчас три [часа|часов|час|часы]. = It’s three o’clock. | час | After 2, 3, 4: часа.
+- Билет стоит пять [рублей|рубля|рубль|рубли]. = The ticket costs five roubles. | рубль | From 5 on: plural, -ей after -ь.
+- Ей двадцать один [год|года|лет|годы]. = She’s twenty-one. | год | It ends in one, so it counts like one.
+- Моему сыну шесть [лет|года|годов|год]. = My son is six. | год | From 5 on, год turns into лет.
+- У неё две [сестры|сестёр|сестра|сестру]. = She has two sisters. | сестра | Two, feminine: две сестры.
+- Там было много [людей|люди|людям|человеков]. = There were lots of people there. | люди | Много takes the plural: людей.
+- Купи десять [яиц|яйца|яйцо|яйцев]. = Buy ten eggs. | яйцо | A slippery one: яйцо, два яйца, десять яиц.
+- В группе восемь [девушек|девушки|девушка|девушкок]. = There are eight young women in the group. | девушка | The ending vanishes, and an е slips in to make it easier to say.
+
+# dat | A2 | Мне холодно = To me, to you | For the person something goes to, and for how people feel: мне холодно, “it’s cold to me”. Masculine -у or -ю, feminine -е. Also after к (towards) and по (along).
+- [Мне|Я|Меня|Мной] очень холодно. = I’m very cold. | я | The cold comes “to me”: мне.
+- Позвони [маме|мама|маму|мамы]! = Ring Mum! | мама | You ring “to” someone in Russian: -е.
+- Помоги [брату|брат|брата|братом], пожалуйста. = Help your brother, please. | брат | Помогать takes “to”: -у.
+- [Ему|Он|Его|Им] тридцать лет. = He’s thirty. | он | Age belongs “to him”: ему.
+- Мы гуляли по [городу|город|города|городом]. = We walked around the city. | город | По, around or along: -у.
+- Завтра я иду к [врачу|врач|врача|врачом]. = Tomorrow I’m going to the doctor. | врач | К, towards a person: -у.
+- Она подарила [сестре|сестра|сестру|сестры] кольцо. = She gave her sister a ring. | сестра | The ring is the thing, the sister receives it: -е.
+- [Вам|Вас|Вы|Вами] нравится этот город? = Do you like this city? | вы | “Does it please you?”: вам.
+
+# tvor | A2 | С молоком, стать врачом = With, by, as | After с (with), for the tool you use, and for what someone works as or becomes. Masculine and neuter -ом or -ем, feminine -ой or -ей.
+- Кофе с [молоком|молоко|молока|молоке], пожалуйста. = Coffee with milk, please. | молоко | С, with: -ом.
+- Мой дядя работает [врачом|врач|врача|врачу]. = My uncle works as a doctor. | врач | What someone works as.
+- Я пишу [ручкой|ручка|ручку|ручке]. = I’m writing with a pen. | ручка | A tool takes the ending alone, without с.
+- Мы ездили в горы с [друзьями|друзья|друзей|другами]. = We went to the mountains with friends. | друзья | The plural is always -ами or -ями.
+- Она стала [учительницей|учительница|учительницу|учительницой]. = She became a teacher. | учительница | After ц, unstressed, it’s -ей.
+- Парк находится рядом с [домом|дом|дома|дому]. = The park is next to the house. | дом | Рядом с takes it too.
+- Пойдём со [мной|меня|мне|я]! = Come with me! | я | С becomes со to make it easier to say.
+- Кошка спит под [столом|стол|стола|столе]. = The cat sleeps under the table. | стол | Под, над, за and перед take it when nothing is moving there.
+
+# vid | B1 | Делал или сделал = Doing it, or getting it done | Most verbs come in pairs. One looks at the process, the habit or the bare fact: читал. The other looks at the result, one completed act: прочитал.
+- Я весь вечер [читал|прочитал|прочёл|почитаю] книгу. = I was reading a book all evening. | читать / прочитать | “All evening” is about the process.
+- Я уже [прочитал|читал|читаю|прочитаю] эту книгу. Возьми! = I’ve already finished this book. Take it! | читать / прочитать | Already done, so you can have it: the result.
+- Раньше мы часто [покупали|купили|купим|купили бы] здесь хлеб. = We often used to buy bread here. | покупать / купить | “Often” is a habit.
+- Вчера она [купила|покупает|купит|покупать] новую машину. = Yesterday she bought a new car. | покупать / купить | One completed act.
+- Не [забудь|забывал|забудешь|забыть] ключи! = Don’t forget the keys! | забывать / забыть | A warning about a single slip takes the “result” verb, even after не.
+- Он начал [готовить|приготовить|приготовит|готовил] ужин. = He started cooking dinner. | готовить / приготовить | After начать, продолжать and кончить: always the process verb.
+- Завтра я тебе [позвоню|звонить|буду позвонить|звонил]. = I’ll ring you tomorrow. | звонить / позвонить | One completed call in the future. Буду never goes with a result verb.
+- Извините, я не [понял|понимал|пойму|понимать]. Повторите, пожалуйста. = Sorry, I didn’t get that. Please repeat it. | понимать / понять | You missed it at that one moment: понял.
+
+# dvizhenie | B1 | Иду, хожу, еду = Verbs for going | On foot: идти now and in one direction, ходить for habits and round trips. By vehicle: ехать and ездить work the same way. Add a prefix and it means arriving, leaving, going in: прийти, уехать, войти.
+- Привет! Куда ты [идёшь|ходишь|пошёл|ездишь]? = Hi! Where are you going? | идти / ходить | Right now, one direction: идти.
+- Каждый день я [хожу|иду|пойду|шёл] в спортзал. = I go to the gym every day. | идти / ходить | There and back, again and again: ходить.
+- Летом мы [ездили|ехали|ходили|поехать] в Грузию. = In the summer we went to Georgia. | ехать / ездить | You’ve been and come back: a round trip.
+- Когда я [ехал|ездил|езжу|приехал] домой, я слушал музыку. = On my way home I was listening to music. | ехать / ездить | On the way, one direction: ехал.
+- Поезд [приходит|ходит|идёт|уходить] в девять утра. = The train arrives at nine in the morning. | приходить | При- means arriving.
+- Его нет дома, он уже [ушёл|пришёл|шёл|вошёл]. = He isn’t at home, he’s already left. | уйти | У- means gone.
+- Осторожно, не [переходи|приходи|заходи|уходи] дорогу здесь! = Careful, don’t cross the road here! | переходить | Пере- means across.
+- По дороге домой [зайди|уйди|выйди|перейди] в магазин. = Pop into the shop on your way home. | зайти | За- means dropping in on the way.
+
+# prilag | B1 | В большом городе = Adjectives keep up | The adjective takes the same case as its noun, with endings of its own. Masculine: -ого, -ому, -ым, -ом. Feminine: -ую for the object and -ой for nearly everything else.
+- Мы живём в [большом|большой|большого|большому] городе. = We live in a big city. | большой | В городе, so в большом.
+- Я купила [красную|красная|красной|красное] юбку. = I bought a red skirt. | красный | Юбку is the object: -ую.
+- У меня нет [хорошего|хороший|хорошему|хорошим] словаря. = I don’t have a good dictionary. | хороший | Нет словаря, so хорошего. You say “харошева”.
+- Он пришёл со [старым|старый|старого|старом] другом. = He came with an old friend. | старый | С другом, so со старым.
+- Позвони [младшей|младшая|младшую|младший] сестре. = Ring your younger sister. | младший | Feminine, almost everywhere: -ей or -ой.
+- Мы говорили о [новых|новые|новыми|новым] соседях. = We were talking about the new neighbours. | новый | О соседях, plural: -ых.
+- Это дом [известного|известный|известному|известным] писателя. = This is a famous writer’s house. | известный | “Of a writer”: -ого.
+- Я не люблю [холодные|холодных|холодный|холодным] супы. = I don’t like cold soups. | холодный | Things in the plural don’t change as an object.
+
+# esli | B2 | Если бы я знал = If only, so that, having done | Бы makes anything unreal, and the verb goes into the past: если бы я знал. Чтобы also takes the past when two people are involved: хочу, чтобы ты пришёл. Forms in -я and -в mean “while doing” and “having done”.
+- Если бы я [знал|знаю|узнаю|знать], я бы тебе сказал. = If I’d known, I would have told you. | знать | After бы, the past.
+- Я хочу, чтобы ты [пришёл|придёшь|приходишь|прийти] вовремя. = I want you to come on time. | прийти | Two people, so чтобы and the past.
+- Я пришёл, чтобы [поговорить|поговорил|поговорю|говорил]. = I’ve come to talk. | поговорить | The same person does both, so the infinitive.
+- [Закончив|Закончил|Заканчивает|Закончить] работу, она пошла домой. = Having finished work, she went home. | закончить | One thing done before the next: -в.
+- Он вошёл, [улыбаясь|улыбался|улыбнулся|улыбаться]. = He came in smiling. | улыбаться | Two things at once: -я, and -ясь for reflexive verbs.
+- Человек, [который|которого|которому|которым] живёт напротив, — музыкант. = The man who lives opposite is a musician. | который | He does the living, so который.
+- Девушка, с [которой|которая|которую|которых] ты говорил, — моя сестра. = The young woman you were talking to is my sister. | который | Its case comes from its own part of the sentence: с которой.
+- На твоём месте я бы [отказался|откажусь|отказываюсь|отказаться]. = In your place I’d refuse. | отказаться | “I would”: бы and the past.
