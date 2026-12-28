@@ -56,7 +56,8 @@ def main(lang, k, n):
         for c in want:
             if (c['w'], c['n'], c['t']) in old:
                 mp3 = old[c['w'], c['n'], c['t']]; idx.append([len(blob), len(mp3), c['w'], c['n'], c['t']]); blob += mp3; continue
-            v, sp = VOICE.get(c['w']) or (EXTRA[c['w']][int(hashlib.md5(c['n'].encode()).hexdigest(), 16) % 2], 1)
+            if re.fullmatch(r'[FM]\d', c['w']): v, sp = c['w'], float(c['n']) / PACE[lv]  # stories, cases and rooms name their voice and speed
+            else: v, sp = VOICE.get(c['w']) or (EXTRA[c['w']][int(hashlib.md5(c['n'].encode()).hexdigest(), 16) % 2], 1)
             st = styles.setdefault(v, tts.get_voice_style(v)); best = None
             for go in range(4):
                 np.random.seed(go + 7)

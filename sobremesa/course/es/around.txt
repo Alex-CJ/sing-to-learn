@@ -1,0 +1,14 @@
+A1 | el paraguas = umbrella | Es para la lluvia. Lo abres y no te mojas. = It’s for the rain. You open it and you don’t get wet.
+A1 | la llave = key | Es pequeña y de metal. Abres la puerta con ella. = It’s small and made of metal. You open the door with it.
+A1 | el desayuno = breakfast | Es la primera comida del día, en la mañana. = It’s the first meal of the day, in the morning.
+A2 | la bufanda = scarf | Es algo largo que te pones en el cuello cuando hace frío. = It’s a long thing you put round your neck when it’s cold.
+A2 | el refrigerador = fridge | Está en la cocina y es muy frío por dentro. Ahí guardas la leche. = It’s in the kitchen and very cold inside. You keep the milk there.
+A2 | la suegra = mother-in-law | Es la mamá de tu esposo o de tu esposa. = She’s the mother of your husband or wife.
+A2 | el cajero = cash machine | Es una máquina en la calle o en el banco. Metes tu tarjeta y te da dinero. = It’s a machine in the street or at the bank. You put your card in and it gives you money.
+B1 | la mudanza = moving house | Es cuando te cambias de casa y tienes que llevarte todas tus cosas. = It’s when you change homes and have to take all your things with you.
+B1 | el recibo = receipt | Es el papel que te dan cuando pagas. Dice qué compraste y cuánto costó. = It’s the paper they give you when you pay. It says what you bought and how much it cost.
+B1 | la multa = fine | Es dinero que tienes que pagar porque hiciste algo prohibido, por ejemplo, estacionarte mal. = It’s money you have to pay because you did something forbidden, such as parking badly.
+B2 | la envidia = envy | Es lo que sientes cuando otra persona tiene algo que tú querrías tener. = It’s what you feel when somebody else has something you’d like to have.
+B2 | el plazo = deadline | Es el tiempo que te dan para terminar algo. Si se acaba y no entregas, tienes un problema. = It’s the time you’re given to finish something. If it runs out and you haven’t handed it in, you’ve got a problem.
+B2 | el chisme = gossip | Es algo que se cuenta sobre alguien que no está presente, y no siempre es verdad. = It’s something people tell about someone who isn’t there, and it isn’t always true.
+C1 | el rencor = grudge | Es seguir enojado con alguien mucho después de lo que te hizo, aunque ya nadie más se acuerde. = It’s staying angry with someone long after what they did to you, even when nobody else remembers it.

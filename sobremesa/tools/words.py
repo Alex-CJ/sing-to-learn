@@ -25,7 +25,7 @@ def forms(lang):
                 else: walk(v)
         elif isinstance(x, list): [walk(v) for v in x]
     for p in sorted(D.glob('*.json')):
-        if p.stem in ('outline', 'words', 'pairs', 'numbers', 'abc', 'sets', 'endings'): continue
+        if p.stem in ('outline', 'words', 'pairs', 'numbers', 'abc', 'sets', 'endings', 'forms'): continue
         walk(json.loads(p.read_text()))
     return list(out)
 

@@ -225,3 +225,41 @@
 уехать / приехать | Мама {приехала} вчера, на поезде. = Mum arrived yesterday, by train. | при- is arriving.
 школа | Дети ещё в {школе}. = The children are still at school. | Where, not where to: -е.
 выйти / войти | Маркиз {вышел} на балкон. = Marquis went out onto the balcony. | вы- is out: выйти, вышел.
+
+% big | Adjectives keep up | Большой, большого, большому | B1
+~ The adjective takes the same case as its noun, with endings of its own. The feminine is easy: -ую for the object and -ой for nearly everything else.
+| | he | she | they
+| this is | новый | новая | новые
+| there’s no | нового | новой | новых
+| to | новому | новой | новым
+| I see (a thing) | новый | новую | новые
+| with | новым | новой | новыми
+| about | новом | новой | новых
+большой | Мы живём в {большом} городе. = We live in a big city. | В городе, so в большом.
+красный | Я вижу {красную} машину. = I can see a red car. | Машину is the object: -ую.
+хороший | У меня нет {хорошего} словаря. = I don’t have a good dictionary. | Нет словаря, so хорошего. You say “харо́шева”.
+старый | Он пришёл со {старым} другом. = He came with an old friend. | С другом, so со старым.
+младший | Позвони {младшей} сестре. = Ring your younger sister. | Feminine, almost everywhere: -ей or -ой.
+новый | Мы говорили о {новых} соседях. = We were talking about the new neighbours. | О соседях, more than one: -ых.
+известный | Это дом {известного} писателя. = This is a famous writer’s house. | “Of a writer”: -ого.
+холодный | Я не люблю {холодные} супы. = I don’t like cold soups. | Things in the plural don’t change as an object.
+зелёный | Подойдите к {зелёному} дому. = Go up to the green house. | К дому, so к зелёному.
+чёрный | Дайте, пожалуйста, {чёрный} хлеб. = Black bread, please. | A “he” thing as an object stays as it is.
+
+% if | If only, so that | Если бы я знал | B2
+~ Бы makes anything unreal, and the verb goes into the past: если бы я знал. Чтобы takes the past too when two people are involved: хочу, чтобы ты пришёл. With one person it takes the infinitive.
+| | what follows | for example
+| if it were so | past + бы | если бы я знал
+| I would | past + бы | я бы пошёл
+| I want you to | чтобы + past | чтобы ты пришёл
+| in order to | чтобы + infinitive | чтобы поговорить
+знать | Если бы я {знал}, я бы тебе сказал. = If I’d known, I would have told you. (a man speaking) | After бы, the past.
+прийти | Я хочу, чтобы они {пришли} вовремя. = I want them to come on time. | Two sides, so чтобы and the past.
+поговорить | Я здесь, чтобы {поговорить}. = I’m here to talk. | The same person does both, so the infinitive.
+быть | Если бы у меня {было} время, я бы учил китайский. = If I had time, I’d learn Chinese. (a man speaking) | Время is an “it”: было.
+отказаться | На твоём месте я бы {отказалась}. = In your place I’d refuse. (a woman speaking) | “I would”: бы and the past.
+мочь | Если бы мы {могли}, мы бы помогли. = If we could, we’d help. | Past of мочь, for “we”: могли.
+купить | Мама просит, чтобы я {купила} хлеб. = Mum’s asking me to buy bread. (a woman speaking) | She asks, you do it: чтобы and the past.
+успеть | Мы вышли рано, чтобы {успеть} на поезд. = We left early to catch the train. | The same people, so the infinitive.
+жить | Если бы они {жили} ближе, мы бы виделись чаще. = If they lived closer, we’d see each other more often. | After бы, the past.
+быть | Было бы хорошо, если бы ты {был} здесь. = It would be nice if you were here. (to a man) | Был for a man, была for a woman.

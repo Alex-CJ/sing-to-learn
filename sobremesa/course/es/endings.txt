@@ -220,3 +220,60 @@ hacer | Si no {hiciera} tanto frío, comeríamos afuera. = If it weren’t so co
 venir | Me gustaría que ellos {vinieran} también. = I’d like them to come too. | “Me gustaría que” takes the past form.
 decir | Te pedí que no {dijeras} nada. = I asked you not to say anything. | A wish in the past.
 vivir | Si mis papás {vivieran} más cerca, los vería más. = If my parents lived closer, I’d see them more. | vivieron, vivieran.
+
+% it | It, him, to her | Lo veo, le digo, se lo doy | B1
+~ Lo and la stand for a thing or a person. Le means “to him, to her, to you”. When both meet, le turns into se: se lo doy. They go before the verb, or on the end of an infinitive or an order.
+| | who or what | to whom
+| me | me | me
+| you, to a friend | te | te
+| him, it, you | lo | le
+| her, it, you | la | le
+| us | nos | nos
+| them, you all | los, las | les
+| both together | se lo, se la | not “le lo”
+lo / la | ¿La llave? No {la} encuentro. = The key? I can’t find it. | La llave is feminine: la.
+le / la | {Le} escribí una carta a mi abuela. = I wrote my grandmother a letter. | The letter goes to her: le.
+le + lo | ¿El libro? Ya {se lo} di a Marta. = The book? I’ve already given it to Marta. | Le lo doesn’t exist. Le becomes se.
+le / les | A mis papás {les} gusta bailar. = My parents like dancing. | It pleases them, so les.
+los / las | ¿Los boletos? {Los} compré ayer. = The tickets? I bought them yesterday. | Los boletos: masculine, more than one.
+ver + te | Quiero {verte} mañana. = I want to see you tomorrow. (to a friend, one word) | It hangs on the end of the infinitive.
+lo / la | ¿Me {lo} explicas otra vez? = Will you explain it to me again? | “It”, for a whole idea, is lo.
+decir + le + lo | Es un secreto, no {se lo} digas a tu hermano. = It’s a secret, don’t tell your brother. | To him and it: se lo, before the verb after “no”.
+nos / les | Mis tíos siempre {nos} traen dulces a mi hermano y a mí. = My aunt and uncle always bring my brother and me sweets. | To us: nos.
+la / le | ¿Tu hermana? {La} vi en el metro. = Your sister? I saw her on the metro. | You see her, so la, not le.
+
+% for | Por or para | Two words for “for” | B1
+~ Para points forward: a purpose, a destination, a deadline, the person who gets it. Por looks back or passes through: a cause, an exchange, a length of time, a route.
+| | para | | por
+| purpose | para viajar | cause | por la lluvia
+| for someone | para ti | thanks | gracias por
+| deadline | para el lunes | exchange | por veinte pesos
+| where to | para Oaxaca | through | por el parque
+por / para | Este regalo es {para} ti. = This present is for you. | The person who gets it: para.
+por / para | Gracias {por} tu ayuda. = Thanks for your help. | The reason you’re grateful: por.
+por / para | Estudio español {para} viajar. = I’m studying Spanish so I can travel. | A purpose: para.
+por / para | Pagué veinte pesos {por} el café. = I paid twenty pesos for the coffee. | An exchange: por.
+por / para | Lo necesito {para} el lunes. = I need it by Monday. | A deadline: para.
+por / para | Caminamos {por} el parque. = We walked through the park. | Passing through a place: por.
+por / para | Cancelaron el vuelo {por} la lluvia. = They cancelled the flight because of the rain. | A cause: por.
+por / para | {Para} ser tan pequeño, habla muy bien. = For someone so small, he talks very well. | Compared with what you’d expect: para.
+por / para | Ya salió el camión {para} Oaxaca. = The bus to Oaxaca has left. | Where it’s going: para.
+por / para | Te cambio mi postre {por} tu café. = I’ll swap you my dessert for your coffee. | One thing in exchange for another: por.
+
+% known | Known, or not yet | Aunque es, aunque sea | C1
+~ Often both forms are right and mean different things. The plain form gives a fact. The subjunctive says it’s unknown, unreal, or beside the point.
+| | a fact | open, or beside the point
+| someone who… | alguien que sabe | alguien que sepa
+| although, even if | aunque es tarde | aunque sea tarde
+| when | cuando llega | cuando llegue
+| the fact is, it’s not | es que no puedo | no es que no pueda
+saber | Busco a alguien que {sepa} ruso. ¿Conoces a alguien? = I’m looking for someone who knows Russian. Do you know anyone? | You don’t know whether this person exists.
+saber | Tengo una vecina que {sabe} ruso. = I have a neighbour who knows Russian. | She exists, so it’s a fact.
+insistir | Por mucho que {insistas}, no te lo voy a decir. = However much you insist, I’m not going to tell you. (to a friend) | However much it may turn out to be.
+empezar | Me fui antes de que {empezara} la pelea. = I left before the fight started. | Antes de que always takes the subjunctive, here in the past.
+querer | No es que no {quiera}, es que no puedo. = It’s not that I don’t want to, it’s that I can’t. | “No es que” sets an idea aside.
+venir | El hecho es que nadie {vino} a la reunión. = The fact is that nobody came to the meeting. | A plain fact.
+saber | De haberlo {sabido}, no habría dicho nada. = Had I known, I wouldn’t have said anything. | “De haber” and the participle stand in for “si hubiera”.
+saber | Que yo {sepa}, la tienda sigue abierta. = As far as I know, the shop is still open. | A set phrase: que yo sepa.
+llegar | Cuando {llegues}, avísame. = Let me know when you arrive. (to a friend) | It hasn’t happened yet.
+llover | Vamos a salir aunque {llueva} mañana. = We’re going out even if it rains tomorrow. | It may or may not rain.

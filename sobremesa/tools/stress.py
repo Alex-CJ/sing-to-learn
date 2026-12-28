@@ -74,5 +74,7 @@ if __name__ == '__main__':
         v = re.sub(r'([А-Яа-яЁё\u0301]+)-(нибу\u0301?дь|либо|то)(?![А-Яа-яЁё\u0301])', lambda m: one(m[1]) + '-' + m[2].replace(ACC, ''), v)
         return re.sub(r'([Кк])о\u0301?е-([А-Яа-яЁё\u0301]+)', lambda m: m[1] + 'ое-' + one(m[2]), v)
     out = {t: pair(v) for t, v in out.items()}
+    # "There wasn't" is said as one word: не́ было. And перед, "in front of", leans on the word after it.
+    out = {t: re.sub(r'пе́ред(?= [а-яё])', 'перед', re.sub(r'([Нн])е́? бы́ло(?![А-Яа-яЁё])', lambda m: m[1] + 'е́ было' if 'е́' in m.group() else m.group(), v)) for t, v in out.items()}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=0))
     print(len(out), 'texts')

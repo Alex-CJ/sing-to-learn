@@ -270,7 +270,6 @@ if __name__ == '__main__':
         (out / (lv['id'] + '.json')).write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in lv['lessons']) + '\n]\n')
         outline.append({**{k: lv[k] for k in ('id', 'code', 'name', 'local', 'blurb')},
                         'lessons': [{k: l[k] for k in ('id', 'title', 'sub', 'art', 'can', 'cp')} for l in lv['lessons']]})
-    (out / 'outline.json').write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in outline) + '\n]\n')
     abc = load_abc(lang)
     if abc:
         idx, n = ROOT / 'audio' / lang / 'abc.json', 0
@@ -295,8 +294,14 @@ if __name__ == '__main__':
         d['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
     (out / 'detours.json').write_text(json.dumps(curly(detours), ensure_ascii=False, separators=(',', ':')) + '\n')
     from extra import ready
-    for name, all_ in ready(lang, S).items():
+    extra = ready(lang, S)
+    for name, all_ in extra.items():
         for v in all_:
             idx = ROOT / 'audio' / lang / (v['file'] + '.json'); v['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
         if all_: (out / (name + '.json')).write_text(json.dumps(curly(all_), ensure_ascii=False, separators=(',', ':')) + '\n')
+    # What goes with each level beside its lessons, for the front page.
+    for lv in outline: lv['more'] = [dict(k=kind, id=v['id'], title=v['title'], en=v.get('sub') or v['en']) for kind, name in (('story', 'stories'), ('case', 'cases'), ('room', 'rooms'), ('own', 'talk')) for v in extra[name] if v['lv'] == lv['code']]
+    (out / 'outline.json').write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in outline) + '\n]\n')
+    forms = ROOT / 'course' / lang / 'forms.json'
+    if forms.exists(): (out / 'forms.json').write_text(json.dumps(json.loads(forms.read_text()), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")
