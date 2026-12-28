@@ -1,0 +1,417 @@
+% C1 | Reading the room | Тонкости | You have the job, and the house has a chance. Now it's about tone: what a particle does, what a pause means, and how to say no so that it sounds like an invitation.
+
+# c1-01 | На «вы» и на «ты» | Move between distance and closeness | stakan
+can Choose and change the register, and notice when others do
+scene The first day at the institute. Your new boss says "вы, Алекс", a colleague says "ты", and the caretaker calls you "голубчик". You need a map.
+Y(Ольга Сергеевна): Алекс, вы уже познакомились с коллегами? = Alex, have you met your colleagues yet?
+T: Да, Ольга Сергеевна, спасибо. Меня очень тепло приняли. = Yes, Olga Sergeevna, thank you. I was given a very warm welcome.
+X(Глеб): Слушай, может, на «ты»? Мы тут все свои. = Listen, how about using "ты"? We're all friends here.
+^T: С удовольствием. А с Ольгой Сергеевной? = Gladly. And with Olga Sergeevna?
+X(Глеб): Ни в коем случае. Она и с мужем на «вы». = On no account. She even says "вы" to her husband.
+T: Серьёзно? = Seriously?
+X(Глеб): Почти. Когда она переходит на имя без отчества, это уже событие. = Almost. When she drops someone's patronymic, it's an event.
+^T: А если я случайно собьюсь? = And what if I slip by accident?
+X(Глеб): Скажи: «Простите, вырвалось». Тебе простят. Мне бы не простили. = Say, "Sorry, it slipped out." They'll forgive you. They wouldn't forgive me.
+T: А почему Борис Аркадьевич уже год мне «вы» говорит? = So why has Boris Arkadyevich been saying "вы" to me for a year?
+X(Глеб): Значит, уважает. Или ждёт, что предложит старший. То есть он сам. = It means he respects you. Or he's waiting for the elder one to suggest it. That is, himself.
+? What does Gleb advise about Olga Sergeevna? = Always stay with "вы" / Suggest "ты" on Friday / Ask her husband
+? Who usually suggests switching to "ты"? = The older or more senior person / The newcomer / The younger person
++ Может, на «ты»? = Shall we use "ты"? | The usual invitation among equals. "Давайте перейдём на «ты»" is the full, slightly ceremonial version.
++ Мы на «вы». = We use "вы" with each other. | "Быть на ты" can also mean to be at home with something: он с компьютером на «ты».
++ Простите, вырвалось. = Sorry, it slipped out. | For a wrong "ты", a loud word or a truth that came too early.
++ Если вы не против… = If you don't mind … | Makes any suggestion refusable, and therefore easy to accept.
++ Ни в коем случае. = On no account. | Stronger than "нет" and politer than "ты с ума сошёл".
+! Three rungs of one ladder | Ольга Сергеевна + вы is respect. Ольга + вы is modern and professional. Оля + ты is close. The strangest rung, Ольга Сергеевна + ты, belongs to old colleagues who've survived three directors together. A sudden return from "ты" to "вы" isn't politeness. It's frost.
+g Давайте перейдём {на «ты»|в «ты»|к «ты»}, если вы не против. = Let's switch to "ты", if you don't mind. | "Перейти на": на «ты», на русский, на зимнее время.
+g Мы с директором {на «вы»|с «вы»|по «вы»}. = The director and I use "вы". | "Быть на вы".
+g Ни в {коем|каком|чьём} случае не звоните ему после девяти. = On no account call him after nine. | A fixed phrase: ни в коем случае.
+s Suggest to a colleague of your age that you switch to "ты", if they don't mind. = Давайте перейдём на «ты», если вы не против / Может, на «ты», если вы не против? / Может, перейдём на «ты»? / Давайте на «ты», если вы не против
+s You said "ты" to your boss by mistake. Rescue it. = Простите, вырвалось / Ой, простите, вырвалось / Извините, вырвалось / Простите, я хотел(а) сказать «вы»
+Y(Ольга Сергеевна): Алекс, как вы смотрите на то, чтобы вести проект дома на Васильевском? = Alex, how would you feel about running the project for the house on Vasilyevsky?
+> (Accept in her register) Это большая честь. Спасибо за доверие, Ольга Сергеевна. ~ Measured and warm, with the patronymic. You're speaking her language. / Супер! Я за! ~ Lovely energy, two floors below the register she chose. / Спасибо, Оль. ~ Somewhere in the corridor, Gleb has dropped his cup.
+Y(Ольга Сергеевна): Но вы сами там живёте. Не помешает? = But you live there yourself. Won't that get in the way?
+> (Raise the concern yourself, formally) Вы правы, это тонкий момент. Если вы не против, оценку пусть делает Глеб Андреевич. ~ You named the problem and solved it. And "Глеб Андреевич" in front of the boss, perfect. / Не, норм. ~ In the kitchen, fine. In this office the plants wilt. / Не помешает. ~ She asked a serious question and got a door.
+Y(Ольга Сергеевна): Разумно. Вы, я слышала, и с жильцами на «ты»? = Sensible. I hear you're even on "ты" terms with the residents?
+> (With some of them. Not with the older ones.) С кем как. Со старшими только на «вы». ~ "С кем как", it depends on who: three small words of real Russian. / Да, со всеми. ~ Boris Arkadyevich would raise an eyebrow. / Мы все друзья! ~ Sweet, but it isn't an answer.
+Y(Ольга Сергеевна): Правильно. А то нынешняя молодёжь сразу «тыкает». = Quite right. Young people today start saying "ты" straight away.
+> (Agree diplomatically without betraying Gleb) Наверное, им кажется, что так теплее. ~ You didn't argue, and you defended your generation in one sentence. / Да, Глеб ужасный! ~ You just sold a friend for a nod. / Вы не правы. ~ On your first day?
+Y(Ольга Сергеевна): Может быть, может быть… Что ж, Алекс, рада, что ты с нами. Ой, простите, вырвалось. = Perhaps, perhaps… Well, Alex, I'm glad you (ты) are with us. Oh, sorry, it slipped out.
+t You are Olga Sergeevna, head of a restoration institute in St Petersburg: courteous, old-school, always "вы" and full patronymics. Alex has come to discuss the first month. Once, let a "ты" slip out and see how Alex reacts. | Keep a formal register throughout / Disagree with her about one small thing, politely / React gracefully when she changes the register
+
+# c1-02 | Я же говорил! | The small words that carry the feeling | globo
+can Hear and use же, ведь, -то, уж and бы to show attitude
+scene Kostya has left his keys in the flat. Again. The whole staircase is taking part.
+V: Я же говорила: повесь ключи на крючок! = I told you, didn't I: hang your keys on the hook!
+M: Говорила, говорила. Я ведь повесил! = You did, you did. But I did hang them up!
+V: Ну и где же они? = So where are they, then?
+M: На крючке. = On the hook.
+^T: Так ведь крючок-то внутри! = But the hook's inside!
+M: Вот именно. = Exactly.
+V: Уж лучше бы ты их потерял. = You'd have done better to lose them.
+T: А Нина Павловна дома? Она-то откроет. = Is Nina Pavlovna in? She'll open up, at least.
+M: Так она же в театре! = But she's at the theatre!
+^T: Ну а Борис Аркадьевич? Он ведь всегда дома. = Well, and Boris Arkadyevich? He's always at home, isn't he?
+V: Странно. И он куда-то ушёл. = Strange. He's gone out too.
+M: Вдвоём, что ли? = Together, or what?
+? Where are Kostya's keys? = On the hook, inside the flat / In the tram / With Nina Pavlovna
+? What do they realise at the end? = Nina and Boris may be out together / The door is open / Lena has a spare key
++ Я же говорил! = I told you so! | "Же" presses on something the other person should know already. A woman: "говорила".
++ Он ведь всегда дома. = He's always at home, isn't he? | "Ведь" appeals to shared knowledge, and softly expects a yes.
++ Она-то откроет. = She'll open up, at least. | "-то" puts a spotlight on one word: she will, if nobody else does.
++ Уж лучше… = You'd do better to … | "Уж" adds weight, and often a sigh.
++ Вот именно! = Exactly! | "That's precisely it." Sometimes means: and that's the problem.
+! Seasoning, not food | "Он дома" is a fact. "Он же дома" is: you should know that. "Он ведь дома" is: you know it too, don't you? "Он-то дома" is: he is, not like some. Drop these words and the sentence is still correct, only tasteless. Start with "же", then listen where the others land.
+g Подожди, ты {же|ведь ли|бы} обещал! = Wait, but you promised! | A reproach based on what both of you know: же.
+g Мы {ведь|уже ли|едва} соседи, поможем. = We're neighbours, after all, we'll help. | Shared ground: ведь.
+g {Уж лучше|Уже лучше|Ужас лучше} поздно, чем никогда. = Better late than never. | "Уж лучше": it'd be better. "Уже лучше": it's already better.
+s Remind a friend, with feeling, that they promised. = Ты же обещал! / Ты же обещала! / Ты ведь обещал! / Но ты же обещал!
+s Say that he's always at home, isn't he. = Он ведь всегда дома / Он же всегда дома / Ведь он всегда дома
+C: Алекс! А вы что на лестнице сидите? = Alex! What are you all doing sitting on the stairs?
+> (With a sigh: Kostya and the keys, of course) Да Костя же ключи забыл. ~ "Же" says: who else, what else? She's already laughing. / Костя забыл ключи. ~ Correct. It sounds like a police report, though. / Костя же ли ключи забыл. ~ One particle at a time.
+C: Опять?! Я ведь ему говорила! = Again?! But I told him!
+> (Agree: we all told him) Вот именно. Все же говорили! ~ You took up her "ведь" and handed back a "же". That's a duet. / Нет, не говорили. ~ You're questioning her memory on the stairs. / Да. ~ She threw you a ball and you let it drop.
+C: А вы, Алекс, что так на меня смотрите? = And you, Alex, why are you looking at me like that?
+> (Lightly: well, you were at the theatre… not alone?) Так вы же были в театре. Говорят, не одна? ~ "Так… же" and "говорят". Curiosity in white gloves. / С кем вы были в театре? ~ That's an interrogation. She'll look for her keys for a very long time. / Борис-то где? ~ Without a patronymic, without mercy.
+C: Кто говорит? Ах, Костя… Ну, мы ведь соседи. = Who says so? Ah, Kostya… Well, we are neighbours, after all.
+> (Let her keep her secret, kindly) Конечно. Соседи ведь должны ходить в театр. ~ You gave her own "ведь" back with a smile, and not one question more. / Соседи, как же! ~ "Как же" is "oh sure". She's blushing now, and it's your fault. / Понятно. Откройте дверь. ~ The door, yes. But what an exit you've missed.
+C: Вот именно! Ну, кто чай будет? = Exactly! Well, who wants tea?
+t You are Lena, 29. You and Alex are gossiping on the stairs about whether Nina Pavlovna and Boris Arkadyevich are secretly friends again. Use "ты" and season your speech richly with же, ведь, -то, уж. | Use же or ведь to remind her of something / Agree with "вот именно" / Gently disagree using a particle / Keep one thing to yourself
+
+# c1-03 | Расскажите, как это было | Draw a story out of someone | grabadora
+can Interview someone with open questions, silence and follow-ups
+scene For the exhibition about the house you're recording the residents' memories. Tamara Ilyinichna has put on lipstick for the microphone.
+^T: Тамара Ильинична, с чего всё началось? = Tamara Ilyinichna, how did it all begin?
+Y(Тамара): Ой, да что рассказывать… Жили как все. = Oh, what is there to tell… We lived like everyone else.
+T: А как жили «все»? = And how did "everyone" live?
+Y(Тамара): Ну как. Десять семей, одна плита. Зато Новый год — на весь коридор! = Well. Ten families, one stove. But New Year ran the length of the corridor!
+^T: На весь коридор? Это как? = The length of the corridor? What was that like?
+Y(Тамара): Столы ставили от кухни до двери. Сорок человек. = We put tables from the kitchen to the door. Forty people.
+T: Сорок… = Forty…
+Y(Тамара): Да. И в семьдесят пятом Боря… Ну, это неважно. = Yes. And in seventy-five Borya… Well, that's not important.
+T: Мне показалось, вы хотели что-то сказать. = I had the feeling you were going to say something.
+Y(Тамара): Он весь вечер на неё смотрел. А утром ушёл в море. = He looked at her all evening. And in the morning he went to sea.
+T: … = …
+Y(Тамара): А она у окна стояла. Так и стояла до марта. = And she stood at the window. She stood there till March.
+? Which question opened Tamara up? = "And how did 'everyone' live?" / "How old are you?" / "Is it true about Boris?"
+? What did Alex do before the last revelation? = Said nothing / Switched off the recorder / Told her about the letter
++ С чего всё началось? = How did it all begin? | An invitation to start wherever she likes.
++ Это как? = What was that like? | "Meaning what?" Two words that ask for a picture.
++ А что было потом? = And what happened then? | Simple, never wrong, and it doesn't steer.
++ Мне показалось, вы хотели что-то сказать. = I had the feeling you were going to say something. | A hand held out, not a hook.
++ Если не хотите, не отвечайте. = Don't answer if you don't want to. | After this sentence people usually do.
+! Repeat one word and wait | The strongest question is often the last word she said, given back: "Сорок…". It says: I'm here, go on. Then count to four in your head. Questions with "почему" make people justify themselves. "Как это было?" lets them remember.
+g {С чего|От чего|Из чего} всё началось? = How did it all begin? | "Начаться с": с чего.
+g Расскажите, {как это было|как это есть|что это было бы}. = Tell me what it was like. | The interviewer's favourite: как это было.
+g Если не хотите, {не отвечайте|не ответьте|не отвечаете}. = If you don't want to, don't answer. | After "не", the imperfective command.
+s Ask an older person what their first day in this house was like. = Расскажите, каким был ваш первый день в этом доме / Каким был ваш первый день в этом доме? / Как прошёл ваш первый день в этом доме? / Расскажите, как прошёл ваш первый день в этом доме
+s Say you had the feeling they were going to say something. = Мне показалось, вы хотели что-то сказать / Мне показалось, что вы хотели что-то сказать / Кажется, вы хотели что-то сказать
+R: Записываете? Мне рассказывать нечего. Работал. = Recording, are you? I've nothing to tell. I worked.
+> (Give his word back) Работали… ~ One word, three dots. He's looking at the ceiling, and there's a ship on it. / А почему вам нечего рассказать? ~ "Почему" makes him justify his silence, and he's good at silence. / Тогда выключаю. ~ He was about to start. "Нечего рассказывать" is an opening line.
+R: Радистом. В океане по три месяца ни одного голоса, только точки и тире. = As a radio operator. In the ocean, three months without a single voice, just dots and dashes.
+> (Ask for a picture) И как это: три месяца без голоса? ~ You asked for the inside of it, not for the dates. / Какая была частота? ~ He'll tell you. For an hour. And nothing about himself. / Мне было бы скучно. ~ We've arrived at you rather quickly.
+R: Привыкаешь. Начинаешь людей по руке узнавать. По тому, как он стучит. = You get used to it. You start to know people by their hand. By the way they tap.
+> (Follow the image to a person) А чью руку вы узнали бы и сейчас? ~ What a question. He's taken off his glasses. / Интересно. Следующий вопрос. ~ You had gold in your hand and turned the page. / А Нина Павловна стучит? ~ Subtle as a tram.
+R: … = …
+> (Hold the silence, leave him free) Если не хотите, не отвечайте. ~ You offered him the way out, and that's why he stays. / Ну? ~ Four seconds! You were so close. / Мы знаем про письмо! ~ You have just broken two promises in four words.
+R: Есть одна. Она мне в стенку стучала. Три коротких: «чай готов». = There's one. She used to tap on my wall. Three short ones: "tea's ready."
+t You are Boris Arkadyevich, 76, being interviewed by Alex for an exhibition about the house. Use "вы". You answer closed questions with one word. You open up, slowly, to open questions, repeated words and silence. Somewhere there's a story about a New Year's Eve in 1975. | Ask at least two open questions / Pick up a word he used / Leave him room when it gets personal / Close by thanking him for something specific
+
+# c1-04 | Вы же понимаете… | Read between the lines | gazeta
+can Decode polite refusals, hints and evasions, and answer the real message
+scene Arkhipov has invited you to lunch. He hasn't said one direct sentence since the soup.
+X(Архипов): Проект у вас прекрасный. Очень… смелый. = Your project is splendid. Very… bold.
+^T: «Смелый» — это значит «дорогой»? = Does "bold" mean "expensive"?
+X(Архипов): Ну что вы! Просто сейчас не самое удачное время. = Not at all! It's just that this isn't the most fortunate time.
+T: А когда будет удачное? = And when will it be?
+X(Архипов): Давайте вернёмся к этому после праздников. = Let's come back to this after the holidays.
+T: После каких? = After which ones?
+X(Архипов): Вы же понимаете, решаю не я. = You do understand, it's not me who decides.
+^T: Понимаю. То есть, если я правильно слышу, это «нет». = I understand. So, if I hear you correctly, that's a "no".
+X(Архипов): Я этого не говорил. = I didn't say that.
+T: Не говорили. Но суп вы заказали маленький. = You didn't. But you ordered the small soup.
+X(Архипов): Наблюдательный вы человек. Ладно. Неофициально: они сами хотят выйти из сделки. = You're an observant person. All right. Unofficially: they want to get out of the deal themselves.
+T: Вот теперь можно и второе заказать. = Now we can order the main course.
+? What does "после праздников" really mean here? = Never, politely / In two weeks / After lunch
+? What does Arkhipov finally admit? = His own side wants out of the deal / He'll pay for lunch / The project is too expensive
++ Сейчас не самое удачное время. = This isn't the best time. | In plain Russian: no. In diplomatic Russian: not now.
++ Мы подумаем. = We'll think about it. | With a date it's real. Without one it's a curtain.
++ Решаю не я. = It's not me who decides. | True or not, it means "I won't fight for you".
++ Если я правильно вас слышу… = If I hear you correctly … | You say out loud what the other person only hinted at, politely.
++ Скажу неофициально… = I'll tell you unofficially … | What follows is worth writing down later.
+! Listen for what's missing | A yes has a date, a name and a next step. If all three are missing, you've heard a no, however warm it was. "Интересно", "надо подумать", "в принципе можно" are weather, not a contract. You can ask kindly: "я правильно понимаю, что пока нет?" Many people will be relieved.
+g Если я правильно вас {понимаю|пониманием|понять}, решения пока нет. = If I understand you correctly, there's no decision yet. | "Если я правильно понимаю".
+g Давайте {вернёмся|возвращаемся|верните} к этому после праздников. = Let's come back to this after the holidays. | "Вернуться к": to come back to a topic.
+g Решаю, к сожалению, {не я|я не|нет я}. = Unfortunately it's not me who decides. | "Не" stands before the word it denies: не я.
+s Check politely: if you understand them correctly, it's a no. = Если я правильно понимаю, это «нет» / Если я правильно вас понимаю, это «нет» / Если я правильно вас понял(а), это «нет» / Я правильно понимаю, что это «нет»?
+s Turn an invitation down without saying no: it isn't the best time now. = Сейчас не самое удачное время / К сожалению, сейчас не самое удачное время / Боюсь, сейчас не самое удачное время
+Y(Директор музея): Ваша выставка… Знаете, в принципе это возможно. = Your exhibition… You know, in principle it's possible.
+> (Find out what "in principle" hides) В принципе… А что мешает на практике? ~ You put your finger on the soft spot, with a smile. / Отлично! Когда начинаем? ~ You heard "возможно". She said "в принципе". / Значит, нет. ~ Perhaps. But you closed the door before she did.
+Y(Директор музея): Ну, залы у нас расписаны. Надо смотреть. = Well, our rooms are booked up. We'd have to see.
+> (Offer something small and concrete) А если не зал, а лестница? Нам хватит двух недель. ~ You turned "надо смотреть" into something she can actually look at. / Хорошо, смотрите. ~ She'll look. Out of the window, mostly. / Вы просто не хотите! ~ Now it's true.
+Y(Директор музея): Лестница… Любопытно. Мы подумаем. = The staircase… Curious. We'll think about it.
+> (Give the thinking a date) Конечно. Можно я позвоню вам в среду? ~ Now her thinking has a day of the week. / Конечно. До свидания! ~ "Мы подумаем" without a date is how ideas retire. / Сколько можно думать? ~ She'd only just started.
+Y(Директор музея): В среду… Давайте в четверг. Только без шума, решаю не я одна. = Wednesday… Let's say Thursday. But quietly, please. I'm not the only one who decides.
+> (Hear it: she's on your side) Понимаю. Спасибо, что сказали. ~ You heard "не я одна" for what it was: I'm for it, be patient. / А кто? Дайте телефон! ~ She just asked you to be quiet. / Опять «решаю не я»! ~ Listen again. "Одна" changed everything.
+Y(Директор музея): Вы хорошо слышите. Это редкость. = You hear well. That's rare.
+t You are the director of a small St Petersburg museum. You like Alex's idea for an exhibition on the staircase, but your deputy is against it and you won't say so directly. Use "вы". Speak in hints: "в принципе", "надо смотреть", "вы же понимаете". Reward good listening with more honesty. | Name a hint politely / Offer a smaller, concrete version / Get a date / Show that you've understood the unspoken problem
+
+# c1-05 | Тут я с вами соглашусь | Debate hard, stay friends | konj
+can Concede, counter and separate the person from the argument
+scene Restore the staircase as it was in 1880, or keep all its layers, down to the graffiti of 1990? Gleb has been waiting for this argument all his life.
+X(Глеб): Реставрация — это возвращение к оригиналу. Точка. = Restoration means going back to the original. Full stop.
+^T: Тут я с тобой соглашусь, но лишь отчасти. = I'll agree with you there, but only in part.
+X(Глеб): Отчасти — это как? = In part, meaning what?
+T: А что считать оригиналом? Дом жил и после восемьсот восьмидесятого. = Well, what counts as the original? The house went on living after 1880.
+X(Глеб): Надпись «Цой жив» — это, по-твоему, культурный слой? = So the words "Tsoi lives" are a cultural layer, in your opinion?
+^T: Представь себе, да. Через сто лет её будут изучать. = Believe it or not, yes. In a hundred years people will study it.
+X(Глеб): Допустим. Но ведь так можно оправдать любую грязь! = Let's say so. But that way you can justify any kind of dirt!
+T: Справедливо. Поэтому нужен критерий. = Fair enough. That's why we need a criterion.
+X(Глеб): И какой же? = And what would that be?
+T: Оставляем то, о чём кто-то может рассказать. = We keep whatever someone can tell a story about.
+X(Глеб): Хм. Не согласен, но сформулировано красиво. = Hm. I don't agree, but it's beautifully put.
+T: Обедать идём? = Shall we go to lunch?
+X(Глеб): Идём. Я тебя за супом добью. = Let's go. I'll finish you off over the soup.
+? What is Alex's criterion? = Keep what somebody can tell a story about / Keep everything older than 1900 / Keep only what is beautiful
+? How does the argument end? = They disagree and go to lunch / Gleb gives in / Olga Sergeevna decides
++ Соглашусь, но лишь отчасти. = I agree, but only in part. | "Лишь" is "only" in its good suit.
++ Справедливо. = Fair enough. | The shortest way to give someone a point.
++ Допустим. Но… = Let's say so. But … | You accept it for one minute to see where it leads.
++ Представь себе, да. = Believe it or not, yes. | When someone thinks they've caught you with a rhetorical question.
++ Останемся каждый при своём мнении. = Let's agree to disagree. | "Each with their own opinion." Say it before the soup gets cold.
+! Fight the idea, feed the person | Russians can argue loudly and share a cake straight after. What makes that work: "справедливо" when it is, "допустим" to try out the other view, and never "ты всегда…". If things heat up: "давай о деле" (let's stick to the matter). Someone who says "тут ты меня убедил" once an evening wins more than one argument.
+g Я соглашусь, но {лишь|лишний|лишь бы} отчасти. = I'll agree, but only in part. | "Лишь": only. "Лишний" is superfluous.
+g {Допустим|Допустимо|Допустить}, вы правы. Что тогда? = Let's say you're right. What then? | A trial yes: допустим.
+g Давайте останемся каждый {при своём мнении|на своё мнение|о своём мнении}. = Let's agree to disagree. | "Остаться при своём мнении".
+s Concede the point and add that a criterion is needed. = Справедливо, но нужен критерий / Справедливо. Но нужен критерий / Согласен, но нужен критерий / Справедливо, поэтому нужен критерий
+s End an argument in a friendly way, each keeping their own opinion. = Давай останемся каждый при своём мнении / Останемся каждый при своём мнении / Давайте останемся каждый при своём мнении / Каждый останется при своём мнении
+R: Музей на лестнице! Кому это нужно? Люди хотят тепла и тишины. = A museum on the staircase! Who needs it? People want warmth and quiet.
+> (Concede what's true, then widen it) Справедливо. Но разве им не нужна ещё и память? ~ "Справедливо" first, and he's listening. "Разве не" invites him to agree. / Нужно всем! ~ Louder isn't truer. / Вы всегда против! ~ "Всегда" turned an argument into a portrait.
+R: Память у меня в голове. Билеты туда не продаются. = My memory's in my head. No tickets are sold for it.
+> (Accept it for a minute and see where it leads) Допустим. А кто её услышит, если вы не расскажете? ~ You took his picture and walked one step further inside it. / Допустим. Но вы не правы. ~ "Допустим" promised a thought. Where is it? / У вас хорошая голова. ~ Charming, and beside the point.
+R: Хм. А если я не хочу, чтобы слышали? = Hm. And what if I don't want it heard?
+> (Respect it, separate him from the idea) Тогда не надо. Это ваше право, а лестница подождёт. ~ The person before the project. That's exactly why he'll think it over. / Но нам нужны экспонаты! ~ He isn't an exhibit. / Тогда вы боитесь. ~ Maybe. But who says that to someone at a chessboard?
+R: Вы, архитектор, играете лучше, чем говорите, что умеете. = You play better than you claim to, architect.
+> (Take the compliment, offer a draw) Учусь у вас. Ничья? ~ "Draw?" Nobody lost, and he set up the board. / Да, я победил! ~ And yet you've lost. / Я плохо играю в шахматы. ~ He wasn't talking about chess.
+R: Ничья. До завтра. А фотографии я, так и быть, поищу. = A draw. Till tomorrow. And I'll look for the photographs, so be it.
+t You are Gleb, 34, a brilliant, stubborn restorer who loves arguing and hates kitsch. Use "ты". You think old buildings should be returned to their original state. Debate with Alex. Concede when an argument is truly good, and mock weak ones kindly. | Concede one point explicitly / Try out his view with "допустим" / Offer a criterion or an example / End as friends without having to agree
+
+# c1-06 | В связи с вышеизложенным | Official Russian, and how to survive it | portfel
+can Understand officialese, translate it and use just enough of it
+scene A letter has come from the department. It's one sentence long. It has sixty-four words.
+M: «В связи с вышеизложенным уведомляем вас о необходимости предоставления…» Помогите! = "In connection with the foregoing we hereby notify you of the necessity of providing…" Help!
+^T: Давай по-русски. Что от нас хотят? = Let's have it in plain Russian. What do they want from us?
+V: Подожди. «Предоставления документов, подтверждающих факт проживания». = Wait. "Of providing documents confirming the fact of residence."
+T: То есть надо доказать, что мы тут живём. = So we have to prove that we live here.
+M: Я тут живу! Вот он я! = I do live here! Here I am!
+V: «В установленный законом срок». = "Within the period established by law."
+^T: А это сколько в человеческих днях? = And how many is that in human days?
+V: Тридцать. А внизу: «В случае непредоставления вопрос будет рассмотрен без вашего участия». = Thirty. And at the bottom: "In the event of failure to provide, the matter will be considered without your participation."
+T: Другими словами: не принесёте — решим за вас. = In other words: if you don't bring them, we'll decide for you.
+M: Почему нельзя было так и написать? = Why couldn't they just write that?
+R: Потому что тогда было бы страшно. А так — только скучно. = Because then it would be frightening. Like this it's merely boring.
+? What do the residents have to do? = Prove that they live there, within 30 days / Move out within 30 days / Come to a hearing
+? Why, according to Boris, do officials write like this? = So that it's boring instead of frightening / Because the law requires it / Because they're paid by the word
++ В связи с этим… = In connection with this … | The workhorse of all letters. In speech, "поэтому" is enough.
++ Прошу предоставить… = Please provide … | "Предоставить" is to provide. "Представить" is to present or imagine. Even clerks mix them up.
++ В установленный срок. = Within the set period. | Always ask: "это до какого числа?".
++ Если говорить по-человечески… = To put it in human terms … | Opens a window in any meeting.
++ Довожу до вашего сведения… = I wish to bring to your attention … | Serious on paper. In the kitchen it's a joke: "довожу до вашего сведения, что сыр кончился".
+! Verbs turned to stone | Officialese makes nouns out of verbs: "осуществить проверку" is проверить, "произвести оплату" is заплатить, "оказать помощь" is помочь. To translate, look for the hidden verb and ask who's doing it. When you write to an office, use a pinch: "в связи с", "прошу", "в срок". More than that and nobody will know what you want, not even you.
+g {В связи с|В связь с|На связи с} ремонтом вход закрыт. = Because of repairs the entrance is closed. | "В связи с" plus "-ом". "На связи" is in touch.
+g Просим {предоставить|представиться|оставить} документы до пятого мая. = Please provide the documents by the fifth of May. | "Представиться" is to introduce yourself.
+g «Осуществить оплату» — это просто {заплатить|плата|платёж}. = "To effect payment" is simply to pay. | Find the hidden verb: заплатить.
+s Put this in human terms: "We wish to inform you of the absence of hot water." = Горячей воды нет / Нет горячей воды / У нас нет горячей воды / Горячей воды не будет
+s Ask an official by what date exactly that is. = Это до какого числа? / До какого числа это? / А это до какого числа? / До какого числа конкретно?
+Y(Чиновница): Ваше обращение находится в стадии рассмотрения. = Your appeal is at the stage of consideration.
+> (Ask for the human version, kindly) А если по-человечески: кто-то его уже читал? ~ A smile in the middle of the forms. She almost smiled too. / Что?! ~ Understandable. But she'll repeat it word for word. / Осуществите ускорение! ~ You speak the language! Unfortunately, so does she.
+Y(Чиновница): Вам необходимо обеспечить наличие справки о составе семьи. = You are required to ensure the availability of a certificate of family composition.
+> (Find the hidden verb) То есть нужно принести справку. А где её берут? ~ Six words of stone became one verb, and a useful question. / У меня нет семьи. ~ The certificate exists anyway. Don't ask. / Я обеспечу. ~ What, exactly, and from where?
+Y(Чиновница): В окне номер семь. По вторникам. В порядке живой очереди. = At window seven. On Tuesdays. First come, first served.
+> (Pin down the deadline) А до какого числа её нужно предоставить? ~ "Предоставить", correctly used. She looked up. / А мёртвая очередь есть? ~ It's an old joke. She's heard it today. Twice. / Хорошо, во вторник. ~ Which Tuesday? The period "established by law" is ticking.
+Y(Чиновница): До десятого включительно. А вы откуда так хорошо говорите? = Up to and including the tenth. How come you speak so well?
+> (A drop of officialese as a joke) Довожу до вашего сведения: меня учила вся квартира. ~ You turned her language into a present. The stamp came down like applause. / Из Канады. ~ True. But she asked how, and it was the first human question of the day. / Спасибо, до свидания. ~ Polite. And the door was open for once.
+Y(Чиновница): Давайте сюда вашу бумагу. Я сама отнесу. = Give me your paper. I'll take it over myself.
+t You are an official in a St Petersburg district office who speaks only in officialese: "в стадии рассмотрения", "обеспечить наличие", "в установленном порядке". Use "вы". If Alex translates you correctly into plain Russian, you become a little more human each time. | Translate one of her sentences into plain Russian / Ask for a concrete date and place / Use one official phrase correctly yourself / Win a human sentence from her
+
+# c1-07 | И вот стою я… | Hold a room with a story | samovar
+can Build a long story with pace, digression and a punchline
+scene The power's out again. It's Nina Pavlovna's turn, and forty years of prompting have taught her exactly where to breathe.
+C: Было это в восемьдесят третьем. Премьера, полный зал. = It was in eighty-three. Opening night, a full house.
+C: А надо вам сказать, что Отелло у нас был человек рассеянный. = Now I should tell you that our Othello was an absent-minded man.
+M: И-и-и? = A-a-and?
+C: Не торопи. Так вот. Выходит он душить Дездемону… = Don't rush me. So. Out he comes to strangle Desdemona…
+^C: И вот стою я в будке, а он молчит. = And there I am in my box, and he says nothing.
+T: Забыл текст? = He'd forgotten his lines?
+C: Начисто! Я ему шепчу: «Молилась ли ты на ночь?» = Completely! I whisper to him, "Have you said your prayers tonight?"
+C: А он наклоняется и громко, на весь зал: «Кто?» = And he bends down and says, loudly, to the whole house: "Who?"
+V: Не может быть! = No!
+C: Дальше — больше. Дездемона садится на кровати и говорит: «Я! Я молилась!» = It gets better. Desdemona sits up in bed and says, "Me! I did!"
+^T: И чем кончилось? = And how did it end?
+C: А тем, что он её простил. Единственный раз за всю историю театра. = It ended with him forgiving her. The only time in the history of the theatre.
+? What was Othello's problem? = He'd forgotten his lines / He was late / He'd lost his voice
+? What made that evening unique? = Desdemona survived / Nobody came / The prompter played Othello
++ Надо вам сказать, что… = I should tell you that … | Slips in the background without stopping the story.
++ Так вот. = So. | Brings everyone back after a digression. Then a tiny pause.
++ И вот стою я… = And there I am, standing … | Verb before the person, present tense. The room lights go down.
++ Дальше — больше. = It gets better. | Or worse. Announces that this wasn't yet the peak.
++ Короче говоря… = To cut a long story short … | Use it when you see someone looking at the kettle.
+! The verb walks on first | "Я стою" is information. "Стою я" is theatre. Russian storytelling turns the order round: "выходит он", "говорит она мне", "сижу я, значит, дома". Add the present tense for the big scene and save the strangest word for the very end of the sentence. The end is where Russian keeps its punch.
+g И вот {стою я|я стою стоя|стоя я} на сцене и ничего не помню. = And there I am on stage and I can't remember a thing. | Verb first, present tense: стою я.
+g {Так вот|Вот так|Так как}, звонит он мне в полночь… = So, he calls me at midnight… | "Так вот" returns to the story. "Вот так" is "like this".
+g {Короче говоря|Короткий разговор|Коротко говорю}, мы опоздали. = To cut a long story short, we were late. | A fixed phrase: короче говоря.
+s Open a scene like a storyteller: there you are, sitting at home, and suddenly there's a knock at the door. = Сижу я дома, и вдруг стук в дверь / И вот сижу я дома, и вдруг стучат в дверь / Сижу я дома, и вдруг стучат в дверь / Сижу я, значит, дома, и вдруг стук в дверь
+s You've wandered off. Bring everyone back: So, he opens the door… = Так вот, открывает он дверь… / Так вот. Открывает он дверь / Так вот, он открывает дверь / Так вот, открывает он дверь, и…
+I: Алекс, твоя очередь! Как ты в Выборг ездил? = Alex, your turn! How was your trip to Vyborg?
+> (Set the scene) Надо вам сказать, что поездов я тогда боялся. Так вот… ~ Background, weakness, "так вот". The candles have leaned in. / Я ездил в Выборг. Было хорошо. ~ And the audience went home. / Короче говоря, я вернулся. ~ You've started at the end.
+M: Боялся! А дальше? = Afraid! And then?
+> (Verb first, present tense: there you are on the platform, two trains) И вот стою я на платформе, а поездов — два! ~ Verb, person, place, and the surprise as the very last word. / И вот я стоял на платформе, и там было два поезда. ~ All correct. All flat. / На платформе были люди. ~ Hm. And?
+V: И ты сел не в тот! = And you got on the wrong one!
+> (She's jumped ahead. Raise the stakes.) Дальше — больше. Сажусь — а там свадьба! ~ You let her guess and then beat it. / Да. ~ You gave her the punchline and kept nothing. / Не перебивай! ~ In this kitchen, interruptions are applause.
+C: Свадьба в электричке! И что они? = A wedding on a local train! And what did they do?
+> (Land it, with the best word last) А они кричат: «Наконец-то! Фотограф!» ~ The last word turns everything over. Nina Pavlovna is wiping her eyes. / Они подумали, что я фотограф, и закричали. ~ You explained the joke before telling it. / Ничего. Доехал. ~ You lit the fuse and put it out.
+C: Браво. Вот здесь я бы даже не подсказывала. = Bravo. Right there I wouldn't even have needed to prompt.
+t You are Nina Pavlovna, a retired prompter, hosting a storytelling evening by candlelight. Use "вы". It's Alex's turn. Give short prompts if the story sags ("а погода?", "и тут?"), groan if the ending comes too early, and tell one brief story yourself. | Set the scene with a detail / Use the present tense for the key moment / Digress and come back with "так вот" / End on the strongest word
+
+# c1-08 | Я рядом | Be with someone who is grieving | svecha
+can Offer condolences, listen and avoid empty words
+scene Boris Arkadyevich has had a telegram. They still exist. His friend from the ship, Misha, has died in Murmansk.
+R: Миши больше нет. = Misha's gone.
+T: Борис Аркадьевич… Мне очень жаль. = Boris Arkadyevich… I'm so sorry.
+R: Мы с ним одиннадцать лет в одной каюте. = He and I shared a cabin for eleven years.
+^T: Каким он был? = What was he like?
+R: Шумным. Ужасно шумным. Пел во сне. = Loud. Terribly loud. He sang in his sleep.
+T: В одной каюте с вами? = In the same cabin as you?
+R: Одиннадцать лет. Я его чуть не убил. Раз сорок. = Eleven years. I nearly killed him. Some forty times.
+T: … = …
+R: А теперь вот тихо. Я ведь всю жизнь просил тишины. = And now it's quiet. All my life I asked for silence, you know.
+^T: Хотите, я просто посижу с вами? = Would you like me just to sit with you?
+R: Посидите. Только не говорите, что время лечит. = Do. Just don't tell me that time heals.
+T: Не скажу. = I won't.
+? What does Boris not want to hear? = That time heals / That Misha sang / That it's quiet
+? What does Alex ask about Misha? = What he was like / What he died of / How old he was
++ Примите мои соболезнования. = Please accept my condolences. | Formal, for colleagues and people you don't know well. Among friends, "мне очень жаль".
++ Каким он был? = What was he like? | It gives the person back for a moment, instead of the death.
++ Хотите, я просто посижу с вами? = Would you like me just to sit with you? | An offer that asks for nothing back.
++ Не знаю, что сказать. = I don't know what to say. | Honest, and better than anything clever.
++ Светлая ему память. = May his memory be bright. | A traditional phrase for the dead. For a woman: "светлая ей память".
+! Fewer words, nearer chair | Avoid "держись" on its own (hang in there), "все там будем" (we'll all end up there) and "время лечит". They close the conversation for the comfort of the one who says them. Say the name. Ask what the person was like. Bring something hot. "Я завтра зайду" is worth more than "если что, звони", because then nobody has to ask.
+g Примите мои {соболезнования|соболезнование|соболезную}. = Please accept my condolences. | Always plural.
+g {Каким|Какой|Как} он был? = What was he like? | With "был" the quality takes "-им": каким.
+g {Светлая|Светлый|Светло} ему память. = May his memory be bright. | "Память" is feminine: светлая.
+s Offer just to sit with a friend. = Хочешь, я просто посижу с тобой? / Хочешь, я посижу с тобой? / Хочешь, я просто с тобой посижу? / Хотите, я просто посижу с вами?
+s Tell a colleague formally that you offer your condolences. = Примите мои соболезнования / Примите мои искренние соболезнования / Прошу принять мои соболезнования / Приношу вам свои соболезнования
+C: Алекс, я слышала про Мишу. Как там Боря? = Alex, I heard about Misha. How's Borya?
+> (Say how he is, without decorating it) Сидит. Молчит. Рассказал, как Миша пел во сне. ~ Three small facts, and she can see him. / Нормально, держится. ~ That's what people say so as not to be asked any more. / Плохо! Идите к нему! ~ Give her the picture. She'll decide.
+C: Он пел у нас на Новый год. В семьдесят пятом. Окна дрожали. = He sang here on New Year's Eve. In seventy-five. The windows shook.
+> (Ask about him) Каким вы его запомнили? ~ You gave her a memory to hold instead of a loss. / А от чего он умер? ~ Curiosity has its hour. This isn't it. / Время лечит. ~ Boris asked you for one thing.
+C: Счастливым. Может, зайти к Боре? Я не знаю, что говорить. = Happy. Should I look in on Borya, perhaps? I don't know what to say.
+> (Reassure her: she needn't say anything) А ничего и не нужно говорить. Просто посидите. ~ You took a stone off her. / Скажите: «Держись!» ~ That's the one word that leaves him alone with it. / Лучше не ходите. ~ She's one of the few who also heard Misha sing.
+C: Просто посидеть… Мы пятьдесят лет просто сидим. Через стенку. = Just sit… We've been just sitting for fifty years. With a wall between us.
+> (Say little, and mean it) Тогда постучите. Три коротких. ~ He told you what it means. You gave it to her in three words. / Тогда поговорите наконец о письме! ~ Not today. Today is Misha's. / Стенка тонкая. ~ Quite. She's looking at you, waiting for the rest.
+C: Чай готов… Откуда вы… Ладно. Поставлю чайник. = Tea's ready… How do you… Never mind. I'll put the kettle on.
+t You are Boris Arkadyevich, 76. Your oldest friend, Misha, has died. Use "вы". You hate empty phrases, and you answer them with "угу". Real questions about Misha make you talk, and even laugh once. | Offer condolences without a cliché / Ask what Misha was like / Stand a silence or name it / Offer one concrete thing you'll do
+
+# c1-09 | Начну издалека | Speak in public | mikrofon
+can Open, structure and close a talk, and handle questions
+scene The city library, evening. Your talk is called "One corridor, a hundred and forty years". Forty people, and Gleb in the back row with popcorn.
+^T: Добрый вечер. Начну издалека: с запаха лука. = Good evening. I'll begin a long way off: with the smell of onions.
+T: Именно так, по словам жильцов, пахло счастье в пятьдесят шестом. = That, according to the residents, is what happiness smelled of in fifty-six.
+T: Сегодня я хотел бы остановиться на трёх вещах. = Today I'd like to dwell on three things.
+T: Первое: как коридор стал улицей. Второе: кто на ней жил. = First: how a corridor became a street. Second: who lived on it.
+T: И третье, самое важное: что мы потеряем, если закроем эту дверь. = And third, most important: what we'll lose if we close this door.
+Y(Слушательница): Простите, а вы сами там живёте? = Excuse me, do you live there yourself?
+^T: Хороший вопрос. Да, и поэтому прошу мне не верить на слово. = Good question. Yes, and that's why I ask you not to take my word for it.
+T: Верьте письмам. Лена, следующий слайд, пожалуйста. = Trust the letters. Lena, next slide, please.
+X(Глеб): А как быть с надписью «Цой жив»? = And what about the words "Tsoi lives"?
+T: К этому вопросу мы с коллегой вернёмся за супом. = My colleague and I will return to that question over soup.
+T: Подводя итог: дом — это не стены, а то, что через них слышно. = To sum up: a house isn't its walls, but what you can hear through them.
+? How does Alex handle the question about living there? = Admits it and points to other evidence / Denies it / Ignores it
+? What does Alex do with Gleb's question? = Puts it off with a joke / Answers for ten minutes / Asks him to leave
++ Начну издалека. = I'll begin a long way off. | Promises a detour worth taking.
++ Я хотел бы остановиться на… = I'd like to dwell on … | "Stop at" a point, i.e. speak about it properly. A woman: "я хотела бы".
++ Хороший вопрос. = Good question. | Praise and a second to think, all in one.
++ Не верьте мне на слово. = Don't take my word for it. | Then show the evidence.
++ Подводя итог… = To sum up … | Wakes the last row. After it, one sentence, two at most.
+! An onion, three points, one sentence | Start with something people can smell. Then say how many points there are, because listeners relax when they can count. Finish with a sentence short enough to be repeated on the way to the cloakroom. If you don't know an answer: "не готов ответить, но выясню" (I can't answer that now, but I'll find out). Nobody has ever been booed for that.
+g Я хотел бы {остановиться|остановить|стоять} на трёх вопросах. = I'd like to dwell on three questions. | "Остановиться на": to dwell on.
+g {Подводя|Подведя к|Подводный} итог, скажу одно. = To sum up, I'll say just one thing. | "Подводить итог": подводя итог.
+g Не верьте мне {на слово|в слово|слову}. = Don't take my word for it. | A fixed phrase: верить на слово.
+s Open a talk: good evening, you'd like to dwell on two things. = Добрый вечер. Я хотел бы остановиться на двух вещах / Добрый вечер! Сегодня я хотел бы остановиться на двух вещах / Добрый вечер. Я хотела бы остановиться на двух вещах / Добрый вечер. Сегодня я хотела бы остановиться на двух вещах
+s You don't know the answer. Say you're not ready to answer, but you'll find out. = Не готов ответить, но выясню / Не готова ответить, но выясню / Я не готов ответить, но выясню / Сейчас не готов ответить, но выясню
+Y(Ведущая): А теперь слово Алексу. Прошу. = And now over to Alex. Please.
+> (Begin with something they can hear) Начну издалека: со звука. Три коротких стука в стену. ~ A sound, a secret, and forty people leaning forward. / Здравствуйте. Я немного волнуюсь. ~ Human, but now they'll watch your hands. / Подводя итог… ~ That's the end of the talk!
+X(Слушатель): Можно вопрос? Сколько всё это будет стоить городу? = May I ask a question? How much will all this cost the city?
+> (Honest: you don't have the figure, you'll find out) Хороший вопрос. Точной цифры у меня нет, но я выясню и напишу вам. ~ Praise, honesty, a promise with an address. / Нисколько! ~ There's an accountant in the third row. / Это неважно. ~ It's important to him, and now to everyone.
+Y(Слушательница): А не слишком ли вы идеализируете коммуналки? Моя мама там плакала. = Aren't you idealising communal flats rather? My mother used to cry in hers.
+> (Take her seriously) Спасибо, что сказали. Это тоже часть истории, и я хотел бы её записать. ~ You didn't defend yourself. You made the story bigger, with her mother in it. / Наши жильцы не плакали. ~ You don't know that. And hers did. / К этому мы вернёмся. ~ Fine for Gleb. Not for a mother's tears.
+Y(Ведущая): У нас две минуты. = We have two minutes.
+> (Sum it up in one sentence) Подводя итог: дом жив, пока в нём есть кому постучать. ~ Short enough for the cloakroom. Somebody has just repeated it under their breath. / Подводя итог: во-первых, во-вторых, в-третьих… ~ The coats are already on. / Ой, я не успел про третье! ~ They'd never have known.
+X(Глеб): Браво! Но про надпись я не забыл. = Bravo! But I haven't forgotten about the graffiti.
+t You are the audience at a public talk by Alex about an old communal flat. Play three different people in turn: a friendly pensioner, a sceptical accountant and a woman whose mother suffered in a kommunalka. Use "вы". Ask one question at a time. | Open with something concrete / Announce your points / Answer a hostile question with respect / Close in one memorable sentence
+
+# c1-10 | Как говорится… | Proverbs, quotes and shared memory | libro
+can Recognise and use sayings, finish them halfway and twist them
+scene The 8th of March. The men have cooked. Everyone is quoting something, and nobody finishes a sentence.
+R: Ну, как говорится, первый блин… = Well, as they say, the first pancake…
+M: Комом! Второй, Борис Аркадьевич, тоже. = …is a lump! So is the second, Boris Arkadyevich.
+^T: А почему никто не договаривает до конца? = Why does nobody finish the saying?
+V: А зачем? Все знают. Это как пароль. = Why bother? Everyone knows. It's like a password.
+C: В гостях хорошо… = It's nice to be a guest…
+T: …а дома лучше! Это я знаю. = …but it's better at home! I know that one.
+C: Смотрите-ка! Наш человек. = Well, look at that! One of us.
+I: У нас в Казани говорят: гость сел — хозяин не стой. = In Kazan we say: when the guest sits down, the host doesn't stand.
+M: Это ты сейчас придумал. = You've just made that up.
+I: Как говорится, не пойман — не вор! = As they say, not caught, not a thief!
+^T: Семь раз отмерь — один раз отрежь. Это про архитекторов. = Measure seven times, cut once. That's about architects.
+R: Это про торт. Алекс, режьте уже. = That's about the cake. Alex, cut it, will you.
+? Why do the characters leave sayings unfinished? = Because everyone knows the rest / Because they've forgotten them / Because it's impolite to finish
+? What does Timur probably do? = Invents a proverb / Quotes his professor / Corrects Kostya
++ Как говорится… = As they say … | Announces a quotation, or an invention that would like to be one.
++ Первый блин комом. = The first pancake's always a lump. | For every first attempt that went wrong. Comfort with butter.
++ В гостях хорошо, а дома лучше. = It's nice to be a guest, but home is better. | Sighed on your own doorstep, shoes in hand.
++ Семь раз отмерь, один раз отрежь. = Measure seven times, cut once. | Usually only the first half is said, with a raised finger.
++ Утро вечера мудренее. = The morning is wiser than the evening. | From fairy tales. In modern life: don't send that email tonight.
+! Half a proverb is a handshake | Say the first half and look up. If the other person finishes it, you've recognised each other. Films work the same way: people quote comedies from the seventies without naming them. If you don't know the line, ask "это откуда?" and somebody will be happy for the rest of the evening. And twisting a saying is allowed as soon as people know you know the original.
+g Первый блин {комом|комок|ком}. = The first pancake's always a lump. | "As a lump": комом.
+g В гостях хорошо, а дома {лучше|хорошее|больше}. = It's nice to be a guest, but home is better. | "Better": лучше.
+g Утро вечера {мудренее|мудрое|мудрец}. = The morning is wiser than the evening. | An old comparative: мудренее.
+s A friend's first cake has collapsed. Comfort them with a saying. = Первый блин комом / Ничего, первый блин комом / Не расстраивайся, первый блин комом / Как говорится, первый блин комом
+s Somebody wants to decide everything at midnight. Suggest the morning. = Утро вечера мудренее / Давай завтра, утро вечера мудренее / Как говорится, утро вечера мудренее / Утро вечера мудренее, давай спать
+M: Алекс, продаю машину и покупаю лодку! Сегодня же! = Alex, I'm selling the car and buying a boat! This very day!
+> (Raise a finger. Half a saying is enough.) Костя… Семь раз отмерь… ~ And stop. He's heard the scissors. / Костя, семь раз отрежь, один раз отмерь! ~ That way round you have a lot of small pieces and no boat. / Костя, это глупо. ~ Maybe so. The proverb would have said it for you, with love.
+M: Да знаю я, знаю! Но как говорится, кто не рискует… = I know, I know! But as they say, he who takes no risks…
+> (Finish his: "…doesn't drink champagne") …тот не пьёт шампанского! ~ Password accepted. He's beaming. / …тот живёт долго. ~ A lovely twist! He's laughing, though he'd have liked the original first. / Кто не рискует? ~ He held out his hand for a handshake and you asked for his passport.
+M: Вот! А если лодка утонет? = There! And what if the boat sinks?
+> (Comfort him in advance) Ну, первый блин комом. ~ A pancake on the water. Perfect. / Тогда ты утонешь. ~ And the atmosphere with you. / В гостях хорошо. ~ A fine saying, looking for its occasion.
+M: Уговорил. Подумаю до завтра. = You've talked me round. I'll think it over till tomorrow.
+> (Seal it with the wisest one) И правильно. Утро вечера мудренее. ~ Fairy-tale wisdom at half past ten. He's going to bed. / И правильно. Вечер утра мудренее. ~ The other way round! Though on some mornings… / Завтра ты опять захочешь лодку. ~ True. But now he wants it tonight.
+M: Это откуда? Из сказки? Мама так говорила. = Where's that from? A fairy tale? My mum used to say it.
+t You are Boris Arkadyevich, 76, walking library of proverbs and film quotes. Use "вы". You begin sayings and expect Alex to finish them. You use one in the wrong situation on purpose, to see if Alex notices. | Finish a saying he begins / Use one that fits the situation / Ask where a quote comes from / Twist a proverb with a wink
+
+# c1-cp | Открытие выставки | The staircase becomes a museum | vystavka
+can Speak in public and take hard questions / Read hints and answer what's meant / Hold back in delicate moments / Handle register, irony and proverbs with ease / Tell a story that people pass on
+scene Opening night on the staircase. A hundred guests between the ground floor and the attic. By the third landing there's a glass case with one closed envelope. No text this time.
+Y(Ольга Сергеевна): Дамы и господа, эту выставку сделали не специалисты, а соседи. = Ladies and gentlemen, this exhibition was made not by specialists but by neighbours.
+X(Глеб): Между прочим, один специалист три недели мыл перила. = One specialist, incidentally, spent three weeks washing the banisters.
+Y(Ольга Сергеевна): И Глеб Андреевич, конечно. = And Gleb Andreevich, of course.
+C: Алекс, а почему конверт закрыт? Все спрашивают. = Alex, why's the envelope closed? Everyone's asking.
+T: Потому что письмо не моё. Там написано: «Экспонат ждёт ответа». = Because the letter isn't mine. The sign says, "This exhibit is awaiting a reply."
+R: Долго он у вас ждать будет. = It'll be waiting a long time.
+C: Это мы ещё посмотрим, Борис Аркадьевич. = We'll see about that, Boris Arkadyevich.
+? What does the sign beside the envelope say? = The exhibit is awaiting a reply / Do not touch / The author is unknown
+? Who washed the banisters? = Gleb / Kostya / Olga Sergeevna
+? What does Nina Pavlovna's last line hint at? = A reply may be on its way / She wants to leave / She's cross with Alex
+Y(Критик): Мило. Очень… душевно. = Nice. Very… heartfelt.
+> (He means: sweet, but not serious. Name it with a smile.) «Душевно» — это у критиков похвала или приговор? ~ You heard the pause, and asked about it instead of defending yourself. / Спасибо большое! ~ You bowed to a slap. / Вы ничего не понимаете! ~ Now he has his headline.
+Y(Критик): Туше. Но где здесь, простите, концепция? = Touché. But where, forgive me, is the concept here?
+> (One clear sentence) Мы оставили то, о чём кто-то может рассказать. ~ That's a concept. He wrote it down, slightly annoyed. / Концепция находится в стадии рассмотрения. ~ Funny! Only the clerk from window seven laughed. / Её нет, просто красиво. ~ You had one. You defended it against Gleb for weeks.
+Y(Старушка): Деточка, я тут жила до войны. Вот здесь. Здесь была наша дверь. = My dear, I lived here before the war. Right here. Here was our door.
+> (No speech now. One open question.) Расскажите, как это было. ~ You put down your glass. The critic has stopped writing. / Как интересно! Глеб, снимай! ~ She's telling you about her door, and you're calling for a camera. / Правда? А по плану двери тут не было. ~ The plan is wrong. She isn't.
+Y(Старушка): Мама ставила на порог молоко для кошки. Больше ничего не помню. = Mum used to put milk on the threshold for the cat. I don't remember anything else.
+> (Honour it) Спасибо вам. Можно, мы поставим здесь блюдце? ~ A saucer. No sentence could have said it better. / Не страшно, память уже не та. ~ You meant to comfort her and took something away. / Примите мои соболезнования. ~ Right words, wrong moment. She brought you something alive.
+M: Алекс, речь! Все ждут! А микрофон, это… как говорится… = Alex, a speech! Everyone's waiting! And the microphone, er… as they say…
+> (It's broken. Take it lightly.) …первый блин комом! Ничего, у меня голос. ~ You finished his sentence and saved his evening. / Костя, я же говорил! ~ Yes, you did. A hundred people didn't need to know. / Без микрофона не буду. ~ An old staircase carries every whisper.
+Y(Ольга Сергеевна): Тише, пожалуйста! Слово Алексу. = Quiet, please! Over to Alex.
+> (One story, one closing line) Начну с молока. Полчаса назад я узнал, что здесь была дверь. Спасибо, что открыли её снова. ~ You threw away your notes and gave them her door. Somewhere on the third landing, someone's knocking. Three short ones. / Хочу остановиться на четырнадцати пунктах. ~ A hundred people, and the pies are getting cold. / Спасибо всем, буфет наверху! ~ Kostya cheers. Everyone else was waiting for something more.
+C: Вот теперь — буфет. Боря, дайте мне руку. = Now for the buffet. Borya, give me your hand.
+t You are guests at an exhibition opening on a staircase in St Petersburg: a condescending critic, an elderly woman who once lived here, and Arkhipov, who unexpectedly liked it. Play them one after another. Use "вы". | Answer veiled criticism with charm / Ask the old lady something open and leave her room / Find out what Arkhipov really wants / Say two or three sentences that close the evening

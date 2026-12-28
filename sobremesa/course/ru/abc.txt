@@ -1,0 +1,85 @@
+% The alphabet | Алфавит | Thirty-three letters in six small steps. Most people can read their first street signs within an hour.
+
+# 1 | Old friends | These five look and sound the way you expect.
+А а | a as in father | мама = mum
+К к | k as in key | кот = cat
+М м | m as in map | метро = metro
+О о | o as in more when stressed, and a short a when it isn't | окно = window
+Т т | t as in table | такт = tact
+r мама = mum / cat / dad
+r атом = atom / autumn / a tome
+r комок = lump / comic / clock
+
+# 2 | False friends | They look familiar and mean to fool you. Learn these seven and half the alphabet opens up.
+В в | v as in vase, never b | вода = water
+Н н | n as in no, never h | нос = nose
+Р р | a rolled r, never p | ресторан = restaurant
+С с | s as in sun, never k | сахар = sugar
+У у | oo as in moon, never y | утро = morning
+Х х | the ch in Scottish loch, never x | хор = choir
+Е е | ye as in yes | нет = no
+r ресторан = restaurant / pectopah / registrar
+r метро = metro / meter / matron
+r Москва = Moscow / mosque / mascot
+r театр = theatre / teapot / tear
+r сахар = sugar / caxap / sack
+r ананас = pineapple / banana / nanny
+
+# 3 | New shapes, easy sounds | You know all of these sounds already. Only the drawings are new.
+Б б | b as in book | банан = banana
+Г г | g as in go | город = city
+Д д | d as in day | дом = house
+З з | z as in zoo | зонт = umbrella
+И и | ee as in meet | икра = caviar
+Й й | y as in boy | музей = museum
+Л л | l as in lamp | лимон = lemon
+П п | p as in park | парк = park
+Ф ф | f as in film | кафе = café
+Э э | e as in met | это = this is
+r банан = banana / cabin / ban
+r паспорт = passport / past port / pasta
+r такси = taxi / tactic / cook
+r телефон = telephone / television / elephant
+r музей = museum / music / mosaic
+r аэропорт = airport / aeroplane / export
+r спорт = sport / spirit / support
+
+# 4 | The hushers | Five letters for the sounds of steam, slippers and secrets.
+Ж ж | the s in pleasure | журнал = magazine
+Ц ц | ts as in cats | центр = centre
+Ч ч | ch as in cheese | чай = tea
+Ш ш | sh as in shop, a little darker | шапка = hat
+Щ щ | a long, soft sh, as in "fresh sheets" | борщ = borscht
+r чай = tea / chair / hay
+r шоколад = chocolate / school / cold
+r пицца = pizza / pencil / piece
+r борщ = borscht / board / bosh
+r машина = car / machine gun / mission
+r журнал = magazine / journey / jungle
+
+# 5 | Vowels with a running start | Three of these begin with a quick y. The fourth, ы, is the famous one: say "ee" and pull your tongue back.
+Ё ё | yo as in yoghurt, always stressed | ёлка = fir tree
+Ю ю | you | юмор = humour
+Я я | ya as in yard | яблоко = apple
+Ы ы | between ee and oo, far back in the mouth | сыр = cheese
+r юмор = humour / rumour / tumour
+r сыр = cheese / sir / syrup
+r яблоко = apple / table / block
+r йогурт = yoghurt / court / yurt
+
+# 6 | Two letters with no sound | They change their neighbours and keep quiet themselves.
+Ь ь | the soft sign: makes the consonant before it soft, as if a tiny y were hiding in it | соль = salt
+Ъ ъ | the hard sign: a short stop between two parts of a word | подъезд = entrance to a building
+r фильм = film / film star / file
+r альбом = album / elbow / alibi
+r соль = salt / sole / sun
+
+# 7 | Read the street | Capital letters, real signs. You're outside now.
+r МЕТРО = Metro / Theatre / Exit
+r АПТЕКА = Pharmacy / Apartment / Bakery
+r ВЫХОД = Exit / Entrance / Closed
+r ВХОД = Entrance / Exit / Toilet
+r КАССА = Ticket office / Coffee shop / Castle
+r КАФЕ = Café / Coffee / Cloakroom
+r МУЗЕЙ = Museum / Music shop / Mosque
+r ТУАЛЕТ = Toilet / Tourist office / Tunnel

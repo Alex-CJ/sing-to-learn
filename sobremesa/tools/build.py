@@ -20,14 +20,20 @@ Lesson format (one item per line):
 """
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-NAMES = {'C': 'Carmen', 'T': 'Alex', 'M': 'Mateo', 'V': 'Valeria', 'R': 'Ramiro', 'I': 'Inés'}
+CAST = {'es': {'C': 'Carmen', 'T': 'Alex', 'M': 'Mateo', 'V': 'Valeria', 'R': 'Ramiro', 'I': 'Inés'},
+        'ru': {'C': 'Нина Павловна', 'T': 'Алекс', 'M': 'Костя', 'V': 'Лена', 'R': 'Борис Аркадьевич', 'I': 'Тимур'}}
 LINE = re.compile(r'^(\^?)([CTMVRIXY])(?:\(([^)]+)\))?: (.*)$')
 
 def two(s, sep=' = '):
     a, b = s.split(sep, 1)
     return a.strip(), b.strip()
 
+def both(x):
+    """Работал(а) stands for two right answers, one for a man and one for a woman."""
+    return [x.replace('(а)', ''), x.replace('(а)', 'а').replace('шёла', 'шла')] if '(а)' in x else [x]
+
 def parse(path):
+    NAMES = CAST[path.parent.name]
     level, cur = None, None
     errs = []
     for n, raw in enumerate(path.read_text().splitlines(), 1):
@@ -40,7 +46,7 @@ def parse(path):
                 level = dict(id=a[0].lower(), code=a[0], name=a[1], local=a[2], blurb=a[3], lessons=[])
             elif s[0] == '#':
                 a = [x.strip() for x in s[1:].split(' | ')]
-                cur = dict(id=a[0], title=a[1], sub=a[2], art=a[3], can=[], scene='', dlg=[], q=[], ph=[], tip=None, gap=[], say=[], role=[], talk=None)
+                cur = dict(id=a[0], me=NAMES['T'], title=a[1], sub=a[2], art=a[3], can=[], scene='', dlg=[], q=[], ph=[], tip=None, gap=[], say=[], role=[], talk=None)
                 level['lessons'].append(cur)
             elif s.startswith('can '): cur['can'] = [x.strip() for x in s[4:].split(' / ')]
             elif s.startswith('scene '): cur['scene'] = s[6:]
@@ -59,7 +65,7 @@ def parse(path):
                 if len(o) != 3 or len(set(o)) != 3: bad('needs 3 different gap options')
                 cur['gap'].append(dict(pre=es[:m.start()], post=es[m.end():], o=o, en=en, why=why))
             elif s.startswith('s '):
-                p, r = two(s[2:]); cur['say'].append(dict(p=p, ans=[x.strip() for x in r.split(' / ')]))
+                p, r = two(s[2:]); cur['say'].append(dict(p=p, ans=[y for x in r.split(' / ') for y in both(x.strip())]))
             elif s[0] == '>':
                 m = re.match(r'> \((.+?)\) (.*)$', s)
                 o = [dict(zip(('es', 'fb'), two(x, ' ~ '))) for x in m.group(2).split(' / ')]
@@ -86,15 +92,71 @@ def parse(path):
         if not l['talk'] or not l['scene'] or not l['can']: errs.append(f"{l['id']}: missing talk/scene/can")
     return level, errs
 
+CYR = re.compile(r'[А-Яа-яЁё\u0301]+(?:[-, ]+[А-Яа-яЁё\u0301]+)*')
+def whole(g, o=None): return g['pre'] + (g['o'][0] if o is None else o) + g['post']
+def texts(l):
+    """Every stretch of Russian in a lesson: its own lines whole, and the words quoted inside English."""
+    own = [d['es'] for d in l['dlg']] + [p['es'] for p in l['ph']] + [whole(g, o) for g in l['gap'] for o in g['o']] + [a for s in l['say'] for a in s['ans']]
+    own += [r['es'] for r in l['role'] if 'es' in r] + [o['es'] for r in l['role'] for o in r.get('o', [])] + [l['title']]
+    rest = [l['scene'], l['sub'], *l['can'], *[p['note'] for p in l['ph']], *[g['why'] for g in l['gap']], *[o['fb'] for r in l['role'] for o in r.get('o', [])], *[s['p'] for s in l['say']]]
+    rest += [x for q in l['q'] for x in [q['q'], *q['o']]] + ([l['tip']['t'], l['tip']['x']] if l['tip'] else [])
+    return [t for t in own if CYR.search(t)] + [m for x in rest for m in CYR.findall(x)]
+
+def stressed(l, S):
+    """Swap in the texts that carry stress marks. Gaps are marked as whole sentences, then cut apart again."""
+    if not S: return l
+    get = lambda t: S.get(t, t)
+    mix = lambda t: CYR.sub(lambda m: get(m.group()), t)
+    def cut(t, a, b):
+        n, i, out = 0, 0, []
+        for c in t:
+            if c != '\u0301': n += 1
+            out.append((n - 1, c))
+        return [''.join(c for k, c in out if lo <= k < hi) for lo, hi in ((0, a), (a, b), (b, 9999))]
+    for d in l['dlg'] + [r for r in l['role'] if 'es' in r]: d['es'] = get(d['es'])
+    for p in l['ph']: p['es'], p['note'] = get(p['es']), mix(p['note'])
+    for g in l['gap']:
+        parts = [cut(get(whole(g, o)), len(g['pre']), len(g['pre']) + len(o)) for o in g['o']]
+        g['pre'], g['post'], g['o'], g['why'] = parts[0][0], parts[0][2], [p[1] for p in parts], mix(g['why'])
+    for s in l['say']: s['p'], s['ans'] = mix(s['p']), [get(a) for a in s['ans']]
+    for r in l['role']:
+        for o in r.get('o', []): o['es'], o['fb'] = get(o['es']), mix(o['fb'])
+    if l['tip']: l['tip'] = {k: mix(v) for k, v in l['tip'].items()}
+    for q in l['q']: q['q'], q['o'] = mix(q['q']), [mix(x) for x in q['o']]
+    l['title'], l['sub'], l['scene'] = get(l['title']), mix(l['sub']), mix(l['scene'])
+    return l
+
+def load_abc(lang):
+    """The alphabet primer, for languages that need one: letters with a sound and a word, then words to read."""
+    p = ROOT / 'course' / lang / 'abc.txt'
+    if not p.exists(): return None
+    out = None
+    for raw in p.read_text().splitlines():
+        s = raw.strip()
+        if not s: continue
+        a = [x.strip() for x in s[1:].split(' | ')]
+        if s[0] == '%': out = dict(title=a[0], local=a[1], blurb=a[2], groups=[])
+        elif s[0] == '#': out['groups'].append(dict(title=a[1], blurb=a[2], letters=[], read=[], texts=[]))
+        elif s.startswith('r '):
+            w, o = two(s[2:]); out['groups'][-1]['read'].append(dict(w=w, o=[x.strip() for x in o.split(' / ')])); out['groups'][-1]['texts'].append(w)
+        else:
+            l, snd, w = s.split(' | '); w, en = two(w)
+            out['groups'][-1]['letters'].append(dict(l=l.split(), s=snd, w=w, en=en)); out['groups'][-1]['texts'].append(w)
+    return out
+
+def marks(lang):
+    p = ROOT / 'course' / lang / 'stress.json'
+    return json.loads(p.read_text()) if p.exists() else {}
+
 def curly(x):
     """Typographic quotes everywhere a reader sees text."""
     if isinstance(x, dict): return {k: curly(v) for k, v in x.items()}
     if isinstance(x, list): return [curly(v) for v in x]
     if not isinstance(x, str): return x
-    x = re.sub(r'(^|[\s(¿¡—:])"', r'\1“', x); x = x.replace('"', '”')
+    x = re.sub(r'(^|[\s(¿¡—:/])"', r'\1“', x); x = x.replace('"', '”')
     x = re.sub(r"(^|[\s(])'(?=\w)", r'\1‘', x); return x.replace("'", '’')
 
-SPEAK = re.compile(r'[A-Za-zÁÉÍÓÚÑáéíóúñü]')
+SPEAK = re.compile(r'[A-Za-zÁÉÍÓÚÑáéíóúñüА-Яа-яЁё]')
 def clips(l):
     """Every sound a lesson needs, in order. Sets item['a'] to its clip number."""
     out, seen = [], {}
@@ -106,15 +168,15 @@ def clips(l):
     for d in l['dlg']: add(d, d['w'], d['n'], d['es'])
     for p in l['ph']: add(p, 'N', '', p['es'])
     for g in l['gap']: add(g, 'N', '', g['pre'] + g['o'][0] + g['post'])
-    for s in l['say']: add(s, 'T', 'Alex', s['ans'][0])
+    for s in l['say']: add(s, 'T', l['me'], s['ans'][0])
     for r in l['role']:
-        if 'o' in r: add(r, 'T', 'Alex', r['o'][0]['es'])
+        if 'o' in r: add(r, 'T', l['me'], r['o'][0]['es'])
         else: add(r, r['w'], r['n'], r['es'])
     return out
 
 def load(lang):
     levels, errs = [], []
-    for p in sorted((ROOT / 'course' / lang).glob('*.txt')):
+    for p in sorted((ROOT / 'course' / lang).glob('[abc][12].txt')):
         lv, e = parse(p); levels.append(lv); errs += e
     return levels, errs
 
@@ -123,14 +185,22 @@ if __name__ == '__main__':
     levels, errs = load(lang)
     if errs: print('\n'.join(errs)); sys.exit(1)
     out = ROOT / 'data' / lang; out.mkdir(parents=True, exist_ok=True)
-    outline, total = [], 0
+    outline, total, S = [], 0, marks(lang)
     for lv in levels:
         for l in lv['lessons']:
-            total += len(clips(l))
+            stressed(l, S); total += len(clips(l))
             idx = ROOT / 'audio' / lang / (l['id'] + '.json')
             l['clips'] = json.loads(idx.read_text()) if idx.exists() else []
         (out / (lv['id'] + '.json')).write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in lv['lessons']) + '\n]\n')
         outline.append({**{k: lv[k] for k in ('id', 'code', 'name', 'local', 'blurb')},
                         'lessons': [{k: l[k] for k in ('id', 'title', 'sub', 'art', 'can', 'cp')} for l in lv['lessons']]})
     (out / 'outline.json').write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in outline) + '\n]\n')
+    abc = load_abc(lang)
+    if abc:
+        idx, n = ROOT / 'audio' / lang / 'abc.json', 0
+        for g in abc['groups']:
+            del g['texts']
+            for x in g['letters'] + g['read']: x['w'] = S.get(x['w'], x['w']); x['a'] = n; n += 1
+        abc['clips'] = json.loads(idx.read_text()) if idx.exists() else []
+        (out / 'abc.json').write_text(json.dumps(curly(abc), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")
