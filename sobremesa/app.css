@@ -422,3 +422,20 @@ span#heard{flex:1 1 90px;font-weight:600;text-align:right;line-height:1.25}
 @media(min-width:901px){.tiles:has(li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.tiles:has(li:nth-child(3):last-child) a{grid-template-columns:92px minmax(0,1fr);padding:18px 16px}.tiles:has(li:nth-child(3):last-child) .digits{font-size:29px}}
 .chat+.opts{margin-top:22px}
 #player:focus{outline:none}
+
+/* Clues, sound pairs, three rounds and the page on how the course teaches */
+.clue{margin:0 0 14px;padding:13px 18px;border-radius:14px;background:var(--sel);font-weight:600;font-size:17px;text-wrap:pretty}.clue span{display:block;font-size:20px;margin-top:3px}
+.fix form{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}.fix input{flex:1 1 180px;min-width:0;min-height:44px;padding:8px 14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:inherit;font:inherit}.fix .own{display:block;color:var(--yes);font-weight:700}
+.act.calm .verdict b{color:inherit}
+.twins{font:400 34px/1.15 var(--display);margin-bottom:12px}.twins i{display:block;font-style:normal;padding-left:34px;opacity:.72}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two .opt{min-height:92px}.opts.two b{font-size:24px;line-height:1.25}
+.models .moves{list-style:none;padding:0;margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.models .moves li{margin:0;align-items:center}
+.laps{list-style:none;margin:20px auto 24px;padding:0;max-width:430px;display:grid;gap:10px}.laps li{display:grid;grid-template-columns:84px minmax(0,1fr) 62px;gap:12px;align-items:center;font-weight:600;text-align:left}.laps i{height:22px;border-radius:11px;background:var(--pink)}.laps b{text-align:right;font-variant-numeric:tabular-nums}
+.plan{margin:4px auto 22px;padding:18px 20px;max-width:520px;border-radius:16px;background:var(--tray)}.plan .turn{margin-top:0}.plan div{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.turnnow .bub{outline:3px dashed var(--pink);outline-offset:3px}
+.how{columns:2;column-gap:52px;margin-top:34px}.how article{break-inside:avoid;padding:0 0 38px}.how h2{font-size:25px;line-height:1.2;margin-bottom:8px;text-wrap:balance}.how p{text-wrap:pretty;margin-bottom:10px}
+.how .here{font-weight:600}.how a,.page .lead a{color:var(--pinkt);text-underline-offset:3px}.how .src{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:15.5px;margin:0}.how .src a{padding:6px 0}
+.limit{max-width:64ch;margin:0 0 12px;text-wrap:pretty}footer a{color:inherit;text-underline-offset:3px}
+@media(max-width:760px){.how{columns:1}.models .moves{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.opts.two .opt{padding:12px 14px}.opts.two b{font-size:21px}}
+.chat+.gap{margin-top:20px}

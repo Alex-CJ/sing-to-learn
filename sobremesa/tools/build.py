@@ -153,6 +153,15 @@ def load_numbers(lang):
         elif s.strip(): n, w = two(a[0]); sets[-1]['items'].append(dict(n=n, w=w, note=a[1] if len(a) > 1 else ''))
     return sets
 
+def load_pairs(lang):
+    """Words that differ in one sound: `@ id | title | how to make it`, then `word | meaning | word | meaning`."""
+    p, sets = ROOT / 'course' / lang / 'pairs.txt', []
+    for s in p.read_text().splitlines() if p.exists() else []:
+        a = [x.strip() for x in s.lstrip('@ ').split(' | ')]
+        if s.startswith('@'): sets.append(dict(id=a[0], title=a[1], how=a[2], items=[]))
+        elif s.strip(): sets[-1]['items'].append(dict(w=[a[0], a[2]], en=[a[1], a[3]]))
+    return sets
+
 def load_detours(lang):
     """Branching conversations, one per level, from detours.txt:
       % level, with a letter after the first one (a1, a1b) | title | English title | the situation
@@ -273,6 +282,13 @@ if __name__ == '__main__':
     sets, idx = load_numbers(lang), ROOT / 'audio' / lang / 'numbers.json'
     for a, x in enumerate(x for v in sets for x in v['items']): x['w'] = S.get(x['w'], x['w']); x['a'] = a
     (out / 'numbers.json').write_text(json.dumps(curly(dict(sets=sets, clips=[x[:2] for x in json.loads(idx.read_text())] if idx.exists() else [])), ensure_ascii=False, separators=(',', ':')) + '\n')
+    pairs, idx, rows = load_pairs(lang), ROOT / 'audio' / lang / 'pairs.json', []
+    if pairs and idx.exists():
+        rows = json.loads(idx.read_text())
+        for v in pairs:
+            for x in v['items']: x['a'] = [[n for n, r in enumerate(rows) if r[5] == v['id'] and r[3] == q and r[4] == x['w'][q]] for q in (0, 1)]  # one clip per voice, same order on both sides
+            v['items'] = [x for x in v['items'] if x['a'][0]]
+        (out / 'pairs.json').write_text(json.dumps(curly(dict(sets=[v for v in pairs if v['items']], clips=[r[:2] for r in rows])), ensure_ascii=False, separators=(',', ':')) + '\n')
     detours = load_detours(lang)
     for d in detours:
         detour_clips(d, S); idx = ROOT / 'audio' / lang / f"detour-{d['id']}.json"
