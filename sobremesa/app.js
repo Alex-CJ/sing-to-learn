@@ -384,7 +384,7 @@ const sounds = t => LANG === 'ru' ? `<i class="lat">${esc(soundsLike(t))}</i>` :
 const latMark = () => P.classList.toggle('lat-on', !!latOn());
 function bubble(d, l, hidden) {
   const me = d.w === 'T';
-  const e = h(`<div class="line${me ? ' me' : ''}"><span class="nm">${esc(d.n)}</span>${face(d.w, d.n)}<button class="bub">${hidden ? `<span class="wave" aria-label="Listen">${'<i></i>'.repeat(9)}</span>` : `<span lang="${LANG}">${esc(d.es)}</span>${sounds(d.es)}<small>${esc(d.en || '')}</small>`}</button></div>`);
+  const e = h(`<div class="line${me ? ' me' : ''}"><span class="nm">${esc(d.n)}</span>${face(d.w, d.n)}<button class="bub">${hidden ? `<span class="wave" aria-label="Listen">${'<i></i>'.repeat(9)}</span>` : `<span lang="${LANG}">${esc(d.es)}</span>${l.dlg ? sounds(d.es) : ''}<small>${esc(d.en || '')}</small>`}</button></div>`);
   const b = e.querySelector('.bub');
   e.play = async () => { b.classList.add('on'); const r = await clip(l, d.a, d.es); b.classList.remove('on'); return r; };
   b.onclick = () => {
