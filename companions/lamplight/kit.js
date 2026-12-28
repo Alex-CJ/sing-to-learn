@@ -39,5 +39,5 @@ const Clips = {
 };
 
 /* The other sites, listed in the footer. On claude.ai each site has its own address; anywhere else they sit in folders side by side. */
-const SITES = [['Sobremesa', 'a conversation course', '5YhauBhTNi78MG153RzHtQ', '../../sobremesa/'], ['Alibi', 'detective interviews', 'LbJQZjoee922E6F7XzMAq9', '../alibi/'], ['Terminus', 'endings', 'DtA4Cs6e9TzhuWyMNc7x4k', '../terminus/'], ['Moving In', 'follow instructions', '3ZupgGKiVAPKaAETUW9QUZ', '../moving/'], ['Lamplight', 'short stories', 'LAMPLIGHT_ID', '../lamplight/']];
+const SITES = [['Sobremesa', 'a conversation course', '5YhauBhTNi78MG153RzHtQ', '../../sobremesa/'], ['Alibi', 'detective interviews', 'LbJQZjoee922E6F7XzMAq9', '../alibi/'], ['Terminus', 'endings', 'DtA4Cs6e9TzhuWyMNc7x4k', '../terminus/'], ['Moving In', 'follow instructions', '3ZupgGKiVAPKaAETUW9QUZ', '../moving/'], ['Lamplight', 'short stories', '2WVThYzTncGdGSEkfwcKSs', '../lamplight/']];
 $('footer')?.insertAdjacentHTML('afterbegin', `<p class="sites">Also here: ${SITES.filter(s => s[0] !== document.title).map(s => `<a href="${/github\.io$|^localhost$/.test(location.hostname) ? s[3] : 'https://claude.ai/artifact/' + s[2]}" target="_blank" rel="noopener">${s[0]}</a> (${s[1]})`).join(', ')}.</p>`);
