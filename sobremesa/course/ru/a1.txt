@@ -128,7 +128,7 @@ T: Как интересно! Ты из Петербурга? = How interesting!
 ^V: Нет, я из Мурманска, но живу здесь. = No, I'm from Murmansk, but I live here.
 V: А почему ты учишь русский? = And why are you learning Russian?
 T: Я люблю старые дома. И борщ. = I love old houses. And borscht.
-V: Тогда ты приехал правильно. = Then you've come to the right place.
+V: Тогда ты приехал по адресу. = Then you've come to the right place.
 ? Where is Lena from? = Murmansk / Petersburg / Toronto
 ? What does Alex do? = Architect / Restorer / Museum guide
 + Откуда ты? = Where are you from? | To someone you call "вы" it's "откуда вы?". Answer with "я из…".
@@ -166,14 +166,14 @@ Y(Женщина): Нет, пять минут пешком. = No, five minutes 
 ^T: Значит, прямо, потом направо. = So, straight on, then right.
 Y(Женщина): Правильно. = That's right.
 T: Спасибо большое! = Thank you very much!
-Y(Женщина): Не за что. Счастливо! = Don't mention it. All the best!
+Y(Женщина): Не за что. Счастли́во! = Don't mention it. All the best!
 ? Which way do you turn? = Right / Left / You don't turn
 ? What is next to the metro? = A pharmacy / A museum / A bakery
 + Извините, где…? = Excuse me, where is …? | Add the place and you're done. There's no "is": где метро?, где туалет?
 + Идите прямо. = Go straight on. | "Идите" is on foot. In a taxi you'd hear "поезжайте".
 + Направо. = To the right. | To the left is "налево". Listen for the first letters: на-право, на-лево.
 + Это далеко? = Is it far? | The opposite is "близко" or "недалеко". Petersburg people walk a lot, so ask how many minutes.
-+ Не за что. = Don't mention it. | A friendly answer to "спасибо". You'll hear it more often than "пожалуйста". It sounds like "nye za shta".
++ Не за что. = Don't mention it. | A friendly answer to "спасибо". Among friends you'll hear it as often as "пожалуйста". It sounds like "nye za shta".
 ! Echo to check | Repeat the last important bit as a question: "Направо?" They'll confirm or correct you, and you've bought yourself three seconds to think.
 g Извините, {где|куда|кто} аптека? = Excuse me, where's the pharmacy? | "Где" asks where something is. "Куда" asks where to: куда ты идёшь?
 g Идите прямо, потом {налево|направо|прямо}. = Go straight, then left. | "Налево" is left, "направо" is right.
@@ -195,7 +195,7 @@ t You are a friendly passer-by in St Petersburg. Alex, a beginner in Russian, st
 can Ask prices, say how much you want and pay
 scene Vasileostrovsky market. Nina Pavlovna has given you a list and one rule: taste first, then buy.
 X(Продавец): Подходите, пробуйте! Что вам? = Come over, have a taste! What would you like?
-^T: Сколько стоят яблоки? = How much are the apples?
+^T: Сколько сто́ят яблоки? = How much are the apples?
 X(Продавец): Сто пятьдесят рублей килограмм. = A hundred and fifty roubles a kilo.
 T: А помидоры? = And the tomatoes?
 X(Продавец): Двести. Сладкие! Попробуйте. = Two hundred. Sweet ones! Try one.
@@ -207,19 +207,19 @@ T: Вот, пожалуйста. Можно картой? = Here you are. Can I 
 X(Продавец): Можно картой, можно наличными. = Card is fine, cash is fine.
 ? How much are the tomatoes per kilo? = 200 roubles / 150 roubles / 500 roubles
 ? What does Alex ask at the end? = Whether a card is OK / For a discount / For a bag
-+ Сколько стоит? = How much is it? | One thing: стоит. Several things: стоят.
++ Сколько стоит? = How much is it? | One thing: стоит. Several things: сто́ят.
 + Дайте, пожалуйста… = Give me … please. | It sounds blunt in English, but in a Russian shop it's perfectly polite.
 + Можно попробовать? = May I try it? | At a market, the answer is nearly always yes.
 + С вас пятьсот рублей. = That's five hundred roubles. | You'll hear this at every till: "from you, 500 roubles". Listen for the number.
 + Можно картой? = Can I pay by card? | The other option is "наличными", in cash.
 ! Numbers change the noun | After 2, 3 and 4 you'll hear one ending (два килограмма, три рубля), after 5 and up another (пять килограммов, пять рублей). People understand you whichever you use, so get the number right first and let the endings come later.
-g Сколько {стоят|стоит|стою} помидоры? = How much are the tomatoes? | Several tomatoes, so "стоят".
+g Сколько {сто́ят|стоит|стою} помидоры? = How much are the tomatoes? | Several tomatoes, so "сто́ят".
 g {Дайте|Дай мне|Даю}, пожалуйста, килограмм яблок. = Give me a kilo of apples, please. | "Дайте" is the polite form, for "вы". "Дай" is for friends.
 g Можно {картой|карта|карту}? = Can I pay by card? | "By card" is "картой". The ending does the work of "by".
-s Ask how much the apples cost. = Сколько стоят яблоки? / Почём яблоки? / Скажите, пожалуйста, сколько стоят яблоки?
+s Ask how much the apples cost. = Сколько сто́ят яблоки? / Почём яблоки? / Скажите, пожалуйста, сколько сто́ят яблоки?
 s Ask for a kilo of tomatoes, please. = Дайте, пожалуйста, килограмм помидоров / Килограмм помидоров, пожалуйста / Можно килограмм помидоров?
 Y(Продавщица): Здравствуйте! Что вам? = Hello! What would you like?
-> (Ask the price of the cucumbers) Здравствуйте! Сколько стоят огурцы? ~ Greeting, question, right verb for several things. / Здравствуйте! Сколько стоит огурцы? ~ Nearly. Several cucumbers need "стоят". / Здравствуйте! Я огурцы. ~ That's "I am cucumbers".
+> (Ask the price of the cucumbers) Здравствуйте! Сколько сто́ят огурцы? ~ Greeting, question, right verb for several things. / Здравствуйте! Сколько стоит огурцы? ~ Nearly. Several cucumbers need "сто́ят". / Здравствуйте! Я огурцы. ~ That's "I am cucumbers".
 Y(Продавщица): Сто двадцать. Свежие! = A hundred and twenty. Fresh ones!
 > (Ask to taste) Можно попробовать? ~ Nina Pavlovna would be proud. / Можно картой? ~ That's for paying. Taste first! / Сколько попробовать? ~ "Сколько" is how much. Permission is "можно".
 Y(Продавщица): Конечно! Ну как? = Of course! Well?
@@ -246,7 +246,7 @@ T: Какая красивая! = How beautiful she is!
 I: Это её рецепт. Сейчас попробуешь. = This is her recipe. You'll taste it in a minute.
 ? Who is Aliya? = Timur's sister / Timur's mother / Timur's girlfriend
 ? What does Alex's brother do? = He's a doctor / He's a student / He's an architect
-+ Это моя сестра. = This is my sister. | "Моя" goes with women, "мой" with men: мой брат. One "это" works for everybody.
++ Это моя сестра. = This is my sister. | "Моя" goes with feminine words, "мой" with masculine ones: мой брат, моя комната. One "это" works for everybody.
 + У меня есть брат. = I have a brother. | Russian says "at me there is". This is how you have anything.
 + Сколько ему лет? = How old is he? | For her: "сколько ей лет?". To you: "сколько тебе лет?".
 + Ему тридцать лет. = He's thirty. | "To him, thirty years." You don't have your age or be it, it's given to you.

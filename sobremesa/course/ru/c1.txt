@@ -164,7 +164,7 @@ X(Глеб): Отчасти — это как? = In part, meaning what?
 T: А что считать оригиналом? Дом жил и после восемьсот восьмидесятого. = Well, what counts as the original? The house went on living after 1880.
 X(Глеб): Надпись «Цой жив» — это, по-твоему, культурный слой? = So the words "Tsoi lives" are a cultural layer, in your opinion?
 ^T: Представь себе, да. Через сто лет её будут изучать. = Believe it or not, yes. In a hundred years people will study it.
-X(Глеб): Допустим. Но ведь так можно оправдать любую грязь! = Let's say so. But that way you can justify any kind of dirt!
+X(Глеб): Допустим. Но ведь так можно оправдать любую грязь! = Suppose so. But that way you can justify any kind of dirt!
 T: Справедливо. Поэтому нужен критерий. = Fair enough. That's why we need a criterion.
 X(Глеб): И какой же? = And what would that be?
 T: Оставляем то, о чём кто-то может рассказать. = We keep whatever someone can tell a story about.
@@ -175,7 +175,7 @@ X(Глеб): Идём. Я тебя за супом добью. = Let's go. I'll 
 ? How does the argument end? = They disagree and go to lunch / Gleb gives in / Olga Sergeevna decides
 + Соглашусь, но лишь отчасти. = I agree, but only in part. | "Лишь" is "only" in its good suit.
 + Справедливо. = Fair enough. | The shortest way to give someone a point.
-+ Допустим. Но… = Let's say so. But … | You accept it for one minute to see where it leads.
++ Допустим. Но… = Suppose so. But … | You accept it for one minute to see where it leads.
 + Представь себе, да. = Believe it or not, yes. | When someone thinks they've caught you with a rhetorical question.
 + Останемся каждый при своём мнении. = Let's agree to disagree. | "Each with their own opinion." Say it before the soup gets cold.
 ! Fight the idea, feed the person | Russians can argue loudly and share a cake straight after. What makes that work: "справедливо" when it is, "допустим" to try out the other view, and never "ты всегда…". If things heat up: "давай о деле" (let's stick to the matter). Someone who says "тут ты меня убедил" once an evening wins more than one argument.
@@ -228,7 +228,7 @@ Y(Чиновница): Вам необходимо обеспечить нали
 > (Find the hidden verb) То есть нужно принести справку. А где её берут? ~ Six words of stone became one verb, and a useful question. / У меня нет семьи. ~ The certificate exists anyway. Don't ask. / Я обеспечу. ~ What, exactly, and from where?
 Y(Чиновница): В окне номер семь. По вторникам. В порядке живой очереди. = At window seven. On Tuesdays. First come, first served.
 > (Pin down the deadline) А до какого числа её нужно предоставить? ~ "Предоставить", correctly used. She looked up. / А мёртвая очередь есть? ~ It's an old joke. She's heard it today. Twice. / Хорошо, во вторник. ~ Which Tuesday? The period "established by law" is ticking.
-Y(Чиновница): До десятого включительно. А вы откуда так хорошо говорите? = Up to and including the tenth. How come you speak so well?
+Y(Чиновница): До десятого включительно. А откуда вы так хорошо говорите по-русски? = Up to and including the tenth. How come you speak so well?
 > (A drop of officialese as a joke) Довожу до вашего сведения: меня учила вся квартира. ~ You turned her language into a present. The stamp came down like applause. / Из Канады. ~ True. But she asked how, and it was the first human question of the day. / Спасибо, до свидания. ~ Polite. And the door was open for once.
 Y(Чиновница): Давайте сюда вашу бумагу. Я сама отнесу. = Give me your paper. I'll take it over myself.
 t You are an official in a St Petersburg district office who speaks only in officialese: "в стадии рассмотрения", "обеспечить наличие", "в установленном порядке". Use "вы". If Alex translates you correctly into plain Russian, you become a little more human each time. | Translate one of her sentences into plain Russian / Ask for a concrete date and place / Use one official phrase correctly yourself / Win a human sentence from her
@@ -296,7 +296,7 @@ T: Не скажу. = I won't.
 + Светлая ему память. = May his memory be bright. | A traditional phrase for the dead. For a woman: "светлая ей память".
 ! Fewer words, nearer chair | Avoid "держись" on its own (hang in there), "все там будем" (we'll all end up there) and "время лечит". They close the conversation for the comfort of the one who says them. Say the name. Ask what the person was like. Bring something hot. "Я завтра зайду" is worth more than "если что, звони", because then nobody has to ask.
 g Примите мои {соболезнования|соболезнование|соболезную}. = Please accept my condolences. | Always plural.
-g {Каким|Какой|Как} он был? = What was he like? | With "был" the quality takes "-им": каким.
+g {Каким|Какому|Как} он был? = What was he like? | With "был" the quality usually takes "-им": каким.
 g {Светлая|Светлый|Светло} ему память. = May his memory be bright. | "Память" is feminine: светлая.
 s Offer just to sit with a friend. = Хочешь, я просто посижу с тобой? / Хочешь, я посижу с тобой? / Хочешь, я просто с тобой посижу? / Хотите, я просто посижу с вами?
 s Tell a colleague formally that you offer your condolences. = Примите мои соболезнования / Примите мои искренние соболезнования / Прошу принять мои соболезнования / Приношу вам свои соболезнования
@@ -307,7 +307,7 @@ C: Он пел у нас на Новый год. В семьдесят пято�
 C: Счастливым. Может, зайти к Боре? Я не знаю, что говорить. = Happy. Should I look in on Borya, perhaps? I don't know what to say.
 > (Reassure her: she needn't say anything) А ничего и не нужно говорить. Просто посидите. ~ You took a stone off her. / Скажите: «Держись!» ~ That's the one word that leaves him alone with it. / Лучше не ходите. ~ She's one of the few who also heard Misha sing.
 C: Просто посидеть… Мы пятьдесят лет просто сидим. Через стенку. = Just sit… We've been just sitting for fifty years. With a wall between us.
-> (Say little, and mean it) Тогда постучите. Три коротких. ~ He told you what it means. You gave it to her in three words. / Тогда поговорите наконец о письме! ~ Not today. Today is Misha's. / Стенка тонкая. ~ Quite. She's looking at you, waiting for the rest.
+> (Say little, and mean it) Тогда постучите. Три коротких. ~ He told you what it means. You gave it to her in four words. / Тогда поговорите наконец о письме! ~ Not today. Today is Misha's. / Стенка тонкая. ~ Quite. She's looking at you, waiting for the rest.
 C: Чай готов… Откуда вы… Ладно. Поставлю чайник. = Tea's ready… How do you… Never mind. I'll put the kettle on.
 t You are Boris Arkadyevich, 76. Your oldest friend, Misha, has died. Use "вы". You hate empty phrases, and you answer them with "угу". Real questions about Misha make you talk, and even laugh once. | Offer condolences without a cliché / Ask what Misha was like / Stand a silence or name it / Offer one concrete thing you'll do
 

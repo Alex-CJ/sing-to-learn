@@ -106,7 +106,7 @@ g Когда {следующий|следующая|следующие} поез
 s Buy two return tickets to Pushkin. = Два билета до Пушкина, туда и обратно, пожалуйста / Два билета до Пушкина туда и обратно / Пожалуйста, два билета до Пушкина, туда и обратно
 s Ask how long the journey to Moscow takes. = Сколько ехать до Москвы? / А сколько ехать до Москвы? / Сколько времени ехать до Москвы?
 Y(Кассир): Следующий! Слушаю вас. = Next! Go ahead.
-> (One ticket to Vyborg) Здравствуйте. Один билет до Выборга, пожалуйста. ~ Polite, complete, and the queue behind you is grateful. / Здравствуйте. Я билет до Выборга. ~ That says "I'm a ticket to Vyborg". / Где Выборг? ~ She sells tickets. Buy one and the train will show you.
+> (Another day, at the Finland Station. One ticket to Vyborg) Здравствуйте. Один билет до Выборга, пожалуйста. ~ Polite, complete, and the queue behind you is grateful. / Здравствуйте. Я билет до Выборга. ~ That says "I'm a ticket to Vyborg". / Где Выборг? ~ She sells tickets. Buy one and the train will show you.
 Y(Кассир): Туда и обратно? = Return?
 > (One way only) Нет, только туда. ~ Three small words, exactly right. / Нет, только обратно. ~ That's a ticket back from a place you're not in. / Да, туда. ~ "Да" says yes to a return.
 Y(Кассир): Пожалуйста. Поезд через восемь минут. = Here you are. The train's in eight minutes.
@@ -114,7 +114,7 @@ Y(Кассир): Пожалуйста. Поезд через восемь мин
 Y(Кассир): С пятого. Направо и вниз. = From five. Right and down.
 > (Echo it and run) С пятого, направо и вниз. Спасибо! ~ Repeating it takes a second. Going to the wrong platform takes your train. / С пятого, налево и вниз. Спасибо! ~ She said "направо", right. / А что значит «пять»? ~ You know this one!
 Y(Кассир): Бегите! Счастливого пути! = Run! Have a good journey!
-t You are a brisk ticket clerk at a St Petersburg railway station. Use "вы". Trains to Pavlovsk 80 roubles one way, 10:20 and 11:05, track 3; Vyborg 450 roubles, 10:45, track 5; Pushkin 80 roubles, every 20 minutes, track 3. | Buy the ticket you want / Find out when and where the train leaves / Ask how long the journey takes
+t You are a brisk ticket clerk at a St Petersburg railway station. Use "вы". Trains to Pavlovsk 80 roubles one way, 10:20 and 11:05, track 3; Vyritsa 200 roubles, 10:45, track 5; Pushkin 80 roubles, every 20 minutes, track 3. | Buy the ticket you want / Find out when and where the train leaves / Ask how long the journey takes
 
 # a2-04 | Оденься потеплее! | Weather, clothes and well-meant advice | valenki
 can Talk about the weather, say what you're wearing and take advice kindly
@@ -217,7 +217,7 @@ I: Все хотели. А стали архитекторами. = Everyone did
 + Правда? = Really? | It keeps a story going. "Правда" also means "truth".
 ! Used to, in one small verb | For habits and backgrounds in the past Russian uses the imperfective verb: папа играл, мы жили, я любил. It covers "played", "was playing" and "used to play". Words like каждый день, часто, всегда and обычно go with it.
 g В детстве я каждый день {играл|сыграл|играю} в футбол. = As a child I played football every day. | A habit in the past: играл. "Сыграл" is one finished game.
-g Когда я {была маленькой|была маленькая|есть маленькая}, я жила в деревне. = When I was little, I lived in a village. | After "была" the description takes "-ой": маленькой.
+g Когда я {была маленькой|была маленькую|есть маленькая}, я жила в деревне. = When I was little, I lived in a village. | After "была" the description usually takes "-ой": маленькой.
 g Я хотел стать {врачом|врач|врача}. = I wanted to become a doctor. | After "стать": врачом.
 s Say that as a child you lived in a small town. = В детстве я жил(а) в маленьком городе / Когда я был маленьким, я жил в маленьком городе / Когда я была маленькой, я жила в маленьком городе
 s Ask Timur what he wanted to be as a child. = Кем ты хотел стать в детстве? / А кем ты хотел стать в детстве? / Кем ты хотел быть в детстве? / Кем ты хотел стать, когда был маленьким?
@@ -376,7 +376,7 @@ g Эта комната {больше|более|большой}, чем моя.
 g Это {самый|самая|самое} старый дом на улице. = This is the oldest house in the street. | "Дом" is masculine: самый старый.
 g Чай {лучше|лучший|хорошее}, чем кофе. = Tea is better than coffee. | "Лучше" is better. "Лучший" is "the best", before a noun.
 s Ask the shop assistant if there's anything cheaper. = А есть подешевле? / Есть что-нибудь подешевле? / У вас есть подешевле? / А есть что-нибудь подешевле?
-s Say this jacket is warmer, but more expensive. = Эта куртка теплее, но дороже / Эта теплее, но дороже / Эта куртка теплее, зато дороже
+s Say this jacket is warmer, but more expensive. = Эта куртка теплее, но дороже / Эта теплее, но дороже / Эта куртка теплее, но и дороже
 X(Продавец): Добрый день! Что-нибудь подсказать? = Good afternoon! Can I help with anything?
 > (You're looking for winter boots) Да, я ищу зимние ботинки. ~ "Я ищу" is the shopper's key phrase. / Да, я зимние ботинки. ~ That says "I'm winter boots". / Да, где зима? ~ Outside. Tell him what you're looking for.
 X(Продавец): Вот эти самые популярные. Восемь тысяч. = These are the most popular. Eight thousand.
@@ -406,7 +406,7 @@ V: Смотри, гриб! Красивый какой, красный. Возь
 V: Ой. Нельзя, конечно. Это мухомор. А ты в детстве собирал грибы? = Oh. No, of course not. It's a fly agaric. Did you pick mushrooms as a child?
 > (No, but you fished with your grandad every summer) Нет, но каждое лето мы с дедушкой ловили рыбу. ~ A habit in the past, perfectly put. / Нет, но каждое лето мы с дедушкой поймаем рыбу. ~ "Поймаем" is the future: we'll catch. / Нет, я не гриб. ~ She didn't ask if you were a mushroom.
 Y(Тамара): Алекс, что с вами? Вы хромаете! = Alex, what's the matter? You're limping!
-> (Your foot hurts) У меня болит нога. ~ Three words and she's running for the first aid box. / У меня болят нога. ~ One foot: "болит". / Моя нога не работает. ~ She'll laugh. For pain, it's "болит".
+> (Your foot hurts) У меня болит нога. ~ Four words and she's running for the first aid box. / У меня болят нога. ~ One foot: "болит". / Моя нога не работает. ~ She'll laugh. For pain, it's "болит".
 Y(Тамара): Садитесь скорее. Давно болит? = Sit down quickly. Has it hurt for long?
 > (An hour. It's already better.) Час. Но мне уже лучше. ~ An answer, and you calmed her down. / Час. Но я уже лучший. ~ That says "but I'm already the best". / С детства. ~ "Since childhood"? You walked fine this morning.
 M: Алекс! Поднимайся ко мне, помоги с крышей! = Alex! Come up here, help me with the roof!

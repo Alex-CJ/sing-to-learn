@@ -1,0 +1,347 @@
+a1-01
+Hello! My name is Alex.
+Nice to meet you, Nina Pavlovna.
+Yes, with pleasure.
+Thank you very much!
+a1-02
+Good morning! What is there?
+Could I have pancakes, please?
+Tea without sugar, please.
+Very tasty, thank you!
+a1-03
+Sorry, I don’t understand. Slower, please.
+What does “комната” mean?
+Ah, I see! Good, thank you.
+Yes, but I only play a little.
+a1-04
+I’m from Canada, from Toronto. And you?
+I’m an architect. And you?
+How interesting!
+No, I live here, next to the kitchen.
+a1-05
+Yes, excuse me, where is there a pharmacy here?
+Straight on, then left?
+Is it far?
+Thank you very much!
+a1-06
+Hello! How much are the cucumbers?
+Can I try one?
+Very tasty! Give me a kilo, please.
+No, thank you, that’s all. Can I pay by card?
+a1-07
+Yes, here. This is my brother.
+He’s thirty.
+No, just a brother. And how old is your sister?
+How beautiful she is!
+a1-08
+Nothing. Why?
+Let’s! What time?
+Good. And where shall we meet?
+Great. Saturday, eleven o’clock, at the entrance.
+a1-09
+Yes, very much! I like old houses.
+The weather… not so much.
+Yes, I love it. And you?
+How interesting! Why?
+a1-10
+Good, but I’m very tired.
+I worked in the morning, and then I was at the museum.
+No, with Lena. And what did you do?
+Wow! Well done!
+a1-cp
+I’m from Canada, from Toronto. Are you from Petersburg?
+Yes, I have a brother. He’s thirty.
+With sour cream, please.
+Sorry, I don’t understand. What does “балаган” mean?
+Ah, I see! I like it very much.
+No, thank you. It was very tasty!
+Let’s! What time?
+Agreed. Ten o’clock, at the entrance.
+a2-01
+The light in my room isn’t working.
+Yes, I changed it, but it didn’t help.
+Sorry, what does “пробки” mean?
+Ah, I see. Can you show me?
+a2-02
+I feel ill. My throat hurts.
+Since yesterday.
+Thank you. I already have some tablets.
+A little.
+a2-03
+Hello. One ticket to Vyborg, please.
+No, just one way.
+Oh! And which platform is it from?
+From five, right and down. Thank you!
+a2-04
+Thank you, I’ll be careful.
+No, I don’t have any gloves.
+Wow! But what about you?
+Thank you very much! They’re so warm!
+a2-05
+Oh, sorry! I didn’t know it wasn’t allowed.
+Is it OK with headphones?
+Some friends are coming on Friday. Is that all right?
+Three. And only until eleven.
+a2-06
+No, in a small town by a lake.
+Every summer my grandfather and I used to fish.
+Really? Was it cold?
+And what did you want to be?
+a2-07
+Bread and vegetables. I can buy fruit too.
+They say it’ll be sunny.
+All right, I’ll bring it. What time do we set off?
+Oh. Will you wake me up?
+a2-08
+I think it’s the market.
+The station is in three stops.
+No, no, please sit down!
+This is my stop! Can I get past?
+a2-09
+Congratulations, Kostya!
+Here, this is for you. Chocolate!
+I wish you luck and green lights!
+To you, Kostya!
+a2-10
+Yes, I’m looking for winter boots.
+Too expensive. Do you have anything cheaper?
+Can I try them on? Size forty-three.
+No, they’re very comfortable. I’ll take them.
+a2-cp
+Wait. Can you eat one like that?
+No, but every summer my grandfather and I used to fish.
+My leg hurts.
+An hour. But I already feel better.
+I can’t, my leg hurts. Let me make the tea!
+Kostya! What time is the train back?
+Tamara Ilyinichna, I wish you good health and a dry roof! To you!
+b1-01
+You won’t believe it! I’m walking along the embankment today…
+And suddenly a dog jumps into the water!
+At first I shouted, and then I went in after it.
+In the end it climbed out by itself, and I was the one who fell in!
+b1-02
+What happened? Tell me!
+With a rooster?! You don’t say!
+It can’t be! And what did people do?
+That’s crazy! And how did it all end?
+b1-03
+Excuse me, I left my umbrella inside. Could you have a look?
+Black, with a wooden handle.
+Could I look myself? It’ll take a minute.
+Thank you so much, you’ve really helped me out!
+b1-04
+In my opinion, with jam.
+You’re right about that, but in the morning I like something sweet.
+Hm, I hadn’t thought of that.
+Almost. Let’s have meat first, and then jam!
+b1-05
+It was me. Please forgive me, Nina Pavlovna.
+It’s my fault. I should have been more careful.
+No, not just a cup. I understand.
+Can I show it to Lena? Maybe she can glue it.
+b1-06
+No. It looks like a letter.
+Judging by the stamp, the seventies.
+Unlikely. He was at sea then.
+I can’t, it’s someone else’s letter.
+b1-07
+Congratulations! And what do you want yourself?
+In your place I’d finish my studies first.
+It’s worth asking. What if they’ll wait?
+All the more reason to stay with us!
+b1-08
+Hello! I’m calling about the ad, about the flat with a view.
+Sorry, I can’t hear you well. From what date?
+Got it, from the first of May. And when can I see it?
+Yes, that suits me. Can you give me the address? I’m writing it down.
+b1-09
+She said she’d come on Saturday.
+She asked if you’re eating well.
+I said you’re eating very well.
+Yes, she asked you to call her back this evening.
+b1-10
+Lena, I can see it. Are you upset?
+I only told Timur. But you’re right, I shouldn’t have.
+I understand. I’m sorry, I didn’t mean to hurt you.
+It won’t happen again. I promise.
+b1-cp
+I think it’s too early to panic. We need to find everything out first.
+In your place I’d call them today.
+All right. “Hello, I’m calling about the notice on the door.”
+Sorry, I can’t hear you well. Could you repeat the time?
+She said the meeting is on Tuesday at seven.
+Boris Arkadyevich, it hurts to hear that. I’m on your side.
+No harm done. Let’s think about what to do instead.
+b2-01
+The thing is, they’re planning to sell our building, and nobody asked the residents.
+There was one. But the problem is that no meeting was ever held.
+Because of that people are afraid and won’t sign anything.
+We want you to call a residents’ meeting.
+b2-02
+Wow! And which way are you leaning?
+…on the other hand, your home is here.
+Maybe it’s not about the city, but about the project?
+What if you suggest that you work for them from here?
+b2-03
+It’s not about the money, it’s about the area.
+We’re ready to discuss it, if you give us written guarantees.
+I believe you. But everyone will feel calmer with it on paper.
+Tomorrow won’t work. Let’s say in a week, on the sixteenth.
+b2-04
+I’m probably just in a good mood.
+Timur, it isn’t my secret.
+And what if it were your secret?
+Don’t even ask. Tell me what you’ve got in the oven instead.
+b2-05
+If I hadn’t called about the ad, I wouldn’t be here.
+I regret that I rarely call my brother.
+You’re right. And you? Maybe it isn’t too late for you to ask, either?
+Letters sometimes take a very long time.
+b2-06
+Last year we saved a block that they wanted to pull down.
+I spent six months going from flat to flat, writing down what matters to people.
+Then it’s too soon. I’ll come back. Tea usually helps.
+And what range did you have in mind?
+b2-07
+I wouldn’t put it like that. It’s more that I just write things down.
+Because I live here. In other words, it’s my home.
+“Battle” is a big word. We want negotiations.
+May I clarify? We’re not demanding, we’re proposing.
+b2-08
+Yes, they’re coming for dinner.
+For you, madam, a special roast.
+Cheese pancakes. At least, that was the plan.
+Is that irony or the truth?
+b2-09
+Yes. I booked a quiet room, and there’s a wedding below us.
+I’m happy for them. But it doesn’t work for me: I have a train at six tomorrow.
+I understand. And what exactly can you offer?
+I’m afraid that’s not enough. Please call the manager.
+b2-10
+Kostya, sit down. The news isn’t very good.
+Unfortunately not. I’m really sorry.
+They said you have a strong voice, but in a choir you have to listen to the others.
+Exactly. Do you want to sit for a bit and have some tea?
+b2-cp
+On the one hand, the terms have got better. On the other, you kept quiet about the courtyard.
+You’ve misunderstood me. I’m not against hotels, I’m for the courtyard.
+Request number forty-two seventeen. The repairman will come tomorrow between nine and eleven.
+Kostya, but we want people to stay!
+We’re ready to negotiate, provided the courtyard stays shared.
+Thank you for coming. We expect an answer by the sixteenth.
+c1-01
+It’s a great honour. Thank you for your trust, Olga Sergeevna.
+You’re right, it’s a delicate point. If you don’t mind, let Gleb Andreevich do the valuation.
+It depends who with. With older people only “вы”.
+They probably feel it’s warmer that way.
+c1-02
+But Kostya forgot his keys, didn’t he?
+Exactly. Everyone was saying so!
+But you were at the theatre. Not alone, I hear?
+Of course. Neighbours have to go to the theatre, after all.
+c1-03
+You worked…
+And what was that like, three months without a voice?
+And whose hand would you recognise even now?
+If you don’t want to, don’t answer.
+c1-04
+In principle… And what gets in the way in practice?
+What if it isn’t a hall, but a staircase? Two weeks would be enough for us.
+Of course. Can I call you on Wednesday?
+I understand. Thank you for telling me.
+c1-05
+Fair enough. But don’t they need memory as well?
+Suppose so. And who will hear it, if you don’t tell it?
+Then don’t. It’s your right, and the staircase will wait.
+I’m learning from you. A draw?
+c1-06
+And in plain words: has anyone read it yet?
+So I need to bring a certificate. And where do you get one?
+And by what date does it have to be submitted?
+I hereby inform you: the whole flat taught me.
+c1-07
+I should tell you that I was afraid of trains back then. So…
+And there I am on the platform, and there are two trains!
+It gets better. I get on, and there’s a wedding in there!
+And they shout: “At last! The photographer!”
+c1-08
+He’s sitting there. Not talking. He told me how Misha used to sing in his sleep.
+How do you remember him?
+You don’t need to say anything. Just sit with him.
+Then knock. Three short ones.
+c1-09
+I’ll start from far away: with a sound. Three short knocks on a wall.
+Good question. I don’t have the exact figure, but I’ll find out and write to you.
+Thank you for telling me. That’s part of the story too, and I’d like to write it down.
+To sum up: a house is alive as long as there’s someone in it to knock.
+c1-10
+Kostya… Measure seven times…
+…doesn’t drink champagne!
+Well, the first pancake’s always a mess.
+Quite right. Things look clearer in the morning.
+c1-cp
+“Heartfelt”: from critics, is that praise or a verdict?
+We kept the things that somebody can tell a story about.
+Tell me how it was.
+Thank you. May we put a saucer here?
+…the first pancake’s always a mess! Never mind, I’ve got a voice.
+I’ll start with the milk. Half an hour ago I found out there used to be a door here. Thank you for opening it again.
+c2-01
+I spent three hours persuading him. I didn’t manage it.
+Well… I let it slip.
+He didn’t tell tales. Just a few slips of the tongue.
+Just don’t talk yourselves into divorcing the institute!
+c2-02
+Two architects meet…
+One says: “I built a house.” The other: “And?”
+“It stands.” “How much?” “It’s standing, and that’ll do.”
+Coming from you, Boris Arkadyevich, that’s an Oscar.
+c2-03
+Always. That’s his whole vibe.
+How can I explain it to you… Tested by time.
+Ask Aliya. I think she meant to say “железно”.
+I don’t think you need me any more.
+c2-04
+I have the honour to report, sir: the same is lying under the cat.
+Don’t take it for telling tales, but it was His Grace Marquis himself.
+The offended party chooses the weapons. Marquis chooses sour cream.
+And with that I take my leave: the borscht is getting cold.
+c2-05
+That hurt you. How exactly did he say it?
+That’s hurtful. I don’t want to take sides, but let’s hear him out.
+Lena, he meant that without you the building has no face.
+Almost. Say that to her again, in just those words. And I’ll go for coffee.
+c2-06
+I will, if you tell me what it is. Where does that word come from?
+We just say “файл”. But your word is prettier.
+Really. And it lies next to the white loaf.
+Come on, my treat. Your way or our way, a shawarma is a shawarma.
+c2-07
+“Years went by.” You can hear the silence between the words.
+One doesn’t rule out the other. Separation is silence.
+Slowly. And I’d pause after “годы”.
+But the poem has a last verse as well.
+c2-08
+Dear guests! Look at this cake: it’s held up by a word of honour too.
+On the contrary! What two people build together stands the firmest.
+Advice… Now what was I saying? Ah, yes: the cake. Don’t cut it alone!
+In a word: may you always have something to mend together. Gorko!
+c2-09
+Tell me straight: are you scared?
+And what happens after?
+Timur, you matter to me. Even with an undercooked pie.
+Thank you for being here. Shall I put the kettle on?
+c2-10
+I’ve got everything, Nina Pavlovna. Even the hat. In June.
+They won’t make it as far as the lift. Thank you. For everything.
+To the devil!
+Then knock.
+I’ll be back. You still owe me a game, Boris Arkadyevich.
+c2-cp
+I nearly let it slip. Let’s say the letter arrived.
+It’s not about the tie. I’ll knock.
+You look handsome. And she’s waiting.
+Three short ones, and we go out.
+I’ll start from far away. I came here with one word: “hello”.
+Many. But three are enough: thank you for opening.

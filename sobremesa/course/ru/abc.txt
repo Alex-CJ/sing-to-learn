@@ -69,7 +69,7 @@ r йогурт = yoghurt / court / yurt
 
 # 6 | Two letters with no sound | They change their neighbours and keep quiet themselves.
 Ь ь | the soft sign: makes the consonant before it soft, as if a tiny y were hiding in it | соль = salt
-Ъ ъ | the hard sign: a short stop between two parts of a word | подъезд = entrance to a building
+Ъ ъ | the hard sign: keeps the consonant before it hard, so the next vowel starts with a clear y | подъезд = entrance to a building
 r фильм = film / film star / file
 r альбом = album / elbow / alibi
 r соль = salt / sole / sun

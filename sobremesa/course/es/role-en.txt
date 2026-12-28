@@ -1,0 +1,348 @@
+a1-01
+Good afternoon. I’m Alex.
+Nice to meet you, doña Carmen.
+Yes, thank you. A glass of water, please.
+Yes, please.
+a1-02
+Good morning. What is there to eat?
+For me, the tacos.
+Is it very spicy?
+No, thank you. The bill, please.
+a1-03
+Sorry, I don’t understand. Slower, please.
+What does “cuarto” mean?
+Ah! Yes, I like it a lot.
+Yes, but I speak little Spanish.
+a1-04
+I’m from Canada, from Toronto. And you?
+I’m a photographer. And you?
+How cool!
+Yes, I live here upstairs, with doña Carmen.
+a1-05
+Yes, excuse me, where is there a pharmacy?
+Straight on and to the right?
+Is it far?
+Thank you very much, how kind!
+a1-06
+Good morning. How much are the tomatoes?
+I’ll take half a kilo, please.
+Mmm, delicious!
+That’s all, thanks. How much is it?
+a1-07
+Yes, look. This is my family.
+He’s my brother Sam. He’s thirty.
+He’s great fun and a really good person.
+Yes, a lot. Do you miss your sister?
+a1-08
+I’d love to! What time?
+Shall we meet at half past four?
+At the metro entrance.
+So, half past four at the metro. See you!
+a1-09
+Mmm! I like it a lot.
+Yes, I love them.
+Me neither.
+Thanks, but I don’t eat much spicy food.
+a1-10
+Fine, but I’m very hungry.
+Around one.
+And what time do you eat?
+Yes, please. How delicious!
+a1-cp
+I’m from Canada, from Toronto. Are you from Puebla?
+Yes, I have a brother. He’s thirty.
+For me, the mole, please.
+Sorry, don Ramiro, I don’t understand. What does “relajo” mean?
+Ah! Yes, I love it.
+No, thank you, I’m fine like this. It’s delicious!
+Yes, I’d love to. What time?
+Deal. Ten o’clock at the entrance.
+a2-01
+Yes, I went out to dinner with Valeria.
+To a seafood place. I loved it.
+Some shrimp tacos. They were incredibly spicy!
+That’s great! What time did you go to bed?
+a2-02
+My stomach hurts a lot.
+Since last night.
+Street tacos. About eight.
+Every six hours, with food?
+a2-03
+Hey, can I ask you a favour?
+Could you take me to the airport on Friday?
+Oh, don’t worry. I’ll get a taxi.
+Perfect! I owe you one.
+a2-04
+Good evening. I’ve lost a backpack.
+I think I left it at the entrance.
+It’s blue, medium-sized, and it has a camera inside.
+No, mine is smaller.
+a2-05
+Oh, I’d love to, but I can’t today!
+The thing is, I have to get up at five tomorrow.
+I really can’t, but how about Saturday?
+I promise! Have fun.
+a2-06
+I lived in a small house, near a lake.
+I used to skate on the lake with my brother.
+A bit, but it was great fun.
+And how was it? Did you like it?
+a2-07
+Not yet. What do you recommend?
+Which one is less spicy?
+Perfect, I’d like it without chicken, please.
+Even better, thank you!
+a2-08
+Good morning. Is Mr Salas in?
+From Alex Moreau.
+Yes, please. Could he call me this afternoon?
+Sorry, you cut out. Can you repeat that for me?
+a2-09
+The modem turns on, but it doesn’t work.
+Yes, I’ve already restarted it several times.
+Is there no way to do it today?
+I really appreciate it. Would you like a coffee?
+a2-10
+Not yet. I’m going to do it tonight.
+Why not one in the centre? It’s closer to everything.
+A bit, but there are four of us.
+I’ll bring them.
+a2-cp
+Good afternoon. I have a booking for today, under the name Alex Moreau.
+We’re going to be late. Our car broke down.
+Is there no way you could wait for us a little?
+Thank you so much! You’re very kind.
+It was running fine and suddenly it stopped.
+Which one do you recommend?
+We’d love to, but they’re waiting for us at the hotel.
+I can’t believe it! Thank you so much.
+b1-01
+Oh, you’re not going to believe this.
+I was on the metro, half asleep, when a man got on with a rooster.
+Very much alive. And suddenly the doors closed and the rooster got loose.
+In the end we were all chasing the rooster as far as Pantitlán.
+b1-02
+No way! And what did he want?
+Three years? That’s rough!
+Wow! And how are you?
+No wonder there are twenty loaves on the table.
+b1-03
+Ugh, that’s hard. And how do you feel about it?
+If I were you, I’d tell her exactly that.
+What if you offer her help finding a job?
+The worst that can happen is she says no.
+b1-04
+I hope it goes really well.
+I’m glad you’re trying.
+Of course. What time do you want me to get there?
+I’ll tell her. Get some rest!
+b1-05
+It’s true that prices went up, but I don’t think it’s only because of that.
+Maybe it’s also because they hardly build any cheap housing.
+You’re right about that. It’s very sad.
+I’d start by talking to the neighbours.
+b1-06
+I’ve been working in restaurants for four years.
+Not a manager as such, but I’ve run teams of ten people.
+First I listen to each one separately and then I sit them down to talk.
+Yes. What do you like most about working here?
+b1-07
+You’re right. I owe you an apology.
+I know. I should have asked you.
+I’ll delete it right now. Is there anything else I can do?
+Thank you for telling me.
+b1-08
+My boss drives me up the wall.
+It makes me furious that she changes everything at the last minute.
+No, I’m embarrassed to.
+Yes: “It gets really difficult for me when the plans change.”
+b1-09
+I like it. And how would we serve seven courses with two people?
+That’s it! And doña Carmen could make the dessert.
+I have an idea: let her choose the theme.
+Then we eat it ourselves. The worst that can happen is leftover mole.
+b1-10
+She asked me if a letter had arrived.
+She told me no, but she looked worried.
+That’s what they say, but I’m not sure.
+If I were you, I’d ask her directly.
+b1-cp
+I’d heard a rumour. I should have told you. I’m sorry.
+And how do you feel?
+No wonder. It makes me very sad that they treat you like this.
+I see it differently, don Ramiro. We still have six months.
+What if we get all the neighbours together and ask for legal help?
+Could you ask her if she can help us?
+We’re not going to fight. And I really hope we can all stay.
+b2-01
+Yes. In short: they sold our building without offering it to us first.
+The contract says we tenants have first refusal to buy.
+So it depends on what the contract says?
+Here it is. The heart of the matter is on page four.
+b2-02
+And do you regret it?
+With what you knew then, it made sense.
+Honestly, I don’t know. I think I would have been scared.
+And we wouldn’t have you. Cheers!
+b2-03
+Oh, that’s over our budget. What options are there?
+And in colour, if we let you put your logo on it?
+How about we settle on three thousand and I pay you today?
+Deal. When would they be ready?
+b2-04
+Inés, I have to tell you something and it isn’t easy.
+They sold the building. We may have to leave in June.
+You’re right. I wanted you to hear it from me, and I took too long.
+You don’t have to say anything. I’m here.
+b2-05
+If you’ll allow me, I have a proposal.
+Let me finish the thought and I’ll listen to you right after.
+We’ll pay for them, as long as everyone helps put them up.
+It’s the last point, I promise. Back to the posters: shall we vote?
+b2-06
+That’s exactly why. You are the history of this house.
+Don’t talk to the camera. Tell me about the first mole.
+Imagine someone sees it and wants to come and try it.
+You see it first, and if you don’t like it, we’ll delete it.
+b2-07
+I appreciate it. Who is dealing with it?
+Which department do you mean, exactly?
+Could you tell me how many days that deadline is?
+So, if I understand correctly, Housing will reply before the twentieth.
+b2-08
+I can’t right now, don Lalo.
+I can’t today. Saturday morning, with pleasure.
+And I still do. That’s why I’m saying Saturday.
+At nine on the dot.
+b2-09
+Moving is possible, of course. But a neighbourhood doesn’t move in a box.
+That’s a good question. We tenants have paid for them, and we have the receipts.
+We may lose. What we can’t do is keep quiet.
+The meeting is on Saturday at six. We’ll have coffee waiting for you.
+b2-10
+Maybe. But what we’re asking is for a contract to be honoured.
+I understand it scares you. It scares me too.
+Then we both want the same thing: for you to stay.
+And what would you need in order to come to the meeting?
+b2-cp
+What exactly do you mean by “compensation”?
+So, if I understand correctly, we’d sign today without knowing how much.
+Maybe. Getting back to the point: why before Friday?
+I understand, don Lalo, and nobody is going to leave you alone with the wedding.
+Two things. First, sign nothing until Friday. And second, make an offer of our own.
+It won’t be easy. But the bank will lend to us, as long as we’re at least ten families.
+If doña Carmen hadn’t opened that door forty years ago, we wouldn’t be here today. Let’s vote.
+c1-01
+It has power. Perhaps a little grandiloquent, so to speak, for doña Carmen with her pot.
+Not entirely. Let’s say it’s a size too big for the people in the portraits.
+I’d go for something more homely. Something like “My rice is burning”.
+Coming from you, I’ll take that as a yes.
+c1-02
+Are you saying that for a particular reason?
+So it’s too long.
+Tell me straight, really. It’s more use to me.
+That does help. I’ll send it to you tomorrow.
+c1-03
+Thank you for seeing me. I would like to put a request to you.
+I understand. Nevertheless, the regulations provide for urgent cases.
+Article twelve, a copy of which I have here.
+I appreciate it. Could today’s date be put on record?
+c1-04
+It’s not that I got bored, it’s that the exhibition is keeping me awake.
+Not at all. More than annoy me, it made me think.
+It’s not about who’s right, it’s about it turning out well.
+Let’s see, show me. The thing is, I didn’t know how to bring it up either.
+c1-05
+I have all afternoon. How did she come to lend it?
+And she lent it anyway.
+The same one? So doña Carmen’s recipe…
+Not a word. But by the time the secret dies, someone should have it written down, right?
+c1-06
+The light bulb scene is perfect: the whole building is there in one paragraph.
+But I got lost in the legal part. Me, and I was there.
+What if doña Carmen explains it, the way she explained it to me?
+I’m not saying it to make life hard for you. This deserves to be read to the end.
+c1-07
+Mmm. You know what they say about the shrimp that falls asleep…
+Well, that’s funny, considering foam wasn’t your thing.
+And don Ramiro says nothing ventured, nothing gained.
+Go on, before the current takes it.
+c1-08
+“Mrs Elvira, thank you very much for the invitation. I’m so sorry, but I won’t be able to join you this Sunday.”
+“Hi Jorge: on Friday I’d need to leave at three. I’ll have everything ready before then. Is that OK with you?”
+“Hey, when are you dropping by with what you owe me? Love, your bank.”
+“Come on home, the soup’s getting cold.”
+c1-09
+While tradition matters, a place that doesn’t change turns into a museum.
+Even supposing everyone comes for that, why not give them both?
+However much you make fun of it, you ate three.
+And even so, you had seconds. And now I can tell the truth: I prefer the pot.
+c1-10
+Do you mean anyone in particular?
+It must be very tiring. Though your brother is one person, not “people”, right?
+Of course it does. What would you do, if it were up to you to decide how to help?
+Let’s leave it there, the flan’s getting cold.
+c1-cp
+I understand. Nevertheless, had we been notified in time, that would have been the price.
+I get the impression that you find it reasonable too.
+It’s not that we want publicity, it’s that nobody would answer our calls.
+That, sir, is the closest thing to a compliment ever heard at this table.
+In purely hypothetical terms, we would accept it, as long as it included repairing the roof.
+Certainly. Shall we put the roof on record while dessert is on its way?
+c2-01
+Perfect. The “E” looks very sure of itself.
+From the metro, barely at all.
+And cooking comes so easily to you.
+I’m joking, eh. I love it. You can tell you made it.
+c2-02
+A horse walks into a bar…
+And the barman says: “Why the long face?”
+Well, the horse laughed.
+I don’t know. What does he do?
+c2-03
+One moment. Valeria, what bothered you most?
+What I’m hearing is that it wasn’t the sentence, it was the surprise.
+So you wanted it to be a present, and it landed like a blow.
+What would you both need to put it behind you?
+c2-04
+Yes. I’m so sorry about don Ernesto.
+How hard.
+And is it true that he cheated?
+Your uncle told us. We’re playing in his honour on Thursday. Come, if you feel like it.
+c2-05
+Good evening. I haven’t prepared anything, so don’t have mercy on me, but do have patience.
+I got to know don Lalo fighting over a light bulb.
+It took me a while to see he wasn’t fighting for the light, but so nobody would climb the stairs in the dark.
+May you never lack someone to turn the light on for you. To the bride and groom!
+c2-06
+Here “de muerte” doesn’t sound like praise. We say it another way: “de rechupete”.
+“Ahorita” is an intention, not a time.
+Same word, two clocks.
+Well, I speak this table’s Spanish, che. That’s enough for me, parce.
+c2-07
+“Casero” is how it’s made. “De la casa” is whose it is.
+“Antigua” sounds like a museum. How about “receta de siempre”?
+Then “borrowed recipe”. Like the pot.
+Leave it alone. It’s fine as it is.
+c2-08
+Depends what we mean by “say”. Does keeping quiet count?
+Doña Carmen kept quiet about the letter for two weeks. Did she lie to us or look after us?
+Taken to the extreme, nobody would ever know anything, and everyone would be very well looked after.
+I have no answer to that. But I know she crossed it two weeks late.
+c2-09
+It’s more or less Regina’s “we’d have to see”.
+I’m going to tell him you want a rematch tomorrow. That’s what you meant, right?
+It has no translation. I told him it’s when there’s no food left and nobody gets up.
+Nothing. He poured himself another coffee and didn’t get up.
+c2-10
+You’re twenty-three? I was twenty-eight when I arrived!
+No. I’m from Toronto. But I live here.
+I didn’t understand either. Say “more slowly”. Everybody helps here.
+That’s Carmen. Come on, I’ll introduce you.
+c2-cp
+Not the subjunctive: that’s what you all did whenever you wished for something. The hard part is getting up from the table.
+It’s for wishes. “May it go well for you.” You already know it.
+Doña Carmen, shall I say it or will you?
+What I’m hearing, Mateo, is that she’ll miss you and that the mole is covered.
+Sobremesa. And it isn’t doing nothing: it’s what we did all year.
+To those who are here, to those who aren’t, and to whoever rings the bell tomorrow.

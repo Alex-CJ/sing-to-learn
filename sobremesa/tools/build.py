@@ -186,11 +186,18 @@ if __name__ == '__main__':
     if errs: print('\n'.join(errs)); sys.exit(1)
     out = ROOT / 'data' / lang; out.mkdir(parents=True, exist_ok=True)
     outline, total, S = [], 0, marks(lang)
+    said = {}  # what the learner's own role-play lines mean, from role-en.txt
+    for x in (ROOT / 'course' / lang / 'role-en.txt').read_text().splitlines():
+        if re.fullmatch(r'[abc][12]-(\d\d|cp)', x): said[x] = cur = []
+        elif x.strip(): cur.append(x.strip())
     for lv in levels:
         for l in lv['lessons']:
+            mine = [r for r in l['role'] if 'o' in r]
+            if len(mine) != len(said.get(l['id'], [])): sys.exit(f"role-en.txt: {l['id']} has {len(said.get(l['id'], []))} lines, the lesson has {len(mine)}")
+            for r, en in zip(mine, said[l['id']]): r['o'][0]['en'] = en
             stressed(l, S); total += len(clips(l))
             idx = ROOT / 'audio' / lang / (l['id'] + '.json')
-            l['clips'] = json.loads(idx.read_text()) if idx.exists() else []
+            l['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
         (out / (lv['id'] + '.json')).write_text('[\n' + ',\n'.join(json.dumps(curly(l), ensure_ascii=False, separators=(',', ':')) for l in lv['lessons']) + '\n]\n')
         outline.append({**{k: lv[k] for k in ('id', 'code', 'name', 'local', 'blurb')},
                         'lessons': [{k: l[k] for k in ('id', 'title', 'sub', 'art', 'can', 'cp')} for l in lv['lessons']]})
@@ -201,6 +208,6 @@ if __name__ == '__main__':
         for g in abc['groups']:
             del g['texts']
             for x in g['letters'] + g['read']: x['w'] = S.get(x['w'], x['w']); x['a'] = n; n += 1
-        abc['clips'] = json.loads(idx.read_text()) if idx.exists() else []
+        abc['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
         (out / 'abc.json').write_text(json.dumps(curly(abc), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")

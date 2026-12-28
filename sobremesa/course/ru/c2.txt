@@ -126,7 +126,7 @@ V: Чем вежливее, тем страшнее. Слушай дальше. 
 V: «Не сочтите за труд взглянуть на оную лично, буде сыщете время». = "Pray do not deem it a trouble to look at the same in person, should you find the time."
 T: «Оная» — это печь? = "The same" is the stove?
 V: Она самая. А «буде» — это «если». = The very one. And "буде" is "if".
-^T: То есть по-нашему: придите и почините, а то хуже будет. = So in our language: come and fix it, or else.
+^T: То есть по-нашему: придите и почини́те, а то хуже будет. = So in our language: come and fix it, or else.
 V: А вот конец: «Засим остаюсь вашим покорнейшим слугою». = And here's the end: "And so I remain your most humble servant."
 T: Красиво ругались. = They quarrelled beautifully.
 V: Попробуй так же ответить Косте про посуду. = Try answering Kostya about the washing-up like that.
@@ -285,7 +285,7 @@ T: Отвечу вопросом: когда вы в последний раз �
 Y(Ведущая): Хм. Сегодня. Он сказал: «Лифт сломан». = Hm. Today. He said, "The lift's broken."
 T: Вот видите. С этого всё и начинается. О чём бишь я? = There you are. That's how everything begins. Now where was I?
 Y(Ведущая): О соседях. = Neighbours.
-T: Да. Одним словом: чините лифты, но медленно. = Yes. In a word: mend the lifts, but slowly.
+T: Да. Одним словом: чини́те лифты, но медленно. = Yes. In a word: mend the lifts, but slowly.
 Y(Ведущая): И наш гость выбрался! Спасибо, Алекс! = And our guest has got out! Thank you, Alex!
 ? How does Alex recover after losing the thread? = Asks openly "where was I?" / Reads from notes / Starts singing
 ? What's the closing line? = Mend the lifts, but slowly / Always take the stairs / Lifts are dangerous
@@ -303,7 +303,7 @@ s You've lost the thread on stage. Rescue it with charm. = О чём бишь я
 M: Алекс! Моя сестра замуж выходит, а я тост забыл! Скажи что-нибудь! = Alex! My sister's getting married and I've forgotten my toast! Say something!
 > (Glass up, take what's in the room) Дорогие гости! Посмотрите на этот торт: он тоже держится на честном слове. ~ You saw the leaning cake and made it into marriage. The room is yours. / Э-э-э… ну… я не готовился… ~ They know. That's why it could have been wonderful. / Одним словом, поздравляю. ~ That's an ending. You still need a middle.
 Y(Невеста): Ой! Это плохо? = Oh! Is that bad?
-> (Turn it to the good) Наоборот! Второй год держится всё, что строили вдвоём. ~ "Наоборот!", and the architect's word of honour. / Да, может упасть. ~ The bride's mother has stood up. / Отвечу вопросом: а вы уверены? ~ At a wedding?!
+> (Turn it to the good) Наоборот! Крепче всего держится то, что строили вдвоём. ~ "Наоборот!", and the architect's word of honour. / Да, может упасть. ~ The bride's mother has stood up. / Отвечу вопросом: а вы уверены? ~ At a wedding?!
 X(Жених): А совет? Дайте совет! = And some advice? Give us some advice!
 > (You've lost the thread. Admit it with charm.) Совет… О чём бишь я? А, да: о торте. Не режьте в одиночку! ~ The blank became the best joke of the evening. / Совет… извините, я всё забыл. ~ Honest, but you left the bridegroom standing there. / Семь раз отмерь! ~ They've already cut. Listen to the room.
 M: Красиво! Закругляйся, горячее несут! = Lovely! Wrap it up, they're bringing the main course!
@@ -340,7 +340,7 @@ g Скажи {как есть|как еда|что ли есть}. = Tell me how
 s Tell Lena she's dear to you. = Ты мне дорога / Лена, ты мне дорога / Ты мне очень дорога / Знаешь, ты мне дорога
 s Say you were afraid to ask. = Мне было страшно спросить / Мне страшно было спросить / Я боялся спросить / Я боялась спросить
 I: Не спишь? Я тоже. Завтра госэкзамен. Последний. = Not asleep? Me neither. It's the state exam tomorrow. The last one.
-> (Ask how he is, really) Скажи как есть: страшно? ~ Three words, and he can put his cheerful face down. / Ты сдашь, ты же умный! ~ Kindly meant. But now he has to be clever as well as frightened. / Ложись спать! ~ His mother has already written that. Twice.
+> (Ask how he is, really) Скажи как есть: страшно? ~ Four words, and he can put his cheerful face down. / Ты сдашь, ты же умный! ~ Kindly meant. But now he has to be clever as well as frightened. / Ложись спать! ~ His mother has already written that. Twice.
 I: Страшно. Но не экзамен. А то, что потом. = Yes. But not the exam. What comes after.
 > (Stay there, no advice) А что потом? ~ You took his own word and opened it a little wider. / Потом работа, всё будет хорошо! ~ You painted over it before he'd shown you. / Не про экзамен… ну и ладно. ~ He'd just put his foot over the threshold.
 I: Я вернусь в Казань. А вы все здесь. Кто мне будет говорить, что пирог сырой? = I'll go back to Kazan. And you're all here. Who's going to tell me my pie's raw?

@@ -10,7 +10,7 @@ M: И вдруг вижу: на рельсах стоит гусь. = And sudden
 T: Кто стоит? Гусь?! = Who's standing? A goose?!
 M: Представляешь! Стоит и смотрит на меня. = Can you imagine! It's standing there looking at me.
 T: И что ты сделал? = And what did you do?
-M: Сначала позвонил в звонок. Ноль внимания. = First I rang the bell. Zero attention.
+M: Сначала посигналил. Ноль внимания. = First I sounded the bell. Zero attention.
 ^M: Потом вышел, а он как закричит! = Then I got out, and it suddenly started screaming!
 M: В итоге его забрала бабушка с третьего этажа. = In the end a granny from the third floor took it away.
 T: Это был её гусь? = Was it her goose?
@@ -59,7 +59,7 @@ I: Он говорит: «А вы кто?» = He says, "And who are you?"
 ? What did the professor say at the end? = "And who are you?" / "Well done!" / "Come back tomorrow"
 + Да ты что! = No way! | Pure surprise. Politely: "да что вы!".
 + Не может быть! = It can't be! | For news that seems impossible, good or bad.
-+ И что дальше? = And then what? | The best fuel for a story. "Ну и?" does the same job in two letters.
++ И что дальше? = And then what? | The best fuel for a story. "Ну и?" does the same job in two tiny words.
 + Ничего себе! = Wow! | Literally "nothing to oneself". Nobody knows why. Don't ask, just use it.
 + Ну ты даёшь! = You're unbelievable! | Half admiration, half "what have you done". For friends.
 ! Listening out loud | A Russian listener isn't silent. Every twenty seconds or so, drop a small sound: ага, да ты что, ну и?, ничего себе. Silence is read as boredom or disapproval. But one real question ("и что он поставил?") is worth five "wow"s.
@@ -140,7 +140,7 @@ R: Потому что это правда с семьдесят пятого г
 + Может быть, ты прав. = Maybe you're right. | To a woman: "ты права". To "вы": "вы правы".
 + Я об этом не подумал. = I hadn't thought of that. | The most disarming sentence in any debate.
 ! Yes, and then but | Russians enjoy a good argument about films, soup and history, and nobody has to win. Agree with one piece first ("музыка отличная", "тут ты права") and then add "но". "Ты не прав" on its own is direct but normal among friends. "Ерунда!" (rubbish) is for people who love you.
-g Я {согласна|согласно|соглашение} с тобой, сказала Лена. = "I agree with you," said Lena. | A woman: согласна.
+g «Я {согласна|согласно|соглашение} с тобой», — сказала Лена. = "I agree with you," said Lena. | A woman: согласна.
 g Мне {кажется|кажусь|казать}, это хорошая идея. = I think it's a good idea. | "It seems to me": мне кажется.
 g По-моему, фильм {длинноват|длинность|длиннота}. = I think the film's a bit long. | "-оват" is "a bit too": длинноват, староват, дороговат.
 s Say you agree with Lena, but the film's a bit long. = Я согласен с Леной, но фильм длинноват / Я согласна с Леной, но фильм длинноват / Я согласен с Леной, но фильм немного длинный
@@ -174,7 +174,7 @@ V: Сам он. Берись за тот край. = He'll do it, he says. Grab 
 ? How late is Alex? = 1 hour 20 minutes / 20 minutes / 4 hours
 ? What does Alex say about the phone? = The battery died, but that's no excuse / It was stolen / Lena didn't call
 + Извини, что опоздал. = Sorry I'm late. | "Извини, что…" plus what you did. To "вы": "извините, что…".
-+ Я виноват. = It's my fault. | A woman says "виновата". Three short words that end most quarrels.
++ Я виноват. = It's my fault. | A woman says "виновата". Two short words that end most quarrels.
 + Надо было позвонить. = I should have called. | "Надо было" plus the infinitive is for everything you see too late.
 + Как я могу это исправить? = How can I put it right? | Turns an apology into something useful.
 + Ладно, проехали. = OK, let's forget it. | "We've driven past it." The sound of forgiveness between friends.
@@ -217,10 +217,10 @@ V: Наверное, внутри написано. Но это чужое пи�
 + Неужели? = Really? Surely not? | Surprise and disbelief in one word. Stronger than "правда?".
 + Вполне возможно. = Quite possibly. | On the scale: может быть, возможно, вполне возможно, наверное, точно.
 + Интересно, кто это написал. = I wonder who wrote it. | "Интересно" plus a question word is "I wonder".
-! How sure are you? | Russian marks certainty with one word at the front. Точно: I'm sure. Наверное: probably. Может быть: maybe. Вряд ли: hardly. It's worth practising, because without one of these words your guess sounds like a fact, and in a house with thin walls facts travel fast.
+! How sure are you? | Russian marks certainty with one word at the front. Точно: I'm sure. Наверное: probably. Может быть: maybe. Вряд ли: unlikely. It's worth practising, because without one of these words your guess sounds like a fact, and in a house with thin walls facts travel fast.
 g Это похоже {на|как|с} старую карту. = It looks like an old map. | "Похоже на" plus the thing.
 g {Судя по|Судьба|Суд на} почерку, это писал мужчина. = Judging by the handwriting, a man wrote it. | "Судя по": judging by.
-g {Вряд ли|Наверное|Точно} он ещё живёт здесь, прошло пятьдесят лет. = He hardly still lives here, fifty years have passed. | "Вряд ли" is "it's unlikely that".
+g {Вряд ли|Наверное|Точно} он ещё живёт здесь, прошло пятьдесят лет. = He's unlikely to still live here, fifty years have passed. | "Вряд ли" is "it's unlikely that".
 s Say you wonder who wrote it. = Интересно, кто это написал / Интересно, кто его написал / Интересно, кто написал это письмо
 s Say it's probably a very old house. = Наверное, это очень старый дом / Это, наверное, очень старый дом / Наверное, дом очень старый
 I: О, что нашли? Клад? = Ooh, what did you find? Treasure?
@@ -232,7 +232,7 @@ I: Ого! А кто написал, Борис Аркадьевич, что л�
 I: Так открой и узнаешь! = So open it and find out!
 > (It isn't addressed to you) Не могу, это чужое письмо. ~ One sentence, and it's a principle. / Не могу, оно старое. ~ Old things open too. That isn't the reason. / Хорошо! ~ Lena is standing behind you.
 I: Ты прав. Но я теперь спать не буду. = You're right. But now I won't sleep.
-t You are Timur, 24, dying of curiosity about the unopened letter Alex found behind the wallpaper. Use "ты". You have wild theories. Ask questions, suggest suspects and beg Alex to open it. | Describe the letter / Make two guesses with different degrees of certainty / Explain why you won't open it
+t You are Timur, 25, dying of curiosity about the unopened letter Alex found behind the wallpaper. Use "ты". You have wild theories. Ask questions, suggest suspects and beg Alex to open it. | Describe the letter / Make two guesses with different degrees of certainty / Explain why you won't open it
 
 # b1-07 | Я бы на твоём месте… | Give advice people can take | kompas
 can Give advice, talk through "what if" and leave the choice to them
@@ -271,7 +271,7 @@ I: А вдруг они не будут ждать? = But what if they won't wai
 I: И то правда. А если откажут? = True enough. And if they refuse?
 > (Then all the more, stay with us) Тогда тем более оставайся с нами! ~ Logic and warmth in one line. / Тогда откажут. ~ Correct. Cold, but correct. / Тогда поздравляю. ~ That only works for good news.
 I: Спасибо. Ты хороший друг. Пирог будешь? = Thanks. You're a good friend. Want some pie?
-t You are Timur, 24, torn between a job near his family in Kazan and finishing his studies among friends in St Petersburg. Use "ты". Ask Alex for advice, raise objections, and at the end say what you've decided. | Ask what he wants himself / Give advice with "я бы" / Answer one of his "а вдруг" worries
+t You are Timur, 25, torn between a job near his family in Kazan and finishing his studies among friends in St Petersburg. Use "ты". Ask Alex for advice, raise objections, and at the end say what you've decided. | Ask what he wants himself / Give advice with "я бы" / Answer one of his "а вдруг" worries
 
 # b1-08 | Алло, я по объявлению | Handle a phone call with a stranger | telefon
 can Start, steer and end a phone call, and check details without seeing a face
@@ -310,7 +310,7 @@ Y(Голос): С первого мая! = From the first of May!
 > (Echo it. Ask when you can see it.) Понял, с первого мая. А когда можно посмотреть? ~ Echo, then the next step. Textbook. / Понял, с первого мая. А когда можно смотрю? ~ After "можно", the infinitive: "посмотреть". / Понял. Беру! ~ You haven't seen it yet.
 Y(Голос): Завтра, часов в семь. Удобно? = Tomorrow, around seven. Does that suit you?
 > (It suits you. Ask for the address.) Да, удобно. Можете продиктовать адрес? Записываю. ~ She'll slow down now, all by herself. / Да, удобно. Можете продать адрес? ~ "Продать" is to sell. "Продиктовать"! / Да. До завтра! ~ Where, though?
-Y(Голос): Набережная Макарова, десять, квартира три. Жду вас! = Makarova Embankment, ten, flat three. I'll be waiting!
+Y(Голос): Набережная Макарова, десять, квартира три. Жду вас! = Makarov Embankment, ten, flat three. I'll be waiting!
 t You are a talkative pensioner in St Petersburg who has put an ad online to give away an old piano. You're on the phone. Use "вы". The line is bad and you forget to mention important things: the piano is on the fifth floor, there's no lift, and one key is missing. | Open the call and say why you're ringing / Find out the details, checking what you didn't catch / Agree on a time and take down the address
 
 # b1-09 | Она сказала, что… | Pass on what people said | radio
@@ -337,7 +337,7 @@ T: Ни о чём, Борис Аркадьевич. Ни о чём. = Nothing, B
 + Передай ему, что… = Tell him that … | "Pass it to him." Also: "передавай привет!", say hi from me.
 + Говорят, что… = They say that … | No names, no witnesses. The motor of every kitchen.
 ! What Russian doesn't do | English shifts tenses: "I'll come" becomes "he said he would come". Russian leaves the words as they were: "я приду" becomes "он сказал, что придёт". Yes or no questions take "ли": она спросила, пришёл ли он (she asked whether he had come).
-g Он сказал, что {придёт|пришёл бы|прийти} завтра. = He said he'd come tomorrow. | He said "я приду", so the future stays: придёт.
+g Он сказал, что {придёт|пришёл|прийти} завтра. = He said he'd come tomorrow. | He said "я приду", so the future stays: придёт.
 g Она {спросила|попросила|просила}, сколько времени. = She asked what time it was. | A question: спросить. A request: попросить.
 g Мама просила, {чтобы|что|если} я позвонил. = Mum asked me to call. | A request: чтобы plus the past form.
 s Report that Kostya said he'd be late. = Костя сказал, что опоздает / Костя сказал, что он опоздает / Он сказал, что опоздает / Костя сказал, что придёт поздно
@@ -380,7 +380,7 @@ g Я не {это|этого|этот} имел в виду. = That's not what I
 g Лена, не {обижайся|обидься|обижаешься}! = Lena, don't be hurt! | After "не" commands take the imperfective: не обижайся.
 g Мне {было|был|была} обидно. = I felt hurt. | Impersonal: было.
 s Tell a friend that's not what you meant. = Я не это имел в виду / Я не это имела в виду / Я имел в виду другое / Извини, я не это имел в виду
-s Say you were a little hurt. = Мне было немного обидно / Мне было чуть-чуть обидно / Мне немного обидно / Мне было обидно
+s Say you were a little hurt. = Мне было немного обидно / Мне было чуть-чуть обидно / Мне было слегка обидно / Мне было обидно
 V: Всё нормально. Я просто занята. = Everything's fine. I'm just busy.
 > (You sense something's wrong) Лена, я же вижу. Ты обиделась? ~ You didn't take "нормально" for an answer, and you asked gently. / Хорошо, пока! ~ "Всё нормально" with that face was a test. / Ты всегда занята. ~ An accusation. Now there are two problems.
 V: Ты всем рассказал про письмо. А я просила молчать. = You told everyone about the letter. And I'd asked you to keep quiet.

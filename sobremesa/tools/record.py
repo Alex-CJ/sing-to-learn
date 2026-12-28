@@ -43,9 +43,15 @@ def main(lang, k, n):
     abc = load_abc(lang)
     if abc: todo.append(('a1', 'abc', [dict(w='N', n='', t=S.get(t, t)) for g in abc['groups'] for t in [x['w'] for x in g['letters'] + g['read']]]))
     for lv, id, want in todo[k::n]:
-        if (out / (id + '.json')).exists(): continue
+        # Clips whose speaker and words haven't changed are kept, so an edited lesson only re-records its edited lines.
+        old, js = {}, out / (id + '.json')
+        if js.exists():
+            was = (out / (id + '.mp3')).read_bytes(); old = {tuple(x[2:]): was[x[0]:x[0] + x[1]] for x in json.loads(js.read_text())}
+            if all((c['w'], c['n'], c['t']) in old for c in want) and len(json.loads(js.read_text())) == len(want): continue
         blob, idx, weak = b'', [], []
         for c in want:
+            if (c['w'], c['n'], c['t']) in old:
+                mp3 = old[c['w'], c['n'], c['t']]; idx.append([len(blob), len(mp3), c['w'], c['n'], c['t']]); blob += mp3; continue
             v, sp = VOICE.get(c['w']) or (EXTRA[c['w']][int(hashlib.md5(c['n'].encode()).hexdigest(), 16) % 2], 1)
             st = styles.setdefault(v, tts.get_voice_style(v)); best = None
             for go in range(4):
@@ -63,8 +69,8 @@ def main(lang, k, n):
                 if r > .88: break
             if best[0] < .8: weak.append((round(best[0], 2), c['t'], best[2]))
             mp3 = ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '24000', '-b:a', '40k', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', '-'], best[1].tobytes())
-            idx.append([len(blob), len(mp3)]); blob += mp3
-        (out / (id + '.mp3')).write_bytes(blob); (out / (id + '.json')).write_text(json.dumps(idx))
+            idx.append([len(blob), len(mp3), c['w'], c['n'], c['t']]); blob += mp3
+        (out / (id + '.mp3')).write_bytes(blob); (out / (id + '.json')).write_text(json.dumps(idx, ensure_ascii=False))
         print(id, len(idx), f'{len(blob) / 1000:.0f}KB', 'WEAK', weak, flush=True)
 
 if __name__ == '__main__': main(sys.argv[1], int(sys.argv[2]), int(sys.argv[3]))

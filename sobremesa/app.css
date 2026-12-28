@@ -169,6 +169,8 @@ footer .fine{font-size:15px;color:#cbbac8}
 .mic{width:60px;height:60px;flex:none;border:0;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center}
 .mic.live{background:var(--pink);color:#fff;animation:pulse 1.2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 10px color-mix(in srgb,var(--pink) 30%,transparent)}}
+mark{background:#ffd23f;color:#231621;border-radius:5px;padding:0 5px}
+.act.near{background:light-dark(#fff3c9,#453612)}
 .models{margin:18px 0 0;padding:16px 20px;background:var(--tray);border-radius:16px}
 .models li{font-weight:600;margin:4px 0}.models ul{margin:6px 0 0;padding-left:20px}
 .tip{background:#ffd23f;color:#231621;padding:30px 32px;border-radius:4px;transform:rotate(-.7deg);box-shadow:0 6px 0 #c99a10}
@@ -310,6 +312,7 @@ details .moves li{grid-template-columns:56px minmax(0,1fr) auto}
 .order .sel u{background:var(--pink);border-color:var(--pink);color:#fff}
 .order .face{width:38px;flex:none}
 .kbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:14px 0 0}.kbar span{font-size:15px;color:var(--soft)}
+.write:has(textarea:disabled)~.kbar,.write:has(textarea:disabled)~.keys{display:none}
 .keys{display:grid;gap:6px;margin-top:12px;user-select:none}
 .keys>div{display:flex;gap:5px;justify-content:center}
 .keys button{flex:0 1 48px;height:48px;padding:0;border:0;border-radius:9px;background:var(--tray);box-shadow:0 3px 0 var(--line);font-size:20px;font-weight:600;touch-action:manipulation}
@@ -327,7 +330,7 @@ details .moves li{grid-template-columns:56px minmax(0,1fr) auto}
 .petals i{position:absolute;top:-30px;width:15px;height:22px;border-radius:100% 0;animation:fall linear forwards}
 @keyframes fall{to{transform:translate(var(--x),108vh) rotate(var(--r))}}
 
-@media(max-width:1080px){nav{flex-wrap:wrap}.links{order:3;width:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}.mark{margin-right:auto}}
+@media(max-width:1080px){nav{flex-wrap:wrap}.links{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 44px),transparent);padding-right:36px;order:3;width:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}.mark{margin-right:auto}}
 @media(max-width:900px){.plates{grid-template-columns:repeat(3,minmax(0,1fr))}.cast ul{display:flex;overflow-x:auto;margin:0 -5vw;padding:0 5vw 6px;scrollbar-width:none}.cast li{flex:0 0 236px}}
 @media(max-width:760px){
   .hero{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}

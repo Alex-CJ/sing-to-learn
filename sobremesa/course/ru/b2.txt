@@ -74,7 +74,7 @@ V: С одной стороны, это мечта. С другой… = On the 
 V: Да. К тому же здесь письма, архив, мой проект. = Yes. What's more, my letters are here, the archive, my project.
 > (Maybe it isn't about the city at all) Может, дело не в городе, а в проекте? ~ You moved the question, and she's gone quiet in a good way. / Может, дело не в городе, но в проекте? ~ After "не" it's "а": не в городе, а в проекте. / А зарплата какая? ~ Fair question, wrong minute.
 V: Знаешь… наверное, да. Я не хочу его бросать. = You know … I think so. I don't want to abandon it.
-> (Suggest a third way) А если предложить им работать отсюда? ~ "А если" plus the infinitive opens a window between two doors. / Тогда бросай. ~ She just said she doesn't want to. / Ну, решай сама. ~ True, but it sounds as if you're tired of listening.
+> (Suggest a third way) А если предложить им, что ты будешь работать отсюда? ~ "А если" plus the infinitive opens a window between two doors. / Тогда бросай. ~ She just said she doesn't want to. / Ну, решай сама. ~ True, but it sounds as if you're tired of listening.
 V: Отсюда?.. Слушай, а это мысль! = From here?.. You know, that's an idea!
 t You are Lena, 29, who has been offered a prestigious job in Moscow but has a project and friends in St Petersburg. Use "ты". Think aloud with Alex. Change your mind at least once. Don't accept simple answers. | Help her see both sides / Add an argument with "к тому же" / Suggest what the real question is / Say where you'd come down yourself
 
@@ -100,7 +100,7 @@ T: Вот это полезно знать. = Now that's useful to know.
 + Мы готовы обсудить… = We're ready to discuss … | Opens one door. You decide which.
 + При условии, что… = On condition that … | Your yes, with a fence around it.
 + Допустим… = Let's suppose … | An idea with no signature on it yet.
-+ Давайте встретимся посередине. = Let's meet halfway. | Also "пойти навстречу": to go towards someone, to make a concession.
++ Давайте пойдём друг другу навстречу. = Let's meet each other halfway. | Literally "let's go towards each other". Also "найти компромисс", to find a compromise.
 ! If you, then we | Never give something away on its own. Tie it: "мы готовы…, если вы…". Then stop talking. The pause after an offer feels long in a foreign language, and it's the best negotiator in the room. Arkhipov filled it, and look what he said.
 g Нас это не {устраивает|устраиваем|строит}. = That doesn't suit us. | "Это" is the subject: устраивает.
 g Мы согласны {при условии|в условии|с условия}, что останемся рядом. = We agree on condition that we stay close. | A fixed phrase: при условии, что.
@@ -142,7 +142,7 @@ R: Кто закрыл кухню? У меня суп! = Who closed the kitchen?
 + Я и так сказал лишнее. = I've said too much already. | A woman: "сказала лишнее". The point at which you stop asking.
 ! The grammar of discretion | Russian has a whole set of words for people you won't name: один человек (a certain person), кое-кто (somebody, and we both know who), некоторые (certain people). "Кое-кто опять не помыл посуду" is a complaint with no name and exactly one address.
 g {Кое-кто|Никто|Кто-нибудь} опять съел мой сыр. = Somebody has eaten my cheese again. | You know who, and so do they: кое-кто.
-g {Между|Среди|Мимо} нами говоря, он не прав. = Between ourselves, he's wrong. | A fixed phrase: между нами говоря.
+g {Между|Среди́|Мимо} нами говоря, он не прав. = Between ourselves, he's wrong. | A fixed phrase: между нами говоря.
 g Вы хотите {сказать|говорить|рассказ}, что он ещё здесь? = You mean to say he's still here? | "Хотите сказать": mean.
 s Promise it'll stay between you. = Это останется между нами / Обещаю, это останется между нами / Не беспокойтесь, это останется между нами / Не волнуйся, это останется между нами
 s Say you've said too much already. = Я и так сказал лишнее / Я и так сказала лишнее / Я и так уже сказал лишнее / Я и так уже много сказал
@@ -180,7 +180,7 @@ R: Хм. Ваш ход, архитектор. = Hm. Your move, architect.
 + Я жалею, что не спросил. = I regret that I didn't ask. | A woman: "что не спросила". "Жалеть" is also to feel sorry for.
 + Не спится. = I can't sleep. | Sleep isn't coming, and it isn't your fault. Also: не работается, не сидится.
 + Что было, то было. = What's done is done. | Said to comfort yourself or somebody else.
-! Two "бы"s hold up another life | "Если бы я остался, я бы стал другим." "Бы" goes in both halves. The order is free and the tense never changes, so all of English's "had stayed" and "would have become" shrinks to three letters. That's why Russian regrets are so short and so heavy.
+! Two "бы"s hold up another life | "Если бы я остался, я бы стал другим." "Бы" goes in both halves. The order is free and the tense never changes, so all of English's "had stayed" and "would have become" shrinks to two letters. That's why Russian regrets are so short and so heavy.
 g Если бы ты {позвонил|позвонишь|звонить}, я бы пришёл. = If you'd called, I'd have come. | After "бы", the past form.
 g Я жалею, {что|чтобы|если} не остался. = I regret that I didn't stay. | A fact you regret: что.
 g Если бы не дождь, мы {бы поехали|поедем|поехали} на дачу. = If it hadn't been for the rain, we'd have gone to the dacha. | "Бы" in the second half as well.
@@ -208,7 +208,7 @@ X(Громов): Русский у вас, прямо скажем, не род�
 ^T: Верно. Зато я всегда переспрашиваю, если не понял. = True. But I always ask again if I haven't understood.
 X(Громов): И часто не понимаете? = And do you often not understand?
 T: Реже, чем год назад. Моя учительница была суфлёром. = Less often than a year ago. My teacher was a prompter.
-Y(Ольга Сергеевна): Какая ваша слабая сторона? = What's your weak side?
+Y(Ольга Сергеевна): Какие у вас слабые стороны? = What are your weak points?
 T: Я люблю всё сохранять. Иногда надо уметь отпустить. = I love preserving everything. Sometimes you have to know how to let go.
 Y(Ольга Сергеевна): У вас есть вопросы к нам? = Do you have any questions for us?
 T: Да. Чего вам не хватает в команде? = Yes. What does your team lack?
@@ -286,7 +286,7 @@ M: Да? А я думал, комплимент. = Was it? I thought it was a co
 T: Это борщ сияет. Вторничный. = That's the borscht gleaming. Tuesday's.
 M: И ты, Алекс! Спелись! = You too, Alex! You're in league!
 ^T: Да мы так, любя. = We're only teasing, with love.
-M: Ладно, ладно. Уже мою. Видите? Мою! = All right, all right. I'm washing up. See? Washing!
+M: Ладно, ладно. Уже мо́ю. Видите? Мо́ю! = All right, all right. I'm washing up. See? Washing!
 V: Запишите дату. = Write down the date.
 R: Девятнадцатое марта. Записал. = The nineteenth of March. I've written it down.
 M: Очень смешно. Обхохочешься. = Very funny. I'm in stitches.
@@ -298,8 +298,8 @@ M: Очень смешно. Обхохочешься. = Very funny. I'm in stitc
 + Можно подумать! = As if! | Literally "one might think". For claims that don't deserve better.
 + Шутки в сторону. = Joking aside. | Turns the light back on when you want to be serious.
 ! The compliment that isn't | Irony in Russian hides in praise that's too big for the occasion: "прямо музей", "просто гений", "спасибо, удружил" (thanks, you did me a real favour). Look at the stove, then at the words. If they don't match, smile and play along. The best answer isn't "why are you angry?", it's an even bigger compliment.
-g Опоздал на час? {Молодец|Отличник|Хорошо}, ничего не скажешь. = An hour late? Well done, I must say. | Praise that doesn't fit: that's irony.
-g Он обещал позвонить. {Ну да|Ну нет|Да нет}, конечно. = He promised to call. Oh sure. | "Ну да, конечно" with a flat tone is disbelief.
+g Опоздал на час? {Молодец|Отличник|Спасибо}, ничего не скажешь. = An hour late? Well done, I must say. | Praise that doesn't fit: that's irony.
+g Он обещал позвонить. {Ну да|Ну как|Ну вот}, конечно. = He promised to call. Oh sure. | "Ну да, конечно" with a flat tone is disbelief.
 g Не сердись, это мы {любя|любовь|любим}. = Don't be cross, we're only teasing. | "Любя": lovingly, literally "while loving".
 s Kostya promises he'll be up at six tomorrow. Answer with friendly disbelief. = Ну да, конечно / Ну конечно / Ну да, ну да / Ага, конечно
 s Say "joking aside" and that you need help. = Шутки в сторону, мне нужна помощь / Шутки в сторону. Мне нужна помощь / Шутки в сторону, мне нужна твоя помощь
@@ -375,7 +375,7 @@ C: Брошь? Мама бы сказала: «Вот теперь носи ка
 + Как бы это сказать… = How can I put this … | A real pause before something hard. Don't leave it hanging too long.
 + Мне правда жаль. = I'm truly sorry. | Sympathy, not guilt. For guilt, it's "простите".
 + Ничего не поделаешь. = There's nothing to be done. | Acceptance, with a sigh. Better from the one who lost something.
-+ Если что, я рядом. = If you need anything, I'm here. | Five small words that last longer than advice.
++ Если что, я рядом. = If you need anything, I'm here. | Four small words that last longer than advice.
 ! Warn, say it, stay | Bad news needs a doorbell: "у меня не очень хорошие новости". Then say it in one clear sentence, because vague hints are cruel. Then stop talking. Don't start with "главное, не волнуйтесь" (the main thing is, don't worry): nothing worries a Russian faster.
 g К {сожалению|сожаление|сожалея}, билетов нет. = Unfortunately, there are no tickets. | A fixed phrase: к сожалению.
 g Мне {правда жаль|правда жалко меня|жалею}. = I'm truly sorry. | "Мне жаль": I'm sorry about it.
