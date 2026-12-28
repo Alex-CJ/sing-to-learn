@@ -351,11 +351,15 @@ async function open(id, only = null) {
   at = !l.cp && !only && S.at?.id === id && S.at.i < steps.length - 1 ? S.at.i : 0;
   show();
 }
+/* The middle of a lesson comes in three arrangements, so that neighbouring lessons don't feel the same. */
 function lessonSteps(l) {
-  const b = l.dlg.filter(d => d.build);
-  return [{ k: 'intro' }, { k: 'dlg' }, ...l.q.map(q => ({ k: 'ask', q })), { k: 'moves' }, { k: 'pairs' }, ...(canMic() ? [{ k: 'echo', p: l.ph[1] }] : []), { k: 'tip' },
-    { k: 'gap', g: l.gap[0] }, { k: 'build', d: b[0] }, { k: 'hear', p: l.ph[0] }, { k: 'gap', g: l.gap[1] }, { k: 'say', s: l.say[0] },
-    { k: 'order' }, { k: 'build', d: b[1] }, { k: 'dict', p: l.ph[3] || l.ph[2] }, { k: 'gap', g: l.gap[2] }, { k: 'say', s: l.say[1] }, { k: 'role' }, { k: 'end' }].filter(x => x.k !== 'build' || x.d);
+  const b = l.dlg.filter(d => d.build), gap = i => ({ k: 'gap', g: l.gap[i] }), build = i => ({ k: 'build', d: b[i] }), say = i => ({ k: 'say', s: l.say[i] }), ph = (k, i) => ({ k, p: l.ph[i] || l.ph[2] }), order = { k: 'order' }, reply = { k: 'reply' };
+  const middle = [
+    [gap(0), build(0), ph('hear', 0), gap(1), say(0), order, build(1), ph('dict', 3), gap(2), say(1)],
+    [reply, gap(0), ph('mean', 4), build(0), say(0), gap(1), ph('dict', 0), build(1), order, gap(2), say(1)],
+    [build(0), gap(0), reply, ph('dict', 2), gap(1), ph('mean', 3), say(0), build(1), gap(2), ph('hear', 4), say(1)],
+  ][(+l.id.slice(3) - 1) % 3];
+  return [{ k: 'intro' }, { k: 'dlg' }, ...l.q.map(q => ({ k: 'ask', q })), { k: 'moves' }, { k: 'pairs' }, ...(canMic() ? [{ k: 'echo', p: l.ph[1] }] : []), { k: 'tip' }, ...middle, { k: 'role' }, { k: 'end' }].filter(x => x.k !== 'build' || x.d);
 }
 async function checkpointSteps(l) {
   const others = (await level(l.id.slice(0, 2))).filter(x => !x.cp), pick = shuffle(others);
@@ -495,6 +499,20 @@ const STEP = {
     host.innerHTML = `<h2>What did you hear?</h2>${againNote(s)}<button class="sound big" aria-label="Play it again">${I.play}</button>`;
     const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play; play();
     options(host, [s.p.es, ...shuffle(l.ph.filter(p => p !== s.p)).slice(0, 2).map(p => p.es)], s.p.es, ok => verdict(ok, ok ? yes() : `It was “${s.p.es}”`, s.p.en, s));
+  },
+  /* Hear a phrase, choose what it means. */
+  mean(host, s, l) {
+    host.innerHTML = `<h2>What does it mean?</h2>${againNote(s)}<button class="sound big" aria-label="Play it again">${I.play}</button>`;
+    const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play; play();
+    options(host, [s.p.en, ...shuffle(l.ph.filter(p => p.en !== s.p.en)).slice(0, 2).map(p => p.en)], s.p.en, ok => verdict(ok, ok ? yes() : s.p.en, s.p.es, s));
+  },
+  /* Hear one line of the scene, choose the one that came back. */
+  reply(host, s, l) {
+    const once = l.dlg.filter((d, i) => i && d.w !== l.dlg[i - 1].w && d.es.length > 8 && l.dlg.filter(x => x.es === d.es).length === 1), want = s.want ??= shuffle(once)[0] || l.dlg[1], before = l.dlg[l.dlg.indexOf(want) - 1];
+    host.innerHTML = `<h2>What came next?</h2>${againNote(s)}<p class="lead">Listen to the line, then choose the answer it got.</p><div class="chat"></div>`;
+    const e = bubble(before, l, true); host.querySelector('.chat').append(e); e.play();
+    const near = shuffle(l.dlg.filter(d => d !== want && d !== before && d.w === want.w && d.es !== want.es)), rest = shuffle(l.dlg.filter(d => d !== want && d !== before && d.w !== want.w && d.es !== before.es));
+    options(host, [want.es, ...[...near, ...rest].slice(0, 2).map(d => d.es)], want.es, ok => { const open = bubble(before, l); open.querySelector('.bub').classList.add('open'); e.replaceWith(open); verdict(ok, ok ? yes() : `${want.n} said:`, ok ? want.en : `${want.es} (${want.en})`, s); clip(l, want.a, want.es); });
   },
   /* Type what you hear. */
   dict(host, s, l) {

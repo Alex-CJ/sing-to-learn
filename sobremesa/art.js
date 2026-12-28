@@ -72,7 +72,7 @@ function face(w, name = '') {
   let p = PEOPLE[KITCHEN][w];
   if (!p) {
     const h = [...name].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7);
-    const hair = ['#24151f', '#5b3118', '#8b8494', '#3a1d16'][h % 4], skin = ['#c88a5f', '#e0ad84', '#a56a43'][(h >> 3) % 3], bg = ['#8fd6e8', '#ffb3cf', '#cfe07a', '#c9b6ee'][(h >> 5) % 4], top = ['#4b1d52', '#0f8a80', '#b8281f'][(h >> 7) % 3];
+    const hair = /abuela|chole|бабушка|зинаида/i.test(name) ? '#8b8494' : ['#24151f', '#5b3118', '#8b8494', '#3a1d16'][h % 4], skin = ['#c88a5f', '#e0ad84', '#a56a43'][(h >>> 3) % 3], bg = ['#8fd6e8', '#ffb3cf', '#cfe07a', '#c9b6ee'][(h >>> 5) % 4], top = ['#4b1d52', '#0f8a80', '#b8281f'][(h >>> 7) % 3];
     p = w === 'Y'
       ? { bg, skin, top, back: `<path d="M14 46c-4-36 40-36 36 0z" fill="${hair}"/>`, front: `<path d="M17 30c0-15 30-15 30 0-6-2-11-5-15-10-3 5-8 8-15 10z" fill="${hair}"/>`, extra: '' }
       : { bg, skin, top, back: '', front: `<path d="M16 29c-1-19 33-19 32 0-3-5-6-8-16-8s-13 3-16 8z" fill="${hair}"/>`, extra: '' };

@@ -420,3 +420,4 @@ span#heard{flex:1 1 90px;font-weight:600;text-align:right;line-height:1.25}
 .clock{height:10px;border-radius:5px;background:var(--tray);overflow:hidden;margin:4px 0 16px}.clock[hidden]{display:none}.clock i{display:block;height:100%;width:100%;border-radius:5px;background:var(--pink)}
 @media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.tiles a{grid-template-columns:92px minmax(0,1fr);padding:14px 16px}.tiles .digits{font-size:29px}.tiles svg{width:50px}}
 @media(min-width:901px){.tiles:has(li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.tiles:has(li:nth-child(3):last-child) a{grid-template-columns:92px minmax(0,1fr);padding:18px 16px}.tiles:has(li:nth-child(3):last-child) .digits{font-size:29px}}
+.chat+.opts{margin-top:22px}
