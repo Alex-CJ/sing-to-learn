@@ -380,7 +380,7 @@ s Say this jacket is warmer, but more expensive. = Эта куртка тепл�
 X(Продавец): Добрый день! Что-нибудь подсказать? = Good afternoon! Can I help with anything?
 > (You're looking for winter boots) Да, я ищу зимние ботинки. ~ "Я ищу" is the shopper's key phrase. / Да, я зимние ботинки. ~ That says "I'm winter boots". / Да, где зима? ~ Outside. Tell him what you're looking for.
 X(Продавец): Вот эти самые популярные. Восемь тысяч. = These are the most popular. Eight thousand.
-> (Too expensive. Anything cheaper?) Слишком дорого. А есть подешевле? ~ Clear, calm, and the "по-" keeps it soft. / Очень дешёво. А есть подороже? ~ You've just asked for something more expensive. / Слишком популярные. ~ Funny, but your wallet isn't laughing.
+> (Too expensive. Anything cheaper?) Слишком дорого. А есть подешевле? ~ Clear, calm, and the "по-" keeps it soft. / Очень дёшево. А есть подороже? ~ You've just asked for something more expensive. / Слишком популярные. ~ Funny, but your wallet isn't laughing.
 X(Продавец): Есть вот эти, четыре тысячи. Но они не такие тёплые. = There are these, four thousand. But they're not as warm.
 > (Ask to try them on, size 43) Можно примерить? Сорок третий размер. ~ Request and size together. Efficient. / Можно попробовать? Сорок три года. ~ That's "43 years old", and "попробовать" is for tasting. / Можно надеть? До свидания. ~ You're not leaving in them. Not yet.
 X(Продавец): Конечно. Ну как, не жмут? = Of course. So, do they pinch?

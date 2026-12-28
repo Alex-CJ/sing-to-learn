@@ -294,4 +294,9 @@ if __name__ == '__main__':
         detour_clips(d, S); idx = ROOT / 'audio' / lang / f"detour-{d['id']}.json"
         d['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
     (out / 'detours.json').write_text(json.dumps(curly(detours), ensure_ascii=False, separators=(',', ':')) + '\n')
+    from extra import ready
+    for name, all_ in ready(lang, S).items():
+        for v in all_:
+            idx = ROOT / 'audio' / lang / (v['file'] + '.json'); v['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []
+        if all_: (out / (name + '.json')).write_text(json.dumps(curly(all_), ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f"{len(levels)} levels, {sum(len(l['lessons']) for l in levels)} lessons, {total} clips")

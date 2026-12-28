@@ -11,6 +11,7 @@ import sys, re, json, subprocess, unicodedata, difflib, pathlib, hashlib
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build import load, clips, stressed, marks, load_abc, load_numbers, load_detours, detour_clips, ROOT
+from extra import ready
 from supertonic import TTS
 from faster_whisper import WhisperModel
 
@@ -44,6 +45,7 @@ def main(lang, k, n):
     if abc: todo.append(('a1', 'abc', [dict(w='N', n='', t=S.get(t, t)) for g in abc['groups'] for t in [x['w'] for x in g['letters'] + g['read']]]))
     todo.append(('a2', 'numbers', [dict(w='FMX'[i % 3].replace('F', 'N'), n='', t=S.get(x['w'], x['w']), digits=re.sub(r'\D', '', x['n'])) for i, x in enumerate(x for v in load_numbers(lang) for x in v['items'])]))
     todo += [(d['id'][:2], 'detour-' + d['id'], detour_clips(d, S)) for d in load_detours(lang)]
+    todo += [(v['lv'].lower(), v['file'], v['clips']) for all_ in ready(lang, S).values() for v in all_]
     for lv, id, want in todo[k::n]:
         # Clips whose speaker and words haven't changed are kept, so an edited lesson only re-records its edited lines.
         old, js = {}, out / (id + '.json')
@@ -66,7 +68,7 @@ def main(lang, k, n):
                 w16 = np.frombuffer(ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '16000', '-f', 'f32le', '-'], w.tobytes()), np.float32)
                 got = ''.join(s.text for s in asr.transcribe(w16, language=lang, beam_size=1, without_timestamps=True)[0])
                 r = difflib.SequenceMatcher(None, norm(c['t'], lang), norm(got, lang)).ratio()
-                if id == 'abc': r = max(r, .89 if w.size > 11000 else 0)  # single words are too short for the check to be fair
+                if id == 'abc' or c.get('short') and len(c['t']) < 12: r = max(r, .89 if w.size > 11000 else 0)  # single words are too short for the check to be fair
                 if c.get('digits') and re.sub(r'\D', '', got) == c['digits']: r = 1  # Whisper writes numbers as digits
                 if best is None or r > best[0]: best = (r, w, got)
                 if r > .88: break

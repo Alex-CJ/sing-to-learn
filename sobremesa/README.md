@@ -2,7 +2,7 @@
 
 Spanish and Russian courses built around conversations. Each has sixty lessons and six checkpoints (A1 to C2) that follow one story. In Spanish, Alex rents a room above a small restaurant in Mexico City. In Russian, Alex rents a room in a shared flat in St Petersburg.
 
-Every lesson runs the same way: a voiced scene, two questions about it, five phrases, short drills, then a role play where each reply gets a reason. From the second lesson on it opens with three questions from older lessons, and a near miss gets a clue and a second try before the answer. Finished phrases return in Leftovers on a timetable of their own: `grade()` in `app.js` is FSRS-6 with its default weights, from [open-spaced-repetition](https://github.com/open-spaced-repetition) (MIT). A checkpoint needs 75%. Beside the lessons there is a phrasebook, a grammar book, branching conversations, quick replies against a clock, number practice by ear, sound pairs in up to six voices, role plays in three rounds that get faster, a radio that plays the scenes back to back with pauses to repeat, a level finder and, for Russian, an alphabet primer.
+Every lesson runs the same way: a voiced scene, two questions about it, five phrases, short drills, then a role play where each reply gets a reason. From the second lesson on it opens with three questions from older lessons, and a near miss gets a clue and a second try before the answer. Finished phrases return in Leftovers on a timetable of their own: `grade()` in `app.js` is FSRS-6 with its default weights, from [open-spaced-repetition](https://github.com/open-spaced-repetition) (MIT). A checkpoint needs 75%. Any word in a line can be tapped for its meaning and kept for later. Beside the lessons there are 300 words in 20 themes, endings to practise with a table for each topic, twelve texts to read and answer, a phrasebook, a grammar book, branching conversations, quick replies against a clock, number practice by ear, sound pairs in up to six voices, role plays in three rounds that get faster, a radio that plays the scenes back to back with pauses to repeat, a level finder and, for Russian, an alphabet primer.
 
 ## Files
 
@@ -10,13 +10,15 @@ Every lesson runs the same way: a voiced scene, two questions about it, five phr
 - `course/<language>/detours.txt` holds the branching conversations: places, replies and endings. The build stops if a reply leads nowhere.
 - `course/<language>/numbers.txt` holds the prices, times and phone numbers.
 - `course/<language>/pairs.txt` holds the sound pairs. `tools/pairs.py ru 0 1` records them and keeps only the voices that make the difference clear, `tools/pairs.py ru join` puts them together.
+- `course/<language>/sets.txt` holds the words by theme, `endings.txt` the tables and gap sentences, `letters.txt` the texts to read. `tools/extra.py` describes the formats and `tools/build.py` turns them into `data/<language>/sets.json`, `endings.json` and `letters.json`.
+- `course/<language>/words.txt` holds the meanings shown when a word is tapped: `word = meaning` for the dictionary form, `*form = meaning [base]` to say something about one form. `tools/words.py ru` works out the other forms (pymorphy3 for Russian, verbecc for Spanish) and lists every word it can't explain. Run it after `build.py`.
 - `how.js` is the page about the teaching methods, with a link to every study. Change a method and its entry together.
 - `tools/build.py ru` checks the lessons and writes `data/ru/*.json`, which the site loads.
 - `tools/stress.py ru` marks the stress on every Russian word (`course/ru/stress.json`). It keeps lines it has already done. To correct one, put the accent in the course text by hand, or add the word to `stress-fixes.txt` and run it with `--all`.
 - `tools/record.py ru 0 1` records the voices with Supertonic 3 and transcribes each clip to check it. It only records lines that are new or changed.
 - `langs.js` is everything that differs between languages: names, prompts, keyboards, pronunciation. `art.js` and `art-ru.js` are the pictures and tablecloths. `app.js`, `app.css` and `index.html` are the site. There is no bundler.
 
-After editing Russian lines run `stress.py`, `record.py`, then `build.py`. For Spanish, skip `stress.py`.
+After editing Russian lines run `stress.py`, `record.py`, then `build.py` and `words.py`. For Spanish, skip `stress.py`.
 
 ## Another language
 

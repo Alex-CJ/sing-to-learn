@@ -1,0 +1,339 @@
+% family | Family | The people everyone asks about | A1
+мама = mum | Моя {мама} живёт в Твери. = My mum lives in Tver.
+папа = dad | Мой {папа} работает в больнице. = My dad works in a hospital.
+родители = parents | {Родители} приедут в субботу. = My parents are coming on Saturday.
+брат = brother | У меня есть младший {брат}. = I have a younger brother.
+сестра = sister | Моя {сестра} учится на врача. = My sister is studying to be a doctor.
+сын = son | Их {сын} уже ходит в школу. = Their son already goes to school.
+дочь = daughter | Моя {дочь} говорит на трёх языках. = My daughter speaks three languages.
+бабушка = grandmother | {Бабушка} печёт лучше всех. = Grandma bakes better than anyone.
+дедушка = grandfather | {Дедушка} не любит телефоны. = Grandpa doesn’t like phones.
+муж = husband | Это мой {муж}, Игорь. = This is my husband, Igor.
+жена = wife | Моя {жена} сегодня работает. = My wife is working today.
+дети = children | {Дети} уже спят. = The children are asleep already.
+тётя = aunt | {Тётя} звонит каждое воскресенье. = My aunt phones every Sunday.
+внук = grandson | {Внук} научил её писать сообщения. = Her grandson taught her to text.
+друг = friend | Это мой старый {друг}. = This is an old friend of mine.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+дом = house, building | Наш {дом} очень старый. = Our building is very old.
+квартира = flat | У них большая {квартира}. = They have a big flat.
+комната = room | Моя {комната} справа. = My room is on the right.
+кухня = kitchen | Все сидят на {кухне}. = Everyone’s sitting in the kitchen.
+ванная = bathroom | {Ванная} занята. = The bathroom’s occupied.
+окно = window | Закрой {окно}, холодно. = Close the window, it’s cold.
+дверь = door | {Дверь} не закрывается. = The door won’t close.
+стол = table | Поставь чайник на {стол}. = Put the teapot on the table.
+стул = chair | Нам нужен ещё один {стул}. = We need one more chair.
+кровать = bed | Телефон лежит на {кровати}. = The phone’s on the bed.
+шкаф = wardrobe, cupboard | Пальто висит в {шкафу}. = The coat’s hanging in the wardrobe.
+ключ = key | Я не могу найти {ключ}. = I can’t find the key.
+свет = light | Выключи {свет}, пожалуйста. = Turn the light off, please.
+лестница = stairs | {Лестница} у нас без перил. = Our stairs have no handrail.
+мусор = rubbish | Кто сегодня выносит {мусор}? = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+тарелка = plate | Дай мне, пожалуйста, {тарелку}. = Give me a plate, please.
+стакан = glass | {Стакан} воды, пожалуйста. = A glass of water, please.
+чашка = cup | Это бабушкина {чашка}. = This is Grandma’s cup.
+ложка = spoon | Мне нужна {ложка} для супа. = I need a spoon for the soup.
+вилка = fork | У меня нет {вилки}. = I don’t have a fork.
+нож = knife | Этот {нож} совсем не режет. = This knife doesn’t cut at all.
+соль = salt | Передай, пожалуйста, {соль}. = Pass the salt, please.
+сахар = sugar | Мне чай без {сахара}. = Tea without sugar for me.
+хлеб = bread | {Хлеб} ещё тёплый. = The bread’s still warm.
+масло = butter, oil | Намажь {масло} на хлеб. = Spread some butter on the bread.
+суп = soup | {Суп} очень горячий. = The soup’s very hot.
+вкусно = tasty | Спасибо, очень {вкусно}! = Thank you, it’s delicious!
+голодный = hungry | Кот всегда {голодный}. = The cat is always hungry.
+счёт = bill | Принесите, пожалуйста, {счёт}. = Could you bring the bill, please?
+чаевые = tip | {Чаевые} оставляют на столе. = People leave the tip on the table.
+
+% market | At the market | Fruit, vegetables and how much | A1
+картошка = potatoes | Килограмм {картошки}, пожалуйста. = A kilo of potatoes, please.
+лук = onion | Нарежь {лук}, а я почищу морковь. = Chop the onion and I’ll peel the carrots.
+морковь = carrots | {Морковь} сегодня дешёвая. = Carrots are cheap today.
+капуста = cabbage | В борще есть {капуста}. = There’s cabbage in borscht.
+огурец = cucumber | Возьми ещё один {огурец}. = Take one more cucumber.
+помидор = tomato | Этот {помидор} слишком мягкий. = This tomato’s too soft.
+яблоко = apple | Хочешь {яблоко}? = Do you want an apple?
+лимон = lemon | Чай с {лимоном}, пожалуйста. = Tea with lemon, please.
+ягоды = berries | Летом мы едим {ягоды} каждый день. = In summer we eat berries every day.
+яйцо = egg | В холодильнике одно {яйцо}. = There’s one egg in the fridge.
+сыр = cheese | Какой {сыр} вы посоветуете? = Which cheese do you recommend?
+мясо = meat | Я не ем {мясо}. = I don’t eat meat.
+рыба = fish | {Рыба} сегодня свежая? = Is the fish fresh today?
+пакет = carrier bag | {Пакет} нужен? = Do you need a bag?
+дёшево = cheaply, cheap | Здесь вкусно и {дёшево}. = The food here is tasty and cheap.
+
+% day | A normal day | The verbs you use before noon | A1
+просыпаться = to wake up | Я {просыпаюсь} в семь. = I wake up at seven.
+вставать = to get up | По воскресеньям я {встаю} поздно. = On Sundays I get up late.
+умываться = to wash your face | Кот {умывается} лапой. = The cat’s washing its face with its paw.
+одеваться = to get dressed | Подожди, я {одеваюсь}. = Wait, I’m getting dressed.
+завтракать = to have breakfast | Мы {завтракаем} на кухне. = We have breakfast in the kitchen.
+выходить = to go out, to leave | Я {выхожу} из дома в восемь. = I leave home at eight.
+ехать = to go (by transport) | Я {еду} на метро. = I’m going by metro.
+работать = to work | Она {работает} в театре. = She works in a theatre.
+обедать = to have lunch | Где вы обычно {обедаете}? = Where do you usually have lunch?
+возвращаться = to come back | Он {возвращается} поздно. = He comes back late.
+готовить = to cook | По субботам {готовит} папа. = On Saturdays Dad cooks.
+мыть = to wash | Я {мою} посуду, ты вытираешь. = I wash the dishes, you dry.
+отдыхать = to rest | Сегодня мы {отдыхаем}. = Today we’re resting.
+ложиться = to go to bed, to lie down | Во сколько ты {ложишься} спать? = What time do you go to bed?
+спать = to sleep | Я {сплю} шесть часов. = I sleep six hours.
+
+% time | Days and times | When, how often, how long | A1
+сегодня = today | {Сегодня} я не могу. = I can’t today.
+вчера = yesterday | {Вчера} весь день шёл дождь. = It rained all day yesterday.
+завтра = tomorrow | До {завтра}! = See you tomorrow!
+неделя = week | Через {неделю} я уезжаю. = I’m leaving in a week.
+месяц = month | Я живу здесь уже {месяц}. = I’ve been living here for a month.
+год = year | Через {год} мы встретимся снова. = We’ll meet again in a year.
+выходные = weekend | Что ты делаешь в {выходные}? = What are you doing at the weekend?
+понедельник = Monday | Музей закрыт в {понедельник}. = The museum’s closed on Monday.
+среда = Wednesday | Увидимся в {среду}. = See you on Wednesday.
+рано = early | Ещё {рано}, спи. = It’s still early, sleep.
+поздно = late | Уже {поздно}, мне пора. = It’s late, I have to go.
+всегда = always | Ты {всегда} так говоришь. = You always say that.
+иногда = sometimes | {Иногда} я хожу на работу пешком. = Sometimes I walk to work.
+никогда = never | Я {никогда} не была в Казани. = I’ve never been to Kazan. (a woman speaking)
+скоро = soon | Я {скоро} вернусь. = I’ll be back soon.
+
+% city | Around town | Finding places and asking the way | A1
+улица = street | Как называется эта {улица}? = What’s this street called?
+угол = corner | Аптека за {углом}. = The pharmacy’s around the corner.
+площадь = square | Автобус идёт на {площадь}. = The bus goes to the square.
+мост = bridge | Ночью этот {мост} разводят. = They raise this bridge at night.
+магазин = shop | {Магазин} открыт до десяти. = The shop’s open until ten.
+рынок = market | {Рынок} сегодня закрыт. = The market’s closed today.
+аптека = pharmacy | Здесь есть {аптека}? = Is there a pharmacy here?
+больница = hospital | {Больница} совсем рядом. = The hospital’s right nearby.
+остановка = stop | Где {остановка} автобуса? = Where’s the bus stop?
+прямо = straight on | Идите {прямо}, потом налево. = Go straight on, then left.
+направо = to the right | Поверните {направо}. = Turn right.
+налево = to the left | На углу поверните {налево}. = Turn left at the corner.
+рядом = nearby | Метро совсем {рядом}. = The metro’s right nearby.
+далеко = far | Это {далеко} отсюда? = Is it far from here?
+карта = map, card | Покажи на {карте}. = Show me on the map.
+
+% clothes | Clothes | Dressing for minus twenty | A2
+рубашка = shirt | Тебе идёт эта {рубашка}. = That shirt suits you.
+футболка = T-shirt | Это моя любимая {футболка}. = This is my favourite T-shirt.
+брюки = trousers | Эти {брюки} мне велики. = These trousers are too big for me.
+юбка = skirt | А есть такая же {юбка}, только синяя? = Do you have this skirt in blue?
+платье = dress | Она надела красное {платье}. = She put on a red dress.
+обувь = shoes, footwear | Снимайте {обувь}, пожалуйста. = Please take your shoes off.
+тапочки = slippers | Возьми гостевые {тапочки}. = Take the guest slippers.
+куртка = jacket | Где моя {куртка}? = Where’s my jacket?
+шапка = hat | Надень {шапку}, там мороз! = Put a hat on, it’s freezing out there!
+шарф = scarf | Бабушка связала мне {шарф}. = Grandma knitted me a scarf.
+перчатки = gloves | Кто забыл {перчатки}? = Who left their gloves?
+карман = pocket | Ключ у тебя в {кармане}. = The key’s in your pocket.
+размер = size | Какой у вас {размер}? = What size are you?
+примерить = to try on | Можно {примерить}? = Can I try it on?
+надеть = to put on | Не знаю, что {надеть} на свадьбу. = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+голова = head | У меня болит {голова}. = I have a headache.
+живот = stomach | У ребёнка болит {живот}. = The child has a stomach ache.
+горло = throat | {Горло} болит, когда говорю. = My throat hurts when I talk.
+спина = back | У дедушки болит {спина}. = Grandpa’s back hurts.
+рука = hand, arm | Дай мне {руку}. = Give me your hand.
+нога = leg, foot | Он сломал {ногу}. = He broke his leg.
+глаза = eyes | У неё зелёные {глаза}. = She has green eyes.
+зуб = tooth | У меня болит {зуб}. = I have toothache.
+температура = temperature | У неё высокая {температура}. = She has a high temperature.
+простуда = a cold | Это не грипп, а {простуда}. = It’s not flu, it’s a cold.
+кашель = cough | {Кашель} уже неделю. = The cough’s been going on for a week.
+лекарство = medicine | Это {лекарство} пьют после еды. = You take this medicine after meals.
+врач = doctor | Вам нужен {врач}. = You need a doctor.
+болеть = to be ill | Половина офиса {болеет}. = Half the office is ill.
+выздоравливать = to get better | {Выздоравливай} скорее! = Get well soon!
+
+% weather | Weather | The safest small talk there is | A2
+погода = weather | Какая сегодня {погода}? = What’s the weather like today?
+солнце = sun | Наконец-то {солнце}! = Sun at last!
+дождь = rain | Опять идёт {дождь}. = It’s raining again.
+снег = snow | Ночью выпал {снег}. = It snowed in the night.
+ветер = wind | Сегодня сильный {ветер}. = There’s a strong wind today.
+туман = fog | Из-за {тумана} ничего не видно. = You can’t see anything because of the fog.
+мороз = frost, freezing cold | На улице {мороз}. = It’s freezing outside.
+жара = heat | В такую {жару} невозможно спать. = You can’t sleep in this heat.
+гроза = thunderstorm | Кот боится {грозы}. = The cat’s afraid of thunderstorms.
+лёд = ice | Осторожно, под снегом {лёд}. = Careful, there’s ice under the snow.
+градус = degree | Сегодня минус двадцать {градусов}. = It’s minus twenty degrees today.
+зонт = umbrella | Не забудь {зонт}. = Don’t forget your umbrella.
+тепло = warm | Завтра будет {тепло}. = It’ll be warm tomorrow.
+холодно = cold | Мне {холодно}. = I’m cold.
+промокнуть = to get soaked | Мы все {промокли}. = We all got soaked.
+
+% travel | Getting there | Metro, trains, airports | A2
+билет = ticket | Сколько стоит {билет}? = How much is a ticket?
+станция = metro station | Следующая {станция} наша. = The next station’s ours.
+вокзал = railway station | Встретимся на {вокзале}. = Let’s meet at the station.
+поезд = train | {Поезд} отправляется в шесть. = The train leaves at six.
+автобус = bus | {Автобус} ходит каждые десять минут. = The bus runs every ten minutes.
+самолёт = plane | Мы опоздали на {самолёт}. = We missed the plane.
+чемодан = suitcase | Мой {чемодан} не прилетел. = My suitcase didn’t arrive.
+паспорт = passport | Ваш {паспорт}, пожалуйста. = Your passport, please.
+место = seat, place | Это {место} свободно? = Is this seat free?
+пробка = traffic jam | Мы стоим в {пробке}. = We’re stuck in a traffic jam.
+пересадка = change (of trains) | Там нужна {пересадка}. = You need to change there.
+выход = exit, way out | Где {выход} в город? = Where’s the way out to the street?
+опаздывать = to be late | Поезд {опаздывает} на час. = The train’s an hour late.
+выходить = to get off | Вы {выходите} на следующей? = Are you getting off at the next one?
+поездка = trip | Как прошла {поездка}? = How was the trip?
+
+% money | Money and shopping | Paying, changing, taking back | A2
+деньги = money | У меня нет с собой {денег}. = I have no money on me.
+наличные = cash | Здесь только {наличные}. = It’s cash only here.
+сдача = change | Вот ваша {сдача}. = Here’s your change.
+цена = price | Это окончательная {цена}? = Is that the final price?
+скидка = discount | Сегодня {скидка} на всё. = There’s a discount on everything today.
+чек = receipt | {Чек} нужен? = Do you need the receipt?
+дорогой = expensive | Это слишком {дорогой} подарок. = That’s too expensive a present.
+бесплатно = free of charge | В музей сегодня {бесплатно}. = The museum’s free today.
+очередь = queue | Кто последний в {очереди}? = Who’s last in the queue?
+продавец = shop assistant | Спроси у {продавца}. = Ask the shop assistant.
+тратить = to spend | Я слишком много {трачу} на кофе. = I spend too much on coffee.
+копить = to save up | Мы {копим} на поездку. = We’re saving for a trip.
+одолжить = to lend | Можешь {одолжить} тысячу до пятницы? = Can you lend me a thousand until Friday?
+вернуть = to return, to give back | Я хочу {вернуть} эти ботинки. = I’d like to return these boots.
+выбрать = to choose | Помоги мне {выбрать}. = Help me choose.
+
+% people | What people are like | Describing someone fairly, or not | A2
+добрый = kind | У неё {добрый} голос. = She has a kind voice.
+весёлый = cheerful | Он очень {весёлый} человек. = He’s a very cheerful person.
+серьёзный = serious | Почему ты такой {серьёзный}? = Why are you so serious?
+тихий = quiet | Наш новый сосед очень {тихий}. = Our new neighbour is very quiet.
+общительный = sociable | Мой брат {общительный}, а я нет. = My brother’s sociable and I’m not.
+ленивый = lazy | Маркиз — самый {ленивый} кот в мире. = Marquis is the laziest cat in the world.
+умный = clever | Какой {умный} вопрос! = What a clever question!
+упрямый = stubborn | Он {упрямый}, как осёл. = He’s as stubborn as a donkey.
+ревнивый = jealous | У неё {ревнивый} муж. = She has a jealous husband.
+щедрый = generous | Какой {щедрый} подарок! = What a generous present!
+жадный = greedy, stingy | Не будь таким {жадным}. = Don’t be so greedy.
+смешной = funny | Это {смешной} фильм. = It’s a funny film.
+вежливый = polite | Какой {вежливый} мальчик! = What a polite boy!
+молодой = young | Наш врач ещё очень {молодой}. = Our doctor is still very young.
+надёжный = reliable | Он {надёжный} друг. = He’s a reliable friend.
+
+% feelings | How you feel | Past “хорошо” and “плохо” | B1
+радость = joy | Какая {радость}! = What a joy!
+грустно = sad | Мне {грустно} уезжать. = I’m sad to leave.
+страшно = scary, scared | Мне {страшно} летать. = I’m scared of flying.
+скучно = boring, bored | Детям {скучно}. = The children are bored.
+стыдно = ashamed | Мне {стыдно} за вчерашнее. = I’m ashamed about yesterday.
+обидно = hurt, it’s a shame | Мне {обидно}, что он забыл. = It hurts that he forgot.
+злиться = to be angry | Ты на меня {злишься}? = Are you angry with me?
+волноваться = to worry, to be nervous | Не {волнуйся}, всё будет хорошо. = Don’t worry, it’ll all be fine.
+скучать = to miss, to be bored | Я {скучаю} по тебе. = I miss you.
+бояться = to be afraid | Она {боится} собак. = She’s afraid of dogs.
+удивиться = to be surprised | Все очень {удивились}. = Everyone was very surprised.
+гордиться = to be proud | Мы тобой {гордимся}. = We’re proud of you.
+завидовать = to envy | Я тебе {завидую}. = I envy you.
+устать = to get tired | Мы все {устали}. = We’re all tired.
+настроение = mood | У меня отличное {настроение}. = I’m in a great mood.
+
+% work | Work | Offices, bosses and Fridays | B1
+совещание = meeting | {Совещание} в десять. = The meeting’s at ten.
+начальник = boss | Мой {начальник} в отпуске. = My boss is on holiday.
+коллега = colleague | Это мой {коллега}. = This is my colleague.
+зарплата = salary | Мне повысили {зарплату}. = They raised my salary.
+отпуск = holiday, leave | В августе у меня {отпуск}. = I’m on leave in August.
+график = schedule | У нас гибкий {график}. = We have flexible hours.
+письмо = letter, email | Вы получили моё {письмо}? = Did you get my email?
+договор = contract | Мы подписали {договор}. = We’ve signed the contract.
+собеседование = interview | Завтра у неё {собеседование}. = She has an interview tomorrow.
+срок = deadline | {Срок} был вчера. = The deadline was yesterday.
+опыт = experience | Нужен {опыт} работы. = Work experience is required.
+уволиться = to resign | Он решил {уволиться}. = He’s decided to resign.
+отвечать = to be responsible, to answer | Кто за это {отвечает}? = Who’s responsible for this?
+успевать = to manage in time | Мы не {успеваем}. = We’re not going to make it in time.
+заниматься = to do, to work on | Чем вы {занимаетесь}? = What do you do?
+
+% phone | Phone and internet | When the wifi goes | B1
+пароль = password | Напомни мне {пароль}. = Remind me of the password.
+связь = signal, connection | Здесь плохая {связь}. = The signal’s bad here.
+зарядка = charger | У кого есть {зарядка}? = Who has a charger?
+экран = screen | {Экран} разбился. = The screen broke.
+сообщение = message | Я не видела твоё {сообщение}. = I didn’t see your message. (a woman speaking)
+звонок = call | Три пропущенных {звонка}. = Three missed calls.
+ссылка = link | Пришли мне {ссылку}. = Send me the link.
+файл = file | {Файл} не открывается. = The file won’t open.
+приложение = app | Скачай {приложение}. = Download the app.
+почта = email, post | Проверь {почту}. = Check your email.
+удалить = to delete | Можешь {удалить} это фото? = Can you delete this photo?
+сохранить = to save | Не забудь {сохранить}. = Don’t forget to save.
+скачать = to download | Где это можно {скачать}? = Where can you download it?
+перезвонить = to call back | Я {перезвоню} через час. = I’ll call back in an hour.
+работать = to work | Интернет не {работает}. = The internet isn’t working.
+
+% free | Free time | What you do when nobody’s asking | B1
+фильм = film | Какой {фильм} посоветуешь? = Which film do you recommend?
+спектакль = play (theatre) | {Спектакль} идёт два часа. = The play lasts two hours.
+песня = song | Включи эту {песню} ещё раз. = Play that song again.
+выставка = exhibition | Новая {выставка} открылась в мае. = A new exhibition opened in May.
+игра = game | Это очень старая {игра}. = It’s a very old game.
+матч = match | Кто выиграл {матч}? = Who won the match?
+команда = team | Наша {команда} опять проиграла. = Our team lost again.
+книга = book | О чём эта {книга}? = What’s this book about?
+рисовать = to draw | Лена любит {рисовать}. = Lena likes drawing.
+петь = to sing | Он {поёт} в хоре. = He sings in a choir.
+танцевать = to dance | Пойдём {танцевать}! = Let’s go dancing!
+плавать = to swim | Ты умеешь {плавать}? = Can you swim?
+гулять = to go for a walk | Мы долго {гуляли} по городу. = We walked around the city for a long time.
+встречаться = to meet | Мы {встречаемся} у метро. = We’re meeting by the metro.
+увлекаться = to be keen on | Она {увлекается} фотографией. = She’s keen on photography.
+
+% nature | Out of town | Dacha, forest and what bites | B1
+дача = country cottage | Летом мы живём на {даче}. = In summer we live at the dacha.
+деревня = village | Он вырос в {деревне}. = He grew up in a village.
+лес = forest | Мы ходили в {лес} за грибами. = We went mushroom picking in the forest.
+река = river | {Река} уже замёрзла. = The river has frozen already.
+озеро = lake | {Озеро} очень холодное. = The lake’s very cold.
+море = sea | В августе едем на {море}. = In August we’re going to the seaside.
+берег = shore, bank | Мы сидели на {берегу}. = We sat on the shore.
+гора = mountain, hill | Отсюда видно {гору}. = You can see the mountain from here.
+дерево = tree | Под окном растёт {дерево}. = There’s a tree growing under the window.
+цветок = flower | Как называется этот {цветок}? = What’s this flower called?
+гриб = mushroom | Этот {гриб} есть нельзя. = You can’t eat this mushroom.
+собака = dog | {Собака} не кусается. = The dog doesn’t bite.
+птица = bird | Меня разбудила {птица}. = A bird woke me up.
+комар = mosquito | Меня укусил {комар}. = A mosquito bit me.
+звезда = star | Там видно каждую {звезду}. = You can see every star there.
+
+% links | Words that hold a sentence together | Because, although, so | B1
+потому что = because | Я молчу, {потому что} думаю. = I’m quiet because I’m thinking.
+поэтому = so, that’s why | Шёл дождь, {поэтому} мы остались дома. = It was raining, so we stayed at home.
+хотя = although | {Хотя} это дорого, оно того стоит. = Although it’s expensive, it’s worth it.
+однако = however | Дом старый, {однако} очень тёплый. = The house is old, but very warm.
+кроме того = besides | {Кроме того}, уже поздно. = Besides, it’s already late.
+пока = while, for now | {Пока} ты готовишь, я накрою на стол. = While you cook, I’ll lay the table.
+как только = as soon as | Напишу, {как только} приеду. = I’ll write as soon as I arrive.
+если = if | {Если} хочешь, пойдём вместе. = If you like, we’ll go together.
+зато = but on the plus side | Далеко, {зато} дёшево. = It’s far, but at least it’s cheap.
+чтобы = so that, in order to | Я звоню, {чтобы} извиниться. = I’m calling to apologise.
+несмотря на = despite | Мы пошли гулять, {несмотря на} дождь. = We went for a walk despite the rain.
+то есть = that is, I mean | Вернусь в среду, {то есть} послезавтра. = I’ll be back on Wednesday, that is, the day after tomorrow.
+на самом деле = actually | {На самом деле} мне всё равно. = Actually, I don’t mind.
+кстати = by the way | {Кстати}, ты уже обедала? = By the way, have you had lunch? (to a woman)
+наоборот = the other way round | Нет, всё {наоборот}. = No, it’s all the other way round.
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+мнение = opinion | У меня другое {мнение}. = I have a different opinion.
+точка зрения = point of view | Я понимаю вашу {точку зрения}. = I understand your point of view.
+преимущество = advantage | {Преимущество} в том, что это рядом. = The advantage is that it’s nearby.
+недостаток = drawback | Главный {недостаток} — цена. = The main drawback is the price.
+причина = reason, cause | В чём {причина}? = What’s the reason?
+доказательство = proof | Это ещё не {доказательство}. = That isn’t proof yet.
+большинство = majority | {Большинство} было против. = The majority was against.
+согласиться = to agree | Трудно не {согласиться}. = It’s hard not to agree.
+возражать = to object | Я не {возражаю}. = I don’t object.
+сомневаться = to doubt | Я в этом {сомневаюсь}. = I doubt it.
+признать = to admit | Надо {признать}: было весело. = You have to admit it was fun.
+убедить = to convince | Ты меня {убедил}. = You’ve convinced me. (to a man)
+доказать = to prove | Это ничего не {доказывает}. = That doesn’t prove anything.
+поддержать = to support | Спасибо, что {поддержали} меня. = Thank you for supporting me.
+зависеть = to depend | Всё {зависит} от погоды. = It all depends on the weather.
