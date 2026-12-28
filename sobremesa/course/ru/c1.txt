@@ -355,7 +355,7 @@ scene Restoration day for class 4B. Twenty-three children on the main staircase,
 X(Вова): А почему вы стенку портите? = Why are you spoiling the wall?
 T: Я не порчу, я её читаю. Если совсем просто, стена — это торт. = I'm not spoiling it, I'm reading it. To put it very simply, a wall is a cake.
 X(Вова): С кремом? = With cream?
-^T: С краской. Каждые двадцать лет её красили заново, и слой ложился на слой. = With paint. Every twenty years it was painted again, and one layer went on top of another.
+^T: С краской. Каждые двенадцать лет её красили заново, и слой ложился на слой. = With paint. Every twelve years it was painted again, and one layer went on top of another.
 X(Соня): А сколько тут слоёв? = And how many layers are there?
 T: Одиннадцать. Вот этот зелёный помнит вашего прадедушку. = Eleven. This green one remembers your great-grandfather.
 X(Вова): А как вы узнали, что он помнит? = And how do you know that it remembers?
@@ -384,7 +384,7 @@ X(Соня): А вы как доктор или как детектив? = Are y
 X(Вова): А можно я соскребу? Чуть-чуть! = Can I scrape a bit? Just a little!
 > (Explain why not, so that it makes sense, and give him another job) Скальпелем нельзя: роза одна на весь мир. А вот фонарь держать можешь? ~ Reason, image, job. He's holding that lamp like a sword. / Нельзя! ~ He'll be back when you turn round. / Можно. ~ A hundred and forty years, and then Vova.
 X(Вова): Держу! А когда розу всю откроете? = I'm holding it! And when will you uncover the whole rose?
-> (Be honest: in a day you uncover a piece as big as his palm) За день открываю кусочек с твою ладонь. К лету успею. ~ He's looking at his palm and then at the wall. Now he really understands. / Скоро. ~ To a ten-year-old "soon" is this afternoon. / Реставрация рассчитана на три квартала. ~ He thinks three quarters is most of a pie.
+> (Be honest: in a day you uncover a piece as big as his palm) За день открываю кусочек с твою ладонь. К лету успею. ~ He's looking at his palm and then at the wall. Now he really understands. / Скоро. ~ To a ten-year-old "soon" is this afternoon. / Реставрация рассчитана на три квартала. ~ “Квартал” is also a city block. He thinks the rose is three streets away.
 X(Вова): Тогда я летом приду. Проверю. = Then I'll come in the summer. I'll check.
 t You are Sonya, ten, serious and curious, with a notebook. Alex is visiting your class to explain a job, a hobby or something they know well. Use "вы". Ask "а почему?" and "а это как что?", offer your own comparisons, some good and some wrong, and write down only what you've truly understood. | Say it in one simple sentence / Use a comparison from a child's world / Say where the comparison stops working / Answer an awkward question honestly
 

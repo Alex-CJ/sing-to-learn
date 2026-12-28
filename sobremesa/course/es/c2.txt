@@ -375,7 +375,7 @@ s The hinge: until one day, all of a sudden, the lights went out. = Hasta que un
 X(Ximena): Otro. Ahora uno de una silla. = Another one. Now one about a chair.
 > (Open: a chair who was tired of people sitting on her) Había una vez una silla que estaba harta de que se le sentaran encima. ~ A chair with a problem, and "harta de que" with its subjunctive. Ximena has put her chin on her hands. / Hubo una vez una silla que estuvo harta. ~ The music's gone. Tales rock in the imperfect: había, estaba. / Las sillas no hablan. ~ She's six. Of course they do.
 X(Ximena): ¿Y qué hacía? = And what did she do?
-> (Every night she practised walking, when nobody saw) Todas las noches, cuando nadie la veía, practicaba caminar. ~ Habit, secret, imperfect. She's looking at your chair. / Una noche se fue. ~ You've skipped to the end. Let her want it first. / Todas las noches, cuando nadie la vio, practicó caminar. ~ Every night, so "veía" and "practicaba".
+> (Every night she practised walking, when nobody saw) Todas las noches, cuando nadie la veía, ensayaba cómo caminar. ~ Habit, secret, imperfect. She's looking at your chair. / Una noche se fue. ~ You've skipped to the end. Let her want it first. / Todas las noches, cuando nadie la vio, ensayó cómo caminar. ~ Every night, so "veía" and "ensayaba".
 X(Ximena): ¡Y un día se escapó con la mesa! = And one day she ran away with the table!
 > (Take her idea and raise it) Y un día se escapó con la mesa, que en realidad era un caballo disfrazado. ~ Yes, and more. That's the whole secret. / No, la mesa se quedó. ~ You won the story and lost the audience. / Bueno, si quieres. ~ She doesn't want permission. She wants a horse.
 X(Ximena): ¡Un caballo! ¿Y a dónde fueron? = A horse! And where did they go?
@@ -428,7 +428,7 @@ can Use diminutives for warmth, distance and irony, and decode "ahorita"
 scene Noor has a notebook full of words that end in -ito. According to her, Mexicans live in a very small country. Carmen and Mateo have offered to help.
 Y(Noor): El plomero me dijo "ahorita llego". Eso fue el martes. = The plumber told me "I'll be there in a minute". That was on Tuesday.
 M: Es que "ahorita" no es una hora. Es un estado de ánimo. = The thing is, "ahorita" isn't a time. It's a state of mind.
-C: "Ahora" es ahora. "Ahorita" es pronto, tarde o nunca. Y "ahoritita" es corriendo. = "Ahora" is now. "Ahorita" is soon, late or never. And "ahoritita" is on the run.
+C: "Ahora" es ahora. "Ahorita" es pronto, tarde o nunca. Y "ahoritita" es corriendo. = "Ahora" is now. "Ahorita" is soon, late or never. And "ahoritita" is at a run.
 ^T: ¿Y cómo se distingue? = And how do you tell which one it is?
 C: Por la cara, corazón. = By the face, dear.
 Y(Noor): ¿Y un "cafecito"? ¿Es más chico? = And a "cafecito"? Is it smaller?

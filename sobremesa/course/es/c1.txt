@@ -372,7 +372,7 @@ X(Doña Meche): ¿Y quién le debe a quién? = And who owes whom?
 X(Doña Meche): Ah, una tanda. ¿Y si alguien se atrasa? Siempre hay uno. = Ah, a savings circle. And if someone falls behind? There's always one.
 > (There's a fund, and then they pay it back) Para eso hay un fondo: lo cubrimos un tiempo y después lo devuelve. ~ Problem, solution, limit. / No va a pasar. ~ She just told you that it always does. / Ahí la comparación ya no sirve. ~ True and honest, but you left her there without a bridge.
 X(Doña Meche): Mmm. ¿Y dónde está el truco? = Hmm. And where's the catch?
-> (Be honest: the debt lasts fifteen years) El truco es que son quince años. No se lo voy a pintar de rosa. ~ She wasn't looking for "no catch". She was looking for someone who'd say it. / No hay truco. ~ She closes the door a little. / El truco es que son muchos años. ~ How many? She'll find out, and then she'll remember this answer.
+> (Be honest: the debt lasts fifteen years) El truco es que son quince años. No se lo voy a pintar color de rosa. ~ She wasn't looking for "no catch". She was looking for someone who'd say it. / No hay truco. ~ She closes the door a little. / El truco es que son muchos años. ~ How many? She'll find out, and then she'll remember this answer.
 X(Doña Meche): Eso es lo que quería oír. ¿Dónde firmo? = That's what I wanted to hear. Where do I sign?
 t You are Doña Meche, 70, sharp, busy and allergic to jargon. Ask Alex to explain something from their own job or hobby. Stop them at every technical word with "¿y eso qué es?", offer your own comparisons, some of them wrong, and ask where the catch is. | Explain it in one sentence / Use a comparison from her world / Correct a wrong comparison kindly / Admit the difficult part
 
@@ -405,7 +405,7 @@ g Cuando llegamos, el fuego ya se {había|ha|haya} apagado. = When we arrived, t
 s Say that, as far as you know, nobody was hurt. = Que yo sepa, nadie salió herido / Que yo sepa, no hubo heridos / Que yo sepa, nadie resultó herido / Que yo sepa, nadie se lastimó
 s You could swear you locked the door. = Juraría que cerré la puerta / Juraría que cerré con llave / Juraría que cerré la puerta con llave / Yo juraría que cerré la puerta con llave
 M: ¿Te acuerdas de tu primer día aquí? Llegaste en la mañana, con lluvia. = Do you remember your first day here? You arrived in the morning, in the rain.
-> (You remember it differently: evening, and no rain) Yo me acuerdo de otra manera: fue en la tarde y no llovía. ~ You compared and didn't correct. / No, no fue así. ~ Perhaps. But the story just closed. / Yo recuerdo de otra manera. ~ Close: "me acuerdo de otra manera", or "lo recuerdo de otra manera".
+> (You remember it differently: afternoon, and no rain) Yo me acuerdo de otra manera: fue en la tarde y no llovía. ~ You compared and didn't correct. / No, no fue así. ~ Perhaps. But the story just closed. / Yo recuerdo de otra manera. ~ Close: "me acuerdo de otra manera", or "lo recuerdo de otra manera".
 M: Juraría que estabas empapado. = I could swear you were soaked.
 > (As far as you know, that was sweat) Que yo sepa, eso era sudor. La maleta pesaba treinta kilos. ~ "Que yo sepa" with a detail nobody could invent. / Que yo sé, eso era sudor. ~ Good joke. The phrase is "que yo sepa". / Estás inventando. ~ He is, a little. Everyone does.
 M: ¿Y no te abrió mi abuela con un cuchillo en la mano? = And didn't my grandmother open the door with a knife in her hand?

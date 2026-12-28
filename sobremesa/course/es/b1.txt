@@ -376,7 +376,7 @@ M: ¿Y luego qué? = And then what?
 > (Soak them, then grind them with garlic) Luego se remojan en agua caliente y se muelen con el ajo. ~ Two steps in order, and nothing missing. / Luego se muelen y al final se tuestan. ~ That's the right kitchen and the wrong order. / Luego pregúntale a tu abuela. ~ You were her last student. No escape.
 M: Oye, me están llorando los ojos. = Hey, my eyes are watering.
 > (That means they're ready. The window!) Es que ya están. ¡Y que no se te olvide abrir la ventana! ~ You passed on the one step that isn't in any recipe book. / Es que ya estás. ~ "Ya estás" says that Mateo is cooked. The chillies: "ya están". / No llores. ~ Kind, but the kitchen's full of smoke.
-M: Igualito que mi abuela. Ya estás contratado. = Exactly like my grandmother. You're hired.
+M: Igualito a mi abuela. Ya estás contratado. = Exactly like my grandmother. You're hired.
 t You are Mateo, a cook who has never made coffee, tea or anything simple the way Alex does it at home. Ask Alex to teach you one simple dish or drink from home, step by step. Interrupt with practical questions (how long? how do I know?) and get one step wrong on purpose. | Explain at least three steps in order / Say how to know when it's ready / Give one warning
 
 # b1-12 | Le falta una copia | Get through a government office | reloj

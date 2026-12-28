@@ -410,7 +410,7 @@ V: В коридоре, за велосипедом Кости. = In the hall, b
 ? Why did the power go? = Too many things were on at once / The heater was broken / The whole street was dark
 + Что случилось? = What happened? | Asks about the event. "Что ты сделал?" already asks about the culprit.
 + Свет погас. = The light went out. | No culprit in this sentence. The light did it.
-+ Всё сломалось. = Everything broke. | "Сломать" is what a person does. With -ся the thing does it alone: сломалось.
++ Всё сломалось. = Everything broke. | "Сломать" is what a person does. With -ся (-сь after a vowel) the thing does it alone: сломалось.
 + Оно само! = It did it by itself! | The first excuse every Russian child learns. Adults use it with a smile.
 + Главное, что никто не порезался. = The main thing is that nobody got cut. | People before things. It ends the hunt for the culprit.
 ! Nobody did it | Russian has a whole grammar for accidents. "Я разбил чашку" is a confession. "Чашка разбилась" is news. The ending -ся lets things break, close and switch off by themselves: дверь закрылась, телефон выключился. Use it to report, and use "я" when it really was you. People notice.
@@ -423,7 +423,7 @@ C: Алекс! Я в темноте сижу. Что там у вас случи
 > (The light went out, probably the fuse) Свет погас. Наверное, выбило пробки. ~ Event, likely cause, and nobody on trial. / Тимур всё сломал! ~ True or not, the boy's standing right there. / Свет погасила. ~ That says some woman put out the light. It went out by itself: погас.
 C: А что вы включили? = And what did you turn on?
 > (Too many things at once: heater, kettle and iron) Мы включили всё сразу: обогреватель, чайник и утюг. ~ "Мы". Timur will bring you tea for a week. / Всё включилось. ~ By itself? Even the iron? / Ничего. ~ The heater's still ticking.
-C: В этом доме такое нельзя! Проводка старая, как я. = You can't do that in this house! The wiring's as old as I am.
+C: В этом доме так нельзя! Проводка старая, как я. = You can't do that in this house! The wiring's as old as I am.
 > (You know now. Nobody got hurt, that's the main thing) Теперь знаем. Главное, что никто не порезался. ~ You accepted it and gave her the good news. / Вы не старая, проводка старая. ~ Sweet. Now find the fuse box. / Мы не знали! ~ She's told you every winter.
 C: Порезался?! Чем? = Cut?! On what?
 > (A jar fell and broke. You'll clean it up) Банка упала и разбилась. Не ходите сюда босиком, я уберу. ~ What, a warning and a plan, in one breath. / Банка упала и разбила. ~ And what did it break? The jar itself: разбилась. / Оно само. ~ From Timur it's charming. From you it's a second jar.
