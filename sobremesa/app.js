@@ -329,7 +329,7 @@ const P = $('#player');
 function frame(lv, label) {
   P.innerHTML = `<div class="bar" style="background:${cloth(lv).c}"><button aria-label="Close and go back to the table">${I.x}</button><div class="track" role="progressbar" aria-label="Lesson progress"><i></i></div><span class="who">${esc(label)}</span></div><div class="stage"><div class="sheet"></div></div><div class="act"><div></div></div>`;
   P.querySelector('.bar button').onclick = () => { go(from || lv); };
-  latMark(); P.hidden = false; document.body.classList.add('busy');
+  latMark(); P.hidden = false; document.body.classList.add('busy'); P.tabIndex = -1; P.focus({ preventScroll: true });
 }
 const sheet = () => P.querySelector('.sheet'), act = () => P.querySelector('.act');
 function foot(html, cls = '') { act().className = 'act ' + cls; act().firstElementChild.innerHTML = html; return act(); }
@@ -1039,7 +1039,7 @@ addEventListener('keydown', e => {
   if (P.hidden || document.querySelector('dialog[open]')) return;
   if (e.key === 'Escape') { P.querySelector('.bar button')?.click(); return; }
   if (/^[1-4]$/.test(e.key) && !/TEXTAREA|INPUT/.test(e.target.tagName)) { const o = [...sheet().querySelectorAll('.opts .opt')][e.key - 1]; if (o && !o.disabled) o.click(); }
-  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),textarea,input')].filter(x => x.offsetParent); if (!f.length) return; if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
+  if (e.key === 'Tab') { const f = [...P.querySelectorAll('button:not([disabled]):not([tabindex="-1"]),textarea,input')].filter(x => x.offsetParent); if (!f.length) return; if (!P.contains(document.activeElement) || document.activeElement === P) { (e.shiftKey ? f.at(-1) : f[0]).focus(); e.preventDefault(); } else if (e.shiftKey && document.activeElement === f[0]) { f.at(-1).focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === f.at(-1)) { f[0].focus(); e.preventDefault(); } }
 });
 LANG = LANGS[G.lang] ? G.lang : 'es'; X = LANGS[LANG]; KITCHEN = LANG; paint();
 if (!location.hash.slice(1) && !G.lang && !store('sobremesa-es')) languages(); else route();
