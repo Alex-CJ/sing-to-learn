@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terminus</title>
+<meta name="claude:search" content="A grammar trainer for Spanish verb endings and Russian case and verb endings, drawn as a pink railway station with a working split-flap departure board. Turn the dials to flip any of dozens of words through every person, tense or case, then ride twelve practice lines per language from A1 to C1, or take the mixed express. Every sentence is voiced and explained, and missed ones come back later.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Sofia+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar"><a class="logo" href="#">Terminus</a><div class="langs" role="group" aria-label="Language to practise"><button data-lang="es">Spanish</button><button data-lang="ru">Russian</button></div></header>
+<main id="app"><p class="wait">The board is warming up…</p></main>
+<footer><p>Spanish forms come from the verbecc library and Russian ones from the OpenCorpora dictionary. The voices are computer generated.</p></footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

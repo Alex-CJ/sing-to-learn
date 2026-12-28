@@ -1,0 +1,97 @@
+% es verbs: infinitive | speak, spoke, spoken. ru verbs: infinitive | present or future (t = talks about now, d = done once, so its short future) | English. ru nouns: word | one, many
+[es verbs]
+ser | be, was, been
+estar | be, was, been
+tener | have, had, had
+ir | go, went, gone
+hacer | do, did, done
+hablar | speak, spoke, spoken
+comer | eat, ate, eaten
+vivir | live, lived, lived
+querer | want, wanted, wanted
+poder | be able to, was able to, been able to
+decir | say, said, said
+venir | come, came, come
+saber | know, knew, known
+ver | see, saw, seen
+dar | give, gave, given
+salir | go out, went out, gone out
+poner | put, put, put
+pedir | ask for, asked for, asked for
+dormir | sleep, slept, slept
+sentir | feel, felt, felt
+pensar | think, thought, thought
+volver | return, returned, returned
+empezar | start, started, started
+encontrar | find, found, found
+conocer | meet, met, met
+traer | bring, brought, brought
+oír | hear, heard, heard
+leer | read, read, read
+escribir | write, wrote, written
+abrir | open, opened, opened
+llegar | arrive, arrived, arrived
+buscar | look for, looked for, looked for
+jugar | play, played, played
+pagar | pay, paid, paid
+aprender | learn, learnt, learnt
+[ru nouns]
+стол | table, tables
+дом | house, houses
+город | city, cities
+друг | friend, friends
+брат | brother, brothers
+отец | father, fathers
+врач | doctor, doctors
+учитель | teacher, teachers
+день | day, days
+словарь | dictionary, dictionaries
+чай | tea, teas
+музей | museum, museums
+женщина | woman, women
+сестра | sister, sisters
+книга | book, books
+улица | street, streets
+подруга | friend, friends
+девушка | young woman, young women
+земля | land, lands
+неделя | week, weeks
+история | story, stories
+ночь | night, nights
+дверь | door, doors
+площадь | square, squares
+мать | mother, mothers
+дочь | daughter, daughters
+окно | window, windows
+письмо | letter, letters
+море | sea, seas
+здание | building, buildings
+время | time, times
+имя | name, names
+[ru verbs]
+говорить | t | speak, spoke
+знать | t | know, knew
+жить | t | live, lived
+работать | t | work, worked
+хотеть | t | want, wanted
+мочь | t | be able to, was able to
+идти | t | go on foot, went on foot
+ехать | t | go by vehicle, went by vehicle
+есть | t | eat, ate
+пить | t | drink, drank
+любить | t | love, loved
+писать | t | write, wrote
+читать | t | read, read
+видеть | t | see, saw
+думать | t | think, thought
+давать | t | give, gave
+спать | t | sleep, slept
+ждать | t | wait, waited
+искать | t | look for, looked for
+сказать | d | say, said
+купить | d | buy, bought
+взять | d | take, took
+дать | d | give, gave
+прийти | d | come, came
+понять | d | understand, understood
+начать | d | start, started

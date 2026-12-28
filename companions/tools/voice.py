@@ -15,7 +15,7 @@ def spoken(t, lang):
     t = re.sub(r'[\[\]]', '', t)
     if lang != 'es': return re.sub(r'\s+([,.])', r'\1', re.sub(r'["“”«»]', '', t).replace('…', '...').replace('—', ',')).strip(' ,')
     # Spelling that makes the voice sound Mexican: s for c and z, a j sound in Oaxaca and México.
-    for a, b in {'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican', '…': '...'}.items(): t = t.replace(a, b)
+    for a, b in {'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican', '…': '...', '1940': 'mil novecientos cuarenta'}.items(): t = t.replace(a, b)
     t = re.sub(r'xc(?=[eiéí])', 'x', t); t = re.sub(r'sc(?=[eiéí])', 's', t)
     t = re.sub(r'c(?=[eiéí])', 's', t); t = re.sub(r'C(?=[eiéí])', 'S', t); t = t.replace('z', 's').replace('Z', 'S')
     return re.sub(r'["“”«»]', '', t).replace('—', ',').strip()
