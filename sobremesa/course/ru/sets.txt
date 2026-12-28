@@ -357,7 +357,7 @@
 
 % deal | Deals and small print | Before you sign anything | B2
 соглашение = agreement | Мы наконец подписали {соглашение}. = We’ve finally signed the agreement.
-подписать = to sign | {Подпишите} здесь, пожалуйста. = Sign here, please.
+подписать = to sign | {Подпишите} здесь, пожалуйста. = Sign here, please. (formal)
 подпись = signature | Здесь нужна ваша {подпись}. = Your signature is needed here.
 залог = deposit | {Залог} вернут через неделю. = They’ll return the deposit in a week.
 штраф = fine | Мне пришёл {штраф}. = I’ve been sent a fine.
@@ -368,7 +368,7 @@
 сделка = deal | {Сделка} не состоялась. = The deal didn’t go through.
 уступать = to give way | Никто не хотел {уступать}. = Nobody wanted to give way.
 отказаться = to refuse, to turn down | Они {отказались} от предложения. = They turned the offer down.
-отложить = to postpone | Встречу {отложили}. = The meeting has been postponed.
+отложить = to postpone | Встречу {отложили}. = The meeting has been postponed. (not “перенести”)
 выполнять = to keep, to carry out | Она всегда {выполняет} обещания. = She always keeps her promises.
 наследство = inheritance | Он получил большое {наследство}. = He received a large inheritance.
 
@@ -377,11 +377,11 @@
 следовательно = therefore (formal) | {Следовательно}, ответа пока нет. = Therefore, there’s no answer yet.
 скорее = rather | Он не злой, {скорее} усталый. = He isn’t angry, tired rather.
 при условии = on condition | Я помогу {при условии}, что ты придёшь вовремя. = I’ll help on condition that you come on time.
-если только = unless | Пойдём пешком, {если только} не будет дождя. = We’ll walk, unless it rains.
+если только не = unless | Пойдём пешком, {если только не} будет дождя. = We’ll walk, unless it rains.
 что касается = as for | {Что касается} даты, спешить некуда. = As for the date, there’s no hurry.
 в любом случае = in any case | {В любом случае} я позвоню. = In any case, I’ll phone.
 на всякий случай = just in case | Возьми зонт {на всякий случай}. = Take an umbrella just in case.
-возможно = possibly | {Возможно}, он уже ушёл. = Possibly he’s already left.
+возможно = possibly | {Возможно}, он уже ушёл. = Possibly he’s already left. (one word)
 лишь бы = just to, as long as | Он скажет что угодно, {лишь бы} выиграть. = He’ll say anything just to win.
 тем временем = meanwhile | {Тем временем} чай остыл. = Meanwhile, the tea went cold.
 раз уж = since, seeing that | {Раз уж} ты здесь, помоги мне. = Since you’re here, help me.
@@ -417,7 +417,7 @@
 ходить вокруг да около = to beat about the bush | Не {ходи вокруг да около}. = Don’t beat about the bush. (to a friend)
 опускать руки = to give up | Только не {опускай руки}. = Just don’t give up. (to a friend)
 не сомкнуть глаз = not to sleep a wink | Я всю ночь {не сомкнул глаз}. = I didn’t sleep a wink all night. (a man speaking)
-сыт по горло = fed up | Я {сыт по горло} обещаниями. = I’m fed up with promises. (a man speaking)
+сыт по горло = fed up | Я {сыта по горло} обещаниями. = I’m fed up with promises. (a woman speaking)
 держать язык за зубами = to keep your mouth shut | {Держи язык за зубами}. = Keep your mouth shut. (to a friend)
 рукой подать = a stone’s throw away | До метро {рукой подать}. = The metro’s a stone’s throw away.
 вешать лапшу на уши = to feed someone nonsense | Не {вешай мне лапшу на уши}. = Don’t feed me that nonsense. (to a friend)
@@ -430,7 +430,7 @@
 притворяться = to pretend | Он {притворяется}, что спит. = He’s pretending to be asleep.
 намекать = to hint | На что ты {намекаешь}? = What are you hinting at?
 уклониться = to dodge | Он {уклонился} от ответа. = He dodged the question.
-споткнуться = to trip | Я {споткнулась} о ковёр. = I tripped over the rug. (a woman speaking)
+споткнуться = to trip | Я {споткнулся} о ковёр. = I tripped over the rug. (a man speaking)
 угадать = to guess right | Ты {угадал} с первого раза! = You guessed right first time! (to a man)
 терпеть = to put up with, to stand | Я {терпеть} не могу жару. = I can’t stand the heat.
 тосковать = to long for | Он {тоскует} по морю. = He longs for the sea.

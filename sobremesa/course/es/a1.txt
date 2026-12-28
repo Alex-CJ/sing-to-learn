@@ -411,13 +411,13 @@ g Hoy {hace|es|está} mucho frío. = It's very cold today. | Heat and cold in th
 g {Tengo|Hago|Soy} frío. ¿Me das una cobija? = I'm cold. Can you give me a blanket? | A person "has" cold: tengo frío.
 g Mañana va a {llover|llueve|lluvia}. = It's going to rain tomorrow. | After "va a" comes the plain verb. "La lluvia" is the rain.
 s Say it's very hot today. = Hoy hace mucho calor / Hace mucho calor hoy / Hace mucho calor
-s Say it's going to rain in the afternoon. = Va a llover en la tarde / En la tarde va a llover / Va a llover esta tarde / Hoy en la tarde va a llover
+s Say it's going to rain in the afternoon. = Va a llover en la tarde / En la tarde va a llover / Va a llover esta tarde / Hoy en la tarde va a llover / Va a llover por la tarde / Por la tarde va a llover
 V: ¡Hola! Estoy en Acapulco. ¿Cómo está el clima en la ciudad? = Hi! I'm in Acapulco. What's the weather like in the city?
 > (It's cold and it rains a lot) Hace frío y llueve mucho. ~ Sad news, well delivered. / Es frío y llueve mucho. ~ For the weather it's "hace frío". / Hace frío y lluvia mucho. ~ "Lluvia" is the rain, a thing. The verb is "llueve".
 V: ¡Ay, no! Aquí hace mucho calor. = Oh no! It's really hot here.
 > (Cool! Is it sunny?) ¡Qué padre! ¿Y hace sol? ~ You're happy for her, and curious. / ¡Qué padre! ¿Y eres sol? ~ That asks "are you sun?". Sweet, but no. / ¡Qué padre! ¿Y tienes sol? ~ People "have" heat and cold, but the sun is weather: "hace sol".
-V: Muchísimo. Regreso mañana. ¿Qué me llevo? = Loads. I'm coming back tomorrow. What should I take?
-> (A jumper and an umbrella) Llévate un suéter y un paraguas. ~ You sound just like don Ramiro. / Me llevo un suéter y un paraguas. ~ That's what you are taking. For her: "llévate". / Llévate un sol y un paraguas. ~ She'd love to bring the sun back.
+V: Muchísimo. Regreso mañana. ¿Qué llevo? = Loads. I'm coming back tomorrow. What should I bring?
+> (A jumper and an umbrella) Trae un suéter y un paraguas. ~ She's coming to where you are, so "trae". Don Ramiro said "llévate" because you were leaving. / Traigo un suéter y un paraguas. ~ That's what you are bringing. For her: "trae". / Trae un sol y un paraguas. ~ She'd love to bring the sun back.
 V: ¿También mañana va a llover? = It's going to rain tomorrow too?
 > (Yes, every day) Sí, todos los días. ~ Short and merciless. / Sí, voy a llover. ~ "I'm going to rain". Please don't. / Sí, todo el día. ~ That's "all day long". Every day: "todos los días".
 V: Entonces me quedo en la playa. ¡Adiós! = Then I'm staying at the beach. Bye!

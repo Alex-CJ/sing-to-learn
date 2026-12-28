@@ -371,7 +371,7 @@ X(Дядя Гена): Костя сказал: он улыбается всем 
 + Как он выглядит? = What does he look like? | For looks. To ask what someone is like as a person: "какой он?".
 + Он высокий, с усами. = He's tall, with a moustache. | "С" plus the feature: с усами, с бородой (with a beard).
 + Он в синей куртке. = He's in a blue jacket. | "В" plus what someone has on: в шапке, в очках (in glasses).
-+ У неё длинные волосы. = She has long hair. | "Волосы" is plural. And no "есть" here, because you're describing, not counting.
++ У неё длинные волосы. = She has long hair. | "Волосы" is plural. And no "есть" here, since you're saying what her hair is like, not that she has some.
 + Я тебя сразу узнал. = I recognised you straight away. | A woman says "узнала". To someone you call "вы": "я вас сразу узнал".
 ! The smile | In Russia people don't often smile at strangers in the street or at a till. It isn't coldness. A smile is meant for someone, so it's kept for people you know. Once you've met, there'll be plenty.
 g Она {в очках|в очки|с очках} и в шапке. = She's wearing glasses and a hat. | What someone has on: "в" plus "очках", "шапке".
@@ -380,7 +380,7 @@ g Мой дядя {с бородой|с борода|в бороде}. = My uncl
 s Ask what she looks like. = Как она выглядит? / А как она выглядит?
 s Say he's tall and wears glasses. = Он высокий, в очках / Он высокий и в очках / Он высокий и носит очки / Он высокий, носит очки
 V: Я встречу твоего брата в аэропорту. Как он выглядит? = I'll meet your brother at the airport. What does he look like?
-> (Tall, with a beard) Высокий, с бородой. ~ Two words and she can already see him. / Высокий, с борода. ~ After "с" it's "бородой". / Высоко, с бородой. ~ "Высоко" is "high up". He's landing soon, but no.
+> (Tall, with a beard) Высокий, с бородой. ~ Two details and she can already see him. / Высокий, с борода. ~ After "с" it's "бородой". / Высоко, с бородой. ~ "Высоко" is "high up". He's landing soon, but no.
 V: Таких много. А волосы какие? = There are lots of those. And what's his hair like?
 > (Short and dark) Короткие, тёмные. ~ Plural, like "волосы". / Короткий, тёмный. ~ "Волосы" is plural: "короткие, тёмные". / Короткие, весёлые. ~ "Весёлые" is cheerful. Lovely idea for hair.
 V: Он похож на тебя? = Does he look like you?
@@ -413,12 +413,12 @@ Y(Мастер): Вам очень идёт. = It really suits you.
 + Не трогайте чёлку. = Leave the fringe alone. | Literally "don't touch". Say it before the scissors come out.
 + Чуть-чуть. = A tiny bit. | Works for hair, sugar, salt and patience.
 + Так нормально? = Is that OK? | Answer "да, отлично" or name the one thing to change. It's what the mirror is for.
-! About two | "Два сантиметра" is two centimetres. Turn it round and it becomes "about two": сантиметра два. The trick works with any number: минут пять (about five minutes), лет сорок (about forty years).
+! About two | "Два сантиметра" is two centimetres. Turn it round and it becomes "about two": сантиметра два. The trick works with other numbers too: минут пять (about five minutes), лет сорок (about forty years).
 g Сделайте {покороче|короткий|короткая}, пожалуйста. = Make it a bit shorter, please. | "Покороче" never changes.
-g Не {трогайте|трогаете|трогает} чёлку, пожалуйста! = Leave the fringe alone, please! | A polite request ends in "-йте": трогайте.
+g Не {трогайте|трогаете|трогает} чёлку, пожалуйста! = Leave the fringe alone, please! | The request is "трогайте". "Трогаете" only says what you're doing.
 g Подождите {минут пять|минут пятый|пять минута}. = Wait about five minutes. | The number after the noun means "about".
 s Say you don't have an appointment. = Я без записи / Нет, я без записи / У меня нет записи / Нет, у меня нет записи / Я не записан(а) / Нет, я не записан(а)
-s Ask for a bit shorter at the back. = Сзади покороче, пожалуйста / Сзади чуть-чуть покороче, пожалуйста / Сзади ещё покороче, пожалуйста / Покороче сзади, пожалуйста / Сзади ещё чуть-чуть покороче
+s Ask for a bit shorter at the back. = Сзади покороче, пожалуйста / Сзади чуть-чуть покороче, пожалуйста / Сзади ещё покороче, пожалуйста / Покороче сзади, пожалуйста / Сзади ещё чуть-чуть покороче / Чуть-чуть покороче сзади, пожалуйста / Сзади немного покороче, пожалуйста / Можно сзади покороче?
 X(Мастер): Добрый день! Что будем делать? = Good afternoon! What are we doing?
 > (A bit shorter at the sides) По бокам покороче, пожалуйста. ~ Where and how much. He can start. / По бокам подлинне́е, пожалуйста. ~ That's longer. He's good, but not that good. / По бокам короткий, пожалуйста. ~ "Короткий" describes a thing. You want "покороче".
 X(Мастер): А сверху? = And on top?

@@ -371,15 +371,15 @@ C: Хлеб общий. Хлеб у нас всегда общий. = The bread 
 g {Чей|Чья|Чьё} это чай? = Whose tea is this? | "Чай" is masculine: чей.
 g Хлеб {на столе|на стол|стол}. = The bread's on the table. | Saying where something is changes the ending: стол, на столе.
 g Это {моя|мой|моё} комната. = This is my room. | "Комната" is feminine: моя.
-s Ask whose bread this is. = Чей это хлеб? / Это чей хлеб? / А чей это хлеб? / А это чей хлеб?
-s Say the tea is on the table. = Чай на столе / Чай на столе!
+s Ask whose bread this is. = Чей это хлеб? / Это чей хлеб? / А чей это хлеб? / А это чей хлеб? / Чей хлеб? / А чей хлеб?
+s Say the tea is on the table. = Чай на столе / Чай стоит на столе
 M: Доброе утро! А где моя сковорода? = Good morning! Where's my frying pan?
 > (It's on the table) Доброе утро! Она на столе. ~ "Она", because "сковорода" is feminine. Neat. / Доброе утро! Я на столе. ~ That says "I'm on the table". / Доброе утро! Она на стол. ~ Where something is: "на столе".
 M: Нет, это не моя. Моя чёрная. = No, that's not mine. Mine's black.
 > (Ask whose it is) А чья это? ~ Two words more and you know the whole kitchen. / А чей это? ~ A frying pan is feminine: "чья". / А кто это? ~ That's "who's this?". It's a frying pan.
 M: Это Лены. А, вот моя! Блины будешь? = It's Lena's. Ah, here's mine! Want some pancakes?
 > (Yes, gladly. Ask if you may have the jam) Да, с удовольствием! А можно варенье? ~ "Можно" opens every shelf in this kitchen. / Да, с удовольствием! А чьё можно? ~ That asks "and whose is allowed?". / Да, с удовольствием! А я варенье? ~ That asks "and am I jam?".
-M: Можно, оно общее. А сахар где? = You may, it's everyone's. And where's the sugar?
+M: Конечно, бери. А сахар где? = Of course, help yourself. And where's the sugar?
 > (In the cupboard) В шкафу. ~ You remembered the odd ending. / В шкафе. ~ A logical guess, but this one is irregular: "в шкафу". / Без сахара, спасибо. ~ He's asking where it is, not offering it.
 M: Точно! Садись, всё готово. = Right! Sit down, it's all ready.
 t You are Nina Pavlovna, 71, who runs the shared kitchen of a communal flat in St Petersburg. Use "вы". Alex is looking for things to make breakfast. Say where things are and whose they are, in short simple sentences. | Ask where two things are / Ask whose something is / Ask if you may take something
@@ -412,8 +412,8 @@ T: Вместе, пожалуйста. = Together, please.
 g Я буду {рыбу|рыба|рыбой}. = I'll have the fish. | You're ordering it, so "-а" becomes "-у": рыбу.
 g {Мне|Я|Меня} кофе без сахара, пожалуйста. = Coffee without sugar for me, please. | "To me": мне.
 g Что вы {будете|буду|будешь}? = What will you have? | "Вы" goes with "будете", "ты" with "будешь".
-s Order soup and a salad. = Я буду суп и салат / Суп и салат, пожалуйста / Мне суп и салат, пожалуйста / Можно суп и салат, пожалуйста? / Можно суп и салат?
-s Ask for the bill. = Можно счёт? / Можно счёт, пожалуйста? / Счёт, пожалуйста / Извините, можно счёт?
+s Order soup and a salad. = Я буду суп и салат / Суп и салат, пожалуйста / Мне суп и салат, пожалуйста / Можно суп и салат, пожалуйста? / Можно суп и салат? / Я буду суп и салат, пожалуйста / Суп и салат / Мне, пожалуйста, суп и салат
+s Ask for the bill. = Можно счёт? / Можно счёт, пожалуйста? / Счёт, пожалуйста / Извините, можно счёт? / Принесите счёт, пожалуйста / Принесите, пожалуйста, счёт
 X(Официант): Здравствуйте! Вас двое? = Hello! Are there two of you?
 > (Yes. Could you sit by the window?) Да. А можно у окна? ~ Polite, short, and you get the view. / Да. А можно окно? ~ That orders a window. / Да. А где окно? ~ You're asking where the window is. He'll point at it.
 X(Официант): Да, пожалуйста. Что будете? = Yes, please do. What will you have?

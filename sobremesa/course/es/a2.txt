@@ -358,7 +358,7 @@ T: ¿Un poco? No puedo respirar. = A bit? I can't breathe.
 X(Vendedor): Aquí está. Es la última. = Here it is. It's the last one.
 V: Esa sí. Te queda muy bien. = That's the one. It really suits you.
 T: Perfecto. Me la llevo. = Perfect. I'll take it.
-? What was wrong with the first shirt? = It was too tight / It was too expensive / It had a stain
+? What was wrong with the first shirt Alex tried on? = It was too tight / It was too expensive / It was too big
 ? What colour does Alex buy? = Green / Blue / White
 + Busco una camisa. = I'm looking for a shirt. | "Buscar" already means "to look for", so there's no "para" or "por" after it.
 + ¿Me la puedo probar? = Can I try it on? | "La" for la camisa. For el pantalón: "¿me lo puedo probar?".
@@ -369,7 +369,7 @@ T: Perfecto. Me la llevo. = Perfect. I'll take it.
 g Estos zapatos me {quedan|queda|quedo} chicos. = These shoes are too small for me. | The shoes do the fitting, and there are two of them: quedan.
 g Me gusta este pantalón. ¿Me {lo|la|le} puedo probar? = I like these trousers. Can I try them on? | "El pantalón" is masculine and singular: lo.
 g {Busco|Busco para|Busco por} unos zapatos negros. = I'm looking for some black shoes. | "Buscar" needs nothing after it.
-s Point at a shirt and ask if they have it in black. = ¿La tiene en negro? / ¿Tiene esta en negro? / ¿Tiene esta camisa en negro? / ¿La tienen en negro?
+s Point at a shirt and ask if they have it in black. = ¿La tiene en negro? / ¿Tiene esta en negro? / ¿Tiene esta camisa en negro? / ¿La tienen en negro? / ¿Tienen esta en negro? / ¿Tienen esta camisa en negro?
 s Say it's very big on you. = Me queda muy grande / Me queda grande / Me queda demasiado grande
 Y(Vendedora): Buenas tardes. ¿Le ayudo en algo? = Good afternoon. Can I help you?
 > (Black shoes, for a party) Sí, busco unos zapatos negros para una fiesta. ~ What and what for. She knows exactly where to look. / Sí, busco por zapatos negros para una fiesta. ~ "Buscar" already includes the "for". / Sí, soy unos zapatos negros. ~ That says "I'm some black shoes".
@@ -395,9 +395,9 @@ C: Setenta, pero ella dice que sesenta. = Seventy, but she says sixty.
 ^T: ¿Y es seria? = And is she serious?
 C: ¿Seria? Es muy platicadora. Tú no vas a hablar. = Serious? She's very chatty. You won't be doing any talking.
 T: Disculpe, señora, ¿usted es doña Socorro? = Excuse me, are you doña Socorro?
-Y(Socorro): ¡Alex! Carmen me dijo: "Busca una cámara y una cara de perdido". = Alex! Carmen told me: "Look for a camera and a lost face".
+Y(Socorro): ¡Alex! Carmen me dijo: "Busca una cámara y una cara de turista". = Alex! Carmen told me: "Look for a camera and a tourist's face".
 ? What does Socorro look like? = Short, with short hair and red glasses / Tall, with long hair and a hat / Short, with long hair and no glasses
-? How did she recognise Alex? = By the camera and the lost look / By the hat / By a sign with her name
+? How did she recognise Alex? = By the camera and the tourist's face / By the hat / By a sign with her name
 + Es bajita, de pelo corto. = She's short, with short hair. | "Bajita" is kinder than "baja". The opposite is "alta, de pelo largo".
 + ¿Usa lentes? = Does she wear glasses? | "Usar" for what someone usually wears. Glasses are "gafas" in Spain and Colombia.
 + Trae sombrero. = She's wearing a hat. | In Mexico "traer" is what someone has on now. Elsewhere you'll hear "lleva sombrero".
@@ -407,8 +407,8 @@ Y(Socorro): ¡Alex! Carmen me dijo: "Busca una cámara y una cara de perdido". =
 g ¿{Cómo es|Cómo está|Qué es} tu hermano? = What's your brother like? | A description, so "ser": ¿cómo es?
 g Carmen se {parece|parezco|pareces} a su hermana Lupe. = Carmen looks like her sister Lupe. | Carmen, she: parece.
 g Mi abuela {tiene el pelo|es el pelo|está el pelo} blanco. = My grandmother has white hair. | You "have" hair of a colour: tiene el pelo blanco.
-s Say your friend Ana is tall and has long hair. = Ana es alta y tiene el pelo largo / Mi amiga Ana es alta y tiene el pelo largo / Ana es alta, de pelo largo / Ana es alta y de pelo largo / Es alta y tiene el pelo largo
-s Ask if he wears glasses. = ¿Usa lentes? / ¿Él usa lentes? / ¿Trae lentes? / ¿Usa gafas? / ¿Lleva gafas?
+s Say your friend Ana is tall and has long hair. = Ana es alta y tiene el pelo largo / Mi amiga Ana es alta y tiene el pelo largo / Ana es alta, de pelo largo / Ana es alta y de pelo largo / Es alta y tiene el pelo largo / Ana es alta y tiene pelo largo / Mi amiga Ana es alta y tiene pelo largo / Ana es alta y tiene el cabello largo
+s Ask if he wears glasses. = ¿Usa lentes? / ¿Él usa lentes? / ¿Trae lentes? / ¿Usa gafas? / ¿Lleva gafas? / ¿Lleva lentes?
 M: Yo voy por tu hermano al aeropuerto. ¿Cómo es? = I'll fetch your brother from the airport. What does he look like?
 > (Tall and thin, with a beard) Es alto y delgado, y tiene barba. ~ "Es" for the build, "tiene" for the beard. / Está alto y delgado, y tiene barba. ~ "Está alto" sounds as if he's grown since last week. Use "es". / Es alto y delgado, y es barba. ~ That says he is a beard.
 M: ¿Y el pelo? = And his hair?
@@ -416,7 +416,7 @@ M: ¿Y el pelo? = And his hair?
 M: ¿Se parece a ti? = Does he look like you?
 > (A bit, but he's more serious) Un poco, pero él es más serio. ~ Looks and character in one line. / Un poco, pero él está más serio. ~ With "está" he's only serious today. / Un poco, pero yo es más serio. ~ "Yo" goes with "soy", and you mean him: "él es".
 M: ¿Y qué ropa trae? = And what's he wearing?
-> (A green jacket and a red backpack) Una chamarra verde y una mochila roja. ~ "Roja" agrees with "mochila", "verde" never changes for gender. / Una chamarra verde y una mochila rojo. ~ "Mochila" is feminine: "roja". / Una cámara y cara de perdido. ~ That's you, not him.
+> (A green jacket and a red backpack) Una chamarra verde y una mochila roja. ~ "Roja" agrees with "mochila", "verde" never changes for gender. / Una chamarra verde y una mochila rojo. ~ "Mochila" is feminine: "roja". / Una cámara y cara de turista. ~ That's you, not him.
 M: Perfecto. Y si no lo veo, grito "¡Sam!". = Perfect. And if I don't see him, I'll shout "Sam!".
 t You are Mateo, the playful cook at La Sobremesa in Mexico City. Alex asks you to meet a friend at the bus station. You've never seen the friend, so keep asking questions, and mix up one detail so Alex has to correct you. | Describe how your friend looks / Say what they're like as a person / Correct Mateo when he gets something wrong
 

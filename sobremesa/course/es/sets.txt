@@ -368,7 +368,7 @@ la garantía = guarantee | Todavía tiene {garantía}. = It’s still under guar
 cumplir = to keep, to carry out | Siempre {cumple} lo que promete. = She always keeps her promises.
 ceder = to give way | Nadie quiso {ceder}. = Nobody wanted to give way.
 rechazar = to reject | {Rechazaron} nuestra oferta. = They rejected our offer.
-aplazar = to postpone | {Aplazaron} la reunión. = They postponed the meeting.
+aplazar = to postpone | {Aplazaron} la reunión. = They postponed the meeting. (not “posponer”)
 reclamar = to complain, to claim | Llamé para {reclamar}. = I phoned to complain.
 heredar = to inherit | {Heredó} la casa de su abuela. = She inherited her grandmother’s house.
 
@@ -383,7 +383,7 @@ aun así = even so | Llovía; {aun así}, salimos. = It was raining; even so, we
 en cuanto a = as for | {En cuanto a} la fecha, no hay prisa. = As for the date, there’s no hurry.
 de todos modos = anyway | {De todos modos}, ya es tarde. = Anyway, it’s already late.
 por si acaso = just in case | Lleva un suéter, {por si acaso}. = Take a jumper, just in case.
-a lo mejor = maybe | {A lo mejor} ya se fue. = Maybe he’s already left.
+a lo mejor = maybe | {A lo mejor} ya se fue. = Maybe he’s already left. (three words)
 con tal de = just to, if it means | Dice lo que sea {con tal de} ganar. = He’ll say anything just to win.
 mientras tanto = meanwhile | {Mientras tanto}, pongo el café. = Meanwhile, I’ll put the coffee on.
 ya que = since, seeing that | {Ya que} estás aquí, ayúdame. = Since you’re here, help me.
@@ -394,16 +394,16 @@ humilde = humble | Es famosa y muy {humilde}. = She’s famous and very humble.
 reservado = reserved | Es un hombre {reservado}. = He’s a reserved man.
 atrevido = daring, cheeky | ¡Qué pregunta tan {atrevida}! = What a cheeky question!
 mezquino = petty, mean | No seas {mezquino} con la propina. = Don’t be mean with the tip. (to a man)
-ingenuo = naive | Fui muy {ingenua}. = I was very naive. (a woman speaking)
+ingenuo = naive | Fui muy {ingenuo}. = I was very naive. (a man speaking)
 envidioso = envious | Es un comentario {envidioso}. = It’s an envious comment.
 sensato = sensible | Es lo más {sensato} que oí hoy. = It’s the most sensible thing I’ve heard today.
 sensible = sensitive | Tengo la piel muy {sensible}. = I have very sensitive skin.
 soberbio = arrogant | Contestó en un tono {soberbio}. = He answered in an arrogant tone.
-cauteloso = cautious | Hay que ser {cautelosos}. = We have to be cautious.
+cauteloso = cautious | Mi abogado es muy {cauteloso}. = My lawyer is very cautious. (a man)
 entrometido = nosy | Tengo un vecino {entrometido}. = I have a nosy neighbour. (a man)
 exigente = demanding | Mi jefa es muy {exigente}. = My boss is very demanding.
-despistado = absent-minded | Hoy ando {despistada}. = I’m absent-minded today. (a woman speaking)
-rencoroso = resentful, one to hold a grudge | No soy {rencoroso}, pero me acuerdo. = I don’t hold grudges, but I remember. (a man speaking)
+despistado = absent-minded | Hoy ando {despistado}. = I’m absent-minded today. (a man speaking)
+rencoroso = resentful, one to hold a grudge | No soy {rencorosa}, pero me acuerdo. = I don’t hold grudges, but I remember. (a woman speaking)
 ocurrente = witty | Tu hermana es muy {ocurrente}. = Your sister is very witty.
 
 % sayings | Things nobody means literally | Pulling hair, throwing towels | C2
