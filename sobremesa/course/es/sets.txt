@@ -337,3 +337,105 @@ demostrar = to prove, to show | Eso no {demuestra} nada. = That doesn’t prove 
 convencer = to convince | Me {convenciste}. = You’ve convinced me.
 apoyar = to support | {Apoyo} la idea, no el plan. = I support the idea, not the plan.
 depender = to depend | {Depende} de cómo lo mires. = It depends how you look at it.
+
+% news | In the news | What people argue about at the next table | B2
+el periódico = newspaper | Mi abuelo todavía compra el {periódico}. = My grandfather still buys the newspaper.
+la noticia = piece of news | ¿Ya viste la {noticia}? = Have you seen the news? (one story)
+el gobierno = government | El {gobierno} prometió ayuda. = The government promised help.
+la ley = law | Es una {ley} nueva. = It’s a new law.
+el derecho = right, what you’re entitled to | Tienes {derecho} a saberlo. = You have a right to know.
+la huelga = strike | Los maestros están en {huelga}. = The teachers are on strike.
+el impuesto = tax | Otra vez subieron los {impuestos}. = They’ve put taxes up again.
+el alcalde = mayor | El {alcalde} no contestó. = The mayor didn’t answer.
+la vivienda = housing | La {vivienda} está carísima. = Housing is extremely expensive.
+la encuesta = survey, poll | Hicieron una {encuesta} en la calle. = They did a survey in the street.
+el medio ambiente = the environment | Es malo para el {medio ambiente}. = It’s bad for the environment.
+la desigualdad = inequality | Cada vez hay más {desigualdad}. = There’s more and more inequality.
+votar = to vote | ¿Ya fuiste a {votar}? = Have you been to vote yet?
+exigir = to demand | Los vecinos {exigen} una respuesta. = The neighbours demand an answer.
+denunciar = to report (a crime) | Fuimos a {denunciar} el robo. = We went to report the robbery.
+
+% deal | Deals and small print | Before you sign anything | B2
+el contrato = contract | Lee bien el {contrato}. = Read the contract carefully.
+firmar = to sign | {Firme} aquí, por favor. = Sign here, please. (formal)
+la firma = signature | Solo falta tu {firma}. = Only your signature is missing.
+el plazo = time limit | El {plazo} vence el viernes. = The time limit runs out on Friday.
+el acuerdo = agreement | Por fin llegamos a un {acuerdo}. = We finally reached an agreement.
+la multa = fine | Me pusieron una {multa}. = They gave me a fine.
+el dueño = owner | Quiero hablar con el {dueño}. = I want to speak to the owner.
+la deuda = debt | Por fin pagó su {deuda}. = She finally paid off her debt.
+la garantía = guarantee | Todavía tiene {garantía}. = It’s still under guarantee.
+cumplir = to keep, to carry out | Siempre {cumple} lo que promete. = She always keeps her promises.
+ceder = to give way | Nadie quiso {ceder}. = Nobody wanted to give way.
+rechazar = to reject | {Rechazaron} nuestra oferta. = They rejected our offer.
+aplazar = to postpone | {Aplazaron} la reunión. = They postponed the meeting.
+reclamar = to complain, to claim | Llamé para {reclamar}. = I phoned to complain.
+heredar = to inherit | {Heredó} la casa de su abuela. = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+no obstante = nevertheless (formal) | Es caro; {no obstante}, lo recomiendo. = It’s expensive; nevertheless, I recommend it.
+de hecho = in fact | {De hecho}, yo la llamé primero. = In fact, I called her first.
+por otro lado = on the other hand | {Por otro lado}, es más barato. = On the other hand, it’s cheaper.
+por lo tanto = therefore | No hay dinero; {por lo tanto}, no hay viaje. = There’s no money; therefore, there’s no trip.
+más bien = rather | No es tímido, {más bien} es reservado. = He isn’t shy, he’s reserved, rather.
+siempre y cuando = as long as | Te lo presto, {siempre y cuando} lo cuides. = I’ll lend it to you, as long as you look after it.
+aun así = even so | Llovía; {aun así}, salimos. = It was raining; even so, we went out.
+en cuanto a = as for | {En cuanto a} la fecha, no hay prisa. = As for the date, there’s no hurry.
+de todos modos = anyway | {De todos modos}, ya es tarde. = Anyway, it’s already late.
+por si acaso = just in case | Lleva un suéter, {por si acaso}. = Take a jumper, just in case.
+a lo mejor = maybe | {A lo mejor} ya se fue. = Maybe he’s already left.
+con tal de = just to, if it means | Dice lo que sea {con tal de} ganar. = He’ll say anything just to win.
+mientras tanto = meanwhile | {Mientras tanto}, pongo el café. = Meanwhile, I’ll put the coffee on.
+ya que = since, seeing that | {Ya que} estás aquí, ayúdame. = Since you’re here, help me.
+al fin y al cabo = after all | {Al fin y al cabo}, es tu casa. = After all, it’s your house.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+humilde = humble | Es famosa y muy {humilde}. = She’s famous and very humble.
+reservado = reserved | Es un hombre {reservado}. = He’s a reserved man.
+atrevido = daring, cheeky | ¡Qué pregunta tan {atrevida}! = What a cheeky question!
+mezquino = petty, mean | No seas {mezquino} con la propina. = Don’t be mean with the tip. (to a man)
+ingenuo = naive | Fui muy {ingenua}. = I was very naive. (a woman speaking)
+envidioso = envious | Es un comentario {envidioso}. = It’s an envious comment.
+sensato = sensible | Es lo más {sensato} que oí hoy. = It’s the most sensible thing I’ve heard today.
+sensible = sensitive | Tengo la piel muy {sensible}. = I have very sensitive skin.
+soberbio = arrogant | Contestó en un tono {soberbio}. = He answered in an arrogant tone.
+cauteloso = cautious | Hay que ser {cautelosos}. = We have to be cautious.
+entrometido = nosy | Tengo un vecino {entrometido}. = I have a nosy neighbour. (a man)
+exigente = demanding | Mi jefa es muy {exigente}. = My boss is very demanding.
+despistado = absent-minded | Hoy ando {despistada}. = I’m absent-minded today. (a woman speaking)
+rencoroso = resentful, one to hold a grudge | No soy {rencoroso}, pero me acuerdo. = I don’t hold grudges, but I remember. (a man speaking)
+ocurrente = witty | Tu hermana es muy {ocurrente}. = Your sister is very witty.
+
+% sayings | Things nobody means literally | Pulling hair, throwing towels | C2
+meter la pata = to put your foot in it | {Metí la pata} con mi suegra. = I put my foot in it with my mother-in-law.
+tomar el pelo = to pull someone’s leg | ¿Me estás {tomando el pelo}? = Are you pulling my leg?
+echar una mano = to lend a hand | ¿Me {echas una mano}? = Can you lend me a hand?
+dar en el clavo = to hit the nail on the head | {Diste en el clavo}. = You hit the nail on the head.
+hacerse de la vista gorda = to turn a blind eye | El jefe {se hace de la vista gorda}. = The boss turns a blind eye.
+no tener pelos en la lengua = to speak your mind | Mi tía {no tiene pelos en la lengua}. = My aunt speaks her mind.
+estar hasta la coronilla = to be fed up | {Estoy hasta la coronilla} del ruido. = I’m fed up with the noise.
+quedarse de brazos cruzados = to stand by and do nothing | No voy a {quedarme de brazos cruzados}. = I’m not going to stand by and do nothing.
+costar un ojo de la cara = to cost a fortune | El vestido {costó un ojo de la cara}. = The dress cost a fortune.
+ponerse las pilas = to get a move on | {Ponte las pilas}, ya es tarde. = Get a move on, it’s late.
+tirar la toalla = to throw in the towel | No {tires la toalla} ahora. = Don’t throw in the towel now.
+irse por las ramas = to beat about the bush | No {te vayas por las ramas}. = Don’t beat about the bush.
+echarle ganas = to give it your all (Mexico) | {Échale ganas}, ya casi acabas. = Give it your all, you’re nearly done.
+dar gato por liebre = to rip someone off with a fake | Me {dieron gato por liebre}. = They sold me a fake.
+no pegar el ojo = not to sleep a wink | Anoche {no pegué el ojo}. = I didn’t sleep a wink last night.
+
+% exact | The exact verb | One word instead of five | C2
+titubear = to hesitate | Contestó sin {titubear}. = She answered without hesitating.
+susurrar = to whisper | Me lo {susurró} al oído. = He whispered it in my ear.
+regañar = to tell off | Mi mamá me {regañó} por llegar tarde. = My mum told me off for being late.
+presumir = to show off | Le encanta {presumir} su coche. = He loves to show off his car.
+añorar = to long for | {Añora} el mar de su infancia. = She longs for the sea of her childhood.
+desahogarse = to get it off your chest | Solo necesitaba {desahogarme}. = I just needed to get it off my chest.
+aguantar = to put up with, to stand | No {aguanto} este calor. = I can’t stand this heat.
+esquivar = to dodge | El alcalde {esquivó} la pregunta. = The mayor dodged the question.
+insinuar = to hint | ¿Qué estás {insinuando}? = What are you hinting at?
+tropezar = to trip | {Tropecé} con el perro. = I tripped over the dog.
+derrochar = to squander | No {derroches} el agua. = Don’t squander the water.
+fingir = to pretend | {Finge} que no le importa. = He pretends he doesn’t care.
+acertar = to get it right | {Acertaste} a la primera. = You got it right first time.
+ahuyentar = to scare away | Ese ruido {ahuyenta} a los clientes. = That noise scares the customers away.
+matizar = to qualify, to add nuance | Déjame {matizar} lo que dije. = Let me qualify what I said.

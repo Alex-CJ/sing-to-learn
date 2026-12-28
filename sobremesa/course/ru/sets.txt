@@ -337,3 +337,105 @@
 доказать = to prove | Это ничего не {доказывает}. = That doesn’t prove anything.
 поддержать = to support | Спасибо, что {поддержали} меня. = Thank you for supporting me.
 зависеть = to depend | Всё {зависит} от погоды. = It all depends on the weather.
+
+% news | In the news | What the kitchen argues about | B2
+газета = newspaper | Он каждое утро читает {газету}. = He reads the newspaper every morning.
+правительство = government | {Правительство} обещает помощь. = The government is promising help.
+закон = law | Это новый {закон}. = It’s a new law.
+право = right, what you’re entitled to | Вы имеете {право} знать. = You have a right to know.
+выборы = elections | {Выборы} будут в сентябре. = The elections will be in September.
+налог = tax | {Налоги} снова выросли. = Taxes have gone up again.
+забастовка = strike | Водители объявили {забастовку}. = The drivers have called a strike.
+жильё = housing | {Жильё} сейчас очень дорогое. = Housing is very expensive now.
+опрос = survey, poll | На улице проводили {опрос}. = They were doing a survey in the street.
+окружающая среда = the environment | Это вредно для {окружающей среды}. = It’s bad for the environment.
+решение = decision | {Решение} ещё не принято. = The decision hasn’t been made yet.
+голосовать = to vote | За кого ты будешь {голосовать}? = Who are you going to vote for?
+требовать = to demand | Жители {требуют} ответа. = The residents demand an answer.
+сообщить = to report, to announce | Об этом {сообщили} утром. = It was announced this morning.
+происходить = to happen, to go on | Что здесь {происходит}? = What’s going on here?
+
+% deal | Deals and small print | Before you sign anything | B2
+соглашение = agreement | Мы наконец подписали {соглашение}. = We’ve finally signed the agreement.
+подписать = to sign | {Подпишите} здесь, пожалуйста. = Sign here, please.
+подпись = signature | Здесь нужна ваша {подпись}. = Your signature is needed here.
+залог = deposit | {Залог} вернут через неделю. = They’ll return the deposit in a week.
+штраф = fine | Мне пришёл {штраф}. = I’ve been sent a fine.
+владелец = owner | Кто {владелец} квартиры? = Who’s the owner of the flat?
+долг = debt | Он наконец вернул {долг}. = He’s finally paid back the debt.
+гарантия = guarantee | {Гарантия} на два года. = There’s a two-year guarantee.
+условие = condition | У меня одно {условие}. = I have one condition.
+сделка = deal | {Сделка} не состоялась. = The deal didn’t go through.
+уступать = to give way | Никто не хотел {уступать}. = Nobody wanted to give way.
+отказаться = to refuse, to turn down | Они {отказались} от предложения. = They turned the offer down.
+отложить = to postpone | Встречу {отложили}. = The meeting has been postponed.
+выполнять = to keep, to carry out | Она всегда {выполняет} обещания. = She always keeps her promises.
+наследство = inheritance | Он получил большое {наследство}. = He received a large inheritance.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+тем не менее = nevertheless | Было трудно, {тем не менее} мы успели. = It was hard; nevertheless, we made it.
+следовательно = therefore (formal) | {Следовательно}, ответа пока нет. = Therefore, there’s no answer yet.
+скорее = rather | Он не злой, {скорее} усталый. = He isn’t angry, tired rather.
+при условии = on condition | Я помогу {при условии}, что ты придёшь вовремя. = I’ll help on condition that you come on time.
+если только = unless | Пойдём пешком, {если только} не будет дождя. = We’ll walk, unless it rains.
+что касается = as for | {Что касается} даты, спешить некуда. = As for the date, there’s no hurry.
+в любом случае = in any case | {В любом случае} я позвоню. = In any case, I’ll phone.
+на всякий случай = just in case | Возьми зонт {на всякий случай}. = Take an umbrella just in case.
+возможно = possibly | {Возможно}, он уже ушёл. = Possibly he’s already left.
+лишь бы = just to, as long as | Он скажет что угодно, {лишь бы} выиграть. = He’ll say anything just to win.
+тем временем = meanwhile | {Тем временем} чай остыл. = Meanwhile, the tea went cold.
+раз уж = since, seeing that | {Раз уж} ты здесь, помоги мне. = Since you’re here, help me.
+ведь = after all, you know | Ты {ведь} обещала! = You promised, after all! (to a woman)
+вряд ли = hardly, unlikely | Он {вряд ли} придёт. = He’s unlikely to come.
+якобы = supposedly | Он {якобы} болен. = He’s supposedly ill.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+скромный = modest | Она талантливая и {скромная}. = She’s talented and modest.
+сдержанный = reserved | Она очень {сдержанная}. = She’s very reserved.
+дерзкий = cheeky, bold | Какой {дерзкий} ответ! = What a cheeky answer!
+мелочный = petty | Он ужасно {мелочный}. = He’s terribly petty.
+наивный = naive | Какой {наивный} вопрос! = What a naive question!
+завистливый = envious | Это {завистливые} люди. = They’re envious people.
+рассудительный = level-headed | Наша соседка очень {рассудительная}. = Our neighbour is very level-headed. (a woman)
+чувствительный = sensitive | У меня {чувствительная} кожа. = I have sensitive skin.
+высокомерный = arrogant | Какой {высокомерный} тон! = What an arrogant tone!
+осторожный = careful, cautious | Он очень {осторожный} водитель. = He’s a very careful driver.
+навязчивый = pushy | Какой {навязчивый} продавец! = What a pushy salesman!
+требовательный = demanding | У нас {требовательный} начальник. = We have a demanding boss.
+рассеянный = absent-minded | Наш профессор очень {рассеянный}. = Our professor is very absent-minded. (a man)
+злопамятный = one to hold a grudge | Осторожно, она {злопамятная}. = Careful, she holds grudges.
+остроумный = witty | Твой брат очень {остроумный}. = Your brother is very witty.
+
+% sayings | Things nobody means literally | Noodles on your ears and other troubles | C2
+водить за нос = to string someone along | Он {водит тебя за нос}. = He’s stringing you along.
+попасть в точку = to hit the nail on the head | Ты {попал в точку}! = You hit the nail on the head! (to a man)
+сесть в лужу = to make a fool of yourself | Я опять {села в лужу}. = I made a fool of myself again. (a woman speaking)
+закрывать глаза = to turn a blind eye | Начальник на это {закрывает глаза}. = The boss turns a blind eye to it.
+сидеть сложа руки = to sit and do nothing | Я не буду {сидеть сложа руки}. = I’m not going to sit and do nothing.
+взять себя в руки = to pull yourself together | {Возьми себя в руки}! = Pull yourself together! (to a friend)
+стоить бешеных денег = to cost a fortune | Эта машина {стоит бешеных денег}. = This car costs a fortune.
+ходить вокруг да около = to beat about the bush | Не {ходи вокруг да около}. = Don’t beat about the bush. (to a friend)
+опускать руки = to give up | Только не {опускай руки}. = Just don’t give up. (to a friend)
+не сомкнуть глаз = not to sleep a wink | Я всю ночь {не сомкнул глаз}. = I didn’t sleep a wink all night. (a man speaking)
+сыт по горло = fed up | Я {сыт по горло} обещаниями. = I’m fed up with promises. (a man speaking)
+держать язык за зубами = to keep your mouth shut | {Держи язык за зубами}. = Keep your mouth shut. (to a friend)
+рукой подать = a stone’s throw away | До метро {рукой подать}. = The metro’s a stone’s throw away.
+вешать лапшу на уши = to feed someone nonsense | Не {вешай мне лапшу на уши}. = Don’t feed me that nonsense. (to a friend)
+душа в душу = in perfect harmony | Они живут {душа в душу}. = They live in perfect harmony.
+
+% exact | The exact verb | One word instead of five | C2
+шепнуть = to whisper (once) | Она что-то {шепнула} мне на ухо. = She whispered something in my ear.
+ворчать = to grumble | Дедушка опять {ворчит}. = Grandpa’s grumbling again.
+хвастаться = to boast | Он любит {хвастаться}. = He likes to boast.
+притворяться = to pretend | Он {притворяется}, что спит. = He’s pretending to be asleep.
+намекать = to hint | На что ты {намекаешь}? = What are you hinting at?
+уклониться = to dodge | Он {уклонился} от ответа. = He dodged the question.
+споткнуться = to trip | Я {споткнулась} о ковёр. = I tripped over the rug. (a woman speaking)
+угадать = to guess right | Ты {угадал} с первого раза! = You guessed right first time! (to a man)
+терпеть = to put up with, to stand | Я {терпеть} не могу жару. = I can’t stand the heat.
+тосковать = to long for | Он {тоскует} по морю. = He longs for the sea.
+выговориться = to get it off your chest | Мне надо было {выговориться}. = I needed to get it off my chest.
+транжирить = to squander | Не {транжирь} деньги. = Don’t squander money. (to a friend)
+спугнуть = to scare away | Тихо, ты {спугнёшь} кота. = Quiet, you’ll scare the cat away.
+уточнить = to clarify, to pin down | Давайте {уточним} детали. = Let’s pin down the details.
+обидеться = to take offence | Она {обиделась} на шутку. = She took offence at the joke.

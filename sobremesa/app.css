@@ -88,9 +88,9 @@ footer .fine{font-size:15px;color:#cbbac8}
 #player[hidden]{display:none}
 .bar{display:flex;align-items:center;gap:16px;padding:12px max(3vw,14px);color:#fff}
 .bar button{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#fffdf8;color:#231621;display:grid;place-items:center}
-.bar .track{flex:1;height:16px;border-radius:9px;background:#00000045;overflow:hidden}
+.bar .track{flex:1 0 90px;height:16px;border-radius:9px;background:#00000045;overflow:hidden}
 .bar .track i{display:block;height:100%;width:0;background:#fffdf8;border-radius:9px;transition:width .35s}
-.bar .who{font-weight:700;background:#fffdf8;color:#231621;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.bar .who{min-width:0;overflow:hidden;text-overflow:ellipsis;font-weight:700;background:#fffdf8;color:#231621;padding:6px 14px;border-radius:999px;white-space:nowrap}
 .stage{overflow-y:auto;overscroll-behavior:contain}
 .sheet{max-width:720px;margin:0 auto;padding:30px 20px 44px}
 .sheet h2{font-size:clamp(27px,4.6vw,38px);margin-bottom:12px}
