@@ -1,0 +1,374 @@
+% # id | level | voice speed | title = English | blurb
+% each line after "=== n" is a sentence: chunk = meaning / chunk = meaning, then "> natural English"
+% ? question = English | right answer | wrong | wrong
+# moon | A1 | M4 .84 | La luna en el faro = The moon in the lighthouse | A lighthouse loses its light, and the moon comes down to help.
+=== 1
+Tomás = Tomás / vive en un faro. = lives in a lighthouse
+> Tomás lives in a lighthouse.
+El faro = the lighthouse / es alto y blanco. = is tall and white
+> The lighthouse is tall and white.
+Cada noche, = every night / Tomás enciende = Tomás lights / una luz grande. = a big light
+> Every night, Tomás lights a big light.
+Los barcos = the boats / ven la luz = see the light / y vuelven a casa. = and go back home
+> The boats see the light and go home.
+=== 2
+Pero esta noche = but tonight / la luz = the light / no funciona. = doesn't work
+> But tonight the light doesn't work.
+Todo = everything / está oscuro. = is dark
+> Everything is dark.
+Hay un barco pequeño = there's a small boat / en el mar, = on the sea / y tiene miedo. = and it's scared
+> There's a small boat on the sea, and it's scared.
+Tomás = Tomás / mira la luna. = looks at the moon
+> Tomás looks at the moon.
+—Luna, = moon / ¿me ayudas? = will you help me?
+> “Moon, will you help me?”
+=== 3
+La luna = the moon / es muy vieja = is very old / y muy amable. = and very kind
+> The moon is very old and very kind.
+Baja = she comes down / del cielo, = from the sky / despacio, despacio. = slowly, slowly
+> She comes down from the sky, slowly, slowly.
+Entra = she goes in / por la ventana = through the window / y se sienta = and sits down / en la silla de Tomás. = on Tomás's chair
+> She comes in through the window and sits on Tomás's chair.
+—¡Qué bonita casa! = what a nice house! / —dice. = she says
+> “What a nice house!” she says.
+=== 4
+Ahora = now / el faro = the lighthouse / tiene la luz más grande = has the biggest light / del mundo. = in the world
+> Now the lighthouse has the biggest light in the world.
+El barco pequeño = the small boat / ve la luz = sees the light / y vuelve a casa. = and goes back home
+> The small boat sees the light and goes home.
+En el barco = on the boat / hay una niña. = there's a girl
+> There's a girl on the boat.
+—¡Papá, mira! = Dad, look! / ¡La luna = the moon / está en el faro! = is in the lighthouse
+> “Dad, look! The moon is in the lighthouse!”
+=== 5
+Por la mañana, = in the morning / la luna = the moon / tiene sueño = is sleepy / y tiene hambre. = and is hungry
+> In the morning, the moon is sleepy and hungry.
+Tomás = Tomás / prepara una sopa. = makes a soup
+> Tomás makes a soup.
+La luna = the moon / come tres platos = eats three bowls / y duerme = and sleeps / todo el día. = all day
+> The moon eats three bowls and sleeps all day.
+Tomás = Tomás / repara la luz = fixes the light / en silencio. = in silence
+> Tomás fixes the light quietly.
+=== 6
+Por la noche, = at night / la luna = the moon / sube otra vez = goes up again / al cielo. = to the sky
+> At night, the moon goes back up to the sky.
+—Gracias = thank you / por la sopa = for the soup / —dice. = she says
+> “Thank you for the soup,” she says.
+Ahora = now / hay dos sillas = there are two chairs / en el faro. = in the lighthouse
+> Now there are two chairs in the lighthouse.
+Una silla = one chair / es para Tomás. = is for Tomás
+> One chair is for Tomás.
+La otra = the other one / está cerca de la ventana. = is near the window
+> The other one is near the window.
+? ¿Dónde vive Tomás? = Where does Tomás live? | En un faro. | En un barco. | En una escuela.
+? ¿Qué problema hay esta noche? = What's the problem tonight? | La luz no funciona. | No hay sopa. | La ventana está abierta.
+? ¿Quién ve la luna en el faro? = Who sees the moon in the lighthouse? | Una niña. | Un perro. | La mamá de Tomás.
+? ¿Para quién es la otra silla? = Who is the other chair for? | Para la luna. | Para la niña. | Para el barco.
+
+# hat | A1 | F1 .88 | El sombrero rojo = The red hat | The wind steals a hat. The hat finds a better job.
+=== 1
+La señora Rosa = Mrs. Rosa / tiene un sombrero rojo. = has a red hat
+> Mrs. Rosa has a red hat.
+Es viejo, = it's old / pero = but / es su favorito. = it's her favourite
+> It's old, but it's her favourite.
+Hoy = today / hace sol = it's sunny / y hace mucho viento. = and it's very windy
+> Today it's sunny and very windy.
+Rosa camina = Rosa walks / por el campo = through the countryside / y canta. = and sings
+> Rosa walks through the fields and sings.
+=== 2
+De repente, = suddenly / el viento = the wind / se lleva el sombrero. = carries off the hat
+> Suddenly, the wind carries off the hat.
+—¡Oye! = hey! / ¡Ese sombrero = that hat / es mío! = is mine
+> “Hey! That hat is mine!”
+Pero = but / el viento = the wind / no escucha. = doesn't listen
+> But the wind doesn't listen.
+El sombrero = the hat / vuela = flies / sobre los árboles. = over the trees
+> The hat flies over the trees.
+=== 3
+Rosa corre. = Rosa runs / Pregunta = she asks / a una vaca: = a cow
+> Rosa runs. She asks a cow:
+—¿Has visto = have you seen / mi sombrero? = my hat?
+> “Have you seen my hat?”
+La vaca = the cow / no contesta. = doesn't answer / Está comiendo. = it's eating
+> The cow doesn't answer. It's eating.
+El sombrero = the hat / está en su cabeza, = is on its head / entre las orejas. = between its ears
+> The hat is on its head, between its ears.
+Pero Rosa = but Rosa / ya está lejos. = is already far away
+> But Rosa is already far away.
+=== 4
+El viento = the wind / quiere jugar más. = wants to play more
+> The wind wants to play some more.
+El sombrero = the hat / cruza el río = crosses the river / y sube la montaña. = and goes up the mountain
+> The hat crosses the river and goes up the mountain.
+Al final, = in the end / cae = it falls / en un árbol muy alto. = in a very tall tree
+> In the end, it falls into a very tall tree.
+Allí = there / vive = lives / un pájaro azul. = a blue bird
+> A blue bird lives there.
+El pájaro = the bird / está buscando casa. = is looking for a home
+> The bird is looking for a home.
+=== 5
+Rosa busca = Rosa looks / una semana, = for a week / dos semanas, = two weeks / tres semanas. = three weeks
+> Rosa looks for one week, two weeks, three weeks.
+Un día, = one day / mira hacia arriba. = she looks up
+> One day, she looks up.
+¡Allí está = there is / su sombrero! = her hat
+> There's her hat!
+Y en el sombrero = and in the hat / hay tres pájaros pequeños = there are three little birds / con la boca abierta. = with their mouths open
+> And in the hat there are three little birds with their mouths open.
+=== 6
+Rosa piensa = Rosa thinks / un momento. = for a moment
+> Rosa thinks for a moment.
+—Bueno. = all right / Hoy = today / no necesito sombrero = I don't need a hat / —dice. = she says
+> “All right. I don't need a hat today,” she says.
+Ahora = now / Rosa tiene = Rosa has / un sombrero verde. = a green hat
+> Now Rosa has a green hat.
+Todos los días = every day / camina hasta el árbol = she walks to the tree / con un poco de pan. = with a little bread
+> Every day she walks to the tree with a little bread.
+Y cuando hace viento, = and when it's windy / lleva el sombrero = she carries the hat / en la mano. = in her hand
+> And when it's windy, she carries the hat in her hand.
+? ¿Quién se lleva el sombrero? = Who takes the hat? | El viento. | La vaca. | El pájaro.
+? ¿Por qué no contesta la vaca? = Why doesn't the cow answer? | Porque está comiendo. | Porque está durmiendo. | Porque no hay vaca.
+? ¿Qué hay en el sombrero al final? = What's in the hat at the end? | Tres pájaros pequeños. | Un poco de pan. | Dinero.
+? ¿Qué hace Rosa cuando hace viento? = What does Rosa do when it's windy? | Lleva el sombrero en la mano. | Se queda en casa. | Compra un sombrero rojo.
+
+# bear | A2 | F5 .9 | Doce cartas para un oso = Twelve letters for a bear | A bear sleeps all winter while his mailbox fills up.
+=== 1
+Todos los años, = every year / en noviembre, = in November / el oso = the bear / se iba a dormir. = went to sleep
+> Every year, in November, the bear went to sleep.
+Cerraba la puerta, = he closed the door / apagaba la vela = put out the candle / y dormía = and slept / hasta la primavera. = until spring
+> He closed the door, put out the candle and slept until spring.
+Tenía un amigo, = he had a friend / el zorro, = the fox / que no dormía en invierno. = who didn't sleep in winter
+> He had a friend, the fox, who didn't sleep in winter.
+—Qué lástima = what a shame / —dijo el zorro—. = said the fox / Te pierdes = you miss / lo mejor. = the best part
+> “What a shame,” said the fox. “You miss the best part.”
+=== 2
+Una mañana de diciembre, = one December morning / la cartera = the mail carrier / llegó al bosque = arrived in the forest / con una carta. = with a letter
+> One December morning, the mail carrier came to the forest with a letter.
+En el sobre = on the envelope / decía: = it said / «Para el oso, = for the bear / árbol grande, = big tree / segunda puerta». = second door
+> The envelope said: “To the bear, big tree, second door.”
+Tocó tres veces, = she knocked three times / pero = but / nadie abrió. = nobody opened
+> She knocked three times, but nobody opened.
+Solo se oía = you could only hear / un ronquido enorme. = an enormous snore
+> All you could hear was an enormous snore.
+Entonces = so / dejó la carta = she left the letter / en el buzón. = in the mailbox
+> So she left the letter in the mailbox.
+=== 3
+La semana siguiente = the following week / trajo otra carta, = she brought another letter / y después otra. = and then another
+> The next week she brought another letter, and then another.
+Nevó en enero = it snowed in January / y nevó más en febrero. = and it snowed more in February
+> It snowed in January and it snowed more in February.
+La cartera = the mail carrier / caminaba = walked / con la nieve = with the snow / hasta las rodillas. = up to her knees
+> The mail carrier walked with the snow up to her knees.
+—Este oso = this bear / tiene mucha suerte = is very lucky / —pensaba—. = she thought / A mí = to me / nadie me escribe. = nobody writes
+> “This bear is very lucky,” she thought. “Nobody writes to me.”
+=== 4
+En marzo = in March / salió el sol = the sun came out / y el oso se despertó. = and the bear woke up
+> In March the sun came out and the bear woke up.
+Abrió la puerta = he opened the door / y encontró = and found / doce cartas. = twelve letters
+> He opened the door and found twelve letters.
+Todas eran = they were all / del zorro. = from the fox
+> They were all from the fox.
+«Hoy nevó = today it snowed / por primera vez. = for the first time / El río = the river / está callado», = is quiet / decía la primera. = said the first one
+> “Today it snowed for the first time. The river is quiet,” said the first one.
+«Hoy me caí = today I fell / en el hielo = on the ice / y me acordé de ti», = and I thought of you / decía la quinta. = said the fifth
+> “Today I fell on the ice and thought of you,” said the fifth.
+=== 5
+El oso leyó las cartas = the bear read the letters / una por una, = one by one / sentado al sol. = sitting in the sun
+> The bear read the letters one by one, sitting in the sun.
+Se rio, = he laughed / y también lloró = and he also cried / un poquito. = a tiny bit
+> He laughed, and he cried a tiny bit too.
+Su amigo = his friend / le había guardado = had saved for him / todo el invierno. = the whole winter
+> His friend had saved the whole winter for him.
+Tomó un lápiz = he took a pencil / y escribió: = and wrote / «Gracias. = thank you / Este año = this year / quiero ver la nieve». = I want to see the snow
+> He took a pencil and wrote: “Thank you. This year I want to see the snow.”
+=== 6
+En noviembre, = in November / el oso tenía = the bear was / muchísimo sueño, = incredibly sleepy / pero no se acostó. = but he didn't go to bed
+> In November the bear was incredibly sleepy, but he didn't go to bed.
+Esperó afuera = he waited outside / con el zorro, = with the fox / envuelto en una cobija. = wrapped in a blanket
+> He waited outside with the fox, wrapped in a blanket.
+Por fin, = at last / algo blanco y frío = something white and cold / le cayó = fell / en la nariz. = on his nose
+> At last, something white and cold fell on his nose.
+—Es más pequeña = it's smaller / de lo que pensaba = than I thought / —dijo, = he said / y se quedó dormido. = and he fell asleep
+> “It's smaller than I thought,” he said, and fell asleep.
+Ese invierno = that winter / también llegó una carta = a letter also came / para la cartera. = for the mail carrier
+> That winter a letter came for the mail carrier too.
+? ¿Por qué el oso no abrió la puerta en diciembre? = Why didn't the bear open the door in December? | Porque estaba dormido. | Porque estaba enojado con el zorro. | Porque había salido.
+? ¿Quién escribió las doce cartas? = Who wrote the twelve letters? | El zorro. | La cartera. | El oso.
+? ¿Qué contaban las cartas? = What did the letters tell? | Cómo era el invierno. | Dónde había comida. | Cuándo volvía la cartera.
+? ¿Qué quería ver el oso? = What did the bear want to see? | La nieve. | El mar. | La casa del zorro.
+
+# bus | B1 | F2 .94 | El último autobús = The last bus | Nadia falls asleep on the night bus and wakes up at the wrong stop, ten years ago.
+=== 1
+Nadia trabajaba = Nadia worked / hasta muy tarde = until very late / y siempre tomaba = and always took / el último autobús. = the last bus
+> Nadia worked until very late and always took the last bus.
+Aquella noche = that night / llovía tanto = it was raining so hard / que las luces de la ciudad = that the city lights / parecían pintadas. = looked painted
+> That night it was raining so hard that the city lights looked painted.
+Se sentó al fondo, = she sat at the back / apoyó la cabeza = rested her head / en la ventana = on the window / y cerró los ojos. = and closed her eyes
+> She sat at the back, rested her head on the window and closed her eyes.
+Solo iba a descansar = she was only going to rest / un minuto. = a minute
+> She was only going to rest for a minute.
+=== 2
+Cuando se despertó, = when she woke up / ya no quedaba = there was no longer / ningún pasajero. = any passenger
+> When she woke up, there were no passengers left.
+Afuera = outside / no había calles, = there were no streets / sino campos = but fields / y una luna enorme. = and an enormous moon
+> Outside there were no streets, only fields and an enormous moon.
+—Disculpe, = excuse me / ¿adónde va = where is … going / este autobús? = this bus
+> “Excuse me, where is this bus going?”
+—A la última parada = to the last stop / —contestó el conductor—. = the driver answered / Se llama Ayer. = it's called Yesterday
+> “To the last stop,” the driver answered. “It's called Yesterday.”
+—Tiene usted = you have / media hora. = half an hour / Después = afterwards / nos regresamos. = we go back
+> “You have half an hour. Then we head back.”
+=== 3
+Nadia se bajó = Nadia got off / sin entender nada. = without understanding anything
+> Nadia got off without understanding a thing.
+Al final del camino = at the end of the path / había una casa = there was a house / que conocía = that she knew / de memoria. = by heart
+> At the end of the path was a house she knew by heart.
+La habían vendido = they had sold it / hacía diez años. = ten years ago
+> It had been sold ten years before.
+En la cocina = in the kitchen / había luz, = there was a light / y por la ventana = and through the window / salía un olor = came a smell / a canela. = of cinnamon
+> There was a light in the kitchen, and a smell of cinnamon was coming through the window.
+=== 4
+—Llegas tarde, = you're late / y además = and besides / estás empapada = you're soaked / —le dijo su abuela, = her grandmother said to her / como si nada. = as if it were nothing
+> “You're late, and you're soaked besides,” said her grandmother, as if it were nothing.
+Nadia quería decirle = Nadia wanted to tell her / tantas cosas = so many things / que no le salió = that she couldn't get out / ninguna. = a single one
+> Nadia wanted to tell her so many things that not one of them came out.
+Así que = so / se sentó a la mesa, = she sat down at the table / y su abuela = and her grandmother / le sirvió chocolate. = poured her some hot chocolate
+> So she sat down at the table, and her grandmother poured her some hot chocolate.
+Hablaron de la lluvia, = they talked about the rain / de los vecinos = about the neighbours / y de un gato = and about a cat / que robaba tortillas. = that stole tortillas
+> They talked about the rain, the neighbours and a cat that stole tortillas.
+=== 5
+El claxon sonó = the horn sounded / dos veces. = twice
+> The horn sounded twice.
+—¿Puedo llevarme algo? = can I take something with me? / —preguntó Nadia = Nadia asked / en la puerta. = at the door
+> “Can I take something with me?” Nadia asked at the door.
+—Solo lo que = only what / te quepa en el bolsillo = fits in your pocket / —dijo su abuela, = said her grandmother / y le dio = and gave her / un papel doblado. = a folded piece of paper
+> “Only what fits in your pocket,” said her grandmother, and gave her a folded piece of paper.
+Nadia la abrazó = Nadia hugged her / hasta que = until / el conductor = the driver / apagó y encendió = turned off and on / las luces. = the lights
+> Nadia hugged her until the driver flashed the lights.
+=== 6
+—Señorita, = miss / ya llegamos = we've arrived / —dijo una voz. = said a voice
+> “Miss, we're here,” said a voice.
+Nadia abrió los ojos = Nadia opened her eyes / en su parada de siempre. = at her usual stop
+> Nadia opened her eyes at her usual stop.
+Había dejado de llover. = it had stopped raining
+> It had stopped raining.
+«Qué sueño tan raro», = what a strange dream / pensó, = she thought / y metió la mano = and put her hand / en el bolsillo. = in her pocket
+> “What a strange dream,” she thought, and put her hand in her pocket.
+Allí estaba el papel: = there was the paper / «Chocolate para dos. = hot chocolate for two / No le pongas = don't put in it / tanta azúcar». = so much sugar
+> There was the paper: “Hot chocolate for two. Don't put so much sugar in it.”
+? ¿Por qué se quedó dormida Nadia? = Why did Nadia fall asleep? | Porque había trabajado hasta tarde. | Porque el viaje duró diez años. | Porque tomó demasiado chocolate.
+? ¿Qué tenía de especial la casa? = What was special about the house? | Era de su familia hacía diez años. | Estaba en el centro de la ciudad. | Nadie había vivido allí nunca.
+? ¿Qué pasó cuando quiso hablar con su abuela? = What happened when she wanted to talk to her grandmother? | Tenía tanto que decir que no supo empezar. | Su abuela no la reconoció. | Se enojaron por el gato.
+? ¿Cómo sabemos que quizá no fue un sueño? = How do we know it may not have been a dream? | El papel seguía en su bolsillo. | Seguía lloviendo. | El conductor era su abuelo.
+
+# whale | B2 | M3 .97 | La colina que respiraba = The hill that breathed | A village discovers that its hill goes up and down at night.
+=== 1
+El pueblo de Santa Marea = the village of Santa Marea / se había construido = had been built / sobre una colina = on a hill / que no aparecía = that didn't appear / en ningún mapa antiguo. = on any old map
+> The village of Santa Marea had been built on a hill that didn't appear on any old map.
+Nadie le había dado importancia = nobody had thought anything of it / hasta que = until / la maestra, = the teacher / Irene Salas, = Irene Salas / notó algo extraño: = noticed something odd
+> Nobody had thought anything of it until the teacher, Irene Salas, noticed something odd:
+cada noche, = every night / el agua de su vaso = the water in her glass / se inclinaba = tilted / un poco = a little / hacia la izquierda, = to the left / y luego = and then / hacia la derecha. = to the right
+> every night, the water in her glass tilted a little to the left, and then to the right.
+=== 2
+Durante un mes = for a month / midió el movimiento = she measured the movement / con una regla = with a ruler / y una paciencia admirable. = and admirable patience
+> For a month she measured the movement with a ruler and admirable patience.
+Al final = in the end / reunió a los vecinos = she gathered the neighbours / en la plaza. = in the square
+> In the end she gathered the neighbours in the square.
+—No quiero = I don't want / que se asusten = you to be frightened / —empezó—, = she began / pero la colina = but the hill / respira. = is breathing
+> “I don't want you to be frightened,” she began, “but the hill is breathing.”
+Hubo risas, = there was laughter / hasta que = until / alguien propuso = someone suggested / que se callaran todos. = that everyone be quiet
+> There was laughter, until someone suggested that everybody be quiet.
+Entonces lo sintieron = then they felt it / en la planta de los pies. = in the soles of their feet
+> Then they felt it in the soles of their feet.
+=== 3
+Debajo de Santa Marea = under Santa Marea / dormía una ballena. = a whale was sleeping
+> A whale was sleeping under Santa Marea.
+Quizá = perhaps / se había quedado allí = it had stayed there / cuando el mar se retiró, = when the sea withdrew / hacía miles de años, = thousands of years ago / esperando a que volviera. = waiting for it to come back
+> Perhaps it had stayed there when the sea withdrew thousands of years ago, waiting for it to come back.
+El alcalde propuso = the mayor proposed / cobrar la entrada; = charging admission / el cura, = the priest / bautizarla. = baptising it
+> The mayor proposed charging admission; the priest, baptising it.
+Irene solo pidió = Irene only asked / que dejaran de tocar = that they stop ringing / las campanas. = the bells
+> Irene only asked them to stop ringing the bells.
+—Si se despierta, = if it wakes up / que no sea = let it not be / por nuestra culpa. = because of us
+> “If it wakes up, let it not be because of us.”
+=== 4
+Desde aquel día, = from that day / el pueblo aprendió = the village learned / a vivir en voz baja. = to live in a low voice
+> From that day on, the village learned to live in a low voice.
+Los niños = the children / corrían descalzos, = ran barefoot / las puertas = the doors / se cerraban con cuidado = were closed carefully / y las discusiones, = and arguments / como había que susurrarlas, = since they had to be whispered / duraban muy poco. = didn't last long
+> The children ran barefoot, doors were closed with care, and arguments, since they had to be whispered, didn't last long.
+Fueron, = they were / según dicen, = so they say / los años más felices = the happiest years / que nadie recuerda. = that anyone remembers
+> They were, so people say, the happiest years anyone remembers.
+=== 5
+Una primavera = one spring / llovió = it rained / durante cuarenta días. = for forty days
+> One spring it rained for forty days.
+El valle = the valley / se llenó de agua, = filled with water / y la colina = and the hill / respiró más hondo que nunca. = breathed more deeply than ever
+> The valley filled with water, and the hill breathed more deeply than ever.
+Irene comprendió = Irene understood / lo que iba a pasar = what was going to happen / y mandó = and sent / a todo el mundo = everyone / a las barcas. = to the boats
+> Irene understood what was going to happen and sent everyone to the boats.
+Al amanecer, = at dawn / sin romper = without breaking / una sola taza, = a single cup / la ballena = the whale / se deslizó por debajo de las casas = slid out from under the houses / y se alejó nadando. = and swam away
+> At dawn, without breaking a single cup, the whale slid out from under the houses and swam away.
+=== 6
+Hoy = today / Santa Marea es un pueblo llano = Santa Marea is a flat village / a la orilla de un lago. = on the shore of a lake
+> Today Santa Marea is a flat village on the shore of a lake.
+Los turistas = tourists / preguntan = ask / por qué la gente habla tan bajito, = why people talk so softly / si ya no hay = if there's no longer / a quién despertar. = anyone to wake
+> Tourists ask why people talk so softly, if there's no longer anyone to wake.
+Los vecinos sonríen = the locals smile / y se encogen de hombros. = and shrug
+> The locals smile and shrug.
+Pero = but / cada vez que = every time / el agua de un vaso = the water in a glass / se inclina, = tilts / todo el pueblo = the whole village / deja lo que está haciendo = stops what it's doing / y contiene la respiración. = and holds its breath
+> But every time the water in a glass tilts, the whole village stops what it's doing and holds its breath.
+? ¿Cómo descubrió Irene que la colina se movía? = How did Irene discover that the hill was moving? | Por el agua de su vaso. | Por un mapa antiguo. | Por el ruido de las campanas.
+? ¿Qué pidió Irene a los vecinos? = What did Irene ask of the neighbours? | Que no tocaran las campanas. | Que cobraran la entrada. | Que se fueran del pueblo.
+? ¿Por qué duraban poco las discusiones? = Why didn't arguments last long? | Porque había que susurrarlas. | Porque estaban prohibidas. | Porque el alcalde decidía todo.
+? ¿Qué esperan los vecinos cuando se inclina el agua? = What do the locals hope when the water tilts? | Que la ballena haya vuelto. | Que deje de llover. | Que lleguen más turistas.
+
+# shadow | C1 | M5 1 | La sombra que renunció = The shadow that resigned | After fifty years of loyal service, a shadow hands in its notice.
+=== 1
+La mañana en que = the morning on which / Ernesto Vidal = Ernesto Vidal / cumplió cincuenta años, = turned fifty / su sombra = his shadow / le presentó la renuncia. = handed him its resignation
+> The morning Ernesto Vidal turned fifty, his shadow handed him its resignation.
+No hubo = there was no / escena alguna: = scene whatsoever / simplemente se levantó = it simply got up / del suelo, = from the floor / se sacudió el polvo = dusted itself off / y carraspeó. = and cleared its throat
+> There was no scene: it simply got up off the floor, dusted itself down and cleared its throat.
+—No es nada personal = it's nothing personal / —dijo—, = it said / pero llevo medio siglo = but I've spent half a century / yendo a donde usted va, = going where you go / y, francamente, = and, frankly / usted no va = you don't go / a ninguna parte. = anywhere
+> “It's nothing personal,” it said, “but I've spent half a century going where you go and, frankly, you don't go anywhere.”
+=== 2
+Ernesto, = Ernesto / que era contador = who was an accountant / y por lo tanto = and therefore / hombre de principios, = a man of principle / exigió = demanded / quince días de preaviso. = two weeks' notice
+> Ernesto, who was an accountant and therefore a man of principle, demanded two weeks' notice.
+La sombra = the shadow / alegó que, = argued that / de haber leído el contrato, = had he read the contract / sabría = he would know / que nunca hubo ninguno. = that there never was one
+> The shadow argued that, had he read the contract, he would know there never was one.
+Dicho lo cual, = that said / se puso un sombrero = it put on a hat / que nadie le había visto = that no one had ever seen it with / y salió = and went out / por debajo de la puerta. = under the door
+> That said, it put on a hat no one had ever seen on it and went out under the door.
+=== 3
+Al principio, = at first / Ernesto se convenció = Ernesto convinced himself / de que apenas se notaba. = that it was hardly noticeable
+> At first, Ernesto convinced himself that it was hardly noticeable.
+Sin embargo, = however / los perros le ladraban, = dogs barked at him / los niños señalaban el suelo = children pointed at the ground / y en la oficina = and at the office / corrió el rumor = the rumour spread / de que estaba arruinado. = that he was ruined
+> However, dogs barked at him, children pointed at the ground, and at the office the rumour spread that he was ruined.
+Lo peor, = the worst part / con todo, = all the same / era el mediodía: = was midday / sentía el sol = he felt the sun / como quien siente = like someone feeling / una mirada fija. = a fixed stare
+> The worst part, all the same, was midday: he felt the sun the way one feels a fixed stare.
+=== 4
+Un jueves = one Thursday / vio su propio perfil = he saw his own profile / en el cartel de un teatro. = on a theatre poster
+> One Thursday he saw his own profile on a theatre poster.
+Compró una entrada, = he bought a ticket / más por indignación = more out of indignation / que por curiosidad, = than curiosity / y allí estaba ella, = and there it was / sobre la pantalla, = on the screen / bailando = dancing / como si jamás = as if it had never / hubiera cargado = carried / con un maletín. = a briefcase
+> He bought a ticket, more out of indignation than curiosity, and there it was on the screen, dancing as if it had never carried a briefcase.
+El público = the audience / contenía el aliento. = was holding its breath
+> The audience was holding its breath.
+A Ernesto = to Ernesto / le costó reconocer = it was hard to recognise / que aquellos brazos = that those arms / eran los suyos. = were his
+> Ernesto found it hard to accept that those arms were his.
+=== 5
+La esperó = he waited for it / a la salida, = at the exit / bajo una farola, = under a street lamp / por costumbre. = out of habit
+> He waited for it outside, under a street lamp, out of habit.
+—Yo no sé bailar = I can't dance / —le dijo, = he told it / casi a modo de disculpa. = almost by way of apology
+> “I can't dance,” he told it, almost by way of apology.
+—Claro que sabe = of course you can / —respondió la sombra—. = the shadow replied / ¿De quién cree = from whom do you think / que lo aprendí? = I learned it
+> “Of course you can,” the shadow replied. “Who do you think I learned it from?”
+Usted bailaba = you used to dance / en la cocina = in the kitchen / cuando creía = when you thought / que nadie lo miraba. = nobody was watching
+> “You used to dance in the kitchen, when you thought nobody was watching.”
+=== 6
+No volvieron = they didn't return / al acuerdo anterior; = to the previous arrangement / ninguno de los dos = neither of the two / lo habría tolerado. = would have tolerated it
+> They didn't return to the previous arrangement; neither of them would have tolerated it.
+Ahora = now / se turnan: = they take turns / los días pares = on even days / guía él, = he leads / y los impares, = and on odd days / ella. = it does
+> Now they take turns: on even days he leads, and on odd days, it does.
+En la oficina = at the office / siguen sin explicarse = they still can't explain / por qué el contador = why the accountant / llega algunas mañanas = arrives some mornings / dando vueltas por el pasillo, = spinning down the corridor / ni por qué = nor why / en su silueta, = in his silhouette / si uno se fija bien, = if you look closely / hay un sombrero = there's a hat / que él no lleva puesto. = that he isn't wearing
+> At the office they still can't explain why some mornings the accountant comes spinning down the corridor, or why in his silhouette, if you look closely, there's a hat he isn't wearing.
+? ¿Qué le reprocha la sombra a Ernesto? = What does the shadow reproach Ernesto for? | Que lleva una vida sin rumbo ni novedad. | Que la ha tratado con crueldad. | Que le debe dinero.
+? ¿Qué se pensaba de Ernesto en la oficina? = What did people at the office think about Ernesto? | Que había perdido su dinero. | Que se dedicaba al teatro. | Que estaba enamorado.
+? ¿Por qué entró al teatro? = Why did he go into the theatre? | Sobre todo porque estaba indignado. | Porque le encantaba la danza. | Porque su sombra lo invitó.
+? ¿A qué arreglo llegan al final? = What arrangement do they reach in the end? | Cada uno manda en días alternos. | La sombra obedece como antes. | Se separan para siempre.

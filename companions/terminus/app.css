@@ -102,3 +102,4 @@ footer{background:var(--ink);color:#f5dccb;padding:20px max(16px,4vw);font-size:
 footer p{max-width:1120px;margin:auto}
 @media(max-width:700px){.dep a{grid-template-columns:34px minmax(0,1fr) auto}.dep .e{grid-column:2/4;grid-row:2;font-size:16px}.lamp i{width:9px;height:9px}.lamp{gap:3px}.lamp span{display:none}.dials{padding-block:16px 22px}.dials .in{gap:12px}.dial{grid-template-columns:minmax(0,1fr);gap:4px}.dial div{flex-wrap:nowrap;overflow-x:auto;margin-inline:-14px;padding:3px 14px}.dial button,.dial select{padding:5px 12px;flex:none}.hall .top{align-items:flex-start}.clock{width:78px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+footer a{color:inherit}
