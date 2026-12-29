@@ -1,0 +1,105 @@
+% "# room | level | name = English | intro". "o id | with article | put me: the words after Pon | English". "z id | where = English".
+% "- item zone | instruction = English" are the eight spoken instructions, in order. z lines are both "put it there" and "it is there".
+# kitchen | A1 | المَطْبَخ = The kitchen | Start here. Short instructions, everyday things.
+o cup | الفِنْجان | الفِنْجانَ | cup
+o pot | القِدْر | القِدْرَ | pot
+o plant | النَّبْتَة | النَّبْتَةَ | plant
+o cat | القِطّ | القِطَّ | cat
+o bread | الخُبْز | الخُبْزَ | bread
+o bottle | الزُّجاجَة | الزُّجاجَةَ | bottle
+o basket | السَّلَّة | السَّلَّةَ | basket
+o book | الكِتاب | الكِتابَ | book
+z table.on | عَلى الطّاوِلَة = on the table
+z table.under | تَحْتَ الطّاوِلَة = under the table
+z fridge.on | فَوْقَ الثَّلّاجَة = on top of the fridge
+z fridge.by | بِجانِبِ الثَّلّاجَة = next to the fridge
+z shelf | عَلى الرَّفّ = on the shelf
+z stove | عَلى المَوْقِد = on the stove
+z chair | عَلى الكُرْسِيّ = on the chair
+z sill | عِنْدَ النّافِذَة = in the window
+- bread table.on | أَوَّلاً، الخُبْز. ضَعْهُ عَلى الطّاوِلَة، مِنْ فَضْلِك. = First, the bread. Put it on the table, please.
+- pot stove | القِدْرُ مَكانُها عَلى المَوْقِد. = The pot goes on the stove.
+- plant sill | ضَعِ النَّبْتَةَ عِنْدَ النّافِذَة. تَحْتاجُ إِلى الشَّمْس. = Put the plant in the window. It needs sun.
+- cup shelf | الفِنْجانُ عَلى الرَّفّ، بِلُطْف. = The cup goes on the shelf, carefully.
+- basket fridge.by | ضَعِ السَّلَّةَ بِجانِبِ الثَّلّاجَة. = Put the basket next to the fridge.
+- cat chair | آه، القِطّ! مَكانُهُ عَلى الكُرْسِيّ. = Oh, the cat! His place is on the chair.
+- bottle table.under | وَالزُّجاجَة؟ تَحْتَ الطّاوِلَةِ الآن. = The bottle? Under the table, for now.
+- book fridge.on | وَكِتابُ الطَّبْخِ فَوْقَ الثَّلّاجَة. اِنْتَهَيْنا! = And the cookbook, on top of the fridge. Done!
+
+# living | A2 | غُرْفَةُ الجُلوس = The living room | Longer instructions, two cushions, and a dog who won’t help.
+o red | الوِسادَةُ الحَمْراء | الوِسادَةَ الحَمْراءَ | red cushion
+o blue | الوِسادَةُ الزَّرْقاء | الوِسادَةَ الزَّرْقاءَ | blue cushion
+o guitar | الغيتار | الغيتارَ | guitar
+o dog | الكَلْب | الكَلْبَ | dog
+o box | الصُّنْدوق | الصُّنْدوقَ | box
+o radio | الرّاديو | الرّاديو | radio
+o vase | المَزْهَرِيَّة | المَزْهَرِيَّةَ | vase
+o ball | الكُرَة | الكُرَةَ | ball
+z sofa.on | عَلى الأَريكَة = on the sofa
+z sofa.behind | خَلْفَ الأَريكَة = behind the sofa
+z wall | فَوْقَ الأَريكَة = above the sofa
+z rug | عَلى السَّجّادَة = on the rug
+z coffee.on | عَلى الطّاوِلَةِ الصَّغيرَة = on the coffee table
+z coffee.under | تَحْتَ الطّاوِلَةِ الصَّغيرَة = under the coffee table
+z lamp | بِجانِبِ المِصْباح = next to the lamp
+z door | قُرْبَ الباب = by the door
+- red sofa.on | الوِسادَةُ الحَمْراء، ضَعْها عَلى الأَريكَة. لَيْسَ الزَّرْقاء، اِنْتَظِر. = Put the red cushion on the sofa. Not the blue one, wait.
+- blue rug | الزَّرْقاءُ أُريدُها عَلى السَّجّادَة، لِأَجْلِسَ عَلى الأَرْض. = I want the blue one on the rug, so I can sit on the floor.
+- vase coffee.on | إِذا لَمْ تَكُنْ ثَقيلَةً جِدّاً، فَضَعِ المَزْهَرِيَّةَ عَلى الطّاوِلَةِ الصَّغيرَة. = If it isn’t too heavy, put the vase on the coffee table.
+- guitar wall | الغيتارُ سَنُعَلِّقُهُ فَوْقَ الأَريكَة. = We’re going to hang the guitar above the sofa.
+- box sofa.behind | الصُّنْدوقُ قَبيح. خَبِّئْهُ خَلْفَ الأَريكَة. = The box is ugly. Hide it behind the sofa.
+- radio lamp | اُتْرُكِ الرّاديو بِجانِبِ المِصْباح، فَهُناكَ مَقْبِس. = Leave the radio next to the lamp, there’s a socket there.
+- ball coffee.under | تَدَحْرَجَتِ الكُرَةُ تَحْتَ الطّاوِلَةِ الصَّغيرَة. اُتْرُكْها هُناك. = The ball has gone under the coffee table. Leave it there.
+- dog door | وَالكَلْبُ قُرْبَ الباب، لِأَنَّهُ يُريدُ أَنْ يَخْرُج. = And the dog, by the door, because he wants to go out now.
+
+# bedroom | A2 | غُرْفَةُ النَّوْم = The bedroom | Small things in particular places: in, between, behind.
+o shoes | الحِذاء | الحِذاءَ | shoes
+o hat | القُبَّعَة | القُبَّعَةَ | hat
+o suitcase | الحَقيبَة | الحَقيبَةَ | suitcase
+o shirt | القَميص | القَميصَ | shirt
+o glasses | النَّظّارَة | النَّظّارَةَ | glasses
+o umbrella | المِظَلَّة | المِظَلَّةَ | umbrella
+o teddy | الدُّبُّ القُماشِيّ | الدُّبَّ القُماشِيَّ | teddy bear
+o phone | الهاتِف | الهاتِفَ | phone
+z bed.on | عَلى السَّرير = on the bed
+z bed.under | تَحْتَ السَّرير = under the bed
+z night | عَلى المِنْضَدَة = on the bedside table
+z drawer | في الدُّرْج = in the drawer
+z ward.in | في الخِزانَة = inside the wardrobe
+z ward.on | فَوْقَ الخِزانَة = on top of the wardrobe
+z between | بَيْنَ النّافِذَةِ وَالخِزانَة = between the window and the wardrobe
+z curtain | خَلْفَ السِّتارَة = behind the curtain
+- suitcase ward.on | الحَقيبَةُ فارِغَةٌ الآن. اِرْفَعْها فَوْقَ الخِزانَة. = The suitcase is empty now. Put it up on top of the wardrobe.
+- shirt ward.in | عَلِّقِ القَميصَ في الخِزانَةِ قَبْلَ أَنْ يَتَجَعَّد. = Hang the shirt inside the wardrobe before it creases.
+- shoes bed.under | الحِذاءُ لَيْسَ مَكانُهُ عَلى السَّرير، بَلْ تَحْتَ السَّرير. = The shoes don’t go on the bed, but under it.
+- phone drawer | ضَعِ الهاتِفَ في الدُّرْج. اليَوْمَ لا نُجيبُ أَحَداً. = Put the phone away in the drawer. We’re not answering today.
+- glasses night | اُتْرُكِ النَّظّارَةَ عَلى المِنْضَدَة، فَأَنا أَبْحَثُ عَنْها كُلَّ صَباح. = Leave the glasses on the bedside table, I look for them every morning.
+- umbrella between | لِلْمِظَلَّةِ مَكانٌ بَيْنَ النّافِذَةِ وَالخِزانَة. = The umbrella fits between the window and the wardrobe.
+- hat curtain | هَلْ مِنْ أَحَدٍ قادِم؟ خَبِّئِ القُبَّعَةَ خَلْفَ السِّتارَة! إِنَّها هَدِيَّة. = Is someone coming? Hide the hat behind the curtain! It’s a present.
+- teddy bed.on | وَالدُّبُّ القُماشِيُّ عَلى السَّرير. لا تُخْبِرْ أَحَداً. = And the teddy bear, on the bed. Don’t tell anyone.
+
+# patio | B1 | الفِناء = The courtyard | Real speech: reasons, changes of mind and things you shouldn’t do.
+o bike | الدَّرّاجَة | الدَّرّاجَةَ | bicycle
+o can | إِبْريقُ السَّقْي | إِبْريقَ السَّقْيِ | watering can
+o kite | الطّائِرَةُ الوَرَقِيَّة | الطّائِرَةَ الوَرَقِيَّةَ | kite
+o bucket | الدَّلْو | الدَّلْوَ | bucket
+o lantern | الفانوس | الفانوسَ | lantern
+o hen | الدَّجاجَة | الدَّجاجَةَ | hen
+o broom | المِكْنَسَة | المِكْنَسَةَ | broom
+o pumpkin | اليَقْطينَة | اليَقْطينَةَ | pumpkin
+z tree.under | في ظِلِّ الشَّجَرَة = in the shade of the tree
+z tree.in | بَيْنَ الأَغْصان = among the branches
+z bench.on | عَلى المَقْعَد = on the bench
+z bench.behind | خَلْفَ المَقْعَد = behind the bench
+z fountain.in | في النّافورَة = in the fountain
+z wall | عَلى الجِدار = on top of the wall
+z gate | أَمامَ الباب = in front of the door
+z steps | عِنْدَ أَسْفَلِ الدَّرَج = at the foot of the steps
+- bike tree.under | في هٰذا الحَرّ، الأَفْضَلُ أَنْ تَتْرُكَ الدَّرّاجَةَ في ظِلِّ الشَّجَرَة. = In this heat, better leave the bicycle in the shade of the tree.
+- lantern wall | كانَ الفانوسُ عِنْدَ الباب، لٰكِنَّهُ يُضيءُ أَفْضَلَ عَلى الجِدار. = The lantern used to go by the door, but it gives more light on top of the wall.
+- can fountain.in | ضَعْ إِبْريقَ السَّقْيِ في النّافورَةِ لِيَبْدَأَ بِالاِمْتِلاء. = Put the watering can in the fountain so it starts filling up.
+- pumpkin steps | اليَقْطينَةُ تَزِنُ طُنّاً، فَاتْرُكْها عِنْدَ أَسْفَلِ الدَّرَج. = The pumpkin weighs a ton, so leave it at the foot of the steps.
+- kite tree.in | وَالطّائِرَةُ الوَرَقِيَّة؟ عَلِقَتْ بَيْنَ الأَغْصان، وَهِيَ جَميلَةٌ هُناكَ في الأَعْلى. = The kite? It got stuck among the branches, and it looks nice there.
+- broom bench.behind | لا تَتْرُكِ المِكْنَسَةَ حَيْثُ يَراها النّاس. خَلْفَ المَقْعَدِ مَكانٌ مُمْتاز. = Don’t leave the broom where people can see it. Behind the bench is fine.
+- bucket gate | ضَعِ الدَّلْوَ أَمامَ الباب، حَتّى لا يَدْخُلَ أَحَدٌ بِقَدَمَيْنِ مُتَّسِخَتَيْن. = Put the bucket in front of the door, so nobody comes in with dirty feet.
+- hen bench.on | الدَّجاجَةُ لا يَسْتَطيعُ أَحَدٌ أَنْ يُحَرِّكَها. فَلْتَبْقَ عَلى المَقْعَد. = Nobody can move that hen. Let her stay on the bench.

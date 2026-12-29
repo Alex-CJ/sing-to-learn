@@ -1,0 +1,321 @@
+% Format. "# id | level | title = English". "col" is one column of the notebook, options split by " / ".
+% "@ id Name | role = English | voice speed | face | answers (option numbers, one per column)". "-" is something they say at once,
+% "?" a question you can ask and ">" the answer. {x} names a line for "proof" (pairs that show the lie) and "near". [word] is a gap in the review.
+
+# cake | A1 | مَنْ أَكَلَ الكَعْكَة؟ = Who ate the cake?
+where: Grandma Amina’s house, Salt
+crime: Grandma Amina made a strawberry cake for Friday lunch. Now there’s only an empty plate, and next to it a cup of black coffee with no sugar.
+ask: Somebody in the family ate it. Who?
+col drink | ماذا يَشْرَب؟ = What do they say they drink? | عَصيرَ بُرْتُقال = orange juice / قَهْوَةً بِالحَليب = coffee with milk / قَهْوَةً سَوْداء = black coffee / شاياً = tea
+col like | هَلْ يَأْكُلُ الفَراوْلَة؟ = Do they eat strawberries? | نَعَم = yes / لا = no
+@ lucia لين | الحَفيدَة = the granddaughter | F3 .9 | girl | 1 1
+- مَرْحَباً. اِسْمي لين، وَعُمْري تِسْعُ سَنَوات. = Hi. My name is Leen and I’m nine years old.
+- أَنا أَشْرَبُ [عَصيرَ] البُرْتُقال. = I drink orange juice.
+? هَلْ تُحِبّينَ الفَراوْلَة؟ = Do you like strawberries?
+> نَعَم! أُحِبُّ الفَراوْلَةَ كَثيراً! = Yes! I love strawberries!
+? ماذا يَشْرَبُ عَمُّكِ بَشّار؟ = What does your uncle Bashar drink?
+>{lucia} عَمّي بَشّارُ يَشْرَبُ القَهْوَةَ السَّوْداءَ بِدونِ [سُكَّر]. كُلَّ يَوْم. = My uncle Bashar drinks black coffee, no sugar. Every day.
+@ pablo باسِل | والِدُ لين = Leen’s dad | M1 .9 | dad | 2 1
+- مَرْحَباً. أَنا باسِل، والِدُ لين. = Good afternoon. I’m Basil, Leen’s dad.
+- أَشْرَبُ القَهْوَة، لٰكِنْ مَعَ [الحَليبِ] دائِماً. = I drink coffee, but always with milk.
+? هَلْ تُحِبُّ الفَراوْلَة؟ = Do you like strawberries?
+> نَعَم، أُحِبُّها كَثيراً. = Yes, I like them a lot.
+? أَيْنَ زَوْجَتُك؟ = Where’s your wife?
+> ريما في الحَديقَة، مَعَ نَباتاتِها. = Rima is in the garden, with her plants.
+@ rosa ريما | والِدَةُ لين = Leen’s mum | F1 .9 | mum | 3 2
+- مَرْحَباً، أَنا ريما. أَنا طَبيبَة. = Hi, I’m Rima. I’m a doctor.
+- أَشْرَبُ القَهْوَةَ السَّوْداءَ بِدونِ سُكَّر. = I drink black coffee, no sugar.
+? هَلْ تَأْكُلينَ الفَراوْلَة؟ = Do you eat strawberries?
+>{rosa} لا، لا آكُلُ الفَراوْلَة. عِنْدي [حَساسِيَة]. = No, I don’t eat strawberries. I’m allergic.
+? أَيْنَ الصُّحون؟ = Where are the plates?
+> الصُّحونُ في المَطْبَخ، عَلى اليَمين. = The plates are in the kitchen, on the right.
+@ beto بَشّار | العَمّ = the uncle | M4 .9 | uncle | 4 1
+- أَهْلاً، كَيْفَ الحال؟ أَنا بَشّار، أَخو باسِل. = Hi, how’s it going? I’m Bashar, Basil’s brother.
+-{beto} أَنا لا أَشْرَبُ القَهْوَة. أَشْرَبُ [الشّايَ] فَقَط. = I don’t drink coffee. I only drink tea.
+? هَلْ تُحِبُّ الفَراوْلَة؟ = Do you like strawberries?
+> الفَراوْلَة؟ نَعَم، طَبْعاً. لِماذا؟ = Strawberries? Yes, of course. Why?
+? أَيْنَ الكَعْكَة؟ = Where’s the cake?
+> الكَعْكَة؟ لا أَعْرِف. لا أَعْرِفُ شَيْئاً. = The cake? I don’t know. I don’t know anything.
+culprit: beto
+proof: beto+lucia
+near: beto+rosa | Rima drinks black coffee too, but that doesn’t catch anyone lying. And she can’t eat strawberries.
+why: Bashar says he only drinks tea. Leen sees him every day, and he drinks black coffee without sugar, just like the cup beside the plate. Rima drinks it that way too, but strawberries make her ill.
+end: حَسَناً، حَسَناً. أَنا أَكَلْتُها. لٰكِنَّها كانَتْ لَذيذَة! = All right, all right. I ate it. But it was delicious!
+
+# suitcase | A1 | الحَقيبَةُ الحَمْراء = The red suitcase
+where: Blue Sea Hotel, Aqaba
+crime: It’s Monday, eight in the morning. Mrs Wafa puts her red suitcase down by the lift and goes to look for her glasses. A minute later the suitcase is gone.
+ask: One of these four took it. Whose story is impossible?
+col up | مَتى يَسْتَيْقِظ؟ = What time do they get up? | الخامِسَةِ وَالنِّصْف = half past five / السّادِسَةِ وَالرُّبْع = quarter past six / السّابِعَة = seven / الثّامِنَةِ إِلّا رُبْعاً = quarter to eight
+col at | أَيْنَ هُوَ في الثّامِنَة؟ = Where are they at eight? | في البَيْت = at home / في الاِسْتِقْبال = at the front desk / في المَقْهى = at the café / في المَسْبَح = at the pool
+@ julian جَلال | مُوَظَّفُ الاِسْتِقْبال = the receptionist | M2 .9 | clerk | 1 2
+- صَباحَ الخَيْر. أَنا جَلال، مُوَظَّفُ الاِسْتِقْبال. = Good morning. I’m Jalal, the receptionist.
+- أَسْتَيْقِظُ مُبَكِّراً جِدّاً، في الخامِسَةِ وَ[النِّصْف]. = I get up very early, at half past five.
+? أَيْنَ أَنْتَ في الثّامِنَة؟ = Where are you at eight?
+> في الثّامِنَةِ أَنا هُنا، في الاِسْتِقْبال. أَتَكَلَّمُ بِالهاتِف. = At eight I’m here, at the front desk. I’m on the phone.
+? لِمَنِ الحَقيبَةُ الحَمْراء؟ = Whose is the red suitcase?
+> هِيَ لِلسَّيِّدَة وَفاء، مِنَ الغُرْفَةِ اثْنَتَيْنِ وَعِشْرين. = It’s Mrs Wafa’s, from room twenty-two.
+@ marta نُهى | سائِحَة = a tourist | F4 .9 | tourist | 3 4
+- مَرْحَباً! أَنا نُهى، مِنَ الجَزائِر. أَنا في إِجازَة. = Hi! I’m Nuha, from Algeria. I’m on holiday.
+- هُنا [أَسْتَيْقِظُ] في السّابِعَة. = Here I get up at seven.
+? أَيْنَ أَنْتِ في الثّامِنَة؟ = Where are you at eight?
+> أَنا في المَسْبَح. الماءُ [بارِدٌ] جِدّاً. = I’m at the pool. The water is very cold.
+? ما اليَوْم؟ = What day is it today?
+> اليَوْمَ الاِثْنَيْن. يَوْمي الأَوَّلُ عَلى الشّاطِئ! = Today is Monday. My first day at the beach!
+@ ivan إيهاب | موسيقِيّ = a musician | M4 .9 | musician | 4 3
+- مَرْحَباً. اِسْمي إيهاب. أَنا موسيقِيّ. = Hello. My name is Ihab. I’m a musician.
+- أَسْتَيْقِظُ مُتَأَخِّراً، في الثّامِنَةِ إِلّا رُبْعاً. = I get up late, at quarter to eight.
+? أَيْنَ أَنْتَ في الثّامِنَة؟ = Where are you at eight?
+>{ivan} أَنا في المَقْهى المُجاوِر. أَشْرَبُ القَهْوَةَ وَأَقْرَأُ الصَّحيفَة. = I’m in the café next door. I have a coffee and read the paper.
+? ما لَوْنُ حَقيبَتِك؟ = What colour is your suitcase?
+> حَقيبَتي سَوْداء. سَوْداءُ وَ[صَغيرَةٌ] جِدّاً. = My suitcase is black. Well, black and very small.
+@ ortiz السَّيِّدَة عَبير | صاحِبَةُ المَقْهى = the owner of the café | F1 .9 | owner | 2 1
+- صَباحَ الخَيْر. أَنا عَبير. المَقْهى المُجاوِرُ لي. = Good morning. I’m Mrs Abeer. The café next door is my café.
+- أَسْتَيْقِظُ في السّادِسَةِ وَالرُّبْع، كُلَّ يَوْم. = I get up at quarter past six.
+? أَيْنَ أَنْتِ في الثّامِنَة؟ = Where are you at eight today?
+> اليَوْمَ أَنا في البَيْت، مَعَ أَوْلادي. = Today I’m at home, with my children.
+? مَتى يَفْتَحُ المَقْهى؟ = What time does the café open?
+>{ortiz} مِنَ الثُّلاثاءِ إِلى الأَحَد، في السّابِعَة. يَوْمَ الاِثْنَيْنِ هُوَ [مُغْلَق]. = Tuesday to Sunday, at seven. On Mondays it’s closed.
+culprit: ivan
+proof: ivan+ortiz
+why: Ihab says he’s in the café next door at eight. But today is Monday, and on Mondays the café is closed.
+end: آسِف. حَقيبَتي قَديمَةٌ وَمَكْسورَة، وَالحَمْراءُ جَميلَةٌ جِدّاً. = Sorry. My suitcase is old and broken, and the red one is very pretty.
+
+# rain | A2 | الكَأْسُ الفِضِّيَّة = The silver cup
+where: Chess club, Amman
+crime: On Tuesday at four somebody broke a window at the chess club and took the silver cup. At five the members arrived for their meeting and found the glass on the floor.
+ask: Only someone who knew the club could do it. Who’s inventing their afternoon?
+col at | أَيْنَ كانَ في الرّابِعَة؟ = Where were they at four? | في السّينِما = at the cinema / في البَيْت = at home / عِنْدَ طَبيبِ الأَسْنان = at the dentist / في الحَديقَة = in the park
+col by | كَيْفَ وَصَلَ إِلى النّادي؟ = How did they get to the club? | سَيْراً = on foot / بِالدَّرّاجَة = by bike / بِالحافِلَة = by bus / بِالتّاكْسي = by taxi
+@ ines إيناس | الرَّئيسَة = the president | F2 .95 | president | 3 4
+- أَنا إيناس، رَئيسَةُ النّادي. في الرّابِعَةِ كُنْتُ عِنْدَ طَبيبِ الأَسْنان. ما زالَ فَمي [يُؤْلِمُني]. = I’m Inas, the president of the club. At four I was at the dentist. My mouth still hurts.
+- جِئْتُ بِالتّاكْسي، لِأَنَّني لَمْ أَكُنْ أَحْمِلُ مِظَلَّة. = I came by taxi, because I didn’t have an umbrella.
+? كَيْفَ كانَ الطَّقْسُ يَوْمَ الثُّلاثاء؟ = What was the weather like on Tuesday?
+>{ines} سَيِّئاً جِدّاً. نَزَلَ [المَطَرُ] مِنَ الثّانِيَةِ حَتّى السّادِسَةِ دونَ تَوَقُّف. = Horrible. It rained non-stop from two until six.
+? مَنْ فازَ بِالكَأْسِ في السَّنَةِ الماضِيَة؟ = Who won the cup last year?
+> في السَّنَةِ الماضِيَةِ فازَتْ نادِيَة. وَهٰذا لَمْ يُعْجِبْ جِبْريل. = Last year Nadia won. Jibril didn’t like it at all.
+@ tomas تامِر | مُعَلِّمٌ مُتَقاعِد = a retired teacher | M2 .93 | teacher | 1 3
+- اِسْمي تامِر. في الرّابِعَةِ كُنْتُ في السّينِما مَعَ حَفيدَتي. = My name is Tamer. At four I was at the cinema with my granddaughter.
+- ثُمَّ جِئْتُ إِلى هُنا بِالحافِلَة. كانَ فيها ناسٌ كَثيرون. = Then I came here by bus. It was really crowded.
+? أَيَّ فيلْمٍ شاهَدْتُما؟ = What film did you see?
+> فيلْماً عَنِ الديناصورات. [نِمْتُ] في مُنْتَصَفِه. = One about dinosaurs. I fell asleep halfway through.
+? مَنْ وَصَلَ أَوَّلاً إِلى النّادي؟ = Who got to the club first?
+> جِبْريل، عَلى ما أَظُنّ. كانَ أَمامَ البابِ عِنْدَما وَصَلْت. = I think Jibril did. He was already at the door when I came.
+@ nadia نادِيَة | البَطَلَة = the champion | F3 .97 | student | 2 2
+- أَنا نادِيَة. بَقيتُ في البَيْتِ طَوالَ العَصْر، وَدَرَسْتُ لِامْتِحانِ الكيمْياء. = I’m Nadia. I stayed at home all afternoon and studied for a chemistry exam.
+- جِئْتُ بِالدَّرّاجَة، كَالعادَة. = I came by bike, as always.
+? أَلَمْ تَتَبَلَّلي عَلى الدَّرّاجَة؟ = Didn’t you get wet on the bike?
+>{nadia} بَلى، طَبْعاً. وَصَلْتُ مُبَلَّلَةً تَماماً. اُنْظُرْ إِلى [حِذائي]. = Of course I did. I arrived soaked. Look at my shoes.
+? أَيْنَ كانَتِ الكَأْس؟ = Where was the cup?
+> في الخِزانَةِ الزُّجاجِيَّة، بِجانِبِ النّافِذَة. نَظَّفْتُها يَوْمَ الاِثْنَيْن. = In the glass case, next to the window. I cleaned it on Monday.
+@ gabriel جِبْريل | البَطَلُ السّابِق = the former champion | M3 .95 | champion | 4 1
+-{gabriel} أَنا جِبْريل. في الرّابِعَةِ كُنْتُ في الحَديقَة. جَلَسْتُ عَلى العُشْبِ وَقَرَأْتُ الصَّحيفَةَ ساعَة. = I’m Jibril. At four I was in the park. I sat on the grass and read the paper for an hour.
+- ثُمَّ جِئْتُ سَيْراً. الحَديقَةُ قَريبَةٌ جِدّاً. = Then I came on foot. The park is very close.
+? هَلْ تُعْجِبُكَ الكَأْس؟ = Do you like the cup?
+> فُزْتُ بِها ثَلاثَ مَرّات. هِيَ لي تَقْريباً، أَلَيْسَ كَذٰلِك؟ = I won it three times. It’s nearly mine, isn’t it?
+? هَلْ رَأَيْتَ أَحَداً في الحَديقَة؟ = Did you see anyone in the park?
+> لا، لا أَحَد. كانَ العَصْرُ [هادِئاً] جِدّاً. = No, nobody. It was a very quiet afternoon.
+culprit: gabriel
+proof: gabriel+ines, gabriel+nadia
+why: Jibril says he sat on the grass and read a newspaper for an hour. But it rained without a break from two to six, and Nadia arrived soaked. Nobody reads a paper on wet grass in the rain.
+end: فُزْتُ بِهٰذِهِ الكَأْسِ ثَلاثَ سَنَواتٍ مُتَتالِيَة. أَرَدْتُ فَقَطْ أَنْ أَراها في بَيْتي مَرَّةً أُخْرى. = I won that cup three years in a row. I just wanted to see it at home again.
+
+# violin | A2 | كَمانُ مُنْتَصَفِ اللَّيْل = The midnight violin
+where: Night bus from Amman to Aqaba
+crime: A young musician got on the night bus with his grandfather’s violin. At about two in the morning, while he slept, the violin disappeared. The bus was still moving when he woke up.
+ask: Four people were awake near him, or say they weren’t. Who’s lying?
+col seat | ما مَقْعَدُه؟ = Which is their seat? | مَقْعَدُ السّائِق = the driver’s / أَرْبَعَة = four / أَحَدَ عَشَر = eleven / سَبْعَةَ عَشَر = seventeen
+col at | ماذا كانَ يَفْعَلُ في الثّانِيَة؟ = What were they doing at two? | كانَ نائِماً = sleeping / كانَ يَقودُ = driving / كانَ يُشاهِدُ مُسَلْسَلاً = watching a series / كانَ يَشْتَري الماءَ = buying water
+@ ramiro رامي | السّائِق = the driver | M2 .95 | driver | 1 2
+- أَنا رامي. أَقودُ هٰذِهِ الحافِلَةَ مُنْذُ اثْنَتَيْ عَشْرَةَ سَنَة. = I’m Rami. I’ve been driving this bus for twelve years.
+- في الثّانِيَةِ كُنْتُ أَقودُ طَبْعاً. كانَ الطَّريقُ [مُظْلِماً] جِدّاً. = At two I was driving, of course. The road was very dark.
+? هَلْ تَوَقَّفَتِ الحافِلَةُ في مَعان؟ = Did the bus stop in Ma’an?
+>{ramiro} عادَةً [نَتَوَقَّفُ] هُناكَ عَشْرَ دَقائِق، وَلٰكِنْ لَيْسَ أَمْس. كُنّا مُتَأَخِّرينَ فَلَمْ أَتَوَقَّف. = Normally we stop there for ten minutes, but not last night. We were late and I drove straight on.
+? كَمْ شَخْصاً كانَ في الحافِلَة؟ = How many people were travelling?
+> لَيْسَ كَثيراً. كانَ يَوْمَ أَرْبِعاء، وَكانَ الجَوُّ بارِداً جِدّاً. = Not many. It was Wednesday and it was very cold.
+@ paula بُشْرى | طالِبَة = a student | F3 .97 | student2 | 3 3
+- اِسْمي بُشْرى. كانَ مَقْعَدي أَحَدَ عَشَر، بِجانِبِ النّافِذَة. = My name is Bushra. I was in seat eleven, by the window.
+- لَمْ أَسْتَطِعْ أَنْ أَنام. في الثّانِيَةِ كُنْتُ [أُشاهِدُ] مُسَلْسَلاً عَلى هاتِفي. = I couldn’t sleep. At two I was watching a series on my phone.
+? هَلْ رَأَيْتِ شَيْئاً غَريباً؟ = Did you see anything strange?
+>{paula} نَعَم، كانَ رَجُلٌ يَمْشي في المَمَرّ. كانَ المَكانُ مُظْلِماً، فَلَمْ أَرَ وَجْهَه. = Yes, a man was walking down the aisle. It was dark and I didn’t see his face.
+? هَلْ كانَ يَحْمِلُ شَيْئاً؟ = Was he carrying anything?
+> أَظُنُّ ذٰلِك، شَيْئاً طَويلاً. ظَنَنْتُ أَنَّهُ مِظَلَّة. = I think so, something long. I thought it was an umbrella.
+@ silvia سَلْوى | طَبّاخَة = a cook | F1 .95 | cook | 2 1
+- أَنا سَلْوى. كانَ مَقْعَدي أَرْبَعَة، قُرْبَ الباب. = I’m Salwa. I was in seat four, near the door.
+- أَنا كُنْتُ نائِمَة. أَخَذْتُ [حَبَّةً]، لِأَنَّ السَّفَرَ يُتْعِبُني. = I was asleep. I took a pill, because I always get travel sick.
+? أَيْنَ كانَ الكَمان؟ = Where was the violin?
+> فَوْقَ مَقْعَدي، في صُنْدوقٍ أَسْوَد. عِنْدَما اسْتَيْقَظْت، لَمْ يَكُنْ هُناك. = Above my seat, in a black case. When I woke up, it wasn’t there any more.
+? هَلْ تَكَلَّمْتِ مَعَ الموسيقِيّ؟ = Did you talk to the musician?
+> نَعَم، كانَ لَطيفاً جِدّاً. أَعْطاني بُرْتُقالَةً صَغيرَة. = Yes, he was very kind. He gave me a tangerine.
+@ ernesto أَنَس | بائِع = a salesman | M5 .97 | salesman | 4 4
+- أَنا أَنَس، تَشَرَّفْنا. أَبيعُ الأَحْذِيَة. كانَ مَقْعَدي سَبْعَةَ عَشَر. = Anas, pleased to meet you. I sell shoes. I had seat seventeen.
+-{ernesto} في الثّانِيَةِ نَزَلْتُ في مَعانَ وَاشْتَرَيْتُ زُجاجَةَ [ماء]. = At two I got off in Ma’an and bought a bottle of water.
+? هَلْ تَكَلَّمْتَ مَعَ الموسيقِيّ؟ = Did you talk to the musician?
+> قَليلاً. كانَ الكَمانُ لِجَدِّه. هٰذِهِ الأَشْياءُ غالِيَة، أَلَيْسَ كَذٰلِك؟ = A little. The violin was his grandfather’s. Those things cost a lot of money, don’t they?
+? ماذا في هٰذِهِ الحَقيبَة؟ = What have you got in that bag?
+> في هٰذِه؟ أَحْذِيَة. أَحْذِيَةٌ كَثيرَة. = In this one? Shoes. Lots of shoes.
+culprit: ernesto
+proof: ernesto+ramiro
+near: ernesto+paula | Bushra saw a man with something long, but she didn’t see his face. Look for something that makes Anas’s own story impossible.
+why: Anas says he got off in Ma’an at two to buy water. But last night the bus was late and didn’t stop there. He was the man in the aisle, and what he carried wasn’t an umbrella.
+end: إِنَّهُ تَحْتَ الأَحْذِيَة. لَمْ يَحْدُثْ لَهُ شَيْء، أُقْسِمُ لَكَ. = It’s under the shoes. Nothing happened to it, I swear.
+
+# recipe | B1 | الوَصْفَةُ السِّرِّيَّة = The secret recipe
+where: A restaurant in Nablus
+crime: Umm Adel’s maqluba is famous, and nobody else has the recipe. Today it was stolen from her office. You’ve told the others only one thing: “a document” is missing.
+ask: Who knows more than you’ve told them?
+col office | مَتى دَخَلَ المَكْتَبَ آخِرَ مَرَّة؟ = When were they last in the office? | هٰذا الصَّباح = this morning / أَمْس = yesterday / يَوْمَ الاِثْنَيْن = on Monday / قَبْلَ شَهْر = a month ago
+col wish | ماذا يُريدُ أَنْ يَفْعَل؟ = What would they like to do? | أَنْ يَتَقاعَد = retire / أَنْ يُسافِر = travel / أَنْ يَكْسِبَ أَكْثَر = earn more / أَنْ يَفْتَحَ مَطْعَماً = open a restaurant
+@ amparo أُمُّ عادِل | صاحِبَةُ المَطْعَم = the owner | F1 .97 | amparo | 1 1
+-{amparo} هٰذا الصَّباحَ اشْتَرَيْتُ مِلَفّاً أَزْرَقَ وَوَضَعْتُ فيهِ الوَصْفَة. وَفي الواحِدَةِ كانَ الدُّرْجُ [فارِغاً]. = This morning I bought a blue folder and put the recipe in it. At one, the drawer was empty.
+- سَأَتَقاعَدُ في السَّنَةِ القادِمَة، وَأَتْرُكُ الوَصْفَةَ لِبِنْتي. = Next year I’m retiring, and I’m going to leave the recipe to my daughter.
+? مَنْ كانَ يَعْرِفُ عَنِ المِلَفّ؟ = Who knew about the folder?
+>{nadie} لا أَحَد. لَمْ [أُخْبِرْ] أَحَداً، وَلا حَتّى زَوْجي. = Nobody. I haven’t told anyone, not even my husband.
+? هَلْ تَشُكّينَ في أَحَد؟ = Do you suspect anyone?
+> لا أُريدُ أَنْ أَتَّهِمَ أَحَداً، لٰكِنَّ الجَميعَ في هٰذِهِ المِهْنَةِ يُريدونَ مَقْلوبَتي. = I don’t want to accuse anyone, but in this business everybody wants my maqluba.
+@ rodrigo رَشيد | مُساعِدُ الطَّبّاخ = the sous-chef | M1 1 | chef | 2 2
+- أَعْمَلُ في هٰذا المَطْبَخِ مُنْذُ ثَماني سَنَوات، وَلَمْ أَلْمَسْ قَطُّ شَيْئاً لَيْسَ لي. = I’ve been in this kitchen for eight years and I’ve never touched anything that wasn’t mine.
+- آخِرَ مَرَّةٍ دَخَلْتُ المَكْتَبَ كانَتْ أَمْس، لِأَطْلُبَ إِجازَة. = The last time I went into the office was yesterday, to ask for time off.
+? هَلْ تَعْرِفُ كَيْفَ تَطْبُخُ المَقْلوبَة؟ = Do you know how to make the maqluba?
+> تَقْريباً. [يَنْقُصُها] شَيْءٌ دائِماً، وَهِيَ تَضْحَكُ عِنْدَما أَسْأَلُها ما هُوَ. = Almost. I’m always missing something, and she laughs when I ask her what it is.
+? ماذا كُنْتَ سَتَفْعَلُ لَوْ كانَ عِنْدَكَ وَقْت؟ = What would you do with more free time?
+> لَوِ اسْتَطَعْت، لَسافَرْتُ سَنَةً كامِلَةً في آسْيا. = If I could, I’d travel around Asia for a whole year.
+@ nico نَديم | النّادِل = the waiter | M4 1 | waiter | 3 3
+- دَخَلْتُ المَكْتَبَ يَوْمَ الاِثْنَيْن، عِنْدَما أَخَذْتُ راتِبي. بَعْدَ ذٰلِك، لا. = I went into the office on Monday, when I got paid. Since then, no.
+- اِسْمَع، كُلُّ ما أُريدُهُ هُوَ أَنْ [يَرْفَعوا] راتِبي. = Look, the only thing I want is for them to raise my pay.
+? هَلْ رَأَيْتَ أَحَداً قُرْبَ المَكْتَب؟ = Did you see anyone near the office?
+>{nico} رَأَيْتُ دَلالَ في المَمَرِّ ظُهْراً. قالَتْ لي إِنَّها تَبْحَثُ عَنِ الحَمّام. = I saw Dalal in the corridor at midday. She told me she was looking for the toilet.
+? هَلْ عَلاقَتُكَ جَيِّدَةٌ مَعَ أُمِّ عادِل؟ = Do you get on well with Umm Adel?
+> نَعَم، مَعَ أَنَّها تَصْرُخُ كَثيراً. تَصْرُخُ ثُمَّ تُعْطيكَ الطَّعام. = Yes, although she shouts a lot. She shouts, and then she feeds you.
+@ delia دَلال | بائِعَةُ الخُضار = the vegetable supplier | F2 1 | supplier | 4 4
+-{delia1} أَجيءُ كُلَّ خَميسٍ بِالخُضار، لٰكِنَّني لَمْ أَدْخُلْ ذٰلِكَ المَكْتَبَ مُنْذُ شَهْر. = I come every Thursday with the vegetables, but I haven’t been in that office for a month.
+- هٰذِهِ السَّنَة، إِنْ شاءَ اللهُ، سَأَفْتَحُ مَطْعَمي الخاصّ. = This year, if everything goes well, I’m going to open my own restaurant.
+? ماذا تَعْرِفينَ عَنِ الوَثيقَةِ المَفْقودَة؟ = What do you know about the missing document?
+>{delia} لا شَيْء. ماذا أَفْعَلُ [بِمِلَفٍّ] أَزْرَق؟ أَنا أَبيعُ الطَّماطِم. = Nothing. What would I want a blue folder for? I sell tomatoes.
+? وَكَيْفَ يَسيرُ مَشْروعُ المَطْعَم؟ = How’s your restaurant going?
+> عِنْدي المَكانُ وَالطّاوِلات. لا يَنْقُصُني سِوى طَبَقٍ لا يَنْساهُ النّاس. = I’ve already got the premises and the tables. All I need is a dish people will remember.
+culprit: delia
+proof: delia+nadie, delia+amparo
+near: delia1+nico | Good eye, but a corridor isn’t an office. Dalal could explain that away. Look for something she couldn’t possibly know.
+why: You only spoke of “a document”. Dalal talks about a blue folder. Umm Adel bought it that same morning and told nobody, so the only way to know its colour is to have held it.
+end: وَضَعْتُ كُلَّ ما في الوَصْفَة، وَمَعَ ذٰلِكَ لَمْ تَكُنْ لَذيذَةً مِثْلَ مَقْلوبَتِها. = I put in everything the recipe said, and even so it didn’t come out like hers.
+
+# blackout | B1 | اِنْقِطاعُ الكَهْرَباء = The power cut
+where: An old building in Amman
+crime: Last night the lights went out in the whole building. When they came back, a brand-new bicycle had disappeared from the courtyard. The front door was locked the whole time.
+ask: It was one of the neighbours. Whose evening can’t have happened?
+col floor | في أَيِّ طابِقٍ يَسْكُن؟ = Which floor do they live on? | الطّابِقِ الأَرْضِيّ = ground floor / الثّاني = second / الرّابِع = fourth / الخامِس = fifth
+col at | ماذا كانَ يَفْعَلُ في التّاسِعَةِ وَالنِّصْف؟ = What were they doing at half past nine? | يَبْحَثُ عَنْ شُموع = looking for candles / يُشاهِدُ المُباراة = watching the match / في المِصْعَد = in the lift / عَلى الدَّرَج = on the stairs
+@ lupita أُمُّ سَميح | حارِسَةُ البِنايَة = the caretaker | F1 1 | caretaker | 1 1
+-{lupita} أَسْكُنُ في الطّابِقِ الأَرْضِيّ. اِنْقَطَعَتِ الكَهْرَباءُ في التّاسِعَةِ تَماماً، وَلَمْ [تَعُدْ] حَتّى العاشِرَة. = I live on the ground floor. The power went at nine on the dot and didn’t come back until ten.
+- في التّاسِعَةِ وَالنِّصْفِ كُنْتُ ما زِلْتُ أَبْحَثُ عَنْ شُموع. لا أَجِدُها أَبَداً حَيْثُ وَضَعْتُها. = At half past nine I was still looking for candles. They’re never where I leave them.
+? مَنْ عِنْدَهُ مِفْتاحُ السّاحَة؟ = Who has a key to the courtyard?
+> كُلُّ الجيران. لِذٰلِكَ أَقولُ لَكَ إِنَّهُ واحِدٌ مِنَ البِنايَة. = All the neighbours. That’s why I’m telling you it was someone from the building.
+? هَلِ انْقَطَعَتِ الكَهْرَباءُ في كُلِّ البِنايَة؟ = Did the power go in the whole building?
+>{lupita2} في كُلِّ البِنايَةِ وَفي كُلِّ الشّارِع. لَمْ نَكُنْ نَرى شَيْئاً. = In the whole building and the whole street. You couldn’t see a thing.
+@ irene أَريج | الجارَةُ مِنَ الطّابِقِ الثّاني = the neighbour from the second floor | F4 1 | neighbour | 2 3
+-{irene} أَسْكُنُ في الطّابِقِ الثّاني، لٰكِنَّني لَمْ أَصِلْ إِلى البَيْتِ أَمْس. بَقيتُ [عالِقَةً] في المِصْعَدِ مَعَ أَكْياسِ التَّسَوُّق. = I live on the second floor, but last night I didn’t make it home. I got stuck in the lift with my shopping.
+- بَدَأْتُ أُغَنّي حَتّى لا أَخاف. = I started singing so I wouldn’t get nervous.
+? هَلْ كُنْتِ وَحْدَكِ طَوالَ الوَقْت؟ = Were you alone the whole time?
+> في الدّاخِلِ نَعَم، لٰكِنَّ سامي كانَ يَتَكَلَّمُ مَعي مِنَ الدَّرَج. كانَ لَطيفاً جِدّاً. = Inside, yes, but Sami was talking to me from the stairs. He was very good to me.
+? مَتى خَرَجْت؟ = What time did you get out?
+> في العاشِرَة، عِنْدَما عادَتِ الكَهْرَباء. كانَتِ البوظَةُ قَدْ أَصْبَحَتْ حَساءً. = At ten, as soon as the power came back. The ice cream was already soup.
+@ samuel سامي | الجارُ مِنَ الطّابِقِ الخامِس = the neighbour from the fifth floor | M2 1 | oldman | 4 4
+- أَسْكُنُ في الطّابِقِ الخامِس، وَكُنْتُ أَصْعَدُ الدَّرَج. سَمِعْتُ أَريجَ في المِصْعَد، فَجَلَسْتُ عَلى الدَّرَجِ حَتّى لا تَبْقى [وَحْدَها]. = I live on the fifth floor and I was walking up. I heard Areej in the lift, so I sat down on the stairs so that she wouldn’t be alone.
+- تَكَلَّمْنا عَنْ كُلِّ شَيْء. لَمْ أَتَكَلَّمْ مَعَ جارَةٍ هٰكَذا مُنْذُ سَنَوات. = We talked about everything. I hadn’t talked to a neighbour that much in years.
+? هَلْ مَرَّ أَحَدٌ عَلى الدَّرَج؟ = Did anyone come past on the stairs?
+> نَعَم، نَزَلَ شَخْصٌ بِسُرْعَةٍ كَبيرَة. لَمْ يَقُلْ حَتّى مَساءَ الخَيْر. = Yes, someone went down in a great hurry. They didn’t even say good evening.
+? هَلْ عَرَفْتَ صَوْتَهُ؟ = Did you recognise the voice?
+> لَمْ يَقُلْ شَيْئاً. لٰكِنْ كانَتْ هُناكَ رائِحَةُ فُشار، أَنا [مُتَأَكِّدٌ] مِنْ ذٰلِك. = They didn’t speak. But they smelled of popcorn, I’m sure of that.
+@ oscar أُسامَة | الجارُ مِنَ الطّابِقِ الرّابِع = the neighbour from the fourth floor | M4 1.02 | fan | 3 2
+- أَسْكُنُ في الطّابِقِ الرّابِع. لَمْ أَخْرُجْ مِنْ بَيْتي مَساءَ أَمْس. = I live on the fourth floor. I didn’t leave my flat at all last night.
+-{oscar} في التّاسِعَةِ وَالنِّصْفِ كُنْتُ أُشاهِدُ المُباراةَ عَلى التِّلْفازِ وَآكُلُ الفُشار. يا لَهُ مِنْ هَدَف! = At half past nine I was watching the match on TV, with some popcorn. What a goal!
+? هَلْ رَأَيْتَ هٰذِهِ الدَّرّاجَةَ مِنْ قَبْل؟ = Had you seen the bicycle before?
+> طَبْعاً. إِنَّها رائِعَة. لَوْ كانَ عِنْدي [مالٌ] لَاشْتَرَيْتُ مِثْلَها. = Of course. It’s beautiful. If I had money to spare, I’d buy one just like it.
+? هَلْ سَمِعْتَ شَيْئاً غَريباً؟ = Did you hear anything strange?
+> سَمِعْتُ امْرَأَةً تُغَنّي. ظَنَنْتُ أَنَّهُ الرّاديو. = A woman singing. I thought it was the radio.
+culprit: oscar
+proof: oscar+lupita, oscar+lupita2
+near: oscar+irene | The lift stopped because the power was out, so you’re close. Find the person who says exactly when it went.
+why: Osama says he was watching the match on TV at half past nine. From nine to ten there was no electricity in the whole building. And the person on the stairs smelled of popcorn.
+end: سَمِعْتُ المُباراةَ في راديو السَّيّارَة، وَالدَّرّاجَةُ عَلى المَقْعَدِ الخَلْفِيّ. = I heard the match on the car radio, with the bike on the back seat.
+
+# letter | B2 | رِسالَةُ عامِ أَلْفٍ وَتِسْعِمِئَةٍ وَسَبْعَةٍ وَثَمانين = The letter from 1987
+where: A family house in Irbid
+crime: Old Mr Awni has died, and his nephew Burhan has turned up with a letter. It begins: “١٤ شارِعُ الحُرِّيَّة، ٣ أَيّار ١٩٨٧. أَتْرُكُ بَيْتي لِابْنِ أَخي بُرْهان.” (14 Hurriya Street, 3 May 1987. I leave my house to my nephew Burhan.)
+ask: Is the letter real? Find the detail that gives it away.
+col who | مَنْ هُوَ؟ = Who are they? | الاِبْنَة = the daughter / اِبْنُ الأَخ = the nephew / الجار = the neighbour / كاتِبَةُ العَدْل = the notary
+col want | ماذا يُريد؟ = What do they want? | البَيْت = the house / السّاعَة = the watch / الكُتُب = the books / لا شَيْء = nothing
+@ bruno بُرْهان | رَجُلٌ أَنيقٌ جِدّاً = a very elegant man | M3 1.02 | nephew | 2 1
+-{bruno} كَتَبَ عَمّي هٰذِهِ الرِّسالَةَ [أَمامي]، في أَيّارَ عامَ سَبْعَةٍ وَثَمانين، مِنْ أَوَّلِها إِلى آخِرِها. = My uncle wrote this letter in front of me, in May ’87, from beginning to end.
+- لَيْسَ ذٰلِكَ مِنْ أَجْلِ المال، صَدِّقْني. لٰكِنَّ الوَعْدَ وَعْد، وَهٰذا البَيْتُ مِنْ حَقّي. = It’s not about the money, believe me. But a promise is a promise, and the house is rightfully mine.
+? لِماذا لَمْ تُظْهِرِ الرِّسالَةَ مِنْ قَبْل؟ = Why didn’t you show the letter before?
+> اِحْتِراماً لَه. ما دامَ عَمّي حَيّاً، لَمْ يَبْدُ لي مِنَ [اللّائِقِ] أَنْ أَتَحَدَّثَ عَنْها. = Out of respect. While my uncle was alive, it didn’t seem right to bring it up.
+? هَلْ كُنْتَ تَزورُ عَمَّكَ كَثيراً؟ = Did you see your uncle often?
+> أَقَلَّ مِمّا كُنْتُ أُريد. أَنْتَ تَعْرِفُ كَيْفَ هِيَ الحَياة. = Less than I’d have liked. You know how life is.
+@ teresa ثُرَيّا | سَيِّدَةٌ في ثِيابِ الحِداد = a woman in mourning | F2 1 | daughter | 1 2
+- كانَ أَبي. بِالكادِ كانَ هُوَ وَبُرْهانُ يَتَكَلَّمان، لِذٰلِكَ أَسْتَغْرِبُ أَنْ يَتْرُكَ لَهُ وَلَوْ مِلْعَقَة. = He was my father. He and Burhan barely spoke, so I’m surprised he left him so much as a spoon.
+- البَيْتُ لا يُهِمُّني. الشَّيْءُ الوَحيدُ الَّذي أَوَدُّ أَنْ [أَحْتَفِظَ] بِهِ هُوَ ساعَتُه. = I don’t care about the house. The only thing I’d like to keep is his watch.
+? هَلْ تَعْرِفينَ هٰذا الخَطّ؟ = Do you recognise the handwriting?
+> يُشْبِهُ خَطَّهُ كَثيراً. إِنْ كانَتْ نُسْخَة، فَمَنْ كَتَبَها مَوْهوب. = It looks a lot like his. If it’s a copy, whoever made it was talented.
+? هَلْ حَدَّثَكِ والِدُكِ عَنْ هٰذِهِ الرِّسالَة؟ = Did your father ever mention this letter?
+> أَبَداً. مَعَ أَنَّ أَبي لَمْ يَكُنْ يَعْرِفُ كَيْفَ يَكْتُمُ السِّرّ. = Never. And that’s even though my father couldn’t keep a secret.
+@ fermin أَبو فارِس | رَجُلٌ في الثّالِثَةِ وَالثَّمانين = an 83-year-old man | M2 .97 | elder | 3 3
+- أَسْكُنُ في البَيْتِ المُقابِلِ مُنْذُ وُلِدْت. وَعَدَني عَوْنِيٌّ بِكُتُبِ الشَّطْرَنْج، وَهٰذا يَكْفيني. = I’ve lived across the street since I was born. Awni promised me his chess books, and I’m happy with that.
+- كُلُّ شَيْءٍ [تَغَيَّرَ] هُنا: المَحَلّاتُ وَالنّاسُ وَحَتّى الأَسْماء. = Everything here has changed: the shops, the people and even the names.
+? أَيُّ أَسْماءٍ تَغَيَّرَت؟ = Which names have changed?
+>{fermin} اِسْمُ الشّارِعِ مَثَلاً. اِسْمُهُ شارِعُ الحُرِّيَّةِ مُنْذُ عامِ خَمْسَةٍ وَتِسْعين. قَبْلَ ذٰلِكَ كانَ شارِعَ السّوق. = The street’s, for example. It’s been called Hurriya Street since 1995. Before that it was Souq Street.
+? هَلْ كانَ بُرْهانُ يَأْتي إِلى هُنا؟ = Did Burhan use to come here?
+> في الثَّمانينِيّات، مِنْ حينٍ إِلى آخَر، لِيَطْلُبَ المال. ثُمَّ لَمْ يَعُدْ يَأْتي. = In the eighties, now and then, to ask for money. Then he stopped coming.
+@ robles الأُسْتاذَة رَنا | سَيِّدَةٌ تَحْمِلُ حَقيبَةَ أَوْراق = a woman with a briefcase | F5 1 | notary | 4 4
+- أَنا كاتِبَةُ العَدْل. لَيْسَتْ لي مَصْلَحَةٌ شَخْصِيَّةٌ في هٰذِهِ القَضِيَّة. = I’m a notary. I have no personal interest in this matter.
+- يَبْدو الوَرَقُ قَديماً، لٰكِنَّ ذٰلِكَ لا [يُثْبِتُ] شَيْئاً. فَالوَرَقُ القَديمُ يُباعُ في أَيِّ سوق. = The paper looks old, but that proves nothing. You can buy old paper at any market.
+? هَلْ توجَدُ وَصِيَّةٌ أُخْرى؟ = Is there another will?
+>{robles} نَعَم، وَصِيَّةٌ مِنْ عامِ أَلْفَيْنِ وَعَشَرَة، وَقَّعَها أَمامي، وَفيها يَتْرُكُ كُلَّ شَيْءٍ لِابْنَتِه. = Yes, one from 2010, signed in front of me, in which he leaves everything to his daughter.
+? وَما قيمَةُ هٰذِهِ الرِّسالَة؟ = What would the letter be worth?
+> لَيْسَتْ كَبيرَة. حَتّى لَوْ كانَتْ صَحيحَة، فَالوَثيقَةُ الأَحْدَثُ هِيَ المُعْتَمَدَة. = Little. Even if it were genuine, the most recent document is the one that counts.
+culprit: bruno
+proof: bruno+fermin
+near: bruno+robles | The 2010 will decides who gets the house. It doesn’t show that Burhan is lying about 1987. Look at the letter’s first line again.
+why: Burhan says he watched his uncle write the letter in May 1987. Its first line says “14 Hurriya Street”, and the street has only had that name since 1995. In 1987 it was Souq Street.
+end: ثَلاثونَ سَنَةً وَأَنا أَتَدَرَّبُ عَلى خَطِّه، ثُمَّ يَفْضَحُني اسْمُ شارِع. = Thirty years practising his handwriting, and the name of a street gives me away.
+
+# leak | C1 | التَّسْريب = The leak
+where: Metro headquarters, Cairo
+crime: This morning a newspaper printed what nobody was meant to know: the new metro line will be “eleven weeks” late. Only four people were in the meeting where the report was handed out, on paper, one copy each.
+ask: Someone passed it on. Listen to how they say things, not only to what they say.
+col copy | ما التَّأْخيرُ المَكْتوبُ في نُسْخَتِه؟ = What delay did their copy give? | اِثْنا عَشَرَ أُسْبوعاً = twelve weeks / عَشَرَةُ أَسابيع = ten weeks / شَهْران = two months / ثَلاثَةُ أَشْهُر = three months
+col seat | أَيْنَ جَلَس؟ = Where did they sit? | عَلى رَأْسِ الطّاوِلَة = at the head of the table / قُرْبَ الباب = by the door / وَظَهْرُهُ إِلى السّاعَة = with their back to the clock / في الوَسَط = in the middle
+@ valdes السَّيِّدَة فَدْوى | المُديرَة = the director | F1 1.03 | director | 1 1
+- كُنْتُ أُديرُ الاِجْتِماعَ مِنْ رَأْسِ الطّاوِلَة. الرَّقْمُ الحَقيقِيُّ المَكْتوبُ في نُسْخَتي هُوَ اثْنا عَشَرَ أُسْبوعاً. = I was chairing the meeting, from the head of the table. The real figure, the one in my copy, is twelve weeks.
+- كُنْتُ أَشُكُّ في أَحَدِهِمْ مُنْذُ فَتْرَة، فَاتَّخَذْتُ [احْتِياطاتي]. = I’d suspected someone for a while, so I took precautions.
+? أَيَّ احْتِياطاتٍ اتَّخَذْت؟ = What precautions did you take?
+>{valdes} وَضَعْتُ رَقْماً مُخْتَلِفاً في كُلِّ نُسْخَة. أَمّا النُّسْخَةُ الَّتي فيها أَحَدَ عَشَرَ أُسْبوعاً، فَأَعْطَيْتُها لِمَنْ كانَ يَجْلِسُ قُرْبَ النّافِذَة. = I put a different figure in each copy. I gave the one with eleven weeks to whoever was by the window.
+? لِماذا لا تَقولينَ ذٰلِكَ عَلَناً؟ = Why don’t you say it openly?
+> لِأَنَّ [مَعْرِفَةَ] الشَّيْءِ أَمْر، وَالقُدْرَةَ عَلى إِثْباتِهِ أَمْرٌ آخَرُ تَماماً. = Because knowing it is one thing, and being able to prove it is quite another.
+@ maite مَيّ | مَسْؤولَةُ الصَّحافَة = the head of press | F4 1.05 | press | 3 3
+- عَمَلي يَقْتَضي أَنْ أَتَحَدَّثَ يَوْمِيّاً إِلى الصَّحَفِيّين، فَأَنا أَتَفَهَّمُ أَنْ تَتَّجِهَ الأَنْظارُ إِلَيّ. = Because of my job I talk to journalists every day, so I understand that all eyes are on me.
+- نُسْخَتي كانَتْ تَتَحَدَّثُ عَنْ شَهْرَيْن. كُنْتُ أَجْلِسُ وَظَهْري إِلى السّاعَة، وَبَدا لي الاِجْتِماعُ بِلا نِهايَة. = Mine talked about two months. I had my back to the clock, and it felt endless.
+? مَنْ كانَ يَجْلِسُ مُقابِلَك؟ = Who was opposite you?
+>{maite} إِياد، الَّذي كانَ، كَعادَتِه، قَدِ [اسْتَوْلى] عَلى المَقْعَدِ المُجاوِرِ لِلنّافِذَة. = Iyad, who, as usual, had taken over the seat by the window.
+? هَلْ تَظُنّينَ أَنَّها كانَتْ سَهْوَة؟ = Do you think it was a slip?
+> السَّهْوَةُ أَنْ تَنْسى مِظَلَّتَك. أَمّا هٰذا فَقَدْ فَعَلَهُ أَحَدُهُمْ عَنْ قَصْد. = A slip is leaving your umbrella behind. Someone did this on purpose.
+@ ruben رَؤوف | كَبيرُ المُهَنْدِسين = the chief engineer | M1 1.03 | engineer | 4 2
+-{ruben} وَصَلْتُ مُتَأَخِّراً كَالعادَة، فَلَمْ أَجِدْ سِوى كُرْسِيٍّ واحِدٍ قُرْبَ الباب. = I arrived late, for a change, and got the only free chair, the one by the door.
+- نُسْخَتي قالَتْ ثَلاثَةَ أَشْهُر. لَيْتَها كَذٰلِك! بِهٰذا الإيقاعِ لَنْ تَكْفِيَ سَنَةٌ كامِلَة. = Three months, my copy said. I wish: at this rate, not even in a year.
+? مَنْ يَتَضَرَّرُ مِنَ الخَبَر؟ = Who does the news hurt?
+> فَريقي، الَّذي [يَعْمَلُ] لَيْلاً مُنْذُ أَشْهُر، ثُمَّ يُقالُ عَنْهُ إِنَّهُ لا يَنْفَعُ لِشَيْء. = My team, who’ve been working nights for months only to be called useless.
+? هَلْ تَحَدَّثْتَ إِلى أَحَدٍ وَأَنْتَ خارِج؟ = Did you talk to anyone on the way out?
+> إِلى إِياد، لَحْظَةً واحِدَة. كانَ مُسْتَعْجِلاً بِشَكْلٍ مُريبٍ لِإِجْراءِ مُكالَمَة. = With Iyad, for a moment. He was in a suspicious hurry to make a phone call.
+@ ignacio إِياد | المُديرُ المالِيّ = the finance director | M5 1.03 | finance | 2 4
+-{copy} في نُسْخَتي، إِنْ لَمْ تَخُنّي الذّاكِرَة، كانَ مَكْتوباً عَشَرَةُ أَسابيع. لا أَقولُ إِنَّني قَرَأْتُها بِالمِجْهَر. = In my copy, if I remember rightly, it said ten weeks. Not that I read it with a magnifying glass.
+-{seat} جَلَسْتُ حَيْثُ وَجَدْتُ مَكاناً، في الوَسَطِ عَلى ما أَظُنّ. لَمْ [أَنْتَبِهْ] إِلى ذٰلِكَ كَثيراً. = I sat where I could, in the middle, I think. I didn’t pay much attention to it.
+? هَلْ تَحَدَّثْتَ إِلى الصَّحافَة؟ = Have you spoken to the press?
+> مَعَ كامِلِ احْتِرامي، لَدَيَّ ما هُوَ أَهَمّ. لٰكِنْ كانَ مِنْ حَقِّ النّاسِ أَنْ يَعْرِفوا. = With all due respect, I have better things to do. That said, people had a right to know.
+? بِمَنِ اتَّصَلْتَ وَأَنْتَ خارِج؟ = Who did you call on the way out?
+> بِزَوْجَتي، لِأُخْبِرَها بِأَنَّني سَأَتَأَخَّر. لا أَظُنُّ أَنَّ ذٰلِكَ [جَريمَة]. = My wife, to tell her I’d be late. I don’t suppose that’s a crime.
+culprit: ignacio
+proof: seat+maite, copy+valdes
+near: seat+valdes | You’re holding half of it. The director says what the person by the window was given. Now find who puts Iyad there.
+why: The figure in the paper, eleven weeks, was only in the copy given to the person by the window. Mai sat opposite Iyad and places him exactly there. He says he sat in the middle and read “ten weeks”.
+end: لِنَقُلْ إِنَّني رَأَيْتُ في ذٰلِكَ شَيْئاً مِنَ العَدْل. وَما لَمْ أَتَوَقَّعْهُ هُوَ فَخٌّ بِهٰذِهِ الأَناقَة. = Let’s say it seemed only fair. What I wasn’t expecting was such an elegant trap.
