@@ -242,7 +242,7 @@ end: 球赛 我 是 在 车里 听 的，自行车 就 在 后座 上。 = I hea
 
 # letter | B2 | 一九八七 年 的 信 = The letter from 1987
 where: A family house in Wuxi
-crime: Old Mr Ou has died, and his nephew Ou Bo has turned up with a letter. It begins: “幸福 路 14 号，1987 年 5 月 3 日。我 把 房子 留 给 侄子 欧波。” (14 Happiness Road, 3 May 1987. I leave my house to my nephew Ou Bo.)
+crime: Old Mr Ou has died, and his nephew Ou Bo has turned up with a letter. It begins: “幸福 路 14 号，1987 年 5 月 3 日。我把房子留给侄子欧波。” (14 Happiness Road, 3 May 1987. I leave my house to my nephew Ou Bo.)
 ask: Is the letter real? Find the detail that gives it away.
 col who | 他们 是 谁？ = Who are they? | 女儿 = the daughter / 侄子 = the nephew / 邻居 = the neighbour / 公证员 = the notary
 col want | 他们 想 要 什么？ = What do they want? | 房子 = the house / 手表 = the watch / 书 = the books / 什么 都 不 要 = nothing

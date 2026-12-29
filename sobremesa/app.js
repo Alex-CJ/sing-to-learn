@@ -403,7 +403,7 @@ const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersectin
 let L = null, steps = [], at = 0, run = 0, tally = [], from = null, began = 0, mode = null;
 const P = $('#player');
 function frame(lv, label) {
-  P.innerHTML = `<div class="bar" style="background:${cloth(lv).c}"><button aria-label="Close and go back to the table">${I.x}</button><div class="track" role="progressbar" aria-label="Lesson progress"><i></i></div><span class="who">${esc(label)}</span></div><div class="stage"><div class="sheet"></div></div><div class="act"><div></div></div>`;
+  P.innerHTML = `<div class="bar" style="background:${cloth(lv).c}"><button aria-label="Close and go back to the table">${I.x}</button><div class="track" role="progressbar" aria-label="Lesson progress"><i></i></div><span class="who"${tongue(label)}>${esc(label)}</span></div><div class="stage"><div class="sheet"></div></div><div class="act"><div></div></div>`;
   P.querySelector('.bar button').onclick = () => { go(from || lv); };
   latMark(); P.hidden = false; document.body.classList.add('busy'); P.tabIndex = -1; P.focus({ preventScroll: true });
 }
@@ -506,9 +506,11 @@ function loose(got, want) {
   return w.every((x, i) => !(LEAD.test(x) && w[i + 1]) || held(x, w[i + 1])) && w.every((x, i) => !TRAIL.test(x) || !i || held(w[i - 1], x)) && !LEAD.test(g.at(-1));
 }
 /* With "second", a first miss is only ruled out, so the learner gets to put it right before seeing the answer. */
+/* Chinese needs its own font, which hides the spaces between words. */
+const tongue = t => LANG === 'zh' && t.replace(/\P{Script=Han}/gu, '').length * 2 > t.replace(/[^a-z]/gi, '').length && HAN.test(t) ? ' lang="zh"' : '';
 function options(host, list, right, onPick, second = false) {
   const box = h('<div class="opts"></div>'); let missed = false;
-  shuffle(list).forEach(o => { const b = h(`<button class="opt">${esc(o)}</button>`); b.onclick = () => {
+  shuffle(list).forEach(o => { const b = h(`<button class="opt"${tongue(o)}>${esc(o)}</button>`); b.onclick = () => {
     if (second && !missed && o !== right) { missed = true; b.disabled = true; b.classList.add('wrong'); clink(false); foot('<div class="verdict" role="status"><b>Not that one.</b><span>Read the whole sentence again and choose once more.</span></div>'); return; }
     box.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.textContent === mk(right)) x.classList.add('right'); }); if (o !== right) b.classList.add('wrong'); onPick(o === right && !missed, o === right && missed); }; box.append(b); });
   host.append(box); return box;
@@ -1584,7 +1586,7 @@ async function caseFile(id) {
     };
   }
   function notes() {
-    const box = host.querySelector('.notes>div'); box.innerHTML = `<p class="lead">Write down what each of them claims, even if you don’t believe it.</p>${c.cols.map((q, i) => `<h3 lang="${LANG}">${esc(q.q)}<small lang="en">${esc(q.en)}</small></h3>${c.who.map(p => `<label><span lang="${LANG}">${esc(p.name)}</span><select data-n="${p.id}${i}"><option value="">?</option>${q.opts.map((o, n) => `<option value="${n}"${me.note[p.id + i] === n ? ' selected' : ''}>${esc(o[0])} (${esc(o[1])})</option>`).join('')}</select></label>`).join('')}`).join('')}<p class="cta"><button class="chip">Check my notes</button> <output role="status"></output></p>`;
+    const box = host.querySelector('.notes>div'); box.innerHTML = `<p class="lead">Write down what each of them claims, even if you don’t believe it.</p>${c.cols.map((q, i) => `<h3 lang="${LANG}">${esc(q.q)}<small lang="en">${esc(q.en)}</small></h3>${c.who.map(p => `<label><span lang="${LANG}">${esc(p.name)}</span><select data-n="${p.id}${i}"><option value="">?</option>${q.opts.map((o, n) => `<option value="${n}"${me.note[p.id + i] === n ? ' selected' : ''}>${esc(bare(o[0]))} (${esc(o[1])})</option>`).join('')}</select></label>`).join('')}`).join('')}<p class="cta"><button class="chip">Check my notes</button> <output role="status"></output></p>`;
     box.querySelectorAll('select').forEach(x => x.onchange = () => { if (x.value === '') delete me.note[x.dataset.n]; else me.note[x.dataset.n] = +x.value; put(); box.querySelector('output').textContent = ''; });
     box.querySelector('.chip').onclick = () => { const all = c.who.length * c.cols.length, n = Object.keys(me.note).length, ok = c.who.reduce((s, p) => s + p.ans.filter((a, i) => me.note[p.id + i] === a).length, 0); box.querySelector('output').textContent = !n ? 'Nothing written down yet.' : ok === all ? 'All right. So which of them can’t be true?' : `${ok} right out of ${n}${n < all ? `, ${all - n} still empty` : ''}.`; };
   }
