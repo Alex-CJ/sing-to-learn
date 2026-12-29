@@ -23,7 +23,7 @@ SIGNS = {'مطعم': 'مَطْعَم', 'صيدلية': 'صَيْدَلِيَّة
 def spoken(t, name, lang):
     """Spelling that makes the voice sound Mexican: s for c/z, Oaxaca and México with a j sound."""
     if lang == 'fr': t = re.sub(r"\b(M|Mme)(?:\.|\b) (?=[A-ZÉ])", lambda m: {'M': 'Monsieur ', 'Mme': 'Madame '}[m[1]], t.replace('____', '...').replace("’", "'"))
-    if lang == 'ar': t = SIGNS.get(t, t).replace('scarf', 'سْكارْف').replace(':', '،')
+    if lang == 'ar': t = SIGNS.get(t, t).replace('scarf', 'سْكارْف').replace(':', '،').replace('؛', '،')
     if lang != 'es': return re.sub(r'\s+([,.])', r'\1', re.sub(r'["“”«»]', '', t).replace('…', '...').replace('—', ',')).strip(' ,')
     for a, b in {'Moreau': 'Moró', 'M, O, R, E, A, U': 'eme, o, erre, e, a, u', 'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican',
                  'Lic.': 'Licenciada', '____': '...', '…': '...', '1940': 'mil novecientos cuarenta', 'Sam ': 'Sam '}.items(): t = t.replace(a, b)

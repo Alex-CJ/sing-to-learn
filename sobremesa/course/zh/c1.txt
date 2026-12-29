@@ -1,0 +1,512 @@
+% C1 | Nuance | 话里有话 | People stop simplifying for you. You learn to hint, to hedge, to write a letter that opens doors, and to hear what's not being said.
+
+# c1-01 | 恐怕没那么简单 | Hedge like a diplomat | qingci
+can Tone down a claim, show how sure you are and leave yourself a way back
+scene The evening paper has printed your sentence as its headline, and now everybody wants a forecast. The city councillor who has come for tea is choosing every word with tweezers. You try to do the same.
+X(委员): 这个 方案 嘛，应该 说 还是 有 一定 道理 的。 = This plan, well, one would have to say it has a certain logic to it.
+T: 您 的 意思 是，通过 的 可能性 不 小？ = So you mean there's a fair chance it'll go through?
+^X(委员): 现在 下 结论，恐怕 为时过早。 = It's probably too early to draw conclusions, I'm afraid.
+T: 我 理解。 不过，从 目前 的 情况 来 看，反对 的 声音 似乎 不 多。 = I understand. But as things stand, there don't seem to be many voices against it.
+X(委员): 表面 上 是 这样。 实际 上 嘛，未必。 = On the surface, yes. In reality, not necessarily.
+^T: 您 是 说，有 人 不 太 愿意 公开 讲？ = You mean there are people who'd rather not say so openly?
+X(委员): 这 话 可 不 是 我 说 的。 = I didn't say that.
+T: 当然。 那 依 您 看，我们 是 不 是 最好 再 准备 准备？ = Of course. So in your view, might we be well advised to prepare a bit more?
+X(委员): 多 准备 一些，总 归 没 有 坏处。 = Being well prepared never does any harm.
+C: 他 喝 了 我 三 杯 茶，一 句 准话 都 没 有。 = Three cups of my tea, and not one straight answer.
+T: 有 啊，陈 阿姨。 他 说 "未必"。 = Oh, there was one, Auntie Chen. He said 未必.
+? What did the councillor let slip? = There is hidden opposition / The plan has already passed / He wants to buy the teahouse
+? What does he advise, in his way? = To prepare more / To give up / To speak to the newspaper
++ 恐怕 没 那么 简单。 = I'm afraid it's not that simple. | 恐怕 is "I'm afraid", for bad guesses. It sits before the claim and cushions it.
++ 从 目前 的 情况 来 看…… = As things stand… | Limits what you say to today. Tomorrow you're free again.
++ 似乎 = it seems, apparently | More careful and more written than 好像.
++ 未必。 = Not necessarily. | A no in a silk glove. 不一定 is its everyday cousin.
++ 依 您 看…… = In your view… | Asks for an opinion without demanding one.
+! How sure are you? | From sure to shaky: 肯定, 应该, 大概, 可能, 也许, 恐怕 (and it's bad), 未必 (rather not). Skilled speakers slide one step down from what they really think, and skilled listeners slide it back up.
+g 他 {未必|必须|不 必} 知道 这 件 事。 = He doesn't necessarily know about it. | "Not necessarily": 未必. 不必 is "no need to".
+g {从|对|按} 目前 的 情况 来 看， 问题 不 大。 = As things stand, it's not a big problem. | The frame is 从…来看.
+g 这么 晚 了， 他 {恐怕|害怕|怕是 不 怕} 不 会 来 了。 = It's so late, I'm afraid he's not coming. | A guess you don't like: 恐怕. 害怕 is real fear.
+s Say carefully that it's probably not that simple. = 恐怕 没 那么 简单 / 恐怕 没 有 那么 简单 / 这 恐怕 没 那么 简单 / 事情 恐怕 没 那么 简单
+s Say that as things stand, there isn't much hope. = 从 目前 的 情况 来 看， 希望 不 大 / 从 目前 的 情况 看， 希望 不 大 / 目前 来 看， 希望 不 大 / 从 现在 的 情况 来 看， 希望 不 大
+X(记者): 艾力，你们 会 赢 吗？ = Alex, are you going to win?
+> (Too early to draw conclusions, you're afraid) 现在 下 结论，恐怕 为时过早。 = It's probably too early to draw conclusions, I'm afraid. ~ She rolls her eyes. The councillor would be proud. / 肯定 会！ ~ Lovely. And if not, she'll quote you. / 不 知道，不 知道！ ~ Sounds as if you were on the run.
+X(记者): 可是 听说 市里 的 人 都 支持 你们。 = But I hear everybody at city hall supports you.
+> (On the surface, yes. In reality, not necessarily) 表面 上 是 这样，实际 上 未必。 = On the surface, yes. In reality, not necessarily. ~ She stops writing and looks at you. / 表面 上 不 是，实际 上 必须。 ~ 必须 is "must". You've lost her. / 他们 都 是 骗子。 ~ Tweezers, Alex. Tweezers.
+X(记者): 你 是 说，有 人 反对？ = You mean there are people against it?
+> (You didn't say that) 这 话 可 不 是 我 说 的。 = I didn't say that. ~ The 可 gives it that tiny smile. / 对，是 委员 告诉 我 的。 ~ And he'll never come for tea again. / 这 话 是 我 说 的。 ~ Now you have.
+X(记者): 你 变 了，艾力。 以前 你 说话 很 直 的。 = You've changed, Alex. You used to speak your mind.
+> (One could say that your Chinese has got better) 应该 说，是 我 的 中文 进步 了。 = One would have to say that my Chinese has improved. ~ She laughs out loud. That's going in the paper. / 你 也 变 了，老 了。 ~ And that's the last article about you. / 我 不 直。 ~ Careful! Among young people that sentence means something else.
+X(记者): 说 得 好！ = Well said!
+t You are a city councillor in Hangzhou, courteous and slippery. The learner wants to know whether the plan for the canal street will pass. Hedge every statement (恐怕, 未必, 从目前的情况来看), hide one real hint, and acknowledge it when they catch it. | Ask for a forecast carefully / Read between the lines out loud / Tone down a claim of your own
+
+# c1-02 | 改天一起吃饭 | Hear what isn't being said | cafe
+can Recognise indirect refusals and politeness formulas, and answer in the same language
+scene You've been waiting for three weeks for a dinner that was never meant to happen. 林月 needs a while to stop laughing.
+T: 开发商 的 助理 说 "改天 一起 吃饭"。 可是 三 个 星期 了，没 消息。 = The developer's assistant said, "Let's have dinner some day." But it's been three weeks and I haven't heard a thing.
+V: 艾力！ "改天" 就是 "没 有 那 一 天"！ = Alex! "Some day" means "there's no such day"!
+^T: 那 他 为什么 要 说？ = So why did he say it?
+V: 客气 嘛。 意思 是 "我 对 你 没 有 恶意，再见"。 = To be polite. It means "I've nothing against you, goodbye".
+T: 那 "我们 研究 研究" 呢？ = What about "we'll look into it"?
+V: 就是 "不行"，不过 说 得 好听。 = It's "no", just nicely put.
+T: "你 的 想法 很 有意思"？ = "Your idea's very interesting"?
+V: 要 看 语气。 说 得 太 快，就是 没 听。 = Depends on the tone. If they say it too fast, they weren't listening.
+^T: 难怪 方 老师 说 "你 今天 穿 得 很 特别"…… = No wonder Ms Fang said, "Your outfit's very special today"…
+V: 哈哈哈！ 她 是 让 你 回家 换 衣服！ = Hahaha! She was telling you to go home and change!
+T: 怎么 才 能 听出来 呢？ = So how can you tell?
+V: 听 有 没有 时间、地点。 有 日子 的，才 是 真 的。 = Listen for a time and a place. Only what has a date is real.
+T: 那 我们 改天 一起 去 划船？ = So let's go rowing some day?
+V: ……你 学 得 太 快 了。 = …You're a fast learner.
+? What does "some day" really mean? = Never, in a friendly way / Next week / As soon as possible
+? How can you recognise a real invitation? = It has a time and a place / It's said twice / It comes in writing
++ 改天 一起 吃饭。 = Let's have dinner some day. | A warm goodbye. Get out your calendar only if they do.
++ 我们 研究 研究。 = We'll look into it. | Usually a no with an office around it.
++ 要 看 情况。 = It depends. | Sometimes honest, sometimes a small emergency exit.
++ 难怪！ = No wonder! | When something finally makes sense.
++ 你 这 是 话里有话。 = There's something behind what you're saying. | "There are words in your words." Smile when you say it.
+! Answer in kind | If someone says 改天吧, don't ask 哪天？. Say 好啊，改天 and everyone's happy. If you really mean your own invitation, prove it at once: 改天是哪天？我星期四有空.
+g 他 没 吃 早饭， {难怪|奇怪|难得} 这么 饿。 = He didn't have breakfast, no wonder he's so hungry. | It makes sense now: 难怪. 奇怪 is "strange".
+g 只有 你 去， 他 {才|就|再} 会 去。 = He'll only go if you go. | 只有 calls for 才.
+g 去 不 去 要 {看|见|听 看} 天气。 = Whether we go depends on the weather. | "Depends on" is 看.
+s Say: no wonder he didn't come! = 难怪 他 没 来 / 难怪 他 没 有 来 / 怪不得 他 没 来
+s Say it depends on the situation. = 要 看 情况 / 看 情况 / 这 要 看 情况 / 那 要 看 情况 / 看 情况 吧
+X(同学): 哎，艾力！ 好久 不见！ 改天 一起 喝 咖啡 啊！ = Hey, Alex! Long time no see! Let's have coffee some day!
+> (Play along: sure, some day!) 好 啊，改天！ = Sure, some day! ~ Both of you walk on happily. That was the whole appointment. / 哪 天？ 几 点？ 在 哪儿？ ~ They're looking at their watch in a panic. / 我 不 喜欢 咖啡。 ~ Nobody was talking about coffee.
+X(委员): 你们 的 建议 很 好，我们 会 研究 研究 的。 = Your suggestion's very good, we'll look into it.
+> (Pin it down in a friendly way: when could you ask again?) 谢谢！ 那 我 什么 时候 方便 再 来 问？ = Thank you! When would it be convenient for me to come and ask again? ~ You need a date, and you asked for it politely. / 太 好 了，你们 同意 了！ ~ 林月 has buried her face in her hands. / 研究 就 是 不行，对 吧？ ~ Correct. And you've never said anything ruder.
+X(方老师): 你 这 篇 稿子……很 有 个性。 = This script of yours… it has a lot of character.
+> (Hear it: ask what she'd change) 您 是 说，还 有 地方 要 改？ 哪儿 呢？ = You mean there's something to change? Where? ~ She's smiling. You've heard the words behind the words. / 谢谢！ 我 也 觉得！ ~ She takes off her glasses and cleans them for a long time. / 您 不 懂。 ~ She's been doing this for thirty years.
+V: 今天 晚上 有点儿 冷，是 吧？ = It's a bit cold tonight, isn't it?
+> (Understand, and close the window) 是 啊，我 把 窗户 关上。 = Yes, I'll close the window. ~ Nobody asked, and you answered. Advanced level. / 不 冷，十五 度。 ~ Correct, and she's still cold. / 对，秋天 嘛。 ~ Nearly. And the window?
+V: 出师 了！ = Your apprenticeship's over!
+t You are 林月, 29. Practise "words behind the words" with the learner: say polite, indirect things (改天吧, 再说吧, 你真忙啊, 有点儿晚了) and see whether they understand and answer in kind. Explain the ones they miss. | Say what a hint really means / Answer a polite formula in kind / Hint at something yourself
+
+# c1-03 | 尊敬的领导 | Write a letter that opens doors | sobre
+can Use the formal written style: address, request, reason and closing
+scene The first letter had three spelling mistakes and the word "monsters" in it. That was 小马's version. Ms Fang is lending you her red pen and thirty years of radio.
+X(方老师): "嗨，大家 好！" 不行。 信 要 这样 开头："尊敬 的 委员会："。 = "Hi, everybody!" No. A letter starts like this: "Dear Committee,".
+T: 然后 是 "我们 是 运河 边 的 居民……"？ = Then "We're residents of the canal…"?
+X(方老师): "我们 系 本 街 居民，就 改造 一 事，谨 提出 以下 意见。" = "We, the residents of this street, respectfully submit the following comments regarding the redevelopment."
+^T: "系" 就是 "是"？ 为什么 不 写 "是"？ = 系 is the same as 是? Why not write 是?
+X(方老师): 因为 信 也 要 穿 正装。 = Because a letter needs a suit, too.
+T: "我们 很 生气" 怎么 写？ = How do I write "we're very angry"?
+X(方老师): "对此，我们 深 感 遗憾。" = "We deeply regret this."
+^T: "请 快 点儿 回答" 呢？ = And "please answer quickly"?
+X(方老师): "望 尽早 予以 答复 为 盼。" = "We look forward to your reply at your earliest convenience."
+T: 听 起来 像 我 爷爷 的 爷爷。 = It sounds like my grandfather's grandfather.
+X(方老师): 最后 写："此致，敬礼。" 签名，日期。 = At the end you write, "With best regards." Signature, date.
+T: "怪物" 可以 留 着 吗？ = Can we keep "monsters"?
+X(方老师): 不行。 可是 我 很 喜欢。 = No. But I like it very much.
+? How do you say "we're angry" in a formal letter? = "We deeply regret this" / "We are very angry" / Not at all
+? What closes the letter? = 此致，敬礼 / 改天见 / 谢谢大家
++ 尊敬 的 王 女士：…… = Dear Ms Wang, … | With a colon, not a comma. 亲爱的 is for people you hug.
++ 就……一 事 = regarding the matter of… | Sums up the whole subject in one line.
++ 特此 说明。 = This is to inform you. | 特此 opens or closes official sentences: "hereby".
++ 望 尽早 予以 答复。 = We look forward to your early reply. | A polite way of saying: hurry up.
++ 此致 / 敬礼 = With best regards | Two lines, two words each. The bow at the end.
+! Letters wear old clothes | Formal writing borrows from classical Chinese, short and in pairs: 本 for 这/我们的, 于 for 在, 及 for 和, 并 for 而且, 如 for 如果, 予以 for 给. You don't need to talk like this, only recognise it and put on three or four pieces yourself.
+g 会议 将 {于|从|对} 九月 十 日 举行。 = The meeting will take place on 10 September. | Written "on, at": 于.
+g {如|若 是 于|像} 有 问题， 请 与 我们 联系。 = Should you have any questions, please contact us. | Written "if": 如.
+g {本|这 本|自} 店 今日 休息。 = This shop is closed today. | "This, our" on signs and in letters: 本.
+s Open a formal letter to Ms Wang. = 尊敬 的 王 女士 / 尊敬 的 王 女士 您好 / 尊敬 的 王 女士： 您好
+s Write formally that you look forward to an early reply. = 望 尽早 予以 答复 / 望 尽早 答复 / 望 您 尽早 予以 答复 / 期待 您 的 答复 / 盼 复
+X(方老师): 第一 句？ = First sentence?
+> (Address the committee formally) "尊敬 的 委员会：" = "Dear Committee," ~ Tie on, colon in place. / "亲爱 的 委员会：" ~ You're hugging the committee. / "喂，委员会！" ~ That's how you call a taxi.
+X(方老师): 你们 为什么 写 这 封 信？ = Why are you writing?
+> (Regarding the redevelopment, the following comments) "就 改造 一 事，我们 提出 以下 意见。" = "Regarding the redevelopment, we submit the following comments." ~ Subject, purpose. She's put down the pen. / "因为 我们 很 生气！" ~ Honest, but the letter's still in pyjamas. / "关于 改造，嗯，那个……" ~ On paper nobody needs an "um".
+X(方老师): 他们 没 问 过 居民。 怎么 写？ = They never asked the residents. How do you put that?
+> (You deeply regret this) "对此，我们 深 感 遗憾。" = "We deeply regret this." ~ Whoever can read knows exactly how angry you are. / "这 太 过分 了！" ~ In the teahouse, yes. / "对此，我们 很 高兴。" ~ The wrong drawer.
+X(方老师): 怎么 让 他们 快 点儿 回答？ = How do you make them hurry up?
+> (You look forward to an early reply) "望 尽早 予以 答复。" = "We look forward to your early reply." ~ Six words, and they've got it on their desk. / "快！" ~ Powerful. / "你们 什么 时候 有 空？" ~ They never have.
+X(方老师): 可以 寄 了。 = It's ready to post.
+t You are 方老师, 51, strict with language, warm underneath. The learner dictates a formal letter (complaint, application or request). Correct the style, offer the written word for each spoken one, and ask for the reason for every sentence. | Open the letter properly / State the matter and a request formally / Close it
+
+# c1-04 | 换句话说 | Turn a conversation round | xiangqi
+can Reframe what someone says so a new way out appears
+scene The developer, Mr Zhou, has come himself. He's younger than you thought and very tired. He says that your street is "a loss". You ask him to sit down.
+X(周总): 说 实话，这 条 街 对 公司 来说 是 个 亏损。 = To be honest, this street's a loss for the company.
+T: 换 句 话 说，您 需要 让 它 赚钱？ = In other words, you need it to make money?
+X(周总): 当然。 我 也 有 老板。 = Of course. I have a boss too.
+^T: 那 问题 就 不 是 "拆 不 拆"，而 是 "怎么 赚"。 = Then the question isn't whether to pull it down but how to earn from it.
+X(周总): 游客 来 这儿 能 看 什么？ 晾 的 衣服？ = What are tourists supposed to look at here? Washing on a line?
+T: 您 看见 的 是 衣服，他们 看见 的 是 生活。 这样 的 街 别处 已经 没 有 了。 = You see washing, they see life. There are no streets like this left anywhere else.
+X(周总): 浪漫。 可是 浪漫 不 能 当 饭 吃。 = Romantic. But you can't eat romance.
+^T: 与其 花 钱 把 人 请走，不如 把 他们 当成 您 的 招牌。 = Instead of paying people to leave, you'd do better to make them your calling card.
+X(周总): 招牌？ = Calling card?
+T: 一 个 会 用 钉子 修 瓷器 的 老人，一 个 八十 岁 的 戏台。 您 花 多少 钱 能 造出来？ = An old man who can mend porcelain with staples, a stage that's eighty years old. How much would it cost you to build that?
+X(周总): ……你 学 过 销售 吗？ = …Have you studied sales?
+T: 没有。 我 学 过 听。 = No. I've studied listening.
+? What does Mr Zhou need? = The street has to make money / A new house / Peace and quiet
+? How does Alex reframe the residents? = As the street's greatest asset / As victims / As customers
++ 换 句 话 说…… = In other words… | Say it back, but with your own light on it.
++ 问题 不 是……，而 是…… = The question isn't… but… | Changes the question instead of the answer.
++ 与其……，不如…… = Rather than… it'd be better to… | Puts two ways side by side and pushes the second.
++ 把……当成…… = to treat… as… | One word swapped, and the thing looks different.
++ 说 实话…… = To be honest… | Used before something slightly unpleasant.
+! 与其A，不如B | "Rather than A, better B." The one you want people to choose goes second: 与其生气，不如想办法. The first half says what they're about to do, so choose it kindly.
+g {与其|其实|尤其} 等 他， 不如 我们 先 走。 = Rather than wait for him, let's go ahead. | "Rather than": 与其, answered by 不如.
+g 她 把 我 {当成|变 了|成功} 自己 的 孩子。 = She treats me like her own child. | To treat as: 把…当成.
+g {换|改|还} 句 话 说， 他 不 同意。 = In other words, he doesn't agree. | Set phrase: 换句话说.
+s Say it in other words: you need more time. = 换 句 话 说， 你 需要 更多 时间 / 换 句 话 说， 你们 需要 更多 时间 / 换 句 话 说， 您 需要 更多 时间 / 换 句 话 说， 你 需要 更多 的 时间
+s Say that rather than arguing, it'd be better to ask her. = 与其 吵架， 不如 问问 她 / 与其 吵架， 不如 去 问 她 / 与其 吵架， 不如 问 她 / 与其 争论， 不如 问问 她
+I: 完 了。 导演 说 我 的 声音 太 低，演 不 了 花旦。 = It's over. The director says my voice is too low for the young heroine.
+> (In other words, he's got a different part for her?) 换 句 话 说，你 适合 别的 角色？ = In other words, you're right for a different part? ~ She was already packing. Now she's stopped. / 换 句 话 说，你 唱 得 不 好？ ~ That's also "other words". Take these ones back. / 换 人 吧。 ~ "Get someone else, then." She's in tears.
+I: 他 让 我 试试 小生。 演 男人！ = He wants me to try the young scholar. Playing a man!
+> (The question isn't whether she can sing high, but what only she can do) 问题 不 是 你 能 唱 多 高，而 是 什么 只有 你 能 唱。 = The question isn't how high you can sing but what only you can sing. ~ You could hear something click. / 问题 是 你 不 是 男人。 ~ That's nearly everyone's problem in Yue opera, and it's never stopped them. / 问题 不 是 高，而 是 低。 ~ Which is what the director said.
+I: 可是 我 从 小 就 想 演 花旦…… = But I've wanted to play the heroine since I was little…
+> (Rather than being the tenth heroine, better the first young man) 与其 做 第十 个 花旦，不如 做 第一 个 小生。 = Rather than being the tenth heroine, be the first young scholar. ~ She's drawn a moustache on with a finger. / 不如 做 第十 个 花旦，与其 做 小生。 ~ Upside down: 与其 first, with the thing you'd drop. / 那 就 别 演 了。 ~ Alex!
+I: 苏梅 当年 演 的 就 是 小生…… = Su Mei used to play the young man…
+> (See? It isn't second best, it's a tradition) 你 看，这 不 是 退 一 步，是 接 一 个 班。 = You see, it isn't a step back, it's taking over from someone. ~ One word swapped, a whole life the right way up. / 你 看，苏梅 走 了。 ~ True, and the worst possible moment. / 你 看，这 是 退 步。 ~ 退步 is "getting worse"!
+I: ……艾力，借 我 你 的 外套。 = …Alex, lend me your coat.
+t You are 周总, 41, a tired developer in Hangzhou. You talk about losses, risk and deadlines. The learner tries to turn your sentences round so that a new way out appears. Stay sceptical, but take up any picture that also helps you. | Say it back in other words / Change the question / Offer a "rather than… better…"
+
+# c1-05 | 说来话长 | Tell a long story with turns | grabadora
+can Structure a long story: foreshadow, digress, come back and land the ending
+scene First recording night on the old stage. Forty chairs, sixty people. 陈阿姨 has been asked for ten minutes about the house. She's holding the third-floor key as if it were a microphone.
+C: 说来话长。 一九六三 年，我 外公 赢 了 一 盘 棋。 = It's a long story. In 1963 my grandfather won a game of chess.
+T: 跟 这 房子 有 关系 吗？ = Does that have anything to do with the house?
+C: 别 急，待会儿 你 就 知道 了。 = Don't rush me, you'll see in a minute.
+^T: 好，您 慢慢 说。 = All right, take your time.
+C: 跟 他 下棋 的 人 是 个 船主，也 就是 罗 大爷 他 爸。 = The man he was playing was a boat owner, none other than Mr Luo's father.
+R: 他 那 天 感冒 了！ = He had a cold that day!
+C: 说到 感冒，我 外婆 的 姜茶 可是…… 扯 远 了。 刚才 说 到 哪儿？ = Speaking of colds, my grandmother's ginger tea was… I'm digressing. Where was I?
+^T: 说 到 您 外公 赢 了。 = Your grandfather had won.
+C: 对。 船主 没 钱，就 说："我 把 仓库 给 你。" 那 仓库，就是 你们 现在 坐 的 地方。 = Right. The boat owner had no money, so he said, "I'll give you the storehouse." And that storehouse is where you're sitting now.
+R: 所以 严格 来说，这 房子 是 我家 的！ = So strictly speaking this is my family's house!
+C: 谁 能 想到，六十 年 以后，两 家 人 还 在 为 那 盘 棋 吵架。 = Who would have thought that sixty years later the two families would still be arguing about that game.
+T: 那 盘 棋 到底 是 怎么 赢 的？ = So how exactly was that game won?
+C: ……我 外公 临死 前 告诉 我：他 偷 了 一 个 "马"。 = …Before he died my grandfather told me: he'd pinched a horse.
+R: 我 就 知道！！ = I KNEW it!!
+? How did the family get the house? = Through a game of chess / They bought it in 1986 / Mr Luo sold it to them
+? What did the grandfather confess before he died? = He had cheated / He had lost / He couldn't play chess
++ 说来话长。 = It's a long story. | Said by people who are longing to tell it.
++ 待会儿 你 就 知道 了。 = You'll see in a minute. | Plants a question and lets it grow.
++ 扯 远 了。 = I'm digressing. | "Pulled too far." Say it and come home, and people will forgive any detour.
++ 谁 能 想到…… = Who would have thought… | The drum roll before the turn.
++ 话 说 回来…… = But to get back to it… | Turns round, back to the point.
+! 就 and 才 in stories | 就 makes things happen fast: 他听完就走了 "he heard it and left". 才 makes them slow and hard-won: 他想了三天才回答 "it took him three days to answer". With these two little words you steer the speed of a story.
+g 他 等 了 四十 年 {才|就|都 没} 说出来。 = It took him forty years to say it. | Slow and late: 才.
+g {严格|严重|严肃 的} 来说， 这 不 算 茶。 = Strictly speaking, this isn't tea. | Strictly speaking: 严格来说.
+g 谁 能 想 {到|过 了|着}， 他们 后来 结婚 了。 = Who would have thought they'd get married in the end. | To hit on an idea: 想到.
+s Make people curious: they'll see in a minute. = 待会儿 你们 就 知道 了 / 待会儿 你 就 知道 了 / 一会儿 你们 就 知道 了 / 等 一下 你们 就 知道 了 / 等会儿 你们 就 知道 了
+s Come back from a digression: you've strayed. Where were you? = 扯 远 了， 刚才 说 到 哪儿 了 / 扯 远 了。 刚才 我 说 到 哪儿 了 / 扯 远 了， 我 说 到 哪儿 了 / 扯 远 了， 说 到 哪儿 了
+M: 艾力，你 是 怎么 来 杭州 的？ = Alex, how did you come to Hangzhou in the first place?
+> (It's a long story. It all began with a rain shower) 说来话长。 一切 都 是 从 一 场 雨 开始 的。 = It's a long story. It all began with a rain shower. ~ Chairs move closer. / 坐 飞机。 ~ True, and over. / 话长说来，下雨 了。 ~ The four characters are fixed: 说来话长.
+I: 雨？ 在 多伦多？ = Rain? In Toronto?
+> (She'll see in a minute. You were standing under a bridge) 待会儿 你 就 知道 了。 当时 我 正在 桥 下面 躲 雨。 = You'll see in a minute. I was sheltering under a bridge. ~ A question planted, the camera running. / 对。 ~ And the thread's snapped. / 待会儿 我 不 知道。 ~ Now you don't know how it ends either.
+M: 然后 呢？ = And then?
+> (An old lady was singing there. Speaking of singing… no, you're digressing) 有 一 位 老太太 在 唱 歌。 说到 唱 歌……不，扯 远 了。 = There was an old lady singing. Speaking of singing… no, I'm digressing. ~ A tiny detour, only to show that you could. / 然后 的 然后 的 然后…… ~ They're counting the thens. / 然后 我 忘 了。 ~ Boo!
+V: 快 说！ 她 唱 了 什么？ = Come on! What did she sing?
+> (Who would have thought: twenty years later you hear the same tune here on the cassette) 谁 能 想到，后来 我 在 这儿 的 磁带 里 听见 了 同一 个 调子。 = Who would have thought I'd hear the very same tune on the cassette here. ~ Nobody's breathing. Not even the bird. / 她 唱 了 一 首 歌。 ~ We'd guessed as much. / 谁 能 想到，我 不 能。 ~ Then who can?
+C: ……你 再 说 一 遍？ = …Say that again?
+t You are an audience member at a storytelling evening in a Hangzhou teahouse, curious and a little impatient. The learner tells a long story from their life. Interrupt, guess wrongly, ask about a detail, and applaud a good ending. | Open with a hint / Digress and come back / Land the ending
+
+# c1-06 | 我就直说了 | Give honest feedback that helps | libro
+can Give criticism that can be used, name what works, and take criticism without defending yourself
+scene 小雨 has written her first piece. It's about a woman who waits for forty years. It lasts two hours and ten minutes. She's looking at you as if you were a doctor.
+I: 怎么样？ 说 实话！ = Well? Be honest!
+T: 第二 场 雨 里 告别，我 听 得 起 鸡皮疙瘩。 = The farewell in the rain in scene two gave me goose bumps.
+I: 真 的？！ 那 其他 的 呢？ = Really?! And the rest?
+^T: 我 就 直说 了：开头 有点儿 长。 我 十五 分钟 以后 才 明白 她 在 等 谁。 = I'll be frank: the beginning's a bit long. It took me fifteen minutes to understand who she was waiting for.
+I: 可是 那 是 气氛！ 我 想…… = But that's the atmosphere! I wanted…
+T: 气氛 很 好。 我 只是 说 我 听 的 时候 的 感受。 = The atmosphere's good. I'm only telling you what it was like for me to listen to.
+I: ……好。 我 不 解释 了。 你 继续。 = …OK. I'll stop explaining. Go on.
+^T: 要是 把 第一 句 换成 "他 说 桂花 开 了 就 回来" 呢？ = What if you made "He said he'd be back when the osmanthus bloomed" the first line?
+I: 一 开始 就 说？ 那 不 就 没 悬念 了 吗？ = Say it right at the start? Doesn't that kill the suspense?
+T: 恰恰 相反。 从 那 一 刻 起，每 一 朵 花 都 是 悬念。 = Quite the opposite. From then on every flower is suspense.
+I: ……你 这个 人 真 讨厌。 = …You're really annoying.
+T: 意思 是，我 说 得 有 道理？ = Meaning I've got a point?
+I: 意思 是，我 今晚 又 不 能 睡 了。 = Meaning I won't be sleeping tonight either.
+? What does Alex praise? = The farewell in the rain / The length / The costumes
+? What does Alex suggest? = Putting the promise about the osmanthus at the very beginning / Leaving out the rain / A happy ending
++ 我 就 直说 了。 = I'll be frank. | Asks for a second of courage, on both sides.
++ 我 只是 说 我 的 感受。 = I'm only telling you what it was like for me. | Nobody can argue with what you felt.
++ 要是 把……换成……呢？ = What if you replaced… with…? | Criticism with a door in it.
++ 恰恰 相反。 = Quite the opposite. | For a clear, friendly contradiction.
++ 瑕不掩瑜。 = The flaws don't hide its beauty. | "Specks don't hide the jade." The finest praise that admits a fault.
+! What exactly? | 很好 and 不错 are pleasant and useless. Name the spot: 第二场, 最后一句, 他回头的那一刻. Then say what it did to you: 我听得起鸡皮疙瘩, 我有点儿跟不上. What someone can find, they can change.
+g 我 感动 {得|的|地} 哭 了。 = I was so moved I cried. | A word, and what it led to: 得.
+g 把 "很 好" 换 {成|到 了|是} 别的 词。 = Replace "very good" with another word. | To change into: 换成.
+g {恰恰|刚刚|常常} 相反， 我 很 喜欢。 = Quite the opposite, I like it very much. | Exactly the opposite: 恰恰相反.
+s Announce that you'll be frank. = 我 就 直说 了 / 那 我 就 直说 了 / 我 直说 了 / 我 就 直 说 了 啊
+s Suggest replacing the first sentence with a question. = 要是 把 第一 句 换成 问题 呢 / 要是 把 第一 句 换成 一 个 问题 呢 / 把 第一 句 换成 一 个 问题 怎么样 / 要 不要 把 第一 句 换成 一 个 问题
+M: 尝尝 我 的 新 产品：咖啡 包子！ 说 实话！ = Try my new product: coffee dumplings! Be honest!
+> (Name what works: the dough is wonderfully soft) 皮 特别 软，香味 也 很 特别。 = The dough's especially soft, and the smell's really unusual. ~ Two exact things. He's standing a little taller. / 很 好，很 好。 ~ He knows you. "Very good" twice means no. / 太 可怕 了！ ~ He'd asked for honesty, not for a funeral.
+M: 那 馅 呢？ = And the filling?
+> (You'll be frank: for you it's too bitter, and you couldn't finish it) 我 就 直说 了：对 我 来说 太 苦，我 没 吃完。 = I'll be frank: it's too bitter for me, I couldn't finish it. ~ Your experience, no verdict on him. / 我 就 直说 了：你 不 会 做 饭。 ~ From the thing to the person. Foul. / 馅 是 黑色 的。 ~ He'd noticed.
+M: 可是 咖啡 就 是 苦 的 啊！ = But coffee IS bitter!
+> (True. What if he replaced half the coffee with milk?) 对。 要是 把 一半 咖啡 换成 牛奶 呢？ = True. What if you replaced half of the coffee with milk? ~ He's already looking for the milk. / 对，所以 别 做 了。 ~ End of an invention. / 那 你 自己 吃。 ~ He has. Eleven of them.
+M: 那 不 就 没 咖啡 味 了？ = Won't that kill the coffee taste?
+> (Quite the opposite: only then would you taste it) 恰恰 相反，那样 才 尝 得 出来。 = Quite the opposite, that's the only way you'd taste it. ~ Contradicted, with a promise. / 刚刚 相反。 ~ 刚刚 is "just now". The opposite is 恰恰. / 也许 吧。 ~ You've lost faith in your own idea.
+M: 等 我 十 分钟！ = Give me ten minutes!
+t You are 小雨, 22, singer in Hangzhou, and you've shown the learner your first opera script. You want honesty and are afraid of it. Defend yourself once, then listen. Afterwards ask them to show or tell you something of theirs, and give them feedback too. | Name exactly what works / Say frankly what didn't work for you / Offer a "what if"
+
+# c1-07 | 塞翁失马 | Use proverbs without sounding like a calendar | bao
+can Understand and use proverbs and four-character phrases at the right moment
+scene It rained through the roof onto the stage last night. Forty chairs are standing in the canal breeze to dry. 罗大爷 is unmoved.
+R: 塞翁失马，焉知非福。 = The old man lost his horse, but who knows, it may be a blessing.
+T: 谁 的 马？ = Whose horse?
+C: 一 个 老 故事。 马 丢 了，后来 带 着 另 一 匹 回来 了。 = It's an old story. The horse ran away and later came back with another one.
+^T: 哦！ 就是 坏事 也 可能 变成 好事？ = Oh! So a bad thing may turn into a good one?
+R: 孺子可教。 = The child can be taught.
+M: 我 有 一 句 更 好 的：天塌下来，有 高个子 顶着！ = I've got a better one: if the sky falls down, the tall ones will hold it up!
+I: 那 你 可 危险 了，你 最 高。 = Then you're in trouble, you're the tallest.
+^T: 我 也 学 了 一 句："三 个 臭皮匠，顶 个 诸葛亮。" = I've learned one, too: "Three cobblers with their wits combined equal one mastermind."
+R: 用 得 好！ 这儿 正好 有 五 个 臭皮匠。 = Well used! We've got five cobblers right here.
+X(方老师): (走进来) 你们 猜 怎么着？ 市里 派 人 来 看 屋顶，看见 了 戏台 的 木雕…… = (coming in) Guess what? The city sent someone to look at the roof, and he saw the carvings on the stage…
+C: 然后 呢？ = And?
+X(方老师): 是 清朝 的。 要 保护 起来！ = They're from the Qing dynasty. They're to be protected!
+R: (喝茶) 我 说 什么 来着？ = (sipping his tea) What did I tell you?
+? What does the story of the horse mean? = Bad luck can turn out to be good luck / Never buy a horse / Horses always come home
+? What did the leak lead to? = Someone discovered that the carvings are precious / The stage has to be torn down / The show was cancelled
++ 塞翁失马。 = It may be a blessing in disguise. | Four characters are enough, everyone finishes it in their head.
++ 三 个 臭皮匠，顶 个 诸葛亮。 = Three heads are better than one. | Zhuge Liang is the cleverest man in Chinese history. The cobblers are you.
++ 入乡随俗。 = When in Rome, do as the Romans do. | "Enter the village, follow its customs." Perfect when someone hands you the chicken feet.
++ 说 曹操，曹操 到。 = Speak of the devil. | "Mention Cao Cao, and Cao Cao arrives."
++ 我 说 什么 来着？ = What did I tell you? | 来着 brings back something said earlier.
+! One per evening | Four-character phrases (成语) are salt. One in the right place and people beam at you. Three in a row and you sound like a wall calendar. They stay as they are: no 了 inside, no changed order.
+g 说 曹操， {曹操 到|曹操 来 过|到 曹操}！ = Speak of the devil! | It's fixed: 说曹操，曹操到.
+g 入乡 {随俗|跟 俗|随便}， 我 也 用 筷子。 = When in Rome: I'll use chopsticks, too. | 随便 is "whatever". The phrase ends in 随俗.
+g 你 叫 什么 名字 {来着|来 的|过来}？ = What was your name again? | Something you knew once: 来着.
+s Someone walks in just as you're talking about them. = 说 曹操， 曹操 到 / 说 曹操 曹操 就 到 / 说 曹操， 曹操 就 到
+s Comment on bad luck: it may be a blessing in disguise. = 塞翁失马 / 塞翁失马， 焉知非福 / 塞翁失马 焉知非福 / 这 是 塞翁失马 / 这 叫 塞翁失马
+V: 小马 跑 哪儿 去 了？ 他 说 八 点…… (门开了) = Where's Xiao Ma got to? He said eight… (the door opens)
+> (Speak of the devil!) 说 曹操，曹操 到！ = Speak of the devil! ~ On the beat. 林月's holding up her thumb. / 小马 来 了。 ~ Correct, but the moment was made for more. / 曹操 是 谁？ ~ Everyone turns to 罗大爷, and it'll be an hour.
+M: 我 的 车 坏 了，走路 来 的。 路上 捡 了 一 只 猫！ = My bike broke down, I had to walk. And I found a cat on the way!
+> (A blessing in disguise!) 这 叫 塞翁失马！ = That's a blessing in disguise! ~ The bike for the horse and the cat for the blessing. It fits perfectly. / 这 叫 塞 马 了 翁！ ~ No filling allowed. Four characters, as they are. / 可怜 的 车。 ~ And the cat?
+M: 尝尝，兰州 的 手抓 羊肉！ 用 手！ = Try this, lamb the Lanzhou way! With your hands!
+> (When in Rome!) 那 我 就 入乡随俗 了！ = When in Rome, then! ~ With your sleeves already rolled up. / 随便！ ~ "Whatever." The lamb deserved better. / 有 叉子 吗？ ~ He's looking at you with great pity.
+M: 我们 三 个 人 能 把 屋顶 修 好 吗？ = Can the three of us repair that roof?
+> (Three cobblers…) 三 个 臭皮匠，顶 个 诸葛亮！ = Three heads are better than one! ~ They're laughing, and nobody's afraid of the ladder any more. / 三 个 诸葛亮，顶 个 臭皮匠。 ~ Three geniuses, one cobbler. Happens too. / 不 能。 ~ Perhaps not. But now nobody's going to find out.
+R: (点头) 可以 毕业 了。 = (nods) You may graduate.
+t You are 罗大爷, 78, who has a proverb for everything. Describe small events of the day and let the learner find a fitting proverb. If one's wrong, tell the story behind it in two sentences. If it fits, be impressed without showing it. | Use one proverb at the right moment / Ask about one you don't know / Explain a proverb from your own language
+
+# c1-08 | 一件事，三种说法 | Say the same thing in three registers | sombrero
+can Switch between slang, neutral and formal Chinese depending on who's in front of you
+scene The committee, the canteen and the group chat all need the same news: Saturday's rehearsal is cancelled. You've sent all three the same message. That was a mistake.
+X(方老师): 你 给 委员会 发 了 "周六 黄 了，散 了 吧"？ = You texted the committee "Saturday's a washout, everybody go home"?
+T: 是 小马 教 我 的…… = Xiao Ma taught me that…
+^X(方老师): 对 委员会 要 说："原定 于 周六 的 排练 因故 取消，敬请 谅解。" = To the committee you say, "The rehearsal scheduled for Saturday has been cancelled for operational reasons. We ask for your understanding."
+T: 那 我 给 小马 发 "敬请 谅解" 呢？ = And if I text Xiao Ma "we ask for your understanding"?
+M: 我 会 以为 你 要 跟 我 绝交。 = I'd think you were breaking off our friendship.
+^T: 那 跟 陈 阿姨 怎么 说？ = So how do I put it to Auntie Chen?
+C: 跟 我 就 说："阿姨，星期六 不 排 了，您 好好儿 休息。" = To me you just say, "Auntie, there's no rehearsal on Saturday, have a good rest."
+T: 同一 件 事，三 件 衣服。 = One piece of news, three outfits.
+X(方老师): 关键 是 看 对面 坐 的 是 谁。 = The key is who's sitting opposite.
+I: 你 上 次 还 对 出租车 司机 说 "承蒙 关照" 呢！ = And last time you told a taxi driver "I'm much obliged for your kind patronage"!
+T: 他 很 感动。 = He was very moved.
+I: 他 绕 了 一 圈 又 回来 看 你！ = He drove round the block to have another look at you!
+? What was wrong with Alex's message? = It was too slangy for the committee / It had the wrong date / It was too long
+? How would formal words sound to Xiao Ma? = Like the end of a friendship / Friendly / Funny
++ 敬请 谅解。 = We ask for your understanding. | For notices, trains and committees. Never for friends.
++ 黄 了。 = It fell through. | Slang: "gone yellow". For plans, deals and dates.
++ 说 白 了…… = To put it bluntly… | Spoken: takes the clothes off a fine sentence.
++ 承蒙 关照。 = I'm much obliged to you. | Very formal, a little old. With a wink it's charming.
++ 关键 是…… = The key thing is… | Neutral, fits anywhere.
+! Three wardrobes | Spoken: 啥, 咋, 行, 没戏. Neutral: 什么, 怎么, 可以, 不可能. Formal: 何, 如何, 准许, 无法. If you're not sure, stay in the middle. It's better to be a little too neutral than to turn up in a dinner jacket, or in pyjamas.
+g (给 客人 的 通知) 因 天气 原因， 航班 {取消|黄 了|没戏}。 = (a notice for passengers) Owing to the weather, the flight has been cancelled. | On a notice: 取消.
+g (跟 好 朋友) 周六 的 事 {黄 了|予以 取消|敬请 谅解}， 咱们 吃 火锅 去！ = (to a good friend) Saturday's off, let's go for hotpot! | Among friends: 黄了.
+g {说 白 了|说 黑 了|白 说 了}， 他 就 是 不 想 来。 = To put it bluntly, he just doesn't want to come. | 白说了 means you talked for nothing.
+s Write a notice: today's class is cancelled, we ask for your understanding. = 今日 课程 取消， 敬请 谅解 / 今天 的 课 取消， 敬请 谅解 / 今日 的 课程 取消， 敬请 谅解 / 今天 的 课程 取消， 敬请 谅解
+s Say it to a friend: to put it bluntly, I have no money. = 说 白 了， 我 没 钱 / 说 白 了 我 没 钱 / 说 白 了， 我 没 有 钱 / 说 白 了 就 是 我 没 钱
+X(委员): 听说 节目 有 变动？ = I hear there's been a change to the programme?
+> (Formally: owing to the weather, the event has been postponed; you ask for understanding) 是 的，因 天气 原因，活动 推迟 举行，敬请 谅解。 = Yes, owing to the weather the event has been postponed. We ask for your understanding. ~ Dinner jacket, perfectly buttoned. / 嗯，下雨，黄 了。 ~ He's looking for the word in his briefcase. / 说 白 了，屋顶 漏。 ~ Refreshing. But then you'll have to talk about the roof.
+M: 哎，周六 到底 咋 样？ = Hey, so what's happening on Saturday?
+> (To a friend: it's off, rain. Come and eat instead!) 下雨，改天 了！ 过来 吃 火锅 吧！ = Rain, it's another day! Come over for hotpot! ~ Short, warm, with food. / 活动 因故 推迟，敬请 谅解。 ~ "Are you angry with me?" / 尊敬 的 小马 先生：…… ~ He's ringing 陈阿姨 to ask whether you've got a temperature.
+C: 艾力，星期六 我 要 准备 多少 杯子？ = Alex, how many cups do I need to get ready for Saturday?
+> (Warm and respectful: no need, it's been moved, she should have a rest) 陈 阿姨，不用 了，改 时间 了，您 好好儿 休息。 = No need, Auntie Chen, it's been moved. Have a good rest. ~ 您 and 好好儿: like a blanket round her shoulders. / 黄 了，别 忙 了。 ~ A bit rough for her. / 贵 店 无须 准备。 ~ "Your esteemed establishment need make no preparations." She's laughing so much she has to sit down.
+X(司机): 师傅，去 哪儿？ = Where to?
+> (Neutral, to a taxi driver: to Gongchen Bridge, please. It's all right if he goes slowly) 师傅，去 拱宸桥，不 着急。 = Gongchen Bridge, please, no hurry. ~ Middle drawer. Always right. / 承蒙 关照，烦请 前往 拱宸桥。 ~ He's turned round to have a good look at you. / 拱宸桥，快！ ~ He's in a film now.
+X(司机): 好 嘞！ = Right you are!
+t You play three people in turn in Hangzhou: a stiff official, your friend 小马 and a kind older neighbour. The learner has to tell each of you the same thing (they'll be late, something's cancelled, they need a favour). React in character when the register's wrong. | Say it formally / Say it to a friend / Say it to an older neighbour
+
+# c1-09 | 假如我是您 | Argue the other side | xiangqi
+can Put the strongest case for the other side, and learn from it
+scene Rehearsal for the big day in October. Someone has to play the developer. Nobody wants to. The short straw's in your hand.
+C: 艾力 演 周总。 演 得 像 一点儿，别 手软。 = Alex plays Mr Zhou. Make it convincing, and don't go easy on us.
+T: 咳咳。 各位，假如 我 是 你们，我 也 会 舍不得。 = Ahem. Ladies and gentlemen, if I were you, I'd find it hard to leave too.
+R: 开头 就 很 阴险。 = A devious start already.
+^T: 不可否认，这 条 街 很 美。 但 美 不 能 挡 雨。 去年 一 年，漏水 四十 次。 = There's no denying that this street is beautiful. But beauty doesn't keep the rain out. Forty leaks last year alone.
+M: 那 是 因为 你们 不 修！ = Because you don't repair anything!
+T: 修 一 座 屋顶 八十 万。 请问，这 笔 钱 由 谁 来 出？ 孩子们 的 学校？ 医院？ = One roof costs eight hundred thousand. May I ask who's going to pay for it? The children's school? The hospital?
+V: ……嘶。 = …Ouch.
+^T: 诚然，你们 有 感情。 可是 这儿 的 年轻人，一 半 已经 搬走 了。 不 是 我们 赶 的，是 楼梯 赶 的。 = Granted, you're attached to it. But half of the young people have already moved away. We didn't drive them out, the stairs did.
+C: 这 话 …… 我 儿子 也 说 过。 = My son… said the same thing.
+I: 停！ 艾力，你 吓到 我 了。 = Stop! Alex, you're scaring me.
+T: 我 也 吓到 自己 了。 可是 你们 看，楼梯 这 一 条，我们 的 方案 里 根本 没 写。 = I scared myself too. But look, there's nothing at all about the stairs in our plan.
+R: 知己知彼。 = Know yourself and know the enemy.
+C: 把 楼梯 写 进去。 = Put the stairs in.
+? Which argument hits home? = Half of the young people have left because of the stairs / The street is ugly / The tea is too dear
+? What do they gain from the rehearsal? = A gap in their own plan is found / Mr Zhou agrees / They give up
++ 假如 我 是 您…… = If I were you… | More formal than 要是我. Puts you in the other chair.
++ 不可否认…… = There's no denying… | Grants the strong point first, so that it can't be used later.
++ 诚然……，可是…… = Granted… but… | A bow before the thrust.
++ 知己知彼。 = Know yourself and know the enemy. | Half of Sunzi's most famous sentence. The rest: you'll never lose a battle.
++ 站 在 他们 的 角度…… = From their point of view… | "Standing at their angle".
+! Make it as strong as you can | An argument you've made weak on purpose teaches you nothing. Say the other side's case so that they'd nod: 诚然…, 不可否认…, 站在他们的角度…. Only then will your own answer hold.
+g {诚然|虽然 是|居然}， 他 很 聪明， 可是 不 够 耐心。 = Granted, he's clever, but he isn't patient enough. | Conceding: 诚然. 居然 is "to one's surprise".
+g 这 笔 钱 {由|被|让 由} 公司 来 付。 = The money's to be paid by the company. | Who's responsible for it: 由.
+g 他 {根本|本来|基本} 不 知道 这 件 事。 = He knows nothing about it at all. | "Not at all": 根本 with 不 or 没.
+s Grant a point: there's no denying that it's convenient. = 不可否认， 这 很 方便 / 不可否认， 很 方便 / 不可否认， 它 很 方便 / 不可否认 这 很 方便
+s Say: from their point of view, that's reasonable. = 站 在 他们 的 角度， 这 很 合理 / 站 在 他们 的 角度 看， 这 很 合理 / 从 他们 的 角度 看， 这 很 合理 / 从 他们 的 角度 来 看， 这 很 合理
+M: 我 再 也 不 理 房东 了！ 他 要 涨 我 房租！ = I'm never speaking to my landlord again! He wants to put my rent up!
+> (From his point of view: when did it last go up?) 站 在 他 的 角度 想想：上 次 涨 是 什么 时候？ = Look at it from his point of view: when did it last go up? ~ He opens his mouth and shuts it again. / 你 说 得 对，他 是 坏人。 ~ He's happy, and nothing's better. / 他 站 在 哪儿？ ~ Outside the door, probably.
+M: ……六 年 前。 可是 楼梯 的 灯 坏 了 半 年，他 都 不 修！ = …Six years ago. But the light on the stairs has been out for six months and he doesn't fix it!
+> (Granted, that's not right. But does he know?) 诚然，这 不 应该。 可是 他 知道 吗？ = Granted, that's not right. But does he know? ~ A bow and a small question. / 诚然，灯 不 重要。 ~ In the dark, with a basket of dumplings? / 居然 不 应该。 ~ 居然 is surprise. To concede, 诚然.
+M: 我……没 告诉 过 他。 = I… never told him.
+> (If you were him, you'd be angry about not having been told) 假如 我 是 他，我 也 希望 你 早点儿 说。 = If I were him, I'd have wanted you to say so earlier. ~ The other chair, and he's sitting in it. / 假如 我 是 他，我 也 涨。 ~ He's taking your dumpling back. / 如果 他 是 我，他 没 钱。 ~ An interesting world, but not this one.
+M: 那 怎么 办？ 就 给 他 涨？ = So what do I do? Just let him put it up?
+> (Know yourself and know the enemy: offer a small rise in return for the light) 知己知彼 嘛。 你 答应 涨 一点儿，他 把 灯 修 好。 = Know yourself and know the enemy. You agree to a small rise, he fixes the light. ~ Two winners and no more broken eggs. / 知己知彼，打 他！ ~ Sunzi preferred winning without fighting. / 给 他 钱，别 说话。 ~ And on the stairs it stays dark.
+M: 你 应该 去 当 法官。 = You should be a judge.
+t You are 陈阿姨, 66, and you've asked the learner to play the opposing side in a rehearsal about your street in Hangzhou. Answer their arguments, get upset once when they hit the mark, and admit it. Then swap sides. | Make the strongest case for the other side / Grant them a point / Say what you've learned from it
+
+# c1-10 | 打个比方 | Explain something difficult simply | reloj
+can Break something complicated down, use a comparison and check that it has arrived
+scene Children's morning on the stage. Fourteen eight-year-olds, one microphone. A girl with a missing tooth has asked what sound actually is.
+X(小朋友): 声音 是 什么 做 的？ = What's sound made of?
+T: 好 问题！ 打 个 比方：你 往 水里 扔 一 块 石头，会 怎么样？ = Good question! Let me give you an example: what happens when you throw a stone into the water?
+X(小朋友): 扑通！ 然后 有 圈圈！ = Splash! And then there are rings!
+^T: 对！ 声音 就 像 那些 圈圈，只不过 是 在 空气 里。 = Right! Sound is like those rings, only in the air.
+X(小朋友): 那 我 怎么 看不见？ = So why can't I see them?
+T: 看不见，可是 摸得着。 来，把 手 放 在 这儿，说 "啊"。 = You can't see them, but you can feel them. Here, put your hand here and say "aah".
+X(小朋友): 啊——！ 它 在 动！ = Aaah! It's moving!
+^T: 你 的 脖子 是 石头，空气 是 水，我 的 耳朵 是……？ = Your neck's the stone, the air's the water, and my ear is…?
+X(小朋友): 岸边！ = The bank!
+T: 完全 正确！ 你 比 我 解释 得 好。 = Exactly right! You explain it better than I do.
+X(小朋友): 那 录音 就 是 把 圈圈 冻 起来？ = So recording is freezing the rings?
+T: ……我 干 了 八 年，头 一 次 有 人 说 得 这么 清楚。 = …Eight years in the job, and nobody's ever put it so clearly.
+X(小朋友): 那 你 能 把 圈圈 再 化开 吗？ = And can you melt them again?
+T: 能。 你们 听。 = I can. Listen.
+? What does Alex compare sound with? = Rings in the water / A stone / Ice cream
+? How does the girl describe recording? = Freezing the rings / Catching the rings / Drawing the rings
++ 打 个 比方…… = Let me give you a comparison… | Then something everybody has in the kitchen.
++ A 就 像 B 一样。 = A is just like B. | The bridge from the unknown to the known.
++ 只不过…… = only that…, except that… | Says honestly where the comparison ends.
++ 说 得 通俗 一点儿…… = To put it in everyday words… | For when a term has just frightened everybody.
++ 你 能 用 自己 的 话 说 一 遍 吗？ = Can you say it in your own words? | The best way to find out whether it has arrived.
+! Can you or can't you | Between verb and result, 得 and 不 say whether it works: 看得见 "can see", 看不见 "can't see", 听得懂 / 听不懂, 摸得着 / 摸不着, 说得清楚 / 说不清楚. Much more common than 能看见.
+g 太 远 了， 我 看 {不|没|得 不} 清楚。 = It's too far, I can't see it clearly. | It can't be done: 不 in the middle.
+g 这 就 {像|向|象 的} 骑 自行车 一样， 不 会 忘。 = It's just like riding a bike, you don't forget. | Like, as: 像…一样.
+g 两 个 都 好， {只不过|不过 只|只要} 这个 贵 一点儿。 = Both are good, only this one's a bit dearer. | "Only that": 只不过.
+s Introduce a comparison. = 打 个 比方 / 我 打 个 比方 / 我 来 打 个 比方 / 我 给 你 打 个 比方
+s Say that learning a language is just like learning to swim. = 学 语言 就 像 学 游泳 一样 / 学 语言 就 像 学 游泳 / 学 一 门 语言 就 像 学 游泳 一样 / 学 外语 就 像 学 游泳 一样
+C: 艾力，"云" 到底 是 什么？ 我 儿子 说 我 的 照片 都 在 云上。 = Alex, what is this "cloud"? My son says that all my photos are in the cloud.
+> (Let you give her a comparison: like the tea in Mr Luo's cellar) 我 打 个 比方：就 像 您 把 茶叶 放 在 罗 大爷 家 的 地下室 一样。 = Let me give you a comparison: it's like keeping your tea in Mr Luo's cellar. ~ She knows that cellar. She's already half way there. / 云 是 分布式 服务器 集群。 ~ She thanks you and goes to look at the sky. / 您 不 会 懂 的。 ~ She can tell 41 kinds of tea apart with her eyes closed.
+C: 那 我 为什么 不 放 在 自己 家里？ = So why don't I keep it at home?
+> (If there's a fire at home, the tea's still there) 家里 要是 着火 了，那儿 的 茶叶 还 在。 = If there's a fire at home, that tea's still there. ~ One reason, one picture. Done. / 因为 自己 家 不 好。 ~ Careful, that's her home. / 因为 技术 先进。 ~ She was asking why, not how expensive.
+C: 罗 大爷 会 不 会 偷喝？ = Might Mr Luo help himself to it?
+> (Good question! There's a lock on it. Only that the key is a password) 好 问题！ 有 锁，只不过 钥匙 是 密码。 = Good question! There's a lock, only the key's a password. ~ And you said honestly where the comparison ends. / 不 会，他 不 喝 茶。 ~ He's drinking some right now. / 会。 ~ And there go the photos.
+C: 哦——那 我 明白 了！ = Ohh, now I understand!
+> (Ask her to say it in her own words) 您 能 用 自己 的 话 说 一 遍 吗？ = Could you say it in your own words? ~ And off she goes, explaining it to the bird. / 真 的 吗？ ~ She does look at you a bit coldly. / 您 说 错 了。 ~ She hasn't said anything yet!
+C: 云 就 是 罗 大爷 的 地下室，不过 他 进不去！ = The cloud is Mr Luo's cellar, only he can't get in!
+t You are an eight-year-old at a children's morning in a Hangzhou teahouse. Ask the learner about their job or hobby and keep asking why. Take every comparison literally until it's a good one. | Explain what you do with a comparison / Say where the comparison ends / Check that the child has understood
+
+# c1-11 | 我记得不是这样 | When memories don't match | cidai
+can Compare two versions of the past, contradict gently and leave both standing
+scene 陈阿姨 has opened the first letter. Forty years late, with a fruit knife. Then she read it again. And now the past isn't sitting where she left it.
+C: 我 一直 记得，她 走 的 时候 没 跟 我 说 一 声。 = I've always remembered it like this: she left without saying a word to me.
+T: 信里 不 是 这么 写 的？ = And that's not what it says in the letter?
+C: 她 写 她 在 楼下 等 了 我 一 个 小时。 下 着 雨。 = She writes that she waited for me downstairs for an hour. In the rain.
+R: 我 记得。 我 从 窗户 里 看见 她 了。 = I remember. I saw her from my window.
+C: 你 看见 了？！ 你 怎么 从来 没 说 过？ = You SAW her?! Why did you never say so?
+^R: 我 说 过。 你 说 "别 提 她"。 = I did. You said, "Don't mention her."
+C: 我 没 说 过 这 种 话！ = I never said such a thing!
+^T: 会 不 会 两 个 人 都 没 记 错？ 也许 您 说 了，后来 忘 了。 = Might it be that neither of you is wrong? Perhaps you said it and then forgot.
+C: 四十 年……我 把 自己 的 话 忘 了，倒 把 她 的 错 记住 了。 = Forty years… I forgot my own words and remembered her fault.
+R: 记忆 这 东西，跟 瓷器 一样。 破 了 会 补，补 的 地方 跟 原来 不 一样。 = Memory's like porcelain. It breaks and gets mended, and the mend's never quite like what was there before.
+T: 信 的 最后 写 了 什么？ = What's at the end of the letter?
+C: "你 要是 还 生气，就 别 回信。" = "If you're still angry, don't write back."
+C: 我 没 拆，她 就 以为 我 还 在 生气。 = I never opened it, so she thought I was still angry.
+? What did Su Mei actually do on the day she left? = She waited for Auntie Chen for an hour in the rain / She left without a word / She sang on the stage
+? Why did she never write again? = She thought Auntie Chen was still angry / She lost the address / She became famous
++ 我 记得 不 是 这样 的。 = That's not how I remember it. | Contradicts the memory, not the person.
++ 会 不 会 是 你 记 错 了？ = Could it be that you've got it mixed up? | 会不会 asks softly about a possibility.
++ 从来 没…… = never… | With 过: 从来没说过, "never once said".
++ 在 我 的 印象 里…… = As I remember it… | "In my impression". Leaves room for other people's.
++ 那 就 奇怪 了。 = Now that's strange. | For when the pieces don't fit.
+! 倒 | 倒 (dào) marks what you wouldn't expect: 我把自己的话忘了，倒把她的错记住了 "I forgot my own words and, of all things, remembered her fault". It also softens a concession: 那倒也是 "well, that's true".
+g 我 从来 没 去 {过|了|的} 那儿。 = I've never been there. | 从来没 goes with 过.
+g 会 不 会 是 你 记 {错|坏|不 对} 了？ = Could it be that you've remembered it wrong? | Wrongly done: verb plus 错.
+g {在 我 的 印象 里|在 我 想|从 我 记得}， 那 天 下雪 了。 = As I remember it, it snowed that day. | The set phrase is 在我的印象里.
+s Say gently that you remember it differently. = 我 记得 不 是 这样 的 / 我 记得 不 是 这样 / 我 记得 的 不 一样 / 我 记得 的 不 是 这样
+s Say you've never said that. = 我 从来 没 说 过 / 我 从来 没 说 过 这 种 话 / 我 从来 没 有 说 过 / 我 从来 没 这么 说 过
+M: 我们 第一 次 见面，你 吃 了 十 个 包子！ = The first time we met you ate ten dumplings!
+> (That's not how you remember it) 我 记得 不 是 这样 的，是 三 个。 = That's not how I remember it. It was three. ~ Your memory next to his, no crash. / 你 骗人！ ~ He only remembers what he'd like to. / 我 没 记得 十 个。 ~ 我记得不是十个.
+M: 十 个！ 我 数 过 的！ 而且 那 天 出 太阳！ = Ten! I counted! And the sun was shining!
+> (Could he be mixing it up? As you remember, it was raining) 会 不 会 是 你 记 错 了？ 在 我 的 印象 里，那 天 下 着 雨。 = Could you be mixing it up? As I remember, it was raining. ~ A question and an impression. That's how gently you can be right. / 你 的 脑子 坏 了！ ~ Your brain's fine too, thanks. / 会 不 会 下雨？ ~ That's the forecast.
+M: 等等……下雨 那 天 来 的 是 一 个 德国人！ = Wait… the one who came in the rain was a German!
+> (Now that's strange. Then who ate the ten dumplings?) 那 就 奇怪 了，十 个 包子 到底 是 谁 吃 的？ = Now that's strange. So who ate the ten dumplings? ~ And from a quarrel it's become a detective story. / 那 就 难怪 了。 ~ 难怪 is when something makes sense. This doesn't. / 我 就 是 德国人。 ~ You're making it worse.
+M: 德国人 吃 了 三 个……你 吃 了 十 个……不 对…… = The German had three… you had ten… no…
+> (Suggest you keep both versions) 要不 两 个 版本 都 留着 吧，都 挺 好听 的。 = Why don't we keep both versions? They're both good. ~ Peace, and twice as many stories. / 承认 吧，你 错 了。 ~ Right, and nobody's laughing any more. / 我 从来 没 吃 包子 了。 ~ You're holding one.
+M: 好！ 反正 都 是 我 的 包子！ = Fine! They were my dumplings either way!
+t You are 小马, 33. You and the learner remember the same day in Hangzhou differently: the weather, who was there, who fell into the canal. Insist on your version, contradict yourself, and agree on a shared one in the end. | Contradict a memory gently / Tell your version / Agree on something or leave both standing
+
+# c1-12 | 这个话题有点儿敏感 | Handle touchy subjects | bao
+can Notice delicate ground, set boundaries, change the subject and still stay in touch
+scene New Year's rehearsal, in September: 陈阿姨's sisters have come to lunch, all three of them. They've got questions. They've had them since you moved in.
+X(大姐): 艾力 啊，你 一 个 月 挣 多少 钱？ = So, Alex, how much do you earn a month?
+T: 够 吃 包子，不 够 买 房子。 = Enough for dumplings, not enough for a flat.
+X(二姐): 有 对象 了 没有？ 什么 时候 结婚？ = Are you seeing anyone? When's the wedding?
+^T: 这 事 不 急，有 好 消息 一定 第一 个 告诉 您。 = There's no rush. If there's good news, you'll be the first to know.
+X(三姐): 你 比 春天 的 时候 胖 了！ = You've put on weight since spring!
+T: 那 得 怪 陈 阿姨 的 饭 太 好吃。 = That's the fault of Auntie Chen's cooking.
+X(大姐): 我 侄女 三十二 了，还 不 结婚，你 说说 她…… = My niece is thirty-two and still not married, you tell her…
+^V: (低声) 就是 我。 = (quietly) That's me.
+T: 我 觉得 吧，这 种 事 得 她 自己 决定。 对了，这 道 鱼 是 怎么 做 的？ = I think that's for her to decide. By the way, how did you make this fish?
+X(大姐): 哎呀，这个 鱼 啊，关键 是 火候…… = Oh, this fish, well, the secret's the heat…
+V: (低声) 谢谢。 我 欠 你 一 次。 = (quietly) Thank you. I owe you one.
+C: 艾力，过年 你 也 来。 就 缺 一 个 会 换 话题 的。 = Alex, come at New Year too. We've been short of someone who can change the subject.
+? How does Alex answer the question about money? = With a joke that says nothing / With a number / Not at all
+? How does Alex rescue Lin Yue? = By asking about the fish / By answering for her / By going outside with her
++ 这个 我 不 太 方便 说。 = I'd rather not say. | "It's not very convenient." Closes the door softly, and everyone understands.
++ 不 急 不 急。 = There's no rush. | For questions about weddings, children and flats.
++ 对了，…… = By the way… | The best points in the railway. The conversation changes track.
++ 这 得 他 自己 决定。 = That's for him to decide. | Protects a third person.
++ 咱们 还是 聊 点儿 别的 吧。 = Let's talk about something else. | Open and friendly, for when hints don't help.
+! They mean well | Questions about money, weight and marriage are, from older people, often just interest: 关心. You needn't answer. A joke, a compliment or food will do. If something really hurts, say it calmly: 这个话题我不太想聊.
+g {对了|对 吗|不 对}， 你 昨天 给 我 打 电话 了？ = By the way, did you ring me yesterday? | By the way: 对了.
+g 我 {欠|借 了|少} 你 一 顿 饭。 = I owe you a meal. | To owe: 欠.
+g 这个 问题 我 不 太 {方便|便宜|随便} 回答。 = I'd rather not answer that question. | Politely closed: 不太方便.
+s Say you'd rather not talk about it. = 这个 我 不 太 方便 说 / 这个 话题 我 不 太 想 聊 / 我 不 太 想 聊 这个 / 我 不 太 方便 说 / 这个 我 不 太 想 说
+s Change the subject: by the way, what are you cooking today? = 对了， 你 今天 做 什么 菜 / 对了， 今天 做 什么 菜 / 对了， 你 今天 做 什么 / 对了， 您 今天 做 什么 菜 / 对了， 今天 你 做 什么 菜
+X(二姐): 艾力，你 的 房租 多少 钱？ = Alex, how much rent do you pay?
+> (A joke that says nothing: she'd better ask Auntie Chen, she's the boss) 这 您 得 问 陈 阿姨，她 是 老板！ = You'd have to ask Auntie Chen, she's the boss! ~ And 陈阿姨 has suddenly gone into the kitchen. / 关 您 什么 事？ ~ "What's it to you?" A chopstick has dropped. / 三千 二，加 水电。 ~ By this evening the whole district will know.
+X(二姐): 你 爸妈 一 个 人 在 加拿大，你 也 不 回去？ = Your parents are all alone in Canada, and you don't go back?
+> (That touches you. Say calmly that you'd rather not talk about it today) 这个 话题，我 今天 不 太 想 聊。 = I'd rather not talk about that today. ~ Calm and open. She puts her hand on your arm. / 您 管 得 太 多 了！ ~ True, but she's seventy-one and didn't mean any harm. / 哈哈哈哈！ ~ That laugh wasn't one, and everyone heard it.
+X(二姐): 对不起，我 多嘴 了。 吃 菜，吃 菜！ = Sorry, I'm a chatterbox. Eat, eat!
+> (No harm done. By the way, what's in this soup?) 没 事 没 事。 对了，这个 汤 里 放 了 什么？ = It's all right. By the way, what's in this soup? ~ Forgiven, and the points are set. / 没 事。 …… ~ And now there's a silence you could put on a plate. / 对，您 多嘴。 ~ She'd already said so.
+X(三姐): 林月 啊，你 什么 时候…… = So, Lin Yue, when are you going to…
+> (Help Lin Yue: that's for her to decide, and could the aunt tell you about the old days on the boats?) 这 得 她 自己 决定。 阿姨，您 给 我 讲讲 以前 船 上 的 事 吧！ = That's for her to decide. Auntie, tell me about the old days on the boats! ~ One hand for 林月, one for the aunt. / 对 啊，林月，什么 时候？ ~ She'll remember that. / 她 不 会 结婚 的！ ~ You've just thrown oil on it.
+X(三姐): 以前 啊！ 以前 可 热闹 了…… = The old days! They were something…
+t You are 陈阿姨's older sister in Hangzhou, warm-hearted and very curious. Over lunch ask the learner about salary, relationship, weight and flat. Take no offence at a joke or a change of subject, and respect a clear "I'd rather not". | Dodge a question with a joke / Set a friendly boundary / Change the subject
+
+# c1-cp | 二〇二六年十月二十日 | The day of the answer | sobre
+can Read and explain a formal answer / Speak on several levels / Respond to criticism / Bring two sides together
+scene The twentieth of October. The envelope's thin. Mr Zhou has come in person, and so has the councillor, and they're both standing at the door as if it were they who were waiting for an answer.
+X(委员): 经 研究 决定：原则 上 同意 居民 的 方案。 = After due consideration it has been decided to approve the residents' plan in principle.
+M: "原则 上"！ 又 是 "原则 上"！ = "In principle"! There it is again!
+T: 委员，说 白 了，是 同意 还是 不 同意？ = To put it bluntly, councillor, is that a yes or a no?
+X(委员): ……同意。 = …A yes.
+I: 啊啊啊啊！！ = Aaaaaah!!
+X(周总): 不过 有 一 个 条件。 = But there's a condition.
+C: 我 就 知道。 = I knew it.
+X(周总): 第一 年 如果 亏损，要 重新 谈。 站 在 我 的 角度，我 也 得 对 公司 有 个 交代。 = If it makes a loss in the first year, we renegotiate. From my point of view, I have to answer to the company as well.
+T: 我 理解。 那 我们 也 加 一 条：重新 谈 的 时候，居民 必须 在场。 = I understand. Then we'll add a point too: if there's a renegotiation, the residents must be present.
+X(周总): 可以。 楼梯 那 一 条 是 谁 写 的？ 写 得 不错。 = Agreed. Who wrote the part about the stairs? It's good.
+T: 是 您 写 的。 我 演 了 您 一 个 晚上。 = You did. I played you for an evening.
+C: 周总，进来 喝 杯 茶 吧。 有 日子 的 那 种。 = Come in and have some tea, Mr Zhou. The kind with a date on it.
+R: (对豆豆) 说 啊！ = (to Doudou) Go on, say it!
+X(豆豆): ……不 贵。 = …Not dear.
+? What's the answer? = The residents' plan is approved / The plan is rejected / The decision is postponed
+? What's Mr Zhou's condition? = Renegotiation if there's a loss in the first year / The teahouse has to close / The residents pay for the roofs
+? What do the residents add? = They have to be there if it's renegotiated / Free tea for Mr Zhou / A second stage
+X(记者): 艾力，恭喜！ 你们 赢 了 开发商！ = Congratulations, Alex! You've beaten the developer!
+> (You'd rather not call it that. Nobody lost) 恐怕 不 能 这么 说。 应该 说，没 有 人 输。 = I'm afraid I wouldn't put it like that. I'd say that nobody lost. ~ In the background Mr Zhou has stopped stirring. / 对！ 我们 赢 了 他！ ~ He's sitting right there, with a cup of your tea. / 恐怕 我们 输 了。 ~ Did you read the letter?
+X(记者): "原则 上" 是 什么 意思？ 我 奶奶 问 的。 = What does "in principle" mean? My grandmother's asking.
+> (Give a comparison: like a dumpling that's in the steamer but not on the plate yet) 打 个 比方：包子 已经 在 锅里 了，只不过 还 没 上 桌。 = Let me put it like this: the dumpling's already in the steamer, only it isn't on the table yet. ~ Grandmother understands, and she's hungry. / 就是 原则 的 上面。 ~ "On top of the principle." Poor grandmother. / 就是 不行。 ~ Usually. But not today.
+X(大姐): 艾力，那 你 现在 能 挣 多少 钱 了？ = So, Alex, how much will you be earning now?
+> (Dodge it with a smile, and change the subject) 够 请 您 喝 茶！ 对了，您 今天 唱 不 唱？ = Enough to buy you a cup of tea! By the way, are you singing today? ~ Dodged, switched and flattered. / 不 告诉 您！ ~ "I'm not telling!" Her eyebrows. / 一万 二。 ~ And now they'll find you someone to marry.
+X(周总): 说 实话，我 当初 没 想到 会 跟 你们 坐 在 一起。 = To be honest, I never expected to be sitting here with you.
+> (Nor did you. Lost horse, and so on) 我 也 没 想到。 塞翁失马 嘛。 = Neither did I. A blessing in disguise. ~ Mr Luo raises his cup to you from the far end of the room. / 我 早 就 想到 了。 ~ Did you? Then why did nobody sleep for three weeks? / 您 是 马。 ~ "You're the horse." Hm.
+X(周总): 改天 一起 吃饭？ = Dinner some day?
+> (Smile, and make it real: how about Thursday?) 改天 是 哪 天？ 星期四 怎么样？ = Which day is "some day"? How about Thursday? ~ He's getting out his calendar. He means it. / 好 啊，改天！ ~ The perfect formula, and a pity this time. / 不 要。 ~ After all that?
+X(周总): 星期四，七 点。 说定 了。 = Thursday, seven. It's a deal.
+t You are 周总, 41, the developer, on the day the canal street in Hangzhou is saved. You've lost a plan and gained something you can't name yet. Talk to the learner about conditions, about what you got wrong, and about dinner. | Explain what the decision means / Accept criticism or a condition gracefully / Make a vague invitation real
