@@ -1,0 +1,80 @@
+@ tone12 | Flat or rising | The first tone is high and level, like holding a note. The second goes up, like “What?”.
+汤 | soup | 糖 | sugar
+妈 | mum | 麻 | numb
+八 | eight | 拔 | to pull out
+七 | seven | 骑 | to ride
+书 | book | 熟 | ripe
+哥 | older brother | 格 | a square
+飞 | to fly | 肥 | fat
+
+@ tone14 | Flat or falling | The first tone stays up. The fourth drops hard, like “No!”.
+书 | book | 树 | tree
+猫 | cat | 帽 | hat
+鸡 | chicken | 寄 | to post
+花 | flower | 话 | words
+音 | sound | 印 | to print
+包 | bag | 报 | newspaper
+灯 | lamp | 凳 | stool
+
+@ tone23 | Rising or low | The second tone climbs. The third stays down low, with a creak at the bottom. The hardest two to tell apart.
+鱼 | fish | 雨 | rain
+白 | white | 百 | a hundred
+牙 | tooth | 哑 | unable to speak
+国 | country | 果 | fruit
+骑 | to ride | 起 | to get up
+时 | time | 使 | to make
+油 | oil | 有 | to have
+
+@ tone34 | Low or falling | The third tone stays low, the fourth starts high and falls. Buying and selling hang on it.
+买 | to buy | 卖 | to sell
+水 | water | 睡 | to sleep
+手 | hand | 瘦 | thin
+五 | five | 雾 | fog
+九 | nine | 旧 | old, worn
+好 | good | 号 | number
+等 | to wait | 凳 | stool
+
+@ zh | z or zh | For z the tongue is flat behind your teeth. For zh, sh and ch curl it back a little.
+字 | character | 纸 | paper
+早 | early | 找 | to look for
+走 | to walk | 肘 | elbow
+四 | four | 是 | to be
+三 | three | 山 | mountain
+草 | grass | 炒 | to stir-fry
+层 | floor | 城 | city
+
+@ q | q or ch | For q, x and j keep the tip of your tongue down and smile. For ch, sh and zh curl it back.
+七 | seven | 吃 | to eat
+墙 | wall | 长 | long
+西 | west | 诗 | poem
+想 | to want | 赏 | to enjoy
+鸡 | chicken | 知 | to know
+小 | small | 少 | few
+见 | to see | 站 | to stand
+
+@ n | -n or -ng | For -n the tongue ends at your teeth. For -ng it stays back and the sound rings in your nose.
+船 | boat | 床 | bed
+饭 | food | 放 | to put
+山 | mountain | 伤 | wound
+信 | letter | 姓 | surname
+盆 | basin | 朋 | friend
+蓝 | blue | 狼 | wolf
+因 | because | 鹰 | eagle
+
+@ u | u or ü | For ü say “ee”, hold it, and round your lips as if to whistle. After j, q, x and y it’s written as a plain u.
+路 | road | 绿 | green
+女 | woman | 努 | effort
+出 | to go out | 区 | district
+书 | book | 须 | must
+五 | five | 雨 | rain
+树 | tree | 去 | to go
+猪 | pig | 居 | to live
+
+@ puff | With air or without | Hold your hand in front of your mouth. p, t, k, q, ch and c blow on it. b, d, g, j, zh and z don’t.
+爸 | dad | 怕 | to be afraid
+大 | big | 踏 | to step on
+包 | bag | 抛 | to throw
+肚 | belly | 兔 | rabbit
+狗 | dog | 口 | mouth
+鸡 | chicken | 七 | seven
+字 | character | 刺 | thorn

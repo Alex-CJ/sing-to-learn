@@ -1,0 +1,167 @@
+% a1 | 门上的纸条 | 陈阿姨 leaves a note on the teahouse door | note | C
+艾力，早上 好！ = Good morning, Alex!
+我 去 市场 买 菜，十一 点 回来。 = I’m going to the market for vegetables, I’ll be back at eleven.
+桌子 上 有 茶 和 两 个 包子。 = There’s tea and two steamed buns on the table.
+一 个 是 你 的，一 个 是 小马 的。 = One’s yours, one’s Xiao Ma’s.
+猫 不 能 吃 包子！ = The cat can’t have any bun!
+中午 我们 一起 吃饭，好 吗？ = Let’s have lunch together at noon, all right?
+? Where is Chen Ayi going? | To the market | To work | To Xiao Ma’s place
+? Who is the second bun for? | Xiao Ma | The cat | Chen Ayi
+? When will they eat together? | At noon | At eleven | In the evening
+! Leave 陈阿姨 a note. Thank her for the bun, say whether you’ll be there for lunch, and ask one question.
+= 陈 阿姨，早上 好！谢谢 你 的 包子，很 好吃。中午 我 在 家，我们 一起 吃饭。你 要 不 要 喝 咖啡？艾力
++ Thank her for something | Say if you’ll be there at noon | Ask a question
+
+% a1b | 房间出租 | An advert in the noodle shop window | paper | M
+房间 出租！ = Room to let!
+房间 在 三 楼，不 大，但是 很 安静。 = The room’s on the third floor, not big, but very quiet.
+有 床、桌子 和 一 个 大 窗户，没有 电视。 = There’s a bed, a table and a big window, no television.
+一 个 月 两千 块，水 和 电 不 用 给 钱。 = Two thousand a month. You don’t pay for water and electricity.
+我们 家 有 三 个 人，一 只 猫。 = There are three of us, and one cat.
+星期六 上午 可以 来 看 房间。 = You can come and see the room on Saturday morning.
+? What isn’t in the room? | A television | A table | A window
+? What’s included in the rent? | Water and electricity | Breakfast | The telephone
+? When can you see the room? | On Saturday morning | On Saturday evening | Any day
+! Write a message about the room. Say who you are, that you like the room, and ask two questions about it.
+= 你好！我 叫 艾力，是 加拿大 人。我 很 喜欢 你们 的 房间。房间 里 有 空调 吗？从 你们 家 到 地铁站 远 不 远？星期六 上午 我 可以 去 看看。谢谢！
++ Say who you are | Say you’re interested | Ask two questions
+
+% a2 | 你的快递 | A message from the neighbour on the second floor | message | V
+你好，我 是 二 楼 的 小王。你 的 快递 在 我 家。 = Hi, I’m Xiao Wang from the second floor. Your parcel’s at my place.
+昨天 快递员 给 你 打 了 三 次 电话，你 都 没 接。 = The courier rang you three times yesterday and you never picked up.
+箱子 又 大 又 重，你 买 了 什么？石头 吗？ = The box is big and heavy. What did you buy? Rocks?
+我 今天 七 点 以前 在 家，然后 要 出去 吃饭。 = I’m home until seven today, then I’m going out to eat.
+今天 没 时间 也 没关系，明天 我 休息，一 天 都 在。 = If you don’t have time today, never mind. I’m off tomorrow and in all day.
+对 了，我 的 猫 在 箱子 上 睡 了 一 觉，不好意思！ = Oh, and my cat had a sleep on the box. Sorry!
+? Why does the neighbour have the box? | Alex didn’t answer the courier’s calls | Alex asked for it | It had the wrong name on it
+? When is the neighbour in tomorrow? | All day | Only until seven | Only in the evening
+? What did the cat do? | It slept on the box | It opened the box | It ran away
+! Answer 小王. Say thank you, say what’s in the box, and agree when you’ll pick it up.
+= 小王，你好！谢谢 你 帮 我 收 快递。箱子 里 都 是 书，所以 很 重。我 今天 回来 得 很 晚，明天 下午 五 点 去 拿，可以 吗？没关系，我 很 喜欢 猫！
++ Thank them | Say what’s in the box | Give a day and a time | Say something about the cat
+
+% a2b | 从黄山寄来的信 | A postcard that turned into an email | message | M
+艾力，我 和 朋友 去 黄山 玩 了 两 天，累 死 了！ = Alex, a friend and I went to the Yellow Mountains for two days. I’m dead tired!
+我们 坐 火车 去 的，早上 六 点 就 出发 了。 = We went by train and set off at six in the morning.
+第一 天 下 大 雨，什么 都 没 看见，只 看见 了 很多 雨伞。 = It poured on the first day. We didn’t see a thing, only lots of umbrellas.
+第二 天 天气 好 了，我们 四 点 起床 看 日出，美 极 了。 = On the second day the weather cleared. We got up at four for the sunrise, and it was gorgeous.
+山上 的 面 比 我 做 的 贵 三 倍，也 没有 我 做 的 好吃。 = The noodles up there cost three times more than mine, and they weren’t as good.
+我 给 你 买 了 一 包 茶。下次 我们 一起 去！ = I bought you a packet of tea. Next time we’ll go together!
+? What did they see on the first day? | Mostly umbrellas | The sunrise | A temple
+? Why did they get up at four? | To see the sunrise | To catch the train | To avoid the rain
+? What does Xiao Ma say about the noodles? | Dearer and worse than his own | Cheap and good | Just as good as his own
+! Write about a weekend of yours, real or invented. Say where you went, two things you did, and one thing that went wrong.
+= 小马，周末 我 去 了 苏州。我 坐 高铁 去 的，很 快。我 看 了 两 个 花园，还 听 了 音乐。可是 我 把 雨伞 忘 在 火车 上 了，回来 的 时候 下 大 雨，衣服 都 湿 了！
++ Say where you went | Two things you did | One thing that went wrong | How it ended
+
+% b1 | 致吹笛子的邻居 | A sign in the stairwell, and the answer under it | paper | R
+亲爱 的 邻居：您 吹 笛子 吹 得 很 认真，整 栋 楼 都 知道。 = Dear neighbour, you practise the flute very seriously. The whole building knows.
+可是 三 个 星期 以来，您 每天 都 吹 同 一 首 曲子。 = But for three weeks now you’ve been playing the same tune every day.
+我 今年 七十八 岁，九 点 就 要 睡觉。能 不 能 请 您 早 一点儿 练？ = I’m seventy-eight and go to bed at nine. Could I ask you to practise a little earlier?
+另外，第二 段 的 最后 一 个 音 高 了。住 四 楼 的 老人 = Also, the last note of the second part is sharp. The old man on the fourth floor
+（下面 有 人 用 铅笔 写）爷爷，对不起！我 十 岁，下 个 月 有 比赛。 = (Below, in pencil) Sorry, Grandpa! I’m ten, and I have a competition next month.
+以后 我 放学 就 练，不 等到 晚上 了。您 会 吹 笛子 吗？能 教 我 吗？ = From now on I’ll practise right after school, not in the evening. Do you play the flute? Could you teach me?
+? What does the old man want? | For the practice to be earlier in the day | For the flute to be sold | For the neighbour to move out
+? How can you tell he knows music? | He notices a note that’s sharp | He plays in a competition | He names the composer
+? Who’s been playing? | A ten-year-old child | A music student | A retired teacher
+! Write the old man’s answer to the child. Accept or refuse, and suggest a time.
+= 小朋友，你 好！原来 是 你 啊。我 年轻 的 时候 吹 过 二十 年 笛子，不过 现在 牙 不 好 了，只 能 听。你 放学 以后 来 四 楼 吧，每天 半 个 小时。你 吹，我 听，哪儿 高 了 我 告诉 你。比赛 那 天 我 一定 去！
++ Be kind about the noise | Say yes or no | Suggest a time | Mention the competition
+
+% b1b | 看不懂的租房广告 | An advert that hides things, and a friend who can read it | paper | V
+广告 上 写 着：“房子 小巧 温馨，交通 非常 方便，适合 爱 运动 的 人。” = The advert says: “Small and cosy flat, excellent transport, perfect for people who like exercise.”
+艾力，我 来 给 你 翻译 一下。“小巧 温馨” 就是 说，你 站 在 门口 就 能 打开 冰箱。 = Alex, let me translate. “Small and cosy” means you can open the fridge from the front door.
+“交通 方便” 是 说 窗户 外面 就 是 高架桥，车 从 早 到 晚 不 停。 = “Excellent transport” means there’s a flyover outside the window, and the cars never stop from morning to night.
+“适合 爱 运动 的 人” 呢？七 楼，没有 电梯。 = And “for people who like exercise”? Seventh floor, no lift.
+这个 房子 我 知道，我 一 个 同事 在 那儿 住 过 半 年，后来 瘦 了 十 斤。 = I know this flat. A colleague of mine lived there for half a year and lost five kilos.
+要是 你 真 想 看，别 白天 去，晚上 十一 点 去，带 上 你 的 录音机。 = If you really want to see it, don’t go in the daytime. Go at eleven at night, and take your recorder.
+? What does “for people who like exercise” mean here? | There are seven floors and no lift | There’s a gym downstairs | You have to cycle to work
+? How does the friend know the flat? | A colleague used to live there | From the internet | The friend used to own it
+? Why go at eleven at night? | To hear how loud it really is | To see the lights | To meet the landlord
+! Write an honest advert for a place you’ve lived in. Name two faults and one thing that makes up for them.
+= 房间 出租，说 实话 的 那 种。房间 不 大，冬天 有点儿 冷，楼下 的 茶馆 早上 五 点 就 开始 烧 水。第三 级 楼梯 一 踩 就 响，所以 别 想 偷偷 回家。可是 每天 早上 你 一 打开 窗户，就 能 看见 运河。我 住 了 一 年，不 想 搬 走。
++ Say what kind of place it is | Name two faults | Name what makes up for them
+
+% b2 | 街道办的回复 | An official letter that says no very politely | paper | R
+您好！您 关于 在 茶馆 门口 增加 一 张 长椅 的 申请，我们 已经 收到。 = Hello. We have received your application to add a bench outside the teahouse.
+经 工作 人员 现场 测量，该 处 人行道 宽 一 米 四，不 符合 安装 固定 座椅 的 规定。 = Our staff have measured the site. The pavement there is 1.4 metres wide, which doesn’t meet the rules for fixed seating.
+因此，您 的 申请 暂时 无法 批准，敬请 谅解。 = Your application therefore cannot be approved for the time being. We ask for your understanding.
+需要 说明 的 是，上述 规定 只 适用 于 固定 在 地面 上 的 座椅。 = It should be noted that this rule applies only to seating that is fixed to the ground.
+居民 早晚 搬 出来、用 完 再 搬 回去 的 竹椅，不 在 管理 范围 之内。 = Bamboo chairs that residents carry out morning and evening and carry back in after use do not fall within our remit.
+感谢 您 对 社区 工作 的 支持。工作 人员 测量 时 喝 的 那 杯 茶，也 一并 致谢。 = Thank you for your support of our work in the neighbourhood, and thanks also for the cup of tea our staff drank while measuring.
+? What was asked for? | A bench outside the teahouse | A wider pavement | A new sign
+? What’s the official reason for the refusal? | The pavement is too narrow | There’s no budget | The application came too late
+? What does the letter quietly allow? | Chairs that are carried out and back in | A bench at weekends | Applying again next year
+! Write back to the office. Thank them, accept the answer, and announce what the street is going to do instead.
+= 您好！来信 已 收到，感谢 您 的 耐心 说明。固定 的 长椅 不 能 装，我们 完全 理解。从 下 周一 起，街坊们 每天 早上 会 各自 搬 一 把 竹椅 出来，晚上 再 搬 回去。如果 工作 人员 路过，欢迎 坐下 来 喝 杯 茶，椅子 我们 会 多 准备 一 把。
++ Thank them | Accept the decision | Say what happens instead | Invite them
+
+% b2b | 读者来信 | A letter to the evening paper about ordering by phone | paper | R
+编辑 同志：我 昨天 去 一 家 老 面馆 吃 面，服务员 让 我 自己 扫码 点菜。 = Dear Editor, yesterday I went to an old noodle place, and the waiter told me to scan a code and order myself.
+我 承认，扫码 确实 快，也 不 容易 出错，年轻人 喜欢，我 不 反对。 = I admit that scanning really is quick and rarely goes wrong. Young people like it, and I’m not against it.
+我 也 不是 跟 机器 过不去 的 人，我 的 眼镜 和 助听器 都 是 机器 做 的。 = Nor do I hold a grudge against machines. My glasses and my hearing aid were made by them.
+可是 从前 那个 服务员 小刘，一 看见 我 就 喊：“老 位子，少 盐，多 葱！” = But the waiter they used to have, Xiao Liu, would shout as soon as he saw me: “Usual seat, less salt, extra spring onion!”
+去年 我 住院，两 个 星期 没 去，他 打听 到 医院，给 我 送 了 一 碗 面。 = Last year I was in hospital and missed two weeks. He found out where and brought me a bowl of noodles.
+请问，哪个 二维码 会 发现 我 没 来？ = Tell me, which QR code would notice that I hadn’t come?
+? What does the writer admit about ordering by phone? | It’s quick and rarely goes wrong | It’s cheaper | It’s good for old people
+? Why does he mention his glasses and hearing aid? | To show he has nothing against machines | To ask for help with the menu | To say how old he is
+? What did Xiao Liu do that a code can’t? | He noticed that the writer was missing | He served faster | He gave him a discount
+! Answer the letter in the paper. Say where you agree, and give one good argument for the other side.
+= 看 了 老 先生 的 信，我 很 感动，也 同意 他 的 看法：人情味 是 机器 给 不 了 的。不过 我 想 替 二维码 说 一 句话。我 是 外国人，刚 来 的 时候 不 敢 开口 点菜，是 手机 让 我 吃 上 了 第一 碗 面。后来 胆子 大 了，才 开始 跟 小刘 聊天。所以 最好 两 样 都 留 着。
++ Say what you agree with | Give an argument for the other side | Use an example | Suggest a way out
+
+% c1 | 辞职信 | A resignation that is really a thank-you | paper | R
+尊敬 的 刘 主任：本人 因 个人 原因，申请 于 本月 底 离职，望 批准。 = Dear Director Liu, for personal reasons I request to leave my post at the end of this month and hope for your approval.
+按 规矩，信 写 到 这里 就 可以 结束 了。可是 二十二 年 只 换 来 一 句话，未免 太 小气。 = By the rules the letter could end here. But a single sentence for twenty-two years would be a bit stingy.
+当年 面试，我 说 自己 “精通” 修 收音机，您 看 了 看 我 的 手，什么 也 没 说，第二 天 就 让 我 来 上班。 = At my interview I said I was “an expert” at mending radios. You looked at my hands, said nothing, and had me start the next day.
+后来 我 才 明白，您 早 就 看 出来 我 一 台 也 没 修 过，因为 我 手上 一 个 烫伤 的 疤 都 没有。 = Only later did I understand that you’d seen at once I’d never mended a single one: there wasn’t one burn on my hands.
+现在 疤 够 多 了，收音机 却 越来越 少。并 不是 工作 累，而是 闭 着 眼睛 也 能 做 完。 = Now I have scars enough, but there are fewer and fewer radios. It’s not that the work is tiring. It’s that I can do it with my eyes shut.
+新 来 的 小姑娘 说 她 “什么 都 会”。请 您 也 看看 她 的 手，然后 什么 都 别 说。 = The new girl says she “can do everything”. Please look at her hands too, and then say nothing.
+? Why is the writer leaving? | The work is no longer a challenge | The boss is unkind | The work is too tiring
+? What gave the writer away at the interview? | There were no burns on the writer’s hands | The writer gave a false name | The writer talked too much
+? What does the last line ask for? | The same trust for the newcomer | That the newcomer be sent home | A better salary for her
+! Write a formal goodbye that says something true. Keep the official sentence, then add what you’d really want them to know.
+= 尊敬 的 经理：本人 因 个人 发展 原因，决定 于 下月 十五 日 离职，特 此 申请。以上 是 给 档案 看 的，下面 是 给 您 看 的。第一 天 上班 我 迟到 了 四十 分钟，您 说 钟 快 了，还 真 的 把 钟 往 回 拨 了。这 件 事 我 记 了 六 年。以后 要是 有 人 在 我 面前 迟到，我 也 知道 该 怎么 办 了。
++ Keep one official sentence | Tell one true memory | Say why you’re going | End on something for them
+
+% c1b | 一出木偶戏的评论 | A review that can’t quite make up its mind | paper | R
+坦白 说，前 二十 分钟 我 一直 在 看 表。 = To be frank, I spent the first twenty minutes looking at my watch.
+配乐 太 满，恨不得 替 观众 哭；旁白 更是 多余，木偶 刚 抬 手，他 就 告诉 我们 “它 抬 手 了”。 = The music is too much, as if it wanted to cry on the audience’s behalf. The narrator is worse still: a puppet has hardly raised its hand before he tells us “it is raising its hand”.
+可是 不知 从 哪 一 刻 起，我 忘 了 台上 是 木头 和 线。 = But from some moment on, I forgot that what was on stage was wood and string.
+那 只 老 狐狸 转身 离开 的 时候，肩膀 微微 一 沉，全场 三百 人，没有 一 个 咳嗽。 = When the old fox turned to leave, its shoulders dropped ever so slightly, and of three hundred people not one coughed.
+这 出 戏 值 不 值 得 看？缺点 我 能 列 出 一 张 单子。 = Is the play worth seeing? I could draw up a list of its faults.
+只是 散场 以后 下楼梯，我 发现 自己 的 肩膀 也 沉 了 一下。 = Only, going down the stairs afterwards, I noticed my own shoulders drop a little too.
+? How did the critic’s feelings change? | From impatience to being completely drawn in | From delight to disappointment | They didn’t change
+? What is wrong with the narrator? | He explains what everybody can see | He speaks too softly | He forgets his lines
+? What does the last sentence suggest? | The fox has stayed with the critic | The stairs were dangerous | The critic is tired
+! Review something you’ve seen or read. Praise one thing, criticise one thing, and end on an image instead of a verdict.
+= 这 部 电影 太 长 了，中间 有 半 个 小时，导演 好像 忘 了 自己 要 说 什么。但 有 一 场 戏 我 忘 不 了：父亲 在 站台 上 剥 橘子，剥 得 很 慢，因为 橘子 剥 完，火车 就 开 了。回家 的 路上 我 买 了 一 斤 橘子，到 现在 一 个 也 没 舍得 吃。
++ Say one thing that doesn’t work | Say one thing that does | Show it with a detail | End on an image
+
+% c2 | 致下一位房客 | Left in a drawer for the next tenant | paper | R
+素不相识 的 朋友：抽屉 里 这 把 钥匙 开 不 了 任何 一 扇 门，请 你 留 着 它。 = To a friend I’ve never met: the key in this drawer opens no door at all. Please keep it.
+厨房 第三 块 地砖 是 松 的，不必 去 修。她 在世 时，每 踩 一 次 就 说 “明天 找 人 来 弄”，说 了 三十一 年。 = The third tile in the kitchen is loose. No need to repair it. While she lived, she said “we’ll get someone in tomorrow” every time she stepped on it. She said it for thirty-one years.
+下午 四 点 左右，阳光 会 从 对面 的 玻璃 上 折 进来，停 在 墙角，前后 不过 一 盏 茶 的 工夫。 = Around four in the afternoon the sun bounces in off the glass opposite and rests in the corner of the wall, for no longer than it takes to drink a cup of tea.
+头 几 年 我 没 留意。人 总 要 在 一 间 屋子 里 住 久 了，屋子 才 肯 把 这些 拿 给 你 看。 = The first few years I didn’t notice. You have to live in a room a long time before it’s willing to show you such things.
+楼下 若 有 人 敲门 借 酱油，不要 只 借 酱油，请 他 进来 坐坐。 = If someone from downstairs knocks to borrow soy sauce, don’t just lend the soy sauce. Ask them in to sit down.
+酱油 嘛，家家 都 有 的。 = As for soy sauce, every home has some.
+? Why shouldn’t the tile be repaired? | It carries the memory of his wife | It would cost too much | It hides the key
+? What does he say about the light? | It takes years before you notice it | It never reaches the room | It’s best in the morning
+? What does the last line mean? | People don’t come for the soy sauce | Soy sauce is cheap | You should buy your own
+! Write to whoever will live in your home after you. Give one practical tip, one memory, and let something remain unsaid.
+= 你 好，新 主人。水龙头 要 往 左 拧 到底，再 退回 半 圈，才 不 会 滴 水。窗台 上 那 道 铅笔 线，是 我 女儿 五 岁 时 的 身高。油漆 工人 来 过 两 次，两 次 我 都 说 那 面 墙 不用 刷。以后 刷 不 刷，由 你 决定。春天 记得 开窗，楼下 的 桂花树 其实 秋天 才 香，可是 开 着 总 没 错。
++ One practical tip | One memory | Leave something unsaid
+
+% c2b | 说“缘分” | A short essay about a word that can’t be translated | paper | R
+常 有 外国 朋友 问 我 “缘分” 怎么 翻译，我 总是 先 给 他 倒 杯 茶，拖延 一下。 = Foreign friends often ask me how to translate “yuanfen”. I always pour them a cup of tea first, to play for time.
+词典 上 说 是 “命运”，可 命运 太 重，像 一 扇 关上 的 门；又 说 是 “巧合”，巧合 又 太 轻，风 一 吹 就 散 了。 = The dictionary says “fate”, but fate is too heavy, like a door that’s shut. It also says “coincidence”, but that’s too light: one breath of wind and it’s gone.
+缘分 在 两者 之间：它 只 负责 让 两 个 人 在 同 一 个 屋檐 下 躲雨。 = Yuanfen lies between the two. All it does is make two people shelter from the rain under the same roof.
+至于 雨 停 了 以后，是 各 走 各 的，还是 共 一 把 伞，它 就 不 管 了。 = As for what happens when the rain stops, whether they go their own ways or share an umbrella, that’s no longer its business.
+所以 有 缘 不必 得意，无 缘 也 不必 怨恨，倒是 “有 缘 无 分” 四 个 字，叫 人 半夜 醒 着。 = So there’s no need to be proud of having it, nor bitter at lacking it. It’s the phrase “met, but not meant to stay” that keeps people awake at night.
+说 到 这里，茶 凉 了，雨 也 小 了。朋友 站 起来，又 坐下 了。 = At this point the tea had gone cold and the rain had eased. My friend stood up, and then sat down again.
+? What’s wrong with “fate” and “coincidence”? | One is too heavy, the other too light | They’re both old-fashioned | They mean the same thing
+? What does the word promise, in the writer’s view? | Only the meeting, not what comes after | A happy ending | Bad luck
+? What does the friend’s sitting down again show? | The word has just explained itself | The friend is tired | The rain got worse
+! Choose a word from your own language that Chinese doesn’t have. Explain it with a scene, not a definition.
+= 英语 里 有 一 个 词 叫 cozy，词典 翻译 成 “舒适”，其实 差 得 远。舒适 是 沙发 的 事，cozy 是 天气 的 事。外面 要 下雪，最好 还 停电；屋里 要 有 人，不必 说话；汤 在 炉子 上，谁 也 不 急 着 喝。这时候 如果 有 人 问 你 冷 不 冷，你 说 不 冷，那 就 是 舒适；你 往 旁边 挪 了 挪，给 他 让 出 半 条 毯子，那 才 是 cozy。
++ Name the word and where it’s from | Say what the dictionary gets wrong | Show it in a scene | Let the scene finish the thought

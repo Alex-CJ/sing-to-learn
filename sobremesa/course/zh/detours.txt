@@ -1,0 +1,391 @@
+% a1 | 这是谁的猫？ | There's a cat in your suitcase | You open your door and your suitcase is open on the bed. In it, on your only clean shirt, there's an orange cat. 小马 is passing with a bowl of noodles.
+@ start
+M: 艾力，这 是 你 的 猫 吗？ = Alex, is this your cat?
+> 不是 我 的。是 你 的 吗？ = It isn't mine. Is it yours? ~ "是…吗" and the question's back with him. -> his
+> 很 可爱！它 叫 什么？ = Cute! What's its name? ~ You skipped the question and went straight to the cat. He approves. -> name
+> 我 不 知道。它 饿 吗？ = I don't know. Is it hungry? ~ "饿" needs no "to be". This cat always is. -> hungry
+@ his
+M: 我 的？没有，我 没有 猫。 = Mine? No, I haven't got a cat.
+M: 你 看，这儿 有 字！ = Look, there's writing here!
+> 写 的 是 什么？ = What does it say? ~ You asked a real question about real writing. -> name
+> 先 给 它 吃 一点儿 鱼！ = First, give it a bit of fish! ~ "先" puts first things first. -> hungry
+@ name
+M: 这儿 有 名字：“大王”。 = There's a name here: "Dawang", the big king.
+> 大王，你 好！你 喜欢 我 的 衬衫 吗？ = Hello, Dawang! Do you like my shirt? ~ You introduced yourself to a king. -> hungry
+> 有 没有 地址？ = Is there an address? ~ "有没有" asks in two syllables if something exists. The practical way. -> note
+@ hungry
+M: 它 吃 得 真 多！它 喜欢 你。 = It eats such a lot! It likes you.
+> 我 也 喜欢 它。它 可以 睡 这儿 吗？ = I like it too. Can it sleep here? ~ "可以…吗" asks permission. And you've decided something. -> stay
+> 可是 它 有 家。我们 找 一 找！ = But it has a home. Let's have a look for it! ~ "找一找": say the verb twice and it sounds easy. -> note
+@ note
+M: “我 住 一 楼，和 朵朵 一起。” = "I live on the first floor, with Duoduo."
+> 一 楼？就 在 这儿！我们 走 吧。 = The first floor? That's right here! Let's go. ~ "吧" at the end turns it into a friendly push. -> door
+> 三 楼 很 高！它 真 厉害！ = The third floor's a long way up! What a strong cat! ~ "真" plus a describing word is how you admire. -> door
+@ door
+X(朵朵): 大王！你 在 哪儿？ = Dawang! Where are you?
+> 它 在 我 的 箱子 里。它 很 好。 = It's in my suitcase. It's fine. ~ "在…里": in something. That's all an eight-year-old needs. -> !home
+> 它 想 去 北京！ = It wants to go to Beijing! ~ A little story beats an address. She believes you. -> !travel
+@ stay
+M: 陈 阿姨 说：房间 里 不 可以 有 猫。 = Chen Ayi says no cats in the rooms.
+> 就 一 个 晚上！它 很 安静。 = Just one night! It's very quiet. ~ "就" makes the favour small. -> !night
+> 对，对。那 我们 找 它 的 家 吧。 = Right, right. Then let's look for its home. ~ "那" shows that you listened and changed your mind. -> note
+! home | Home for dinner | 朵朵 gives you a drawing: you, the suitcase and something orange. It's on your wall now.
+! travel | A cat with plans | Every Friday 大王 comes up and sits in your suitcase. It's waiting for the train to Beijing.
+! night | Just one night | In the morning the cat is asleep on 陈阿姨's chair, on her cushion. "What cat?" says 陈阿姨.
+
+% a1b | 这不是茶！ | You asked for tea and got vinegar | A noodle shop, noon, every seat taken. You think you ordered tea. The waiter puts a small brown pot in front of you. It smells very sour.
+@ start
+X(服务员): 你 的 醋！ = Your vinegar!
+> 对不起，我 要 茶，不 要 醋。 = Sorry, I'd like tea, not vinegar. ~ "要…不要…" puts it straight without blame. -> tea
+> 醋？醋 怎么 喝？ = Vinegar? How do you drink vinegar? ~ Curiosity wins. The whole table is listening now. -> how
+> 谢谢！这 是 谁 的？ = Thank you! Whose is this? ~ "谁的" helps him find his own mistake. -> whose
+@ tea
+X(服务员): 哦，是 茶！不好意思。醋 你 还 要 吗？ = Oh, tea! Sorry. Do you still want the vinegar?
+> 那个 人 没有 醋。给 他 吧！ = That person has no vinegar. Give it to him! ~ "给他吧": you did the waiter's job for him. -> man
+> 没关系，两 个 都 要！ = Never mind, I'll have both! ~ "都" is both or all. Brave, at noon. -> both
+@ how
+X(服务员): 不 喝！吃 面 的 时候 放 一点儿。 = You don't drink it! You put a little on your noodles.
+> 好，我 试试！ = All right, I'll try it! ~ "试试" opens every kitchen in China. -> taste
+> 谢谢，我 还是 喝 茶 吧。 = Thanks, I'd rather have tea. ~ "还是…吧": after thinking about it. Elegant. -> tea
+@ whose
+X(老人): 喂！那 是 我 的 醋！ = Hey! That's my vinegar!
+> 对不起！给 你。 = Sorry! Here you are. ~ "给你" when you hand something over. -> man
+> 这儿 的 醋 好吃 吗？ = Is the vinegar good here? ~ You asked an expert. He's been coming since 1985. -> man
+@ man
+X(老人): 你 一 个 人 吗？来，坐 这儿！ = Are you on your own? Come, sit here!
+> 谢谢！我 叫 艾力。您 贵姓？ = Thank you! My name's Alex. And your surname, please? ~ Thank him, say your name, ask for his with "贵姓". Perfect manners. -> !table
+> 谢谢 您！可是 我 要 走 了。再见！ = Thank you! But I have to go. Goodbye! ~ Thanks, "可是", goodbye. A kind little no. -> !wave
+@ both
+X(服务员): 两 个 都 要？真 的 吗？ = Both? Really?
+> 真 的！再 来 一 碗 面。 = Really! And a bowl of noodles as well. ~ "再来" is how you order more. -> taste
+> 不是。可是 今天 是 星期五！ = No. But it's Friday! ~ As an argument it makes no sense, and he loves it. -> !full
+@ taste
+X(服务员): 怎么样？好吃 吗？ = Well? Is it good?
+> 很 好吃！这 是 什么 醋？ = Delicious! What kind of vinegar is it? ~ An honest answer and the one question the kitchen waits for. -> !secret
+> 嗯……很 有意思。请 给 我 水！ = Hmm… very interesting. Water, please! ~ "有意思" is polite in every situation. -> !full
+! table | Two bowls and one pot | His surname is 白. He shows you how much vinegar a dumpling can take. You leave at three.
+! wave | Until next Friday | He waves his chopsticks at you as you go. The waiter says the tea has been paid for.
+! full | To the last drop | You finish everything. The next table claps. Your tea is cold, and you drink that too.
+! secret | Six years in the dark | The waiter fetches his grandmother. You understand three words: "六年", "很黑" and "不说".
+
+% a2 | 会唱歌的快递 | A parcel that sings | The bell rings. A courier with a helmet is holding a box with holes in it. Something inside the box is singing.
+@ start
+X(快递员): 你 好，是 艾力 吗？请 在 这儿 签字。 = Hello, Alex? Sign here, please.
+> 是 我，可是 我 没 买 东西。 = That's me, but I didn't buy anything. ~ "没" plus the verb: it didn't happen. -> nothing
+> 等 一下。箱子 为什么 在 唱歌？ = Wait a moment. Why is the box singing? ~ "在唱歌": right now. You don't sign for a box that sings. -> noise
+> 好 的。签 在 哪儿？ = All right. Where do I sign? ~ Quick and friendly. And now it's your box. -> signed
+@ nothing
+X(快递员): 这儿 写 着 “三 楼，艾力”。我 已经 晚 了！ = It says here "third floor, Alex". And I'm already late!
+> 能 让 我 看 一下 地址 吗？ = Could you let me have a look at the address? ~ "让我看一下" slows everyone down, politely. -> label
+> 我 明白，可是 这个 我 不 能 收。 = I understand, but I can't take this. ~ "我明白，可是" keeps a no soft. -> stuck
+@ noise
+X(快递员): 它 从 苏州 一直 唱 到 这儿。我 觉得 是 一 只 鸟。 = It's been singing all the way from Suzhou. I think it's a bird.
+> 一 只 鸟？！我们 得 看看 地址。 = A bird?! We have to look at the address. ~ "得" is said děi here: must. "我们" includes him. -> label
+> 罗 大爷 说 他 想 要 一 只 鸟！ = Uncle Luo said he wanted a bird! ~ You remembered. That solves half of it. -> luo
+@ label
+X(快递员): 我 看看……“艾力 收，请 给 罗 大爷。” 两 个 名字！ = Let's see… "To Alex, please give to Uncle Luo". Two names!
+> 罗 大爷 是 我 的 朋友，就 住 旁边！ = Uncle Luo's a friend of mine, he lives right next door! ~ "就" makes it right next door. You've solved it. -> luo
+> 没关系，字 太 小 了。 = Never mind, the writing's too small. ~ You gave him a way out. Worth more than a tip. -> !tea
+@ stuck
+X(快递员): 要是 我 拿 回去，它 今天 晚上 就 得 睡 在 仓库 里。 = If I take it back, it'll have to sleep in the warehouse tonight.
+> 那 我们 找 找 是 谁 的 吧。 = Then let's find out whose it is. ~ From "I can't" to "let's". Well turned. -> label
+> 给 我 吧，我 去 问问 邻居。 = Give it to me, I'll go and ask the neighbours. ~ Generous. You now look after a singer. -> signed
+@ signed
+C: 艾力……我 的 茶馆 里 为什么 有 一 个 会 唱歌 的 箱子？ = Alex… why is there a singing box in my teahouse?
+> 这 是 别人 的。你 能 帮 我 找 找 吗？ = It's somebody else's. Can you help me look for them? ~ "帮我" plus a verb is all it takes. -> luo
+> 说 来 话 长。还 有 茶 吗？ = It's a long story. Is there any tea left? ~ "说来话长" is the classic opening. She already has the kettle in her hand. -> !shop
+@ luo
+R: 我 的 鸟！我 等 了 它 一 个 星期 了！ = My bird! I've been waiting for it for a week!
+> 它 唱 了 一 路，路上 很 高兴。 = It sang the whole way. It had a good trip. ~ "一路": the whole way. That's what you say about guests. -> !song
+> 笼子 要 不 要 我 帮 你 装？ = Shall I help you put the cage together? ~ "要不要我帮你": the sentence that costs you your afternoon. -> !cage
+! tea | A cup on the stairs | He puts down the box, breathes out for the first time today and has a cup of tea with you. The bird sings. Nobody is in a hurry.
+! shop | Music while you pour | 陈阿姨 puts the box by the window. By evening every table is taken. She gives the bird back to 罗大爷, but only until opening time.
+! song | It only knows one | Now 罗大爷 has two birds. The new one sings, and 豆豆 shouts "too expensive!" after every verse.
+! cage | Some assembly required | The cage has forty-one pieces and no instructions. At midnight the bird is asleep on your lamp.
+
+% a2b | 终点站到了 | You fell asleep on the bus | You wake up on the last bus. It's empty, the lights are half off, and outside there's a dark hill full of tea bushes. The driver is looking at you in the mirror.
+@ start
+X(司机): 终点站 到 了。你 要 去 哪儿？ = Last stop. Where were you going?
+> 我 睡着 了！我 想 去 运河 边。 = I fell asleep! I wanted to go to the canal. ~ "睡着" has its result built in: you didn't lie down, you dropped off. -> asleep
+> 这 是 哪儿？我 没 来 过。 = Where is this? I've never been here. ~ "没…过": never. Calm and clear. -> where
+> 就 到 这儿。 = Just here. ~ A small lie to save your pride. He knows. -> lie
+@ asleep
+X(司机): 哎呀，运河 半 个 小时 以前 就 过 了。 = Oh dear, we passed the canal half an hour ago.
+> 半 个 小时！还 有 车 回去 吗？ = Half an hour! Is there still a bus back? ~ Repeat the shocking bit, then ask the useful thing. -> back
+> 你 怎么 没 叫 我 呢？ = Why didn't you wake me? ~ Honest. He's a little hurt, and he has an answer. -> wake
+@ where
+X(司机): 龙井村。这儿 有 山，有 茶，还 有 最 好吃 的 面。 = Longjing village. There are hills here, and tea, and the best noodles.
+> 真 不错！那 我 走走 看看。 = Not bad at all! Then I'll have a walk around. ~ "走走看看": you've turned a mistake into an outing. -> walk
+> 那 我 怎么 回 运河 边 呢？ = So how do I get back to the canal? ~ "怎么回" is the sentence that gets you home. -> back
+@ lie
+X(司机): 是 吗？这么 晚，你 来 看 谁？看 茶树 吗？ = Really? At this hour? Who have you come to see? The tea bushes?
+> 对，它们 很 安静。 = Yes. They're very quiet. ~ He laughs so much he sounds the horn by accident. -> walk
+> 其实 我 睡着 了。我 要 去 运河 边。 = Actually, I fell asleep. I was going to the canal. ~ "其实" and all is forgiven. -> asleep
+@ wake
+X(司机): 你 睡 得 那么 香，我 不好意思 叫 你。 = You were sleeping so soundly, I hadn't the heart to wake you.
+> 你 真 好。我 这个 星期 太 累 了。 = That's kind. I've been so tired this week. ~ You explained without arguing. You're friends now. -> back
+> 你 说 得 对，我 睡 得 真 好！ = You're right, I slept really well! ~ You can't be angry with this man. -> back
+@ back
+X(司机): 二十 分钟 以后 我 开 回去。你 可以 跟 我 一起 等。 = I'm driving back in twenty minutes. You can wait with me.
+> 太 好 了！我 去 给 你 买 杯 茶。 = Great! I'll go and get you a cup of tea. ~ "给你买": something for him, before the verb. It gives something back. -> !front
+> 谢谢！我 去 看看，马上 回来。 = Thank you! I'll go and have a look, back in a minute. ~ "马上" means on horseback: right away. In theory. -> walk
+@ walk
+X(老奶奶): 你 是 迷路 了，还是 饿 了？ = Are you lost, or hungry?
+> 又 饿 又 迷路！有 什么 好吃 的？ = Hungry and lost! What's good here? ~ "又…又…" gives her both. She's waited for this all day. -> !noodles
+> 有点儿 迷路。您 在 这儿 住 了 很 久 吗？ = A bit lost. Have you lived here long? ~ "住了很久吗" starts a story. It's a long one. -> !story
+! front | The seat behind the driver | He drives, you talk. He tells you who lives behind every window all the way to the canal. This time you don't sleep for a second.
+! noodles | The best in the world | That's what it says on the wall. You have two bowls to be sure. You take a third home for 小马, and he doesn't speak to you for an hour.
+! story | Since 1962 | She tells you about the spring when it snowed on the tea, and the young man who came to help and never left. You miss two more buses.
+
+% b1 | 穿错了大衣 | You went home in someone else's coat | It's the morning after a party. The coat on your chair is grey, like yours. In the pocket there's a train ticket for tonight, a baby's sock and a phone that's ringing.
+@ start
+X(陌生人): 喂？你 是 谁？这 是 我 的 手机！ = Hello? Who's that? That's my phone!
+> 真 对不起！我们 昨天 晚上 好像 把 大衣 换 错 了。 = I'm so sorry! I think we swapped coats last night. ~ "换错": swapped, by mistake. And "我们" shares it between two people. -> swap
+> 别 担心，手机、车票 和 小 袜子 都 在。 = Don't worry, the phone, the ticket and the little sock are all here. ~ You answered the question they were afraid to ask. -> sock
+> 那 你 又 是 谁？ = And who are you? ~ "又" sharpens it. A little cold, but fair enough at eight in the morning. -> cold
+@ swap
+X(陌生人): 怪不得 我 找 不 到 钥匙！我 晚上 六 点 的 火车！ = No wonder I can't find my keys! And my train's at six!
+> 告诉 我 你 在 哪儿，我 马上 给 你 送 过去。 = Tell me where you are and I'll bring it over right away. ~ "送过去": over to where they are. The best thing to hear today. -> meet
+> 要是 你 方便 的 话，我们 在 半路 见 吧。 = If it suits you, let's meet halfway. ~ "要是你方便的话" leaves them the choice. -> meet
+@ sock
+X(陌生人): 袜子！我 找 了 一 晚上！那 是 我 儿子 的，他 才 出生 九 天。 = The sock! I looked for it all night! It's my son's. He's only nine days old.
+> 恭喜 恭喜！那 今天 一定 得 让 它 回家。 = Congratulations! Then it absolutely has to get home today. ~ You treated a sock like a person. There's laughing at the other end, and nearly crying. -> meet
+> 才 九 天，你 就 去 参加 聚会 了？ = Only nine days, and you went to a party? ~ "才…就…" is the whole tease. Luckily they have a sense of humour, and no sleep. -> party
+@ cold
+X(陌生人): 对不起，我 太 着急 了。我 姓 钱，大衣 里 有 我 的 车票。 = Sorry, I was in a panic. My name's Qian. My ticket's in the coat.
+> 没事，我 也 刚 睡醒。车票 还 在，你 放心。 = It's all right, I've only just woken up. The ticket's still here, don't worry. ~ "你放心" sets a heart down in its place. -> swap
+> 钱 先生 还是 钱 女士？我 怎么 知道 大衣 是 你 的？ = Mr or Ms Qian? How do I know the coat's yours? ~ Careful, and quite right. The answer comes at once. -> sock
+@ party
+X(陌生人): 是 我 妈 把 我 赶 出去 的！她 说：“去 吃 点儿 东西，别 站 在 这儿 看 他 睡觉。” = It was my mum who threw me out! She said: "Go and eat something, don't stand here watching him sleep."
+> 你 妈妈 说 得 对。那 你 吃 了 吗？ = Your mum's right. So have you eaten? ~ "吃了吗" is the oldest kindness in Chinese. -> meet
+> 那 我 把 袜子 和 早饭 一起 送 过来。 = Then I'll bring the sock and breakfast over together. ~ With "把" you move two things in one go. -> meet
+@ meet
+X(陌生人): 我 在 火车站 旁边 的 医院。你 怎么 认出 我？ = I'm at the hospital next to the station. How will you recognise me?
+> 你 穿 着 我 的 大衣 呢！ = You're wearing my coat! ~ "穿着…呢": right now, on your back. There's a long silence, then a laugh. -> !coat
+> 我 找 那个 最 累、最 高兴 的 人。 = I'll look for the most tired and the happiest person there. ~ "最…最…": a description no photo could beat. -> !baby
+! coat | Two grey coats | You swap coats in the middle of the street. In your own pocket you find a red egg, for the new baby, still warm.
+! baby | Nine days old | You're allowed to hold him for a minute. He gets hold of your finger. The six o'clock train leaves without his parent, who's taking the next one.
+
+% b1b | 门外的两个人 | You're locked out, and so is somebody else | Eleven at night. You're outside your building without a key. Next to you is a woman with a cello case and wet hair. She hasn't got one either.
+@ start
+X(大提琴手): 你 也 进 不 去 吗？ = Can't you get in either?
+> 我 把 钥匙 忘 在 房间 里 了。 = I've left my key in my room. ~ "把…忘在…": the classic sentence for eleven at night. -> key
+> 我 在 看 星星。你 呢？ = I'm looking at the stars. And you? ~ It's raining. She likes you already. -> stars
+> 门 坏 了 吗？ = Is the door broken? ~ A hopeful question. The door is fine. -> key
+@ key
+X(大提琴手): 我 也 是。我 给 房东 打 了 五 个 电话，都 没 人 接。 = Me too. I've rung the landlord five times, and nobody picks up.
+> 陈 阿姨 睡觉 的 时候，打雷 都 听 不 见。 = When Chen Ayi's asleep she can't even hear thunder. ~ "都听不见": not even that. You know her well. -> plan
+> 你 住 几 楼？我 怎么 没 见 过 你？ = Which floor do you live on? How come I've never seen you? ~ "怎么没…过" is curious, not suspicious. Mostly. -> new
+@ stars
+X(大提琴手): 下 着 雨 看 星星？那 你 看见 了 几 颗？ = Stars in the rain? How many have you seen, then?
+> 一 颗 都 没有。其实 我 没 带 钥匙。 = Not a single one. Actually, I haven't got my key. ~ "一颗都没有": not one. Then "其实", and the truth. -> key
+> 三 颗，可是 有 两 颗 是 飞机。 = Three, but two of them were planes. ~ She has to put down the case to laugh. -> new
+@ new
+X(大提琴手): 我 今天 刚 搬 来，二 楼。我 连 邻居 的 名字 都 不 知道。 = I only moved in today, second floor. I don't even know my neighbours' names.
+> 现在 你 知道 一 个 了：我 叫 艾力。 = Now you know one: I'm Alex. ~ "了" marks the change. A minute ago she knew nobody. -> plan
+> 那 你 的 第一 个 晚上 真 特别！ = Then your first night's really special! ~ You turned bad luck into a story she'll tell. -> plan
+@ plan
+X(大提琴手): 那 怎么 办？在 这儿 站 到 天亮 吗？ = So what do we do? Stand here till it gets light?
+> 二 楼 的 窗户 开 着。你 帮 我 拿 着 伞！ = The second-floor window's open. Hold my umbrella! ~ "开着", "拿着": 着 keeps things as they are. Your plan doesn't. -> window
+> 你 拉 琴，陈 阿姨 一定 会 醒！ = If you play, Chen Ayi's bound to wake up! ~ "一定会": you're sure. It's the best idea of the night. -> play
+> 前面 有 一 家 店 二十四 小时 都 开 门。 = There's a place up ahead that's open twenty-four hours. ~ Practical, warm and dry. -> shop
+@ window
+R: 谁 在 爬 我 的 窗户？！ = Who's climbing through my window?!
+> 罗 大爷，是 我！我们 被 关 在 外面 了。 = Uncle Luo, it's me! We've been shut out. ~ "被关在外面": it was done to you. By a door. -> !luo
+> 没 人！是 猫！ = Nobody! It's the cat! ~ A cat that speaks Mandarin with an accent. He puts the kettle on. -> !luo
+@ play
+X(大提琴手): 现在？在 雨 里？拉 什么 好 呢？ = Now? In the rain? What should I play?
+> 什么 都 行，越 慢 越 好。 = Anything, the slower the better. ~ "越…越好" is a whole wish in four syllables. -> !concert
+> 拉 一 首 让 人 睡 不 着 的！ = Something nobody can sleep through! ~ "睡不着": can't drop off. She knows just the one. -> !concert
+@ shop
+X(大提琴手): 我 没 带 钱包。钱包 跟 钥匙 在 一起。 = I haven't got my wallet. It's with my key.
+> 我 请客！欢迎 你 搬 来。 = It's on me! Welcome to the house. ~ "我请客" makes you the host, even without a home. -> !soup
+> 那 你 用 一 首 曲子 来 换 吧。 = Then pay me with a tune. ~ "用…来换": a fair trade. The cook turns off the radio. -> !soup
+! luo | In through the window | 罗大爷 gives you both hot water and dry socks. 豆豆 has learned a new sentence tonight: "Who's there?" It says it until four.
+! concert | Eleven fifteen, in the rain | One window lights up, then six. Nobody complains. 陈阿姨 comes down in her slippers and opens the door only when the piece is over.
+! soup | Two bowls, one spoon each | By the time it gets light you know the names of her three brothers. 陈阿姨 opens the door at five and asks why you're both up so early.
+
+% b2 | 活雕像 | You've been mistaken for an artist | You sat down on a box by West Lake to change a battery, and kept still for a minute. Now there are eleven yuan at your feet, and a real living statue, painted bronze, is walking towards you.
+@ start
+X(雕像): 不好意思，这个 箱子 我 站 了 十六 年 了。 = Excuse me, I've been standing on that box for sixteen years.
+> 我 完全 没 想到！我 只是 坐下 来 换 个 电池。 = I had no idea! I only sat down to change a battery. ~ "没想到" is the most believable excuse in Chinese. -> innocent
+> 那 这 十一 块 钱 也 是 您 的。 = Then these eleven yuan are yours too. ~ You gave up the money before being asked. The bronze face moved. -> money
+> 我 还 以为 我 有 天赋 呢！ = And there I was thinking I had talent! ~ "还以为" is for what turned out to be wrong. The statue's trying not to laugh. Professionally, it's a problem. -> talent
+@ innocent
+X(雕像): 唉，谁 不 是 这么 开始 的？有 一 天 坐下 来 歇 一会儿，一 歇 就 是 十六 年。 = Ah, who didn't start like that? One day you sit down for a rest, and the rest lasts sixteen years.
+> 您 跟 我 说说，第一 天 是 什么 样 的？ = Tell me, what was the first day like? ~ Nobody asks a statue anything. This one looks round for a second box. -> story
+> 这么 说，我 现在 跑 还 来得及？ = So there's still time for me to run? ~ "来得及": still in time. The statue points you to the exit, grinning. -> talent
+@ money
+X(雕像): 你 拿 一半 吧。街上 的 规矩：谁 不 动，谁 拿 钱。 = Take half. The rule of the street: whoever doesn't move gets the money.
+> 那 您 得 让 我 用 它 请 您 喝 杯 茶。 = Then you have to let me buy you a cup of tea with it. ~ You accepted and gave it back in one breath. -> story
+> 我 宁可 拿 它 换 一 张 您 的 照片。 = I'd rather swap it for a photo of you. ~ "宁可": what you'd choose if you could. You turned coins into work. -> photo
+@ talent
+X(雕像): 你 鼻子 动 了 两 次。除 此 之外，还 不错。 = Your nose moved twice. Apart from that, not bad.
+> 怎么 才 能 不 动 呢？有 什么 秘诀？ = How do you manage not to move, then? Is there a secret? ~ "怎么才能": what does it take? One professional to another. -> story
+> 我 敢 打赌，我 能 在 您 旁边 站 五 分钟。 = I bet I can stand next to you for five minutes. ~ "敢打赌": a dare, in front of the whole lake. People have started filming. -> bet
+@ story
+X(雕像): 秘诀 是 心里 要 想 着 一 个 人。我 想 我 女儿，她 在 墨尔本。 = The secret is to have someone in your thoughts. I think of my daughter. She's in Melbourne.
+> 她 见 过 您 工作 的 样子 吗？ = Has she ever seen you at work? ~ A simple question, straight through the bronze. The answer takes a moment. -> photo
+> 原来 您 站 着 不 动 的 时候，人 在 墨尔本。 = So when you're standing here without moving, you're in Melbourne. ~ "原来" is for the penny dropping. You said it better than the statue ever has. -> photo
+@ bet
+X(游客): 妈妈，第二 个 雕像 在 出汗！ = Mum, the second statue's sweating!
+> …… = … ~ Not a word. The best Chinese you've spoken all week. -> !five
+> 天气 热，不行 吗？ = It's hot, all right? ~ "不行吗" is how you talk back with a smile. You lost the bet and won the crowd. -> !hat
+@ photo
+X(雕像): 照相 可以。不过，你 要 我 动，还是 不 动？ = A photo's fine. But do you want me moving, or not?
+> 动。不 动 的 样子，谁 都 拍 过 了。 = Moving. Everybody's already got the other one. ~ "谁都": everyone there is. You saw what sixteen years of tourists had missed. -> !post
+> 您 希望 女儿 看见 什么 样 的 您，就 怎么 站。 = However you'd like your daughter to see you, stand like that. ~ "什么样…就怎么…": the second half follows the first. The hat comes off. -> !post
+! five | Five minutes and nine seconds | You shake hands in slow motion. You've got cramp in both legs and twenty-three yuan, and you spend it together on two bowls of lotus-root soup.
+! hat | The one who talked | The crowd roars. You're hired for the afternoon: one statue that never moves and one that can't stop. It's the best day the box has ever had.
+! post | Print, thirty by forty | In the picture the statue is laughing, with bronze paint in the wrinkles. It goes to Melbourne by post. In February there are two people on the box: one bronze, one crying.
+
+% b2b | 一颗星 | Somebody has written something nasty about the teahouse | One star. "Slow. The stairs scream. A bird told me I was too expensive." 陈阿姨 has had you read it to her four times. She wants to answer. Now.
+@ start
+C: 你 就 写：“不 爱 喝 就 别 来！” 写 啊！ = Just write: "If you don't like it, don't come!" Go on, write it!
+> 陈 阿姨，先 喝 口 茶，消消气。 = Chen Ayi, have a sip of tea first and cool down. ~ "消消气" lets the steam out. She drinks, looking dangerous. -> calm
+> 好，写 好 了。不过 先 别 发，行 吗？ = All right, written. But don't let's send it yet, OK? ~ She got her way, and you got time. Very wise. -> draft
+> 他 说 的，有 没有 一点儿 是 真 的？ = Is there any truth in what he says? ~ Brave. The room's so quiet that you can hear the third stair. -> true
+@ calm
+C: 我 不是 生气。我 卖 了 四十 年 茶，头 一 回 有 人 嫌 我 慢！ = I'm not angry. Forty years I've sold tea, and this is the first time anyone's complained that I'm slow!
+> 慢 不是 缺点，是 您 这儿 的 特色。 = Slow isn't a fault, it's what your place is about. ~ "不是…是…": you turned the word over and showed her the other side. -> turn
+> 他 可能 是 赶 时间，心情 也 不 好。 = Maybe he was in a hurry, and in a bad mood. ~ You gave a stranger a reason. She frowns, a bit more softly. -> guest
+@ draft
+C: 你 念 给 我 听听……嗯。听 上去 像 我 妈 骂 人。 = Read it to me… Hm. It sounds like my mother telling people off.
+> 那 要 是 您 妈妈，气 消 了 以后 会 怎么 写？ = And what would your mother write once she'd calmed down? ~ You asked the one person she'd listen to. -> guest
+> 要不，我们 把 每 一 条 都 认真 地 回答 一下？ = What if we answered every point, seriously? ~ "要不" offers a way out without pushing. -> turn
+@ true
+C: ……楼梯 是 响。鸟 也 确实 没 礼貌。 = …The stairs do creak. And it's true that the bird has no manners.
+> 那 我们 就 大大方方 地 承认。 = Then let's admit it with good grace. ~ "大大方方": openly, with your head up. She likes the word. -> turn
+> 可是 茶 他 一 个 字 都 没 说！ = But he didn't say a single word about the tea! ~ You read what wasn't there. Her chin comes up. -> guest
+@ guest
+C: 我 想 起来 了！靠 窗 的 那个，一 个 人，手机 响 了 七 次。茶 一 口 没 喝。 = I remember now! The one by the window, on his own. His phone rang seven times. He didn't drink a drop of his tea.
+> 那 他 需要 的 不是 道歉，是 再 来 一 次。 = Then what he needs isn't an apology, it's a second visit. ~ You both know now who you're writing to. -> !invite
+> 您 连 这个 都 记得，还 说 什么 一颗星！ = You even remember that, so who cares about one star! ~ "连…都…": even that. It's the best review the teahouse has ever had. -> turn
+@ turn
+C: 那 你 说，怎么 写 才 不 丢 面子？ = So tell me, how do we write it without losing face?
+> “慢，是 真 的。水 开 要 八 分钟，我们 改 不 了。” = "Slow is true. Water takes eight minutes to boil, and we can't change that." ~ Dry, polite, and nothing to add. She has you read it twice. -> !framed
+> “楼梯 会 叫，鸟 会 骂 人，茶 会 等 您。” = "The stairs shriek, the bird is rude, and the tea will wait for you." ~ Three little sentences built alike, and the last one opens the door. -> !invite
+! framed | Eight minutes | Three hundred people press "like". Someone paints the sentence on wood, and it hangs above the kettle. New guests bring a watch and check.
+! invite | By the window | On Thursday he's back, without his phone. 陈阿姨 says nothing and pours. When he leaves he says goodbye to the bird. There are five stars now, and one word: "慢".
+
+% c1 | 借来的主意 | In a meeting, someone presents your idea as their own | You told 秦老师 from the museum about it over lunch on Tuesday: a night exhibition of canal sounds, lit only by the neighbours' own lamps. On Thursday, in front of the director, he says "I've suddenly had an idea".
+@ start
+Y(秦老师): 我 突然 有 个 想法：办 一 场 夜里 的 声音 展，只 用 街坊 家 里 的 灯 照明。 = I've suddenly had an idea: a night exhibition of sounds, lit only by the neighbours' own lamps.
+> 很 高兴 您 把 我们 周二 聊 的 那 件 事 接着 往 下 想 了。 = I'm so glad you've taken what we talked about on Tuesday further. ~ Friendly, precise, dated. Everyone heard "周二". -> named
+> 有意思。那 具体 打算 怎么 落实 呢？ = Interesting. And how exactly do you plan to carry it out? ~ "落实": bring down to earth. You politely handed him the rope. -> rope
+> 这个 主意 是 我 的。 = That idea is mine. ~ True, and very short. The room has gone quiet. -> blunt
+@ named
+Y(秦老师): 啊……对，我们 是 聊 过。艾力 当时 也 有 一 个 差不多 的 想法。 = Ah… yes, we did talk. Alex had a more or less similar idea at the time.
+> 是 差不多，差 的 就是 您 说 的 “突然” 两 个 字。 = Similar, yes. The only difference is the word "suddenly". ~ You took "差不多" at its word and named the gap. The director nearly smiled. -> director
+> 可以 说 种子 是 我 埋 的，水 是 您 浇 的。 = Let's say I planted the seed and you did the watering. ~ A picture that credits you both, in the right order. -> director
+@ rope
+Y(秦老师): 这个 嘛……细节 还 没 来得及 考虑，刚刚 才 想到 的。 = Well… I haven't had time to consider the details, it only just came to me.
+> 如果 您 不 介意，我 来 补充 几 句，这 件 事 我 准备 了 几 个 星期 了。 = If you don't mind, I'll add a few words. I've been preparing this for some weeks. ~ "补充几句" sounds modest. Then you simply know more. -> director
+> 巧 了，周二 向 我 打听 细节 的 也 是 您。 = What a coincidence, on Tuesday it was you who asked me for the details. ~ "巧了" is one of the coldest things you can say politely. -> named
+@ blunt
+Y(馆长): 等 一下。这 主意 到底 是 谁 的？ = Just a moment. Whose idea is it, exactly?
+> 抱歉，我 刚才 话 说 重 了。是 周二 我们 两 个 一起 讨论 的。 = I'm sorry, I put that too strongly. The two of us discussed it on Tuesday. ~ "话说重了": the words were heavy, not wrong. You corrected the tone and kept the fact. -> director
+> 我 的。方案 本月 三 号 就 发 到 您 邮箱 了。 = Mine. The plan's been in your inbox since the third. ~ "就" says how early that was. Beyond dispute. He's studying the table. -> !proof
+@ director
+Y(馆长): 谁 先 想到 的 不 重要。我 只 想 知道，谁 能 把 它 做 到底。 = Who thought of it first doesn't matter. I only want to know who can see it through.
+> 我们 俩。灯 归 我，媒体 归 秦 老师。 = The two of us. The lamps are mine, the press is Mr Qin's. ~ "归": belongs to. You shared it out, and you did the sharing. -> after
+> 我 来 负责。媒体 方面，想 劳驾 秦 老师 多 费心。 = I'll take charge. As for the press, I'd like to trouble Mr Qin to see to it. ~ "劳驾…费心": an order in evening dress. -> after
+@ after
+Y(秦老师): 艾力，刚才 的 事……是 我 不 地道。 = Alex, about just now… that wasn't decent of me.
+> 说 实话，我 心里 是 不 舒服。不过 您 肯 当面 说，就 过去 了。 = Honestly, it did sting. But since you're willing to say it to my face, it's over. ~ You didn't pretend it was nothing, and then you let it go. -> !lamps
+> 不 提 了。下回 您 借 主意，记得 打 个 借条。 = Let's not mention it. Next time you borrow an idea, remember to leave an IOU. ~ "打借条": a joke with a contract inside. -> !contract
+! proof | Dated the third | The project is yours. You work on it alone, and at the opening he greets you from across the room. You were right, and it was a little lonely.
+! lamps | Forty-three lamps | At dusk the neighbours carry their own lamps down to the canal. On the wall there are two names in the same size.
+! contract | One idea, borrowed | He sends you an IOU with a red seal: "One idea, to be returned with interest". You frame it. You go on to do three more exhibitions together.
+
+% c1b | 递到手里的话筒 | At a wedding, they hand you the microphone by mistake | A wedding in Shaoxing, twenty-six tables. The host says "and now, the groom's oldest friend" and looks at you. You met the groom two hours ago, in the car park.
+@ start
+Y(司仪): 有请 新郎 的 老 朋友，给 新人 说 几 句！ = Please welcome the groom's old friend, to say a few words to the couple!
+> 各位，我 跟 新郎 是 老 朋友，认识 整整 两 个 小时 了。 = Everyone, the groom and I are old friends. We've known each other for two whole hours. ~ "整整" is what makes it funny. Twenty-six tables laugh, and you have them. -> laugh
+> 不好意思，您 认错 人 了，不过 祝福 是 真 的。 = I'm afraid you've got the wrong person, but the good wishes are real. ~ Honest, and with a door left open. -> honest
+> 谢谢。……让 我 先 缓 一 口气。 = Thank you. …Let me get my breath back first. ~ Buying time gracefully. The whole room breathes with you. -> pause
+@ laugh
+Y(新郎): 对！就是 停车场 那 位！帮 我 找到 戒指 的！ = That's right! The one from the car park! Who helped me find the ring!
+> 戒指 掉 在 车 底下，新郎 趴 在 地上，西装 都 不 管 了。 = The ring had fallen under the car, and the groom lay flat on the ground without a thought for his suit. ~ "都不管了": he let everything else go. One picture says it all. -> toast
+> 那 两 个 小时 里，“她” 字 他 说 了 四十 遍。 = In those two hours he said the word "she" forty times. ~ A number nobody can check and everybody believes. -> bride
+@ honest
+Y(司仪): 哎呀！那…… 那 您 也 说 两 句 吧，来 都 来 了！ = Oh dear! Then… then say a couple of words anyway, now that you're here!
+> 既然 来 都 来 了，我 就 恭敬 不如 从命。 = Well, now that I'm here, obedience is better than politeness. ~ You answered one set phrase with another. An old uncle at table three puts down his chopsticks to clap. -> laugh
+> 那 我 就 借 花 献 佛，借 新郎 的 酒 敬 大家。 = Then I'll offer the Buddha borrowed flowers, and drink to you all with the groom's own wine. ~ "借花献佛" is for giving with what's someone else's. It fits like a glove. -> toast
+@ pause
+Y(新娘的奶奶): 别 急，孩子。慢慢 说，菜 还 没 上 齐 呢。 = No hurry, child. Take your time, the dishes aren't all here yet.
+> 奶奶，您 结婚 多少 年 了？您 才 该 拿 这个 话筒。 = Grandma, how many years have you been married? You're the one who should have this microphone. ~ "您才该": you, and nobody else. You gave away the difficult part, and it was a present. -> grandma
+> 听 您 的。我 就 说 一 件 今天 看见 的 小事。 = Just as you say. I'll tell you one small thing I saw today. ~ "小事" lowers the stakes. Everyone leans in. -> bride
+@ bride
+Y(新娘): 他 平时 可 没 这么 会 说！他 还 说 什么 了？ = He's never that good with words! What else did he say?
+> 他 说 您 笑 起来，他 就 忘 了 要 说 什么。 = He said that when you laugh, he forgets what he was going to say. ~ "笑起来": the moment it begins. The groom looks at his shoes. It's true. -> toast
+> 剩下 的 他 留 着，要 用 一辈子 慢慢 跟 您 说。 = He's saving the rest, to tell you slowly over a lifetime. ~ You stopped in the right place and handed it back to him. -> !silence
+@ toast
+Y(司仪): 那 么，请 您 带 大家 举杯！ = Then please lead us in a toast!
+> 祝 二位 吵架 都 吵 不 过 一 顿 饭 的 工夫！ = May your quarrels never outlast a meal! ~ Not in any phrase book. All the married people laugh first. -> !quote
+> 愿 你们 掉 了 什么，都 有 人 陪 着 趴 在 地上 找。 = Whatever you lose, may there always be someone down on the ground looking for it with you. ~ You went back to the ring. The bride's father takes off his glasses. -> !quote
+@ grandma
+Y(新娘的奶奶): 五十八 年。秘诀？他 打呼噜，我 耳朵 背。 = Fifty-eight years. The secret? He snores, and I'm hard of hearing.
+> 各位，这 才 叫 天生 一对！我 没 有 要 补充 的 了。 = Ladies and gentlemen, that's what I call a perfect match! I have nothing to add. ~ "这才叫": this is the real thing. You knew when to stop. -> !gran
+> 那 就 祝 新人 也 能 找到 自己 的 那 份 “耳朵 背”。 = Then may the couple find their own way of being hard of hearing. ~ You took her joke and made it into a blessing. -> !gran
+! silence | One second of nothing | Nobody claps at first. Then the groom gets up and says it himself, badly and at length. It's the best speech of the evening.
+! quote | Printed on the thank-you cards | A month later a card arrives with your sentence on it. Below, in the groom's writing: "To our oldest friend. Three weeks now."
+! gran | Table one | You spend the rest of the evening next to her. She shows you how to look attentive with your hearing aid off.
+
+% c2 | 话里有话 | An old friend of 陈阿姨's says nothing directly. Neither can you | 钱阿姨 has come over from Suzhou. She looks at your bowl, your shoes and the cracked cup by the window. 陈阿姨 has begged you: whatever happens, stay polite.
+@ start
+Y(钱阿姨): 艾力 真 有 福气，住 这么 “热闹” 的 地方。我 是 一 夜 没 合眼 哪。 = Alex is lucky, to live in such a "lively" place. I didn't close an eye all night.
+> 您 是 稀客，想必 连 楼梯 都 忍不住 要 跟 您 打 个 招呼。 = You're such a rare guest that I suppose even the stairs couldn't help greeting you. ~ "稀客" flatters, "想必" smiles. You agreed that it creaks without saying so. -> tea
+> 可 不是 嘛，运河 上 的 船 向来 不 看 时间。 = Quite so, the boats on the canal have never looked at the clock. ~ "可不是嘛" agrees so completely that there's nothing left to complain about. -> tea
+> 真 过意不去。今晚 我 把 我 那 间 让 给 您，靠 里，安静。 = I feel terrible about it. Tonight I'll give you my room. It's at the back, and quiet. ~ You answered what she said, and not how she said it. She hadn't expected that. -> kind
+@ tea
+Y(钱阿姨): 这 茶 嘛，倒 也 解渴。如今 年轻人 喝 东西，不 讲究 了。 = This tea, well, it does quench the thirst. Young people nowadays aren't so particular about what they drink.
+> 还 请 您 指点：换 作 是 您，水 该 几 分 热？ = Please teach me: if it were you, how hot should the water be? ~ "还请您指点" bows so low that she has to come down to meet you. -> lesson
+> 能 解渴 就 好，陈 阿姨 常 说，最 难得 的 是 有 人 肯 坐下 来 喝。 = As long as it quenches the thirst. Chen Ayi always says that what's rare is someone willing to sit down and drink it. ~ You quoted the hostess, so nobody can object. The dig landed softly. -> cup
+@ kind
+Y(钱阿姨): 哎呀，这 怎么 好意思！我 这个 人 啊，就是 嘴 不 饶人。 = Oh, I couldn't possibly! It's just me, you know, I've got a sharp tongue.
+> 刀子嘴，豆腐心，陈 阿姨 早 跟 我 说 过 了。 = Knife tongue, tofu heart. Chen Ayi told me long ago. ~ The kindest way there is to say "I noticed". She's delighted, and a bit caught out. -> cup
+> 哪里 的 话，您 肯 直说，是 没 拿 我 当 外人。 = Not at all. If you speak your mind, it means you don't take me for an outsider. ~ "没拿我当外人": you turned a scolding into an adoption. -> lesson
+@ lesson
+Y(钱阿姨): 八 分 热，先 高 后 低。……你 这 孩子，倒 比 某些 人 肯 听。 = Eighty per cent, pour high first, then low. …You listen better than certain people, child.
+> 某些 人 听见 了，只是 正 忙 着 给 您 剥 菱角。 = Certain people heard that. They just happen to be busy peeling water chestnuts for you. ~ "某些人" went straight back, wrapped in a favour. In the kitchen the peeling stops. -> cup
+> 您 教 得 细，是 当年 跟 谁 学 的？ = You teach so carefully. Who did you learn it from, back then? ~ A question about the past goes round behind all the defences. -> past
+@ cup
+Y(钱阿姨): 这 只 杯子 裂 成 这样 还 摆 着。也 不 怕 客人 看见。 = This cup's cracked like that and it's still on show. As if nobody minded guests seeing it.
+> 正 是 要 让 客人 看见 的。三 枚 铜 钉，一 枚 都 不 肯 藏。 = It's meant to be seen by guests. Three brass staples, and not one of them willing to hide. ~ "正是要": that's the very point. You defended the house without raising your voice. -> past
+> 您 细看，那 道 裂纹 的 弯，像 不 像 运河 到 您 苏州 那 一 段？ = Look closely: doesn't the bend in that crack look like the canal, where it gets to your Suzhou? ~ You gave her a place in it. She bends down and puts on her glasses. -> past
+@ past
+Y(钱阿姨): ……这 杯子，是 我 摔 的。一九八四 年。她 从来 没 说 过？ = …It was me who dropped this cup. In 1984. Has she never told you?
+> 她 只 说，这 是 她 最 舍不得 的 一 只。 = She only said that it's the one she could least bear to part with. ~ Every word is true, and you left out the rest. That's tact. -> !staples
+> ……水 开 了，我 去 叫 她 来 坐。 = …The water's boiling. I'll go and get her to sit with you. ~ You said nothing about it at all. Some sentences belong to two people, and you're the third. -> !third
+! staples | The fourth cup | 钱阿姨 doesn't answer. She drinks from the cracked cup for the rest of the visit, holding it with both hands. When she leaves, there's a packet of the best Suzhou tea on the shelf, unsigned.
+! third | Door ajar | From the stairs you hear nothing for a long time. Then two old women laughing, the third stair creaking, and a voice: "Still the same water. Still too hot."
+
+% c2b | 信里没说的话 | A letter to translate, and the reader won't like it | 罗大爷 has had a letter from the grandson of a man he learned his trade with, sixty years ago. It's in English. It says, very politely, that the workshop's tools were sold last spring. He's put on his good jacket to hear it.
+@ start
+R: 念 吧，一 个 字 都 别 漏。 = Read it. Don't leave out a word.
+> 好。不过 这 封 信 里，有 一 句 不 大 好 听。 = All right. But there's one sentence in it that's not very nice to hear. ~ You warned him and left him his dignity. He nods and sits up straighter. -> ready
+> 开头 是 这样 的：“尊敬 的 罗 先生，祖父 生前 常 提起 您。” = It begins like this: "Dear Mr Luo, my grandfather often spoke of you while he was alive." ~ You began where the letter did. One word, "生前", already told him the first thing. -> gone
+> 罗 大爷，这 信 要 不 要 等 陈 阿姨 回来 一起 听？ = Uncle Luo, shall we wait for Chen Ayi and listen to it together? ~ You offered company without saying why. He understood why. -> wait
+@ ready
+R: 我 七十八 了。不 好 听 的 话，我 也 是 一 针 一 针 听 过来 的。 = I'm seventy-eight. I've heard hard words before, one stitch at a time.
+> “家中 工具，已 于 去年 春天 转让。” 就是 说……卖 了。 = "The tools have been passed on last spring." That means… sold. ~ First the letter's word, then the plain one. A translator's honesty in two steps. -> tools
+> 他 说 祖父 走 了。还 说，走 得 很 安静。 = He says his grandfather has gone. And that he went very quietly. ~ "走了" is how it's said to someone who loved him. -> gone
+@ gone
+R: ……他 比 我 小 两 岁。学 徒 的 时候，我 老 替 他 挨 骂。 = …He was two years younger than me. When we were apprentices I was always taking the blame for him.
+> 信 里 写 着：“祖父 说，有 一 位 师兄 替 他 挨 了 一辈子 的 骂。” = It says in the letter: "My grandfather used to say that an older brother in the workshop took a lifetime of scoldings for him." ~ You found the sentence he needed, and it really is there. -> tools
+> （什么 也 不 说，给 他 倒 上 茶） = (Say nothing, and pour him some tea) ~ Not translating is a part of translating. He turns the cup, once, all the way round. -> tools
+@ wait
+R: 等 她 干什么？她 听 了 又 要 替 我 难过，我 还 得 哄 她。 = Wait for her, what for? She'd only be sad on my behalf, and then I'd have to comfort her.
+> 那 就 我们 俩。我 慢慢 念，您 随时 喊 停。 = Then it's just the two of us. I'll read slowly, and you say stop whenever you like. ~ "随时喊停" puts the reins in his hand. -> ready
+> 行，她 那 份 难过，我们 先 替 她 收 着。 = Fine. We'll keep her share of the sadness for her until later. ~ You answered in his own tone. He nearly smiles, and points at the letter. -> gone
+@ tools
+R: 那 把 金刚钻 呢？也 卖 了？那 是 师傅 传 给 我们 两 个 人 的。 = And the diamond drill? Sold as well? The master left that to the two of us.
+> 信 里 没 提。我 不 敢 替 他 猜。 = The letter doesn't mention it. I wouldn't dare to guess for him. ~ The hardest line in the job: this isn't there. He respects you for it. -> answer
+> 他 问 您 想 不 想 要 一 张 工具 的 照片。我 觉得，这 是 不 好意思 说 “对不起”。 = He asks if you'd like a photo of the tools. I think that's him being too embarrassed to say "sorry". ~ You translated the words, then what stood behind them, and you kept the two apart. -> answer
+@ answer
+R: 你 替 我 回 一 封。就 写……写 什么 好 呢？ = Write back for me. Just write… well, what should I write?
+> “工具 卖 了 不要紧，手艺 还 在 我 手上。你 什么 时候 来，我 教 你。” = "Never mind that the tools are sold. The craft is still in my hands. Come whenever you like and I'll teach you." ~ You wrote what he's been wanting to say for ten years. He asks you to read it again, slower. -> !pupil
+> 您 说，我 写。您 不 说 的 地方，我 就 空 着。 = You speak and I'll write. Where you don't say anything, I'll leave a gap. ~ You didn't put words into his mouth. It gives the letter its shape. -> !gaps
+! pupil | One stitch at a time | In spring a tall young man stands at the door with a small parcel. It's the drill. He hadn't been able to sell it. 豆豆 says "too expensive!", and for once everybody agrees.
+! gaps | A letter with holes in it | There are three lines and a lot of white paper. The answer comes back in ten days, with a photo, and on the back, in shaky characters: "I read the gaps too."
