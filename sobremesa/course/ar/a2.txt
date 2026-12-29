@@ -106,13 +106,13 @@ g خُذِ الدَّواءَ {بَعْدَ|تَحْتَ|بِدونِ} الأَ�
 s Say your throat (حَلْق) hurts. = حَلْقي يُؤْلِمُني / يُؤْلِمُني حَلْقي
 s Say you've been ill for three days. = أَنا مَريضٌ مُنْذُ ثَلاثَةِ أَيّام / أَنا مَريضَةٌ مُنْذُ ثَلاثَةِ أَيّام / مُنْذُ ثَلاثَةِ أَيّام
 X(الصَّيْدَلِيّ): أَهْلاً. ما بِك؟ = Hello. What's wrong?
-> (Your stomach hurts) بَطْني يُؤْلِمُني. = My stomach hurts. ~ Clear. She doesn't ask about the kunafa, but she knows. / أَنا بَطْن. ~ That says you are a stomach. / بَطْنُكَ يُؤْلِمُني. ~ “Your stomach hurts me.” Unusual.
+> (Your stomach hurts) بَطْني يُؤْلِمُني. = My stomach hurts. ~ Clear. He doesn't ask about the kunafa, but he knows. / أَنا بَطْن. ~ That says you are a stomach. / بَطْنُكَ يُؤْلِمُني. ~ “Your stomach hurts me.” Unusual.
 X(الصَّيْدَلِيّ): مُنْذُ مَتى؟ = Since when?
-> (Since yesterday) مُنْذُ أَمْس. = Since yesterday. ~ Two words, all she needs. / مُنْذُ غَد. ~ Since tomorrow. A medical wonder. / أَمْسِ مُنْذُ. ~ The other way round: “مُنْذُ أَمْس”.
+> (Since yesterday) مُنْذُ أَمْس. = Since yesterday. ~ Two words, all he needs. / مُنْذُ غَد. ~ Since tomorrow. A medical wonder. / أَمْسِ مُنْذُ. ~ The other way round: “مُنْذُ أَمْس”.
 X(الصَّيْدَلِيّ): خُذْ هٰذا مَرَّتَيْنِ في اليَوْم. = Take this twice a day.
 > (Before or after food?) قَبْلَ الأَكْلِ أَمْ بَعْدَهُ؟ = Before or after eating? ~ The question every pharmacist hopes for. / قَبْلَ الأَكْلِ ثُمَّ بَعْدَهُ؟ ~ “Before and then after?” That would be four times. / فَوْقَ الأَكْل؟ ~ On top of the food? Like cheese?
 X(الصَّيْدَلِيّ): بَعْدَ الأَكْل. سَلامَتَك! = After eating. Get well soon!
-> (Thank her) شُكْراً جَزيلاً. = Many thanks. ~ And wear a scarf. / سَلامَتَكِ أَنْتِ! ~ That wishes her to get well. She feels fine. / الحِسابَ وَبَطْني. ~ The bill and my stomach. They do go together.
+> (Thank him) شُكْراً جَزيلاً. = Many thanks. ~ And wear a scarf. / سَلامَتَكَ أَنْتَ! ~ That wishes him to get well. He feels fine. / الحِسابَ وَبَطْني. ~ The bill and my stomach. They do go together.
 X(الصَّيْدَلِيّ): مَعَ السَّلامَة. = Goodbye.
 t You are a calm, kind pharmacist in Amman. The learner looks pale. Ask what's wrong and since when, and explain how to take the medicine. | Say what hurts / Say since when / Ask how often or when to take it / Thank the pharmacist
 

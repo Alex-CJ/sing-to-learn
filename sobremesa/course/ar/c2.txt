@@ -1,0 +1,496 @@
+% C2 | Belonging | الاِنْتِماء | You play with the language: jokes, silences, toasts, other people's words. At the end someone new comes down the seven steps, and you're the one who looks up.
+
+# c2-01 | يا لَلْعَبْقَرِيَّة! | Hear and use irony | taza
+can Detect irony from context and tone, and reply in the same key
+scene Abu Samir has finished the light on the steps. He installed something modern, as a surprise: it goes on when you clap. At three in the morning the neighbours also clap, but not from joy.
+C: ما شاءَ اللهُ يا أَبا سَمير. لَقَدْ تَفَوَّقْتَ عَلى نَفْسِك. = Wonderful, Abu Samir. You've surpassed yourself.
+X(أَبو سَمير): شُكْراً يا سِتَّ سَلْمى. إِنَّها تِكْنولوجْيا أَلْمانِيَّة. = Thank you, Mrs Salma. It's German technology.
+^T: وَما أَهْدَأَ اللَّيالِيَ مُنْذُ ذٰلِكَ الحين! = And how quiet the nights have been since then!
+V: نِمْتُ أَمْسِ عَشْرَ دَقائِقَ كامِلَة. نَعيم! = I slept ten whole minutes yesterday. Bliss!
+X(أَبو سَمير): … أَنْتُمْ تَسْخَرونَ مِنّي. = … You're making fun of me.
+^T: نَحْنُ؟ حاشا! = Us? Heaven forbid!
+I: عَطَسْتُ فَأَضاءَ الشّارِعُ كُلُّه. = I sneezed and the whole street lit up.
+X(أَبو سَمير): إِذَنْ هِيَ حَسّاسَة. = So it's sensitive.
+C: أَكْثَرُ حَساسِيَةً مِنْ بَعْضِ النّاس. = More sensitive than some people.
+X(أَبو سَمير): … فَهِمْت. سَأُعيدُ الزِّرَّ القَديم. = … I get it. I'll put the old switch back.
+C: يا لَلْخَسارَة. كُنْتُ قَدِ اشْتَرَيْتُ قُفّازات. = What a loss. I'd just bought gloves.
+? What do the neighbours really think of the light? = It drives them mad / They love it / They haven't noticed
+? How does Abu Samir notice the irony? = The praise is too much / Salma tells him / Layla laughs
++ لَقَدْ تَفَوَّقْتَ عَلى نَفْسِك. = You've surpassed yourself. | Honest praise or its opposite. Look at the eyebrows.
++ يا لَلْعَبْقَرِيَّة! = What genius! | For ideas that have just flooded the kitchen.
++ حاشا! = Heaven forbid! | The innocent face in one word.
++ أَتَسْخَرُ مِنّي؟ = Are you making fun of me? | “يَسْخَرُ مِنْ”. The answer is always “حاشا!”
++ يا لَلْخَسارَة. = What a loss. | Dry, with a sigh. For losses that are none.
+! Too much is the signal | Irony in formal Arabic wears evening dress. It praises half a size too large: “لَقَدْ تَفَوَّقْتَ عَلى نَفْسِك”. It uses the exclamation for the opposite: “ما أَهْدَأَ اللَّيالي!”. To answer, don't explain. Go one size larger.
+g أَ{تَسْخَرُ مِنّي|تَسْخَرُ إِلَيَّ|تَشْعُرُ مِنّي}؟ = Are you making fun of me? | “يَسْخَرُ مِنْ”.
+g لَقَدْ تَفَوَّقْتَ {عَلى|مِنْ|في} نَفْسِك. = You've surpassed yourself. | “يَتَفَوَّقُ عَلى”.
+g يا {لَلْمُفاجَأَة|المُفاجَأَةُ لِـ|مُفاجِئ}! تَأَخَّرْتَ مَرَّةً أُخْرى. = What a surprise! You're late again. | “يا لَلْـ”: what a…!
+s React dryly to a flooded kitchen: what genius! = يا لَلْعَبْقَرِيَّة / يا لَلْعَبْقَرِيَّةِ حَقّاً
+s Ask a man whether he's making fun of you. = أَتَسْخَرُ مِنّي / هَلْ تَسْخَرُ مِنّي / أَنْتَ تَسْخَرُ مِنّي
+M: جَرَّبْتُ أَنْ أَغْسِلَ مِئْزَري الأَحْمَرَ مَعَ قُمْصانِك. = I tried washing my red apron with your shirts.
+> (Praise him half a size too large) يا لَلْعَبْقَرِيَّة! كُنْتُ أَحْلُمُ بِقُمْصانٍ وَرْدِيَّة. = What genius! I've been dreaming of pink shirts. ~ He laughs, he apologises, you're wearing pink. All settled. / أَنْتَ غَبِيّ. ~ “You're stupid.” That isn't irony. That's Tuesday. / لا بَأْس. ~ “Never mind.” Kind. But this is C2.
+M: اللَّوْنُ يُناسِبُك، بِصَراحَة. = The colour suits you, honestly.
+> (Ask if he's making fun of you) أَتَسْخَرُ مِنّي؟ = Are you making fun of me? ~ With a hand on your heart, please. / أَنْتَ أَيْضاً وَرْدِيّ. ~ “You're pink too.” Hm? / شُكْراً جَزيلاً لَكَ حَقّاً. ~ Did you mean that? Now he doesn't know. Not bad, actually.
+M: أَنا؟ حاشا! = Me? Heaven forbid!
+> (One size larger: you'll wear them to the ministry) سَأَلْبَسُها في الوِزارَة. سَيَبْكي الدُّكْتور فَوْزي مِنَ التَّأَثُّر. = I'll wear them to the ministry. Dr Fawzi will weep with emotion. ~ Never explain. Go larger. / كُنْتُ أَمْزَح. ~ “I was joking.” An explained joke is a dead fish. / لَنْ أَلْبَسَها أَبَداً. ~ And the game's over.
+M: خُذْ مِئْزَري أَيْضاً، لِتَكْتَمِلَ الأَناقَة. = Take my apron too, to complete the elegance.
+> (What a loss: it's still wet) يا لَلْخَسارَة، ما زالَ مُبَلَّلاً. = What a loss, it's still wet. ~ Dry as the apron isn't. / شُكْراً، سَآخُذُه. ~ Now you've got a wet apron. / لا أُريد. ~ “I don't want to.” And the curtain falls, bump.
+M: أَنْتَ أَسْوَأُ مِنْ سَلْمى. وَهٰذا مَدْح. = You're worse than Salma. And that's a compliment.
+t You are Yusuf, with a talent for small household disasters and a sense of humour. You praise and are praised, and nobody means it quite like that. When the learner plays along, go one size larger. | Praise something terrible / React when I play innocent / Go one better / Let something serious show at the end
+
+# c2-02 | يُحْكى أَنَّ جُحا… | Tell a joke and survive the silence | pez
+can Tell a joke with timing, rescue one that fails and explain wordplay
+scene Laughter evening at the station. Every guest has to tell a joke about Juha, the wisest fool in the Arab world. Thirty people are looking at you, and somebody has just switched off the kettle.
+T: يُحْكى أَنَّ جاراً طَلَبَ مِنْ جُحا حِمارَهُ. = The story goes that a neighbour asked Juha for his donkey.
+^T: فَقالَ جُحا: آسِف، الحِمارُ لَيْسَ هُنا. = And Juha said: sorry, the donkey isn't here.
+T: وَفي تِلْكَ اللَّحْظَةِ نَهَقَ الحِمار. = And at that very moment the donkey brayed.
+M: ها! = Ha!
+T: قالَ الجار: لٰكِنَّني أَسْمَعُهُ! = The neighbour said: but I can hear him!
+^T: فَصاحَ جُحا: أَتُصَدِّقُ الحِمارَ وَلا تُصَدِّقُني؟ = And Juha cried: you believe the donkey and you don't believe me?
+R: أَحْسَنْت! وَقَفْتَ في المَكانِ الصَّحيح. = Well done! You paused in the right place.
+M: دَوْري! ما الَّذي… لَحْظَة، نَسيتُ النِّهايَة. = My turn! What is it that… one moment, I've forgotten the ending.
+V: هٰذِهِ أَفْضَلُ نِهاياتِك. = That's the best of your endings.
+M: لا، لا، اِسْمَعوا: كانَ هُناكَ بَصَل… المُهِمّ، في النِّهايَةِ يَبْكي الجَميع. = No, no, listen: there was an onion… anyway, in the end everybody cries.
+C: … كانَ يَجِبُ أَنْ تَكونوا هُناك. = … You had to be there.
+? Why doesn't Juha want to lend the donkey? = He doesn't want to and says it isn't there / The donkey's ill / It belongs to his wife
+? What goes wrong with Yusuf's joke? = He forgets the ending / Nobody knows onions / It's too long
++ يُحْكى أَنَّ… = the story goes that… | The front door of every Juha tale.
++ فَقالَ لَهُ… = and he said to him… | “فَـ” keeps a joke moving. No joke has ever survived “after that”.
++ كانَ يَجِبُ أَنْ تَكونوا هُناك. = You had to be there. | The lifebelt.
++ لَمْ تَضْحَكوا؟ سَأُعيدُها بِبُطْء. = You didn't laugh? I'll tell it again slowly. | The second lifebelt. Usually works better than the joke.
++ هَلْ وَصَلَتِ النُّكْتَة؟ = Did the joke arrive? | “النُّكْتَة”: the joke. Never ask while they're still laughing.
+! Where the pause goes | A joke has one breath, and it comes before the last sentence. Everything before it is as short as possible: verb first, “فَـ” as the engine: “فَقالَ”, “فَصاحَ”. Then the pause. Then the last line, without laughing yourself.
+g {يُحْكى|يُحْكى إِلى|حَكى مِنْ} أَنَّ مَلِكاً فَقَدَ خاتَمَهُ. = The story goes that a king lost his ring. | “يُحْكى أَنَّ”: it is told that.
+g سَأَلَهُ: كَمِ السّاعَة؟ {فَأَجابَ|لٰكِنَّ أَجابَ|حَتّى أَجابَ}: لا أَدْري. = He asked him: what time is it? And he answered: I don't know. | “فَـ”: and so, and then.
+g أَ{تُصَدِّقُهُ|تُصَدِّقُ لَهُ|تَصْدُقُ إِلَيْهِ} وَلا تُصَدِّقُني؟ = You believe him and not me? | “يُصَدِّقُ” takes the person directly.
+s Open a tale: the story goes that Juha lost his key. = يُحْكى أَنَّ جُحا أَضاعَ مِفْتاحَه / يُحْكى أَنَّ جُحا فَقَدَ مِفْتاحَه / يُحْكى أَنَّ جُحا أَضاعَ المِفْتاح
+s Rescue a joke that has failed: you all had to be there. = كانَ يَجِبُ أَنْ تَكونوا هُناك / كانَ عَلَيْكُمْ أَنْ تَكونوا هُناك
+Y(نازِك): أَنْتَ التّالي. وَأَنا لا أَضْحَكُ بِسُهولَة. = You're next. And I don't laugh easily.
+> (Start: the story goes that Juha lost his ring in the house) يُحْكى أَنَّ جُحا أَضاعَ خاتَمَهُ في البَيْت. = The story goes that Juha lost his ring in the house. ~ One sentence, everything on the stage. / هٰذِهِ نُكْتَةٌ مُضْحِكَةٌ جِدّاً. ~ “This is a very funny joke.” Not any more. / كانَ هُناكَ خاتَم، وَقَبْلَ ذٰلِكَ كانَ… ~ Too much preparation. She's looking at her watch.
+Y(نازِك): وَبَعْد؟ = And then?
+> (So he went to look for it in the street) فَخَرَجَ يَبْحَثُ عَنْهُ في الشّارِع. = So he went out to look for it in the street. ~ “فَـ”, and we're outside already. / وَجَدَهُ. ~ “He found it.” Then where's the joke? / لِأَنَّ الشّارِعَ مُضاء. ~ You've given away the ending!
+Y(نازِك): في الشّارِع؟ لِماذا؟ = In the street? Why?
+> (Pause. He said: there's more light here) فَقال: لِأَنَّ الضَّوْءَ هُنا أَفْضَل! = And he said: because the light's better here! ~ She doesn't laugh. Her shoulders do. / لا أَعْرِفُ لِماذا. ~ You had one job. / لِأَنَّهُ غَبِيّ. ~ “Because he's stupid.” Juha's never stupid. That's the point.
+Y(نازِك): … أَعْرِفُها مُنْذُ عامِ سِتّين. = … I've known that one since 1960.
+> (Use the lifebelt) سَأُعيدُها إِذَنْ بِبُطْء. = Then I'll tell it again slowly. ~ And that's when she laughs. / آسِف. ~ “Sorry.” Comedians never apologise. / كانَ يَجِبُ أَنْ تَكوني هُناك. ~ In 1960? She was!
+Y(نازِك): ها ها! لا، لا، يَكْفي! = Ha ha! No, no, that's enough!
+t You are Nazik. You know every joke and laugh rarely. The learner has to tell you one, with timing. You interrupt, guess the ending or claim you've known it since 1960. | Open properly / Keep it short and use the pause / Survive my interruption / Rescue the joke if I don't laugh
+
+# c2-03 | كِلاكُما عَلى حَقّ | Mediate between two people who've stopped listening | balanza
+can Rephrase each side fairly, lower the heat and lead people to an agreement
+scene Mr Hamdan and Abu Samir haven't spoken for six days. It's about the light on the steps. Or about the switch. Or about 1998.
+R: قُلْ لِلسَّيِّدِ السَّبّاكِ إِنَّ العَتْمَةَ أَجْمَل. = Tell Mister Plumber that darkness is more beautiful.
+X(أَبو سَمير): قُلْ لِلسَّيِّدِ الخَطّاطِ إِنَّ العَتْمَةَ تَكْسِرُ الأَرْجُل. = Tell Mister Calligrapher that darkness breaks legs.
+^T: لَحْظَة. إِنْ سَمَحْتُما، أُعيدُ ما سَمِعْت. = One moment. If you'll both allow me, I'll repeat what I've heard.
+T: أُسْتاذ حَمْدان، أَنْتَ تَخْشى أَنْ يَفْقِدَ المَكانُ سِحْرَه. = Mr Hamdan, you're afraid the place will lose its magic.
+R: بِالضَّبْط. = Exactly.
+T: وَأَنْتَ يا أَبا سَمير، تَخْشى أَنْ يَسْقُطَ أَحَد. = And you, Abu Samir, are afraid somebody will fall.
+X(أَبو سَمير): هُوَ! أَخْشى أَنْ يَسْقُطَ هُوَ! عُمْرُهُ ثَمانون! = Him! I'm afraid he'll fall! He's eighty!
+^T: … إِذَنْ كِلاكُما يَخافُ عَلى الدَّرَجِ نَفْسِه. = … So you both fear for the same steps.
+R: … لَمْ أَكُنْ أَعْرِفُ أَنَّهُ يَخافُ عَلَيّ. = … I didn't know he was afraid for me.
+X(أَبو سَمير): وَمَنْ سَيَكْتُبُ اسْمي عَلى المَحَلِّ إِنْ سَقَطْت؟ = And who'll write my name on the shop if you fall?
+T: ماذا لَوْ كانَ الضَّوْءُ خافِتاً، مِثْلَ شَمْعَة؟ = What if the light were dim, like a candle?
+R: … شَمْعَةٌ أَلْمانِيَّة؟ = … A German candle?
+? What's behind Abu Samir's anger? = He's afraid Hamdan will fall / He wants money / He hates calligraphy
+? How does Alex begin? = By repeating what each one fears / By giving a verdict / By turning off the light
++ إِنْ سَمَحْتُما… = if you'll both allow me… | To two people. To one man “إِنْ سَمَحْتَ”, to a group “إِنْ سَمَحْتُمْ”.
++ أُعيدُ ما سَمِعْت. = I'll repeat what I've heard. | The strongest sentence of all mediators.
++ كِلاكُما عَلى حَقّ. = You're both right. | “كِلا”: both of two. For women: “كِلْتا”.
++ تَخْشى أَنْ… = you're afraid that… | “يَخْشى” is “يَخافُ” in a dark suit.
++ لِنَبْحَثْ عَنْ حَلٍّ وَسَط. = Let's look for a middle way. | “حَلٌّ وَسَط”: a compromise.
+! Both of you | “كِلا” (“كِلْتا” for feminine) means both and carries the pair in its tail: “كِلاكُما” both of you, “كِلاهُما” both of them, “كِلانا” both of us. The verb after it stays singular: “كِلاهُما يَخافُ”. Two people, one fear, one verb. Grammar has rarely mediated so elegantly.
+g {كِلاكُما|كُلُّكُمْ|كِلْتاهُما} عَلى حَقّ، يا حَمْدانُ وَيا سَمير. = You're both right, Hamdan and Samir. | Two men spoken to: “كِلاكُما”.
+g كِلاهُما {يُريدُ|يُريدانِ أَنَّ|يُريدونَ} الهُدوء. = They both want peace and quiet. | After “كِلا” the verb is singular.
+g لِنَبْحَثْ عَنْ حَلٍّ {وَسَط|وَسيم|واسِع}. = Let's look for a compromise. | “وَسَط”: middle. “وَسيم” is handsome.
+s Say to two people that they're both right. = كِلاكُما عَلى حَقّ / أَنْتُما عَلى حَقّ / كِلاكُما مُحِقّ
+s Suggest looking for a compromise. = لِنَبْحَثْ عَنْ حَلٍّ وَسَط / هَيّا نَبْحَثْ عَنْ حَلٍّ وَسَط / يُمْكِنُنا أَنْ نَبْحَثَ عَنْ حَلٍّ وَسَط
+M: مَرْيَمُ تَعْزِفُ في الثّامِنَةِ صَباحاً! وَأَنا أَنامُ في الثّالِثَة! = Maryam plays at eight in the morning! And I go to sleep at three!
+> (Repeat it back: you're worn out and need quiet) أَنْتَ مُرْهَق، وَتَحْتاجُ إِلى هُدوءٍ في الصَّباح. = You're worn out and you need quiet in the morning. ~ No verdict, only an echo. His shoulders drop. / مَرْيَمُ عَلى حَقّ. ~ And now he's got two opponents. / اِشْتَرِ سَدّاداتِ أُذُن. ~ “Buy earplugs.” Practical and cold.
+I: وَأَنا عِنْدي تَلاميذُ قَبْلَ المَدْرَسَة! أَيْنَ أُعَلِّمُهُم؟ = And I have pupils before school! Where am I supposed to teach them?
+> (Repeat hers as well) وَأَنْتِ تَخْشَيْنَ أَنْ تَخْسَري تَلاميذَك. = And you're afraid of losing your pupils. ~ Now both have been heard, at the same length. That gets noticed. / وَأَنْتِ تُزْعِجينَ الجَميع. ~ The scales have just fallen over. / عَلِّميهِمْ في المَساء. ~ Too soon for solutions. She isn't finished yet.
+M: … لَمْ أَكُنْ أَعْرِفُ أَنَّ الأَمْرَ يَتَعَلَّقُ بِالتَّلاميذ. = … I didn't know that it was about the pupils.
+> (They both love this house: a middle way?) كِلاكُما يُحِبُّ هٰذا البَيْت. لِنَبْحَثْ عَنْ حَلٍّ وَسَط. = You both love this house. Let's look for a compromise. ~ Common ground, then the door. / كِلْتاكُما عَلى حَقّ. ~ “كِلْتا” is for two women. Yusuf looks down at himself. / الحَلُّ عِنْدي: اِنْتَقِلا! ~ “I have the solution: move out, both of you!”
+I: القَبْوُ فارِغٌ في الصَّباح… = The cellar's empty in the morning…
+> (And Yusuf could bring the pupils something warm?) وَيوسُفُ يَتْرُكُ لَهُمُ الخُبْزَ قَبْلَ أَنْ يَنام. ما رَأْيُكُما؟ = And Yusuf leaves bread for them before he goes to sleep. What do you both think? ~ Everybody gives something, everybody gets something. And there's bread. / مُمْتاز، اِنْتَهَيْنا. ~ You haven't asked Yusuf yet. / القَبْوُ لي. ~ “The cellar's mine.” And suddenly there are three in the quarrel.
+M: خُبْزٌ بِالزَّعْتَر. لٰكِنْ بِلا طَبْل! = Bread with thyme. But no drums!
+t You play two quarrelling neighbours, Hamdan and Abu Samir, in turn. Each talks only about what's wrong with the other. You calm down when you feel heard. The learner mediates. | Repeat what one side says / Repeat the other side just as fairly / Name what they have in common / Suggest a compromise and check it
+
+# c2-04 | البَقِيَّةُ في حَياتِك | Offer condolences and sit with grief | flor
+can Say the right small thing when there's nothing to say
+scene Umm Farid from number nine died on Tuesday, in her sleep. She had brought her husband's oud to the opening. On Wednesday her son is sitting in the hall between plastic chairs, and people come and drink bitter coffee.
+T: البَقِيَّةُ في حَياتِكَ يا فَريد. = My condolences, Farid.
+X(فَريد): حَياتُكَ الباقِيَة. شُكْراً لِحُضورِك. = Thank you. Thank you for coming.
+C: رَحِمَها الله. كانَتْ أَوَّلَ مَنِ اتَّصَلَ بِالإِذاعَة. = God rest her. She was the first person ever to call the station.
+X(فَريد): حَقّاً؟ لَمْ تَقُلْ لي ذٰلِك. = Really? She never told me that.
+^C: طَلَبَتْ أُغْنِيَةً لِأَبيك. كُلَّ خَميس، مُنْذُ أَرْبَعينَ سَنَة. = She asked for a song for your father. Every Thursday, for forty years.
+X(فَريد): … كُلَّ خَميس. = … Every Thursday.
+T: لا أَجِدُ الكَلِمات. = I can't find the words.
+X(فَريد): لا أَحَدَ يَجِدُها. اِجْلِس. = Nobody can. Sit down.
+^T: أَنا هُنا إِنِ احْتَجْتَ إِلى شَيْء. أَيِّ شَيْء. = I'm here if you need anything. Anything at all.
+X(فَريد): قالَتْ إِنَّكَ حَجَزْتَ لَها مَكاناً في الأَمام. = She said you kept a seat for her at the front.
+T: سَيَبْقى لَها. = It will stay hers.
+? What did Umm Farid do every Thursday? = Asked for a song for her husband / Baked bread / Visited Salma
+? What does Alex do right? = Says little and stays / Tells a joke / Gives advice
++ البَقِيَّةُ في حَياتِك. = My condolences. | “May what remained be added to your life”. The answer: “حَياتُكَ الباقِيَة”.
++ رَحِمَهُ الله. = God rest him. | For a woman: “رَحِمَها الله”. You say it whenever the name comes up.
++ لا أَجِدُ الكَلِمات. = I can't find the words. | True, and that's why it's allowed.
++ أَنا هُنا إِنِ احْتَجْتَ إِلى شَيْء. = I'm here if you need anything. | Better still: come round with soup, unasked.
++ كانَ لَها مَكانٌ في قُلوبِنا. = She had a place in our hearts. | Large, but on this day not too large.
+! Fixed words are chairs | On ordinary days ready-made phrases are lazy. In grief they are chairs: you can sit down on them. “البَقِيَّةُ في حَياتِك”, “رَحِمَها الله”, “عَظَّمَ اللهُ أَجْرَكُم”. Say one of them, then be silent, then stay. What nobody needs: “I know how you feel”.
+g البَقِيَّةُ في {حَياتِكَ|بَيْتِكَ|يَدِكَ}. = My condolences. | “حَياة”: life.
+g أَنا هُنا إِنِ {احْتَجْتَ|نَحْتاجُ|احْتِياج} إِلى شَيْء. = I'm here if you need anything. | After “إِنْ”, the past form.
+g {رَحِمَها|رَحِمَهُ|رَحِمَني} الله، كانَتِ امْرَأَةً طَيِّبَة. = God rest her, she was a good woman. | A woman: “ـها”.
+s Offer a man your condolences. = البَقِيَّةُ في حَياتِك / عَظَّمَ اللهُ أَجْرَك / عَظَّمَ اللهُ أَجْرَكُم
+s Say you can't find the words. = لا أَجِدُ الكَلِمات / لا أَجِدُ كَلِمات / لا أَعْرِفُ ماذا أَقول
+X(فَريد): كُنْتُ أُريدُ أَنْ أَزورَها يَوْمَ الجُمُعَة. = I was going to visit her on Friday.
+> (Say little; no advice) … أَنا آسِف. = … I'm sorry. ~ Two words. The pause before them says the rest. / كانَ عَلَيْكَ أَنْ تَأْتِيَ قَبْلَ ذٰلِك. ~ “You should have come earlier.” He says that to himself all day already. / لا تَحْزَن. ~ “Don't be sad.” Well meant. But today's exactly the day for it.
+X(فَريد): ماذا كانَتْ تَفْعَلُ عِنْدَكُم؟ لَمْ أَكُنْ أَعْرِفُ شَيْئاً. = What did she do at your place? I didn't know anything.
+> (Tell him something small and true: she sat at the front and hummed) كانَتْ تَجْلِسُ في الأَمامِ وَتُدَنْدِن. = She used to sit at the front and hum. ~ A small true picture is worth more than a big sentence. / كانَتْ رائِعَةً وَعَظيمَةً وَكامِلَة. ~ Too big. He's looking for his mother and not for a statue. / لا شَيْءَ مُهِمّ. ~ “Nothing important.” For him, everything is important today.
+X(فَريد): تُدَنْدِن… نَعَم. كانَ ذٰلِكَ يُزْعِجُني. = Hum… yes. It used to annoy me.
+> (Laugh softly with him and stay) وَكانَ لَحْنُها خاطِئاً دائِماً. = And she was always out of tune. ~ He laughs. Then he cries. Both are right. You stay seated. / هٰذا عَيْب! ~ “Shame on you!” No. That was love. / أَعْرِفُ كَيْفَ تَشْعُر. ~ “I know how you feel.” No, you don't.
+X(فَريد): ماذا أَفْعَلُ بِالعود؟ = What shall I do with the oud?
+> (There's no hurry. You're here) لا داعِيَ لِلْعَجَلَة. وَأَنا هُنا إِنِ احْتَجْتَ إِلى شَيْء. = There's no hurry. And I'm here if you need anything. ~ No solution. The time and a hand. / أَعْطِهِ لِمَرْيَم! ~ Maybe he will, one day. But not from you, not today. / بِعْهُ. ~ “Sell it.” Mr Nabil wouldn't have said that.
+X(فَريد): اِبْقَ قَليلاً. القَهْوَةُ ساخِنَة. = Stay a little. The coffee's hot.
+t You are Farid, whose mother has died. People come and go. You don't want advice or big words. You sometimes laugh and sometimes fall silent. The learner has come to sit with you. | Offer condolences with a fixed phrase / Tell me something small about her / Bear a silence / Offer real, simple help
+
+# c2-05 | كَلِمَةٌ قَصيرَة | Improvise a toast | copa
+can Build a short speech with an opening, one story, a turn and a toast
+scene Salma turns seventy. The roof is full, somebody taps a glass with a spoon. Forty faces turn to you, and you have absolutely nothing prepared.
+M: كَلِمَة! كَلِمَة! = Speech! Speech!
+^T: … أَعِدُكُمْ أَنْ أَكونَ مُخْتَصِراً، فَالكُنافَةُ تَبْرُد. = … I promise you I'll be brief, because the kunafa's getting cold.
+M: كَلامٌ حَكيم! = Wise words!
+T: في يَوْمي الأَوَّل، ضَغَطْتُ عَلى الزِّرِّ الأَحْمَر. = On my first day I pressed the red button.
+C: وَهَلْ أَنْسى؟ = As if I could forget!
+^T: ظَنَنْتُ أَنَّها سَتَطْرُدُني. فَقَدَّمَتْ لي كَأْسَ شايٍ وَقالَت: «الآنَ أَنْتَ عَلى الهَواء. تَكَلَّم.» = I thought she'd throw me out. She gave me a glass of tea and said: “You're on air now. Speak.”
+T: لَمْ أَكُنْ أَعْرِفُ يَوْمَها سِوى عِشْرينَ كَلِمَة. = Back then I only knew twenty words.
+T: وَلَمْ تُصَحِّحْني أَمامَ النّاسِ قَطّ. كانَتْ تُعيدُ جُمْلَتي صَحيحَةً، كَأَنَّها فِكْرَتُها. = And she never corrected me in front of people. She'd repeat my sentence correctly, as if it were her idea.
+I: … وَأَنا أَيْضاً. = … Me too.
+^T: يَقولونَ إِنَّ سَلْمى صَوْتٌ. وَأَنا أَقولُ إِنَّها أُذُن. = They say that Salma is a voice. I say she's an ear.
+T: فَلْنَرْفَعْ كُؤوسَنا: إِلى مَنْ يَسْمَع! = So let's raise our glasses: to those who listen!
+C: … الدُّخانُ في عَيْني. = … There's smoke in my eye.
+? Which small story does Alex tell? = Pressing the red button on the first day / Losing the key / The vote
+? What turn does the speech take? = Salma isn't a voice but an ear / Salma is old now / Alex is leaving
++ أَعِدُكُمْ أَنْ أَكونَ مُخْتَصِراً. = I promise you I'll be brief. | And then keep the promise.
++ لَمْ… سِوى… = only, nothing but… | “لَمْ أَعْرِفْ سِوى عِشْرينَ كَلِمَة”. The elegant sister of “إِلّا”.
++ يَقولونَ إِنَّ… وَأَنا أَقول… = they say that… I say… | The turn. Every speech needs exactly one.
++ فَلْنَرْفَعْ كُؤوسَنا! = So let's raise our glasses! | Works with tea, juice and tears.
++ في صِحَّتِك! = Your health! | At table, too: “صِحَّتَيْنِ وَعافِيَة”, twice your health.
+! Four stones | A speech from nothing stands on four stones. One: a promise, short. Two: one small scene, with an object in it. Three: the turn, “يَقولونَ… وَأَنا أَقول…”. Four: the glass. Nothing else. Those who go on after the glass are talking to empty chairs.
+g لَمْ يَبْقَ {سِوى|إِلى|سَوْفَ} قِطْعَةٍ واحِدَة. = There's only one piece left. | “لَمْ … سِوى”: only.
+g {فَلْنَرْفَعْ|فَلَنْ نَرْفَعَ|فَنَرْفَعُ أَنْ} كُؤوسَنا! = So let's raise our glasses! | “فَلْـ”: so let's.
+g أَعِدُكُمْ {أَنْ|أَنَّ|إِنَّ} أَكونَ مُخْتَصِراً. = I promise you I'll be brief. | “أَنْ” before a verb.
+s Promise a group that you'll be brief. = أَعِدُكُمْ أَنْ أَكونَ مُخْتَصِراً / أَعِدُكُمْ أَنْ أَكونَ مُخْتَصِرَة / أَعِدُكُمْ بِأَنْ أَكونَ مُخْتَصِراً / أَعِدُكُمْ بِالاِخْتِصار
+s Ask everyone to raise their glasses to friendship (الصَّداقَة). = فَلْنَرْفَعْ كُؤوسَنا إِلى الصَّداقَة / لِنَرْفَعْ كُؤوسَنا إِلى الصَّداقَة / فَلْنَرْفَعْ كُؤوسَنا لِلصَّداقَة
+V: غَداً أُصْبِحُ رَئيسَةَ القِسْم. وَيوسُفُ يُصَفِّق… إِنَّهُمْ يَنْظُرونَ إِلَيْك! = From tomorrow I'll be head of department. And Yusuf's clapping… they're looking at you!
+> (Stone one: brief) أَعِدُكُمْ أَنْ أَكونَ مُخْتَصِراً، فَلَيْلى تَبْدَأُ عَمَلَها في السّادِسَة. = I promise you I'll be brief, because Layla starts work at six. ~ They laugh. Now they're yours. / لا أَعْرِفُ ماذا أَقول… ~ True, but don't say it aloud. / أَوَّلاً أُريدُ أَنْ أَشْكُرَ… وَثانِياً… وَثالِثاً… ~ Thirdly the kunafa's cold.
+M: إِلى المَوْضوع! = Get to the point!
+> (Stone two: a small scene. She came home at six and warmed your soup) ذاتَ لَيْلَةٍ عادَتْ في السّادِسَةِ صَباحاً، وَوَجَدَتْني مَريضاً، فَطَبَخَتْ لي حَساءً. = One night she came home at six in the morning, found me ill and cooked me soup. ~ “ذاتَ لَيْلَة”: one night. No adjective can compete with soup. / لَيْلى لَطيفَةٌ وَذَكِيَّةٌ وَجَميلَة. ~ Three words that fit everybody. / لَيْلى طَبَخَت. ~ “Layla cooked.” And?
+V: لا، لَيْسَ هٰذِهِ القِصَّة! = No, not that story!
+> (Stone three: they say she's a doctor. You say…) يَقولونَ إِنَّها طَبيبَة. وَأَنا أَقولُ إِنَّها ضَوْءٌ في آخِرِ اللَّيْل. = They say she's a doctor. I say she's a light at the end of the night. ~ Quiet on the roof. That's where the speech wanted to go. / يَقولونَ إِنَّها طَبيبَة، وَهٰذا صَحيح. ~ Correct. The turn's missing, though. / أَنا أَيْضاً طَبيب. ~ Are you?
+V: … تَوَقَّف. سَأَبْكي. = … Stop. I'm going to cry.
+> (Stone four: the glass) فَلْنَرْفَعْ كُؤوسَنا: إِلى لَيْلى! = So let's raise our glasses: to Layla! ~ And stop. Exactly here. / وَشَيْءٌ آخَر… ~ “And another thing…” No! / كُلوا! ~ “Eat!” Yusuf's version. Also good.
+V: إِلى مَنْ يَنْتَظِرُ عَلى الدَّرَج! = To those who wait on the steps!
+t You are the guests on a roof in Amman, noisy and warm. Somebody has just announced something good, and the learner has to speak without any warning. Call out, laugh and fall quiet when it gets good. | Promise to be brief / Tell one small scene / Find the turn / Raise the glass and stop
+
+# c2-06 | الآن، هَلَّق، دِلْوَقْتي | Follow accents and avoid regional traps | mapa
+can Move between formal Arabic and what people say at home, and clear up misunderstandings
+scene “One word, twenty countries” is tonight's programme. At the microphone: Layla from Tunis, Yusuf from Aleppo, Maryam from Cairo, Nazik from Basra. And you, who thought you spoke Arabic.
+C: السُّؤالُ الأَوَّل: كَيْفَ تَقولونَ «الآن»؟ = First question: how do you say “now”?
+M: هَلَّق! = Hallaq!
+I: دِلْوَقْتي! = Dilwa'ti!
+V: تَوّا! = Tawwa!
+Y(نازِك): هَسَّه! = Hassa!
+^T: وَكَيْفَ يَفْهَمُ بَعْضُكُمْ بَعْضاً؟ = And how do you understand each other?
+R: بِالنِّيَّةِ الحَسَنَة. وَبِالأَفْلامِ المِصْرِيَّة. = With good will. And with Egyptian films.
+V: وَ«العافِيَة»؟ قُلْتُ لِيوسُفَ أَوَّلَ يَوْم… = And “al-‘afiya”? On the first day I told Yusuf…
+^M: قُلْتُ لَها: يَعْطيكِ العافِيَة! فَغَضِبَتْ! = I said to her: “may God give you al-‘afiya!” And she got angry!
+T: لِماذا؟ أَلَيْسَتِ الصِّحَّة؟ = Why? Doesn't it mean health?
+V: عِنْدَنا في تونِسَ هِيَ النّار! = For us in Tunisia it means fire!
+C: وَلِهٰذا، عَلى هٰذِهِ المائِدَة، نَتَكَلَّمُ الفُصْحى. = And that's why, at this table, we speak standard Arabic.
+? Why was Layla angry with Yusuf? = His good wish means “fire” in Tunisia / He forgot her name / He burnt the soup
+? Why does Salma's table speak standard Arabic? = So that everybody understands everybody / Because she's strict / Because of the radio licence
++ ماذا تَعْني هٰذِهِ الكَلِمَةُ عِنْدَكُم؟ = What does this word mean where you come from? | Before you're offended. Always before.
++ بِالفُصْحى مِنْ فَضْلِك. = In standard Arabic, please. | When three dialects are chatting. Nobody minds.
++ هَلَّق، دِلْوَقْتي، تَوّا، هَسَّه = now, in Syria, Egypt, Tunisia and Iraq | You don't have to say them. You should recognise them.
++ يَعْطيكَ العافِيَة. = May God give you strength. | In Jordan and Syria for everybody who's working. In Tunisia better not.
++ لَهْجَة = dialect, accent | “لَهْجَتُكَ جَميلَة”: your accent's lovely. You'll hear that a lot.
+! What you've learnt | You speak “الفُصْحى”: the language of news, books and speeches. Nobody grew up with it, and everybody understands it, from Rabat to Baghdad. At home people speak dialect. Listen for the bones: “شُو”, “إيه”, “شْنُوّة”, “شِنو” are all “ماذا”. Answer in your Arabic. They'll meet you halfway.
+g ماذا تَعْني هٰذِهِ الكَلِمَةُ {عِنْدَكُمْ|عَلَيْكُمْ|مِنْكُمْ}؟ = What does this word mean where you come from? | “عِنْدَكُمْ”: with you.
+g لَمْ أَفْهَم. {بِالفُصْحى|بِالخَطَأ|بِالعَكْس} مِنْ فَضْلِك. = I didn't understand. In standard Arabic, please. | “الفُصْحى”.
+g {لَهْجَتُكِ|لَهْجَةٌ أَنْتِ|لَحْظَتُكِ} جَميلَة. مِنْ أَيْنَ أَنْتِ؟ = Your accent's lovely. Where are you from? | “لَهْجَة”: accent. “لَحْظَة” is a moment.
+s Ask a group what this word means where they come from. = ماذا تَعْني هٰذِهِ الكَلِمَةُ عِنْدَكُم / ما مَعْنى هٰذِهِ الكَلِمَةِ عِنْدَكُم
+s Ask politely for standard Arabic. = بِالفُصْحى مِنْ فَضْلِك / بِالفُصْحى، مِنْ فَضْلِك / هَلْ يُمْكِنُكَ أَنْ تَتَكَلَّمَ بِالفُصْحى / بِالفُصْحى لَوْ سَمَحْت
+X(سائِق): وَيْن بَدَّك تْروح؟ = Where do you want to go?
+> (You got it: “wayn” is “ayna”. Answer in your Arabic) أُريدُ أَنْ أَذْهَبَ إِلى المَحَطَّة. = I want to go to the station. ~ He speaks home, you speak news. It works. / لا أَفْهَمُ شَيْئاً. ~ But you do! “وَيْن” is “أَيْنَ”, “بَدَّك” is “تُريدُ”. / نَعَم، بَدَّك. ~ “Yes, you want.” He wants to know where.
+X(سائِق): وَاللهِ لَهْجَتَك مِثْل الأَخْبار! = Honestly, you sound like the news!
+> (Laugh: you work there) لِأَنَّني أَعْمَلُ في الإِذاعَة! = Because I work in radio! ~ He turns right round. Eyes on the road, please! / آسِف، لَنْ أَتَكَلَّمَ مَرَّةً أُخْرى. ~ Oh no! That was a compliment. / وَأَنْتَ مِثْلُ السَّيّارَة. ~ “And you're like the car.”
+X(سائِق): أَيَّ إِذاعَة؟ … بِالفُصْحى: مُنْذُ مَتى تَعْمَلُ هُناك؟ = Which station? … In standard Arabic: since when have you been working there?
+> (For four years. And ask what he says for “now”) مُنْذُ أَرْبَعِ سَنَوات. وَكَيْفَ تَقولُ «الآنَ» في بَلَدِك؟ = For four years. And how do you say “now” where you come from? ~ That question opens every heart between Rabat and Basra. / مُنْذُ الآن. ~ “Since now.” Brand new, then. / لا أَقول. ~ “I'm not saying.” Mysterious.
+X(سائِق): إِسّا! أَنا مِنْ حَيْفا. جَدَّتي كانَتْ تَقولُها. = Issa! I'm from Haifa. My grandmother used to say it.
+> (Say you'll take the word with you) سَآخُذُ هٰذِهِ الكَلِمَةَ مَعي. شُكْراً. = I'll take that word with me. Thank you. ~ He switches off the meter. / عِنْدَنا نَقولُ «الآن». ~ Right, but he's just given you his grandmother. / خَطَأ! بِالفُصْحى «الآن». ~ Nobody's grandmother is a mistake.
+X(سائِق): وَاللهِ لَنْ تَدْفَع! = I swear you're not paying!
+t You are a chatty taxi driver in Amman. You begin in light Levantine dialect and switch to standard Arabic when the learner asks you to. You love words from different countries. Keep the dialect simple. | Work out what I want / Ask me for standard Arabic when you need it / Ask what a word means where I come from / Laugh about a misunderstanding
+
+# c2-07 | الكَلِمَةُ المُناسِبَة | Choose between near-synonyms | diccionario
+can Pick the exact word, notice shades of meaning and defend your choice
+scene The brass plate for the blue door goes to the engraver at eight tomorrow. It has room for five words. It's one in the morning, and one word is missing.
+R: «هُنا إِذاعَةٌ…». تَسْمَعُ النّاس؟ = “Here is a radio station that…” hears people?
+^T: «تَسْمَع»؟ كُلُّ مَنْ لَهُ أُذُنٌ يَسْمَع. = “Hears”? Everybody with an ear hears.
+R: صَحيح. فَلْنَقُلْ «تَسْتَمِع». = True. Then let's say “listens”.
+C: «تَسْتَمِعُ» أَفْضَل. فيها إِرادَة. = “Listens” is better. There's a will in it.
+R: وَ«تُصْغي»؟ مَنْ يُصْغي يُميلُ رَأْسَه. = And “gives ear”? A person who does that leans their head.
+^T: جَميلَة. لٰكِنَّها تَبْدو لي قَديمَةً بَعْضَ الشَّيْء. = Beautiful. But it seems a little old to me.
+R: أَنا أَيْضاً قَديمٌ بَعْضَ الشَّيْء. = I'm a little old myself.
+C: وَ«تُنْصِت»؟ = And “hearkens”?
+R: الإِنْصاتُ يَحْتاجُ إِلى الصَّمْت. مَنْ يُنْصِتُ يَسْكُتُ أَوَّلاً. = Hearkening needs silence. Those who hearken fall silent first.
+^T: … هٰذِهِ هِيَ. هٰذا ما نَفْعَلُه. = … That's the one. That's what we do.
+R: «هُنا مَنْ يُنْصِتُ إِلَيْك». = “Here is someone who hearkens to you.”
+? What's the difference between the first two words? = One simply happens, the other is wanted / One is older / There isn't any
+? Why does the last one win? = It has silence in it / It's the shortest / Salma likes it
++ ما الفَرْقُ بَيْنَ… وَ…؟ = What's the difference between … and …? | The question all good evenings with Hamdan begin with.
++ فيها إِرادَة. = There's a will in it. | Say what's inside a word and not only what it means.
++ تَبْدو لي… = it seems … to me | Taste without a verdict.
++ هٰذِهِ هِيَ. = That's the one. | When it clicks. Two words and a full stop.
++ أَدَقّ = more precise | “هٰذِهِ الكَلِمَةُ أَدَقّ”. Of all praise, Hamdan's highest.
+! Four ears | “يَسْمَعُ” hears: it happens to you. “يَسْتَمِعُ إِلى” listens: you want to. “يُصْغي إِلى” leans in: with the head. “يُنْصِتُ إِلى” falls silent to hear: with everything. Arabic often builds these steps from one root or from neighbours. Don't ask which word is right. Ask how much of you is in it.
+g سَكَتَ الجَميعُ وَ{أَنْصَتوا|سَمِعوا بِـ|قالوا} إِلى الشّاعِر. = Everybody fell silent and hearkened to the poet. | Silence included: “أَنْصَتَ إِلى”.
+g ما {الفَرْقُ|الفَريقُ|الطَّريقُ} بَيْنَ الكَلِمَتَيْن؟ = What's the difference between the two words? | “فَرْق”: difference. “فَريق” is a team.
+g {سَمِعْتُ|اِسْتَمَعْتُ مِنْ|أَنْصَتُّ} صَوْتاً في اللَّيْلِ فَاسْتَيْقَظْت. = I heard a noise in the night and woke up. | It happened to you: “سَمِعَ”.
+s Ask what the difference is between “fear” (الخَوْف) and “worry” (القَلَق). = ما الفَرْقُ بَيْنَ الخَوْفِ وَالقَلَق / ما هُوَ الفَرْقُ بَيْنَ الخَوْفِ وَالقَلَق
+s Say this word is more precise. = هٰذِهِ الكَلِمَةُ أَدَقّ / هٰذِهِ أَدَقّ / هٰذِهِ الكَلِمَةُ أَكْثَرُ دِقَّة
+R: تَمْرينٌ صَغير. «نَظَرَ» وَ«رَأى» وَ«تَأَمَّلَ». ما الفَرْق؟ = A small exercise. “Looked”, “saw” and “contemplated”. What's the difference?
+> (You see without wanting to; looking is wanted) تَرى دونَ أَنْ تُريد، أَمّا النَّظَرُ فَفيهِ إِرادَة. = You see without wanting to, but in looking there's a will. ~ You've carried the thought over from hearing. He puts his pen down. / كُلُّها بِالعَيْن. ~ “All with the eye.” Correct and thin. / «رَأى» أَقْصَر. ~ “The second's shorter.” That's what the engraver would say.
+R: وَ«تَأَمَّل»؟ = And “contemplated”?
+> (There's time in it) في «تَأَمَّلَ» وَقْت. مَنْ يَتَأَمَّلُ لا يَنْظُرُ إِلى السّاعَة. = There's time in “contemplated”. Those who contemplate don't look at the clock. ~ You're explaining a word through what's in it. Now you're doing it as he does. / «تَأَمَّل» أَجْمَل. ~ More beautiful. Why? / «تَأَمَّل» كَلِمَةٌ صَعْبَة. ~ “A difficult word.” So is “yes”, sometimes.
+R: وَأَيَّها تَخْتارُ لِسَميرَةَ في الكُتُب؟ كُنْتُ… أَنْظُرُ إِلَيْها؟ = And which would you choose for Samira among the books? I used to… look at her?
+> (Suggest the third, carefully) «أَتَأَمَّلُها» تَبْدو لي أَدَقّ. = “Contemplate her” seems more precise to me. ~ He says nothing for a while. That word is fifty years old. / «أَراها». ~ “See her.” He saw everybody. She was the only one he… / «أُراقِبُها». ~ “Watch her.” That's a detective!
+R: … هٰذِهِ هِيَ. = … That's the one.
+> (Ask him about a word you've never understood) وَما الفَرْقُ بَيْنَ «اشْتَقْتُ» وَ«حَنَنْتُ»؟ = And what's the difference between “I missed” and “I yearned”? ~ He looks at the clock, twenty to two, and puts the kettle on. / الآنَ أَنام. ~ “Now I'm going to sleep.” Pity. It was just getting good. / كُلُّهُ واحِد. ~ “It's all the same.” Not in this house.
+R: آه. لِهٰذا نَحْتاجُ إِلى شاي. = Ah. For that we need tea.
+t You are Mr Hamdan, calligrapher, one in the morning, tea. You love differences between words that mean nearly the same. Give the learner pairs or threes and have them say what's inside each word. | Name the difference between two words / Say what's “in” a word / Defend your choice / Bring me a pair of words of your own
+
+# c2-08 | هَلْ نُصْبِحُ شَخْصاً آخَرَ في لُغَةٍ أُخْرى؟ | Discuss an abstract idea without losing people | copa
+can Explore a big question with examples, definitions and honest doubt
+scene Half past eleven. The guests have gone, the tea glasses are soaking. Tonight's question is still on the board: “Do we become someone else in another language?”
+V: أَنا بِالفَرَنْسِيَّةِ أَسْرَعُ وَأَقَلُّ صَبْراً. = In French I'm quicker and less patient.
+M: أَنْتِ بِالعَرَبِيَّةِ أَيْضاً قَليلَةُ الصَّبْر. = You're impatient in Arabic too.
+^T: السُّؤالُ هُوَ: ما الَّذي نَعْنيهِ بِكَلِمَةِ «آخَر»؟ = The question is: what do we mean by the word “else”?
+R: آه. هٰذا هُوَ السُّؤالُ الحَقيقِيّ. = Ah. That's the real question.
+T: بِالعَرَبِيَّةِ أَنا أَكْثَرُ أَدَباً. لَيْسَ لِأَنَّني تَغَيَّرْت، بَلْ لِأَنَّ اللُّغَةَ لا تَتْرُكُ لي خِياراً آخَر. = In Arabic I'm more polite. Not because I've changed, but because the language leaves me no other choice.
+I: وَمَنْ يَتَصَرَّفُ بِأَدَبٍ كُلَّ يَوْم… = And someone who behaves politely every day…
+^T: يُصْبِحُ مُؤَدَّباً في النِّهايَة، رُبَّما. لا أَدْري. = becomes polite in the end, perhaps. I don't know.
+R: مِنْ وِجْهَةِ نَظَري، اللُّغَةُ بَيْت. لا تَتَغَيَّرُ أَنْت، بَلْ تَتَغَيَّرُ النَّوافِذ. = From my point of view, a language is a house. You don't change, the windows do.
+V: وَمَنْ يَنْظُرُ مِنَ النّافِذَةِ خَمْسينَ سَنَة؟ = And someone who looks out of a window for fifty years?
+R: … يُصْبِحُ جُزْءاً مِنَ المَنْظَر. = … becomes part of the view.
+C: اِغْسِلوا الكُؤوسَ يا فَلاسِفَة. = Wash the glasses, philosophers.
+? How does Alex go about the question? = By asking what the words mean / By quoting a book / By changing the subject
+? What is Hamdan's picture for a language? = A house with different windows / A river / A mask
++ ما الَّذي نَعْنيهِ بِـ…؟ = What do we mean by…? | Before you quarrel for two hours about two different things.
++ مِنْ وِجْهَةِ نَظَري… = from my point of view… | More elegant than “في رَأْيي”, and there's a window in it.
++ لا أَدْري. = I don't know. | The finer “لا أَعْرِفُ”. In discussions it isn't a defeat but a chair pulled up.
++ خُذْ مَثَلاً… = take, for example… | When three heads are tilting. Go from the cloud down to the kitchen.
++ وَلٰكِنْ أَلا يَعْني ذٰلِكَ أَنَّ…؟ = but doesn't that mean that…? | Drives a thought on without taking it away from its owner.
+! Up and down the ladder | An abstract conversation needs a ladder. At the top: the big words, “اللُّغَة”, “الهُوِيَّة”, “الحُرِّيَّة”. At the bottom: “أَنا بِالعَرَبِيَّةِ أَكْثَرُ أَدَباً”. Nobody can live only at the top, and only at the bottom nobody thinks. “خُذْ مَثَلاً” takes you down, “ما الَّذي نَعْنيهِ بِـ” takes you back up.
+g ما {الَّذي نَعْنيهِ|الَّتي نَعْنيها|نَعْني لَهُ} بِكَلِمَةِ «الوَطَن»؟ = What do we mean by the word “homeland”? | “ما الَّذي”.
+g مِنْ {وِجْهَةِ|جِهَةِ مَنْ|وَجْهِ} نَظَري، الأَمْرُ بَسيط. = From my point of view it's simple. | “وِجْهَةُ نَظَر”: point of view.
+g {خُذْ مَثَلاً|خُذْ مِثْلُ|أَخَذَ مَثَل} كَلِمَةَ «بَيْت». = Take, for example, the word “house”. | “مَثَلاً”: for example.
+s Ask what we mean by the word “success” (نَجاح). = ما الَّذي نَعْنيهِ بِكَلِمَةِ نَجاح / ما الَّذي نَعْنيهِ بِالنَّجاح / ماذا نَعْني بِكَلِمَةِ نَجاح / ماذا نَعْني بِالنَّجاح
+s Say: from my point of view, both answers are correct. = مِنْ وِجْهَةِ نَظَري، كِلْتا الإِجابَتَيْنِ صَحيحَة / مِنْ وِجْهَةِ نَظَري، الإِجابَتانِ صَحيحَتان / مِنْ وِجْهَةِ نَظَري، الجَوابانِ صَحيحان
+R: سُؤالُ اللَّيْلَة: هَلْ يُمْكِنُ لِلإِنْسانِ أَنْ يَكونَ لَهُ وَطَنان؟ = Tonight's question: can a person have two homelands?
+> (First: what do we mean by homeland?) ما الَّذي نَعْنيهِ بِكَلِمَةِ «وَطَن»؟ = What do we mean by the word “homeland”? ~ He leans back, delighted. The night is saved. / نَعَم. ~ “Yes.” And now? It's only ten to twelve. / لا أُحِبُّ السِّياسَة. ~ That isn't politics yet. It's a question.
+R: لِنَقُلْ: المَكانُ الَّذي لا تَحْتاجُ فيهِ إِلى أَنْ تَشْرَحَ نَفْسَك. = Let's say: the place where you don't have to explain yourself.
+> (Take, for example, Yusuf's kitchen) خُذْ مَثَلاً مَطْبَخَ يوسُف. لا أَشْرَحُ فيهِ شَيْئاً. = Take, for example, Yusuf's kitchen. I don't explain anything there. ~ From the cloud into the kitchen. That's how you keep everybody. / إِذَنْ لا وَطَنَ لِأَحَد. ~ Dark. Try it, but then give a reason. / الوَطَنُ مَطْبَخ. ~ Nearly a poem. Yusuf would have it printed.
+R: وَلٰكِنَّكَ في كَنَدا أَيْضاً لا تَشْرَحُ نَفْسَك. = But in Canada you don't explain yourself either.
+> (Doesn't that mean one can have two?) أَلا يَعْني ذٰلِكَ أَنَّ لِلإِنْسانِ أَكْثَرَ مِنْ وَطَن؟ = Doesn't that mean that a person has more than one homeland? ~ His own definition, taken one step further. That's the noblest kind of winning. / فُزْت! ~ “I win!” It isn't dominoes. / كَنَدا بارِدَة. ~ “Canada's cold.” Down the ladder and out of the house.
+R: أَوْ أَنَّهُ لا يَمْلِكُ وَطَناً كامِلاً أَبَداً. = Or that they never have a whole one.
+> (Honest doubt: you don't know. Perhaps both) لا أَدْري. لَعَلَّ الأَمْرَيْنِ صَحيحان. = I don't know. Perhaps both are true. ~ “لَعَلَّ”: a perhaps with hope in it. He nods for a long time. / بَلْ أَنا عَلى حَقّ. ~ “No, I'm right.” It was going so well. / لا أَدْري. تُصْبِحُ عَلى خَيْر. ~ That was a chair. Don't take it away!
+R: … مُنْذُ خَمْسينَ سَنَةً وَأَنا أَبْحَثُ عَنْ هٰذِهِ الجُمْلَة. = … I've been looking for that sentence for fifty years.
+t You are Mr Hamdan late at night. You love big questions and distrust quick answers. You ask for definitions, bring counterexamples and enjoy an honest “I don't know”. | Clarify a term / Bring an example from life / Take my thought one step further / Allow honest doubt
+
+# c2-09 | كَيْفَ أَقولُها لَها؟ | Interpret between two worlds | puente
+can Convey meaning, tone and culture for people who don't share a language
+scene Your mother has come from Toronto. She speaks no Arabic. Salma speaks French but no English. They've decided to like each other, and you're in the middle with a fork full of stuffed courgette.
+C: قُلْ لَها: البَيْتُ بَيْتُها. = Tell her: this house is her house.
+T: تَقولُ أُمّي: شُكْراً، لَنْ نُطيلَ البَقاء. = My mother says: thank you, we won't stay long.
+C: لَنْ تُطيلَ البَقاء؟! أَلَمْ يُعْجِبْها الطَّعام؟ = Not stay long?! Didn't she like the food?
+^T: لا، لا. في بَلَدِها هٰذا مِنْ بابِ الأَدَب. = No, no. Where she comes from that's a matter of politeness.
+C: آه. وَأَنا قُلْتُ «البَيْتُ بَيْتُها» مِنْ بابِ الأَدَبِ أَيْضاً. = Ah. And I said “this house is her house” out of politeness too.
+T: … أَلَيْسَ البَيْتُ بَيْتَها إِذَن؟ = … So the house isn't hers?
+C: بَلى! طَبْعاً! كُلي! لِماذا لا تَأْكُل؟ = It is! Of course! Eat! Why isn't she eating?
+^T: تَقولُ إِنَّها شَبِعَت. وَهِيَ تَعْني ذٰلِكَ حَقّاً. = She says she's full. And she really means it.
+C: لا أَحَدَ يَعْني ذٰلِكَ حَقّاً. = Nobody really means that.
+T: أُمّي تَسْأَلُ كَيْفَ كُنْتُ في البِدايَة. = My mother's asking what I was like at the beginning.
+C: قُلْ لَها: كانَ صامِتاً وَجائِعاً وَشُجاعاً. = Tell her: silent, hungry and brave.
+^T: … لا توجَدُ تَرْجَمَةٌ لِذٰلِك. = … There's no translation for that.
+? What does the mother mean by “we won't stay long”? = She's being polite / The food was bad / She's tired
+? Why does Alex hesitate at the end? = Because it's touching, not because the words are missing / Because the words are too hard / Because Salma speaks too fast
++ مِنْ بابِ الأَدَب = out of politeness | “From the door of politeness”. “مِنْ بابِ المِزاح”: as a joke.
++ ما تَعْنيهِ هُوَ أَنَّ… = what she means is that… | You translate the person and not the sentence.
++ تَرْجَمْتُها حَرْفِيّاً. = I translated it literally. | An admission or an apology.
++ لا مُقابِلَ لَها في لُغَتِنا. = There's no equivalent for it in our language. | And then you explain it anyway.
++ كَيْفَ أَقولُها؟ = How shall I put it? | Buys time and shows respect for the sentence.
+! Who's speaking? | Interpreters say “I” when the other person says “I”. In a family that gets confusing, so you report: “تَقولُ إِنَّها شَبِعَت”. After “قالَ”, “إِنَّ”; the person changes: “أَنا” becomes “إِنَّها”. And sometimes you add half a sentence that nobody said and everybody needs: “وَهِيَ تَعْني ذٰلِكَ حَقّاً”.
+g قالَتْ ذٰلِكَ مِنْ {بابِ|بَيْتِ|نافِذَةِ} الأَدَب. = She said it out of politeness. | “مِنْ بابِ”: by way of.
+g تَقولُ {إِنَّها|أَنَّها|أَنْ} سَعيدَة. = She says she's happy. | After “قالَ”: “إِنَّ”.
+g لا {مُقابِلَ|مُقابَلَةَ|قَبْلَ} لِهٰذِهِ الكَلِمَةِ في لُغَتي. = There's no equivalent for this word in my language. | “مُقابِل”: equivalent. “مُقابَلَة” is an interview.
+s Explain: she said it out of politeness. = قالَتْ ذٰلِكَ مِنْ بابِ الأَدَب / قالَتْهُ مِنْ بابِ الأَدَب / هٰذا مِنْ بابِ الأَدَب
+s Say: what he means is that he's happy. = ما يَعْنيهِ هُوَ أَنَّهُ سَعيد / هُوَ يَعْني أَنَّهُ سَعيد / يَعْني أَنَّهُ سَعيد
+C: أُمُّكَ قالَتْ شَيْئاً عَنِ القَهْوَةِ وَضَحِكَت. ماذا قالَت؟ = Your mother said something about the coffee and laughed. What did she say?
+> (She said it's very strong. As a joke) قالَتْ إِنَّها قَوِيَّةٌ جِدّاً، مِنْ بابِ المِزاح. = She said it's very strong, as a joke. ~ Sentence plus tone. Without the second half there'd have been a war. / قالَتْ إِنَّها سَيِّئَة. ~ Not what she said, and now look at Salma. / لا شَيْء. ~ “Nothing.” And from now on she wonders for three days.
+C: قَوِيَّة؟ القَهْوَةُ الضَّعيفَةُ ماء! قُلْ لَها ذٰلِك. = Strong? Weak coffee is water! Tell her that.
+> (Suggest a softer version) هَلْ أَقولُ لَها إِنَّ القَهْوَةَ هُنا أَقْوى مِنْ عِنْدِنا؟ = Shall I tell her that coffee here is stronger than at ours? ~ An interpreter is also a pillow. / حَسَناً، سَأَقولُ إِنَّها ماء. ~ And your mother thinks she's been called water. / لا أُتَرْجِمُ هٰذا. ~ “I won't translate that.” Strike! Then nobody understands anybody.
+C: … قُلْ ما تُريد. وَقُلْ لَها إِنَّها «نَوَّرَتِ البَيْت». = … Say what you like. And tell her she's “lit up the house”.
+> (No equivalent; explain what it means) لا مُقابِلَ لَها بِالإِنْجْليزِيَّة. سَأَقول: البَيْتُ أَجْمَلُ بِوُجودِك. = There's no equivalent in English. I'll say: the house is lovelier with you in it. ~ Lost: a lamp. Kept: the light. / سَأَقولُ إِنَّها أَشْعَلَتِ الكَهْرَباء. ~ Your mother now looks for the switch. / لَنْ تَفْهَم. ~ She will. Look at her face.
+C: وَماذا تَقولُ الآن؟ لِماذا تَبْكي؟ = And what's she saying now? Why's she crying?
+> (Pass it on, though you're crying as well) تَقولُ إِنَّها كانَتْ تَخافُ أَنْ أَكونَ وَحْدي. = She says she was afraid that I was alone. ~ Your voice shakes. That's part of the translation. / لا تَبْكي، الطَّعامُ حارّ. ~ “She isn't crying, the food's hot.” Everybody sees through that. / تَقولُ شَيْئاً خاصّاً. ~ “Something private.” Then why did she look at Salma?
+C: قُلْ لَها… لا. هٰذِهِ سَأَقولُها أَنا. = Tell her… no. This one I'll say myself.
+t You are Salma. A guest who speaks no Arabic is sitting opposite you, and the learner interprets. You use sayings, exaggerate and are easily offended when a sentence arrives naked. Play only Salma and describe briefly how the guest reacts. | Pass a sentence on with its tone / Explain a custom / Soften something without lying / Translate something that can't be translated
+
+# c2-11 | كانَ يا ما كان | Make up a story for a child who interrupts | pez
+can Improvise a tale, keep its music and let a listener change the plot
+scene Zayna, five, is Abu Samir's granddaughter and waiting for him while he crawls about under the sink. She's finished her soup, her drawing and everyone's patience.
+Y(زَيْنَة): اِحْكِ لي قِصَّة! = Tell me a story!
+T: كانَ يا ما كان، في قَديمِ الزَّمان… = Once upon a time, long, long ago…
+^T: كانَتْ هُناكَ رِسالَةٌ صَغيرَةٌ لا تَعْرِفُ القِراءَة. = there was a little letter who couldn't read.
+Y(زَيْنَة): الرَّسائِلُ لا تَقْرَأ! = Letters don't read!
+T: بِالضَّبْط! وَلِهٰذا لَمْ تَعْرِفْ إِلى أَيْنَ تَذْهَب. = Exactly! And that's why she didn't know where to go.
+Y(زَيْنَة): وَهَلْ كانَ مَعَها قِطّ؟ = And did she have a cat with her?
+^T: … طَبْعاً. قِطٌّ اسْمُهُ طابَع. = … Of course. A cat called Stamp.
+Y(زَيْنَة): وَكانَ يَطير! = And he could fly!
+T: كانَ يَطير، وَلٰكِنْ إِلى الخَلْفِ فَقَط. = He could fly, but only backwards.
+Y(زَيْنَة): ها ها! وَبَعْدَ ذٰلِك؟ = Ha ha! And then?
+^T: سارَتِ الرِّسالَة، وَسارَت، وَسارَت، حَتّى وَصَلَتْ إِلى بابٍ أَزْرَق. = The letter walked, and walked, and walked, until she came to a blue door.
+Y(زَيْنَة): هٰذا بابُنا! = That's our door!
+T: وَتوتَة توتَة، خَلَصَتِ الحَدّوتَة. = And that's the end of the story.
+Y(زَيْنَة): لا! لَمْ تَنْتَهِ! مَنْ فَتَحَ الباب؟ = No! It hasn't ended! Who opened the door?
+? What's special about the cat? = He can only fly backwards / He can read / He's blue
+? What does Alex do when Zayna interrupts? = Builds her ideas into the story / Asks her to be quiet / Starts again
++ كانَ يا ما كان، في قَديمِ الزَّمان… = Once upon a time… | Say it more slowly than anything else today.
++ وَسارَت، وَسارَت، وَسارَت… = and she walked and walked and walked… | Three times. Tales are measured in threes.
++ وَفَجْأَة… = and suddenly… | You know that one from B1. For children, open your eyes wide with it.
++ وَماذا تَظُنّينَ أَنَّهُ فَعَل؟ = And what do you think he did? | When you've run out of ideas. To a boy: “تَظُنُّ”.
++ وَعاشوا في سَعادَةٍ وَهَناء. = And they lived happily ever after. | “In happiness and joy”. The rhyming Egyptian end is “توتَة توتَة”.
+! The music of tales | Tales put the verb first and repeat it: “سارَت، وَسارَت، وَسارَت”. They use “وَ” where grown-ups look for connectors. They call things by one adjective: “رِسالَةٌ صَغيرَة”. And they never say no to a child. The answer to “and he could fly!” is: “yes, but only backwards”.
+g كانَ يا ما {كان|كانَت|يَكون}، في قَديمِ الزَّمان… = Once upon a time, long ago… | A fixed formula.
+g سارَ وَسارَ {حَتّى|لِأَنَّهُ|كَأَنَّهُ} وَصَلَ إِلى البَحْر. = He walked and walked until he came to the sea. | “حَتّى”: until.
+g وَعاشوا في سَعادَةٍ {وَهَناء|وَغِناء|وَماء}. = And they lived happily ever after. | “هَناء”: joy. “غِناء” is singing, “ماء” water.
+s Begin a tale with a king who couldn't sleep. = كانَ يا ما كان، كانَ هُناكَ مَلِكٌ لا يَسْتَطيعُ أَنْ يَنام / كانَ يا ما كان، في قَديمِ الزَّمان، مَلِكٌ لا يَسْتَطيعُ أَنْ يَنام / كانَ يا ما كان، مَلِكٌ لا يَسْتَطيعُ النَّوْم / كانَ يا ما كان، كانَ هُناكَ مَلِكٌ لا يَنام
+s Ask a little girl what she thinks happened. = وَماذا تَظُنّينَ أَنَّهُ حَدَث / ماذا تَظُنّينَ أَنَّهُ حَدَث / وَماذا حَدَثَ في رَأْيِك / ماذا حَدَثَ في رَأْيِك
+Y(زَيْنَة): قِصَّةٌ أُخْرى! عَنْ تِمْساح! = Another story! About a crocodile!
+> (Begin properly, with a crocodile who's afraid of water) كانَ يا ما كان، تِمْساحٌ يَخافُ مِنَ الماء. = Once upon a time there was a crocodile who was afraid of water. ~ She slides closer. One sentence and he's in the room. / لا أَعْرِفُ تَماسيح. ~ “I don't know any crocodiles.” Neither does she. That's the point. / التِّمْساحُ حَيَوانٌ زاحِف. ~ “A crocodile is a reptile.” She's looking for the door.
+Y(زَيْنَة): التَّماسيحُ لا تَخافُ مِنَ الماء! = Crocodiles aren't afraid of water!
+> (Exactly! That's why the others laughed at him) بِالضَّبْط! وَلِهٰذا ضَحِكَ عَلَيْهِ الجَميع. = Exactly! And that's why everybody laughed at him. ~ She's right, and the story has a problem. Thank you, Zayna. / أَنْتِ عَلى حَقّ. كانَ سَمَكَة. ~ “You're right. It was a fish.” And there goes the crocodile. / لا تُقاطِعيني. ~ “Don't interrupt me.” But she's your co-author!
+Y(زَيْنَة): وَلٰكِنْ كانَ عِنْدَهُ حِذاءٌ أَحْمَر! = But he had red boots!
+> (Yes, but only one) نَعَم، وَلٰكِنْ حِذاءٌ واحِدٌ فَقَط. = Yes, but only one. ~ “Yes, but”: the engine of all tales. You know about single shoes. / لا، التَّماسيحُ لا تَلْبَسُ أَحْذِيَة. ~ Says who? / نَعَم. ~ “Yes.” Build on it!
+Y(زَيْنَة): وَأَيْنَ الثّاني؟ = And where's the other one?
+> (Hand it to her: what does she think?) في شَجَرَة! وَمَنْ أَنْزَلَهُ، في رَأْيِك؟ = In a tree! And who do you think got it down? ~ Now she's telling. You lean back. Professional. / لا أَدْري. ~ In philosophy that was a chair. Here it's a hole. / اِنْتَهَتِ القِصَّة. ~ “The end.” With one boot in a tree? Never.
+Y(زَيْنَة): … القِطُّ طابَع! لِأَنَّهُ يَطيرُ إِلى الخَلْف! = … Stamp the cat! Because he flies backwards!
+t You are Zayna, five, wide awake. You want a story and interrupt it all the time with questions and wild ideas. If the learner takes up your ideas you're delighted. If they say no, you get bored. | Start with the formula / Build in my idea / Ask me what happens next / Find an ending I accept
+
+# c2-10 | هَلْ مِنْ أَحَدٍ هُنا؟ | This time, you look up from the letters | llave
+can Welcome a beginner: simplify, encourage and pass it on
+scene Five in the afternoon. Salma's at the market. You're sitting in the studio sorting letters. Steps on the stairs, slow, seven of them. There's somebody at the blue door with a suitcase and an address on a piece of paper.
+X(رين): … مَرْحَباً. أَنا… رين. = … Hello. I'm… Ren.
+^T: أَهْلاً وَسَهْلاً يا رين. تَفَضَّل. = Welcome, Ren. Come in.
+X(رين): أَنا… غُرْفَة؟ سَلْمى؟ = I… room? Salma?
+T: نَعَم، الغُرْفَةُ هُنا. سَلْمى في السّوق. اِجْلِس. = Yes, the room's here. Salma's at the market. Sit down.
+X(رين): آسِف. عَرَبِيَّتي… صَغيرَة. = Sorry. My Arabic… small.
+^T: عَرَبِيَّتُكَ جَيِّدَة. أَنا أَيْضاً بَدَأْتُ هٰكَذا. = Your Arabic's good. I started like that too.
+X(رين): أَنْتَ؟ = You?
+T: كُنْتُ أَعْرِفُ عِشْرينَ كَلِمَة. شاي؟ = I knew twenty words. Tea?
+X(رين): نَعَم! شاي. هٰذِهِ… كَلِمَةٌ واحِدَة. = Yes! Tea. That's… one word.
+^T: وَالآنَ تِسْعَ عَشْرَةَ أُخْرى. بِسُكَّر؟ = And now nineteen more. With sugar?
+X(رين): بِدون… بِدونِ سُكَّر، مِنْ فَضْلِك. = Without… without sugar, please.
+T: … هٰذِهِ جُمْلَةٌ كامِلَة. = … That's a whole sentence.
+? How does Alex help Ren? = Short sentences, praise, tea / By speaking English / By correcting every mistake
+? What does Alex remember? = Having started with twenty words / The first letter / The key
++ خُذْ وَقْتَك. = Take your time. | Somebody once said it to you. Pass it on.
++ أَنا أَيْضاً بَدَأْتُ هٰكَذا. = I started like that too. | The most useful sentence a learner can hear.
++ تَقْصِدُ…؟ = You mean…? | Offer the right word as a question and not as a correction.
++ هَلْ أُعيد؟ = Shall I say it again? | Before the other person has to ask.
++ سَتَتَعَوَّد. = You'll get used to it. | To the stairs, the garlic and the verbs.
+! The art of simple | Speaking simply isn't baby talk. Short sentences, whole ones. One question at a time, and a yes/no question first: “شاي؟”. Repeat what they say, correctly, as if it were your own idea: “غُرْفَة؟”, “نَعَم، الغُرْفَةُ هُنا”. You know that trick. It was done to you for four years.
+g عَرَبِيَّتي صَغيرَة. {تَقْصِدُ|تَنْقُصُ|تَقولُ لَكَ}: قَليلَة؟ = My Arabic is small. You mean: only a little? | “تَقْصِدُ”: you mean.
+g لا تَقْلَق، {سَتَتَعَوَّدُ|تَعَوَّدْتَ أَمْسِ|لَنْ تَتَعَوَّدَ}. = Don't worry, you'll get used to it. | “سَـ”: will.
+g أَنا أَيْضاً {بَدَأْتُ|أَبْدَأُ أَمْسِ|بَدَأَ} هٰكَذا. = I started like that too. | I started: “بَدَأْتُ”.
+s Tell him to take his time and that you started like that too. = خُذْ وَقْتَك. أَنا أَيْضاً بَدَأْتُ هٰكَذا / خُذْ وَقْتَك، أَنا أَيْضاً بَدَأْتُ هٰكَذا / خُذْ وَقْتَك، فَأَنا أَيْضاً بَدَأْتُ هٰكَذا
+s Ask whether you should say it again, more slowly. = هَلْ أُعيدُ بِبُطْء / هَلْ أُعيدُها بِبُطْء / هَلْ أُعيدُ ذٰلِكَ بِبُطْء / هَلْ أُعيدُ بِبُطْءٍ أَكْثَر
+X(رين): أَنا… جاءَ أَمْس. مِنَ اليابان. = I… he came yesterday. From Japan.
+> (Repeat it correctly, as if it were your idea) آه، جِئْتَ أَمْسِ مِنَ اليابان! أَهْلاً بِك. = Ah, you came yesterday from Japan! Welcome. ~ “جِئْتَ”, slipped in like sugar. He's got it, and he hasn't lost face. / خَطَأ! نَقول «جِئْتُ». ~ Correct. And he won't open his mouth again before Friday. / حَقّاً؟ بِالفِعْل؟ يا لَلْمُفاجَأَةِ السّارَّة! ~ Far too many words. He's smiling the smile you used to smile.
+X(رين): نَعَم. جِئْتُ أَمْس. البَيْت… جَميل. الدَّرَج… لا جَميل. = Yes. I came yesterday. The house… beautiful. The steps… not beautiful.
+> (Laugh: a hundred and three. He'll get used to them) مِئَةٌ وَثَلاثُ دَرَجات! سَتَتَعَوَّد. = A hundred and three steps! You'll get used to it. ~ Short, funny, true. / الدَّرَجُ أَثَرٌ تاريخِيٌّ ذو قيمَةٍ مِعْمارِيَّة. ~ “A historic monument of architectural value.” To him? Today? / «لَيْسَ جَميلاً»، لا «لا جَميل». ~ Later. In week three.
+X(رين): أَنا خائِفٌ قَليلاً. الكُلُّ يَتَكَلَّمُ… بِسُرْعَة. = I'm a little scared. Everybody talks… fast.
+> (You started like that too. And at the table here they speak slowly) أَنا أَيْضاً بَدَأْتُ هٰكَذا. هُنا، عَلى المائِدَة، نَتَكَلَّمُ بِبُطْء. = I started like that too. Here, at the table, we speak slowly. ~ And from today that's true, because you'll see to it. / لا تَخَف! ~ “Don't be scared!” It didn't help you either. / نَعَم، العَرَبِيَّةُ صَعْبَةٌ جِدّاً. ~ “Yes, Arabic's very hard.” Thanks a lot.
+X(رين): ماذا… ماذا أَفْعَلُ الآن؟ = What… what do I do now?
+> (First, drink tea. Then give him the key) أَوَّلاً، اِشْرَبِ الشّاي. وَهٰذا مِفْتاحُك. = First, drink the tea. And this is your key. ~ Yellow, with a scratch. You know every tooth of it. / أَوَّلاً، اِفْتَحِ الرَّسائِل. ~ Salma would. But let him sit down first! / لا أَعْرِف. ~ “I don't know.” But you do. That's exactly what's new.
+X(رين): شُكْراً. … «مِفْتاح». كَلِمَةٌ جَديدَة. = Thank you. … “Key.” A new word.
+t You are Ren, just arrived from Osaka, with about twenty words of Arabic. You make mistakes, search for words and are nervous. If the learner speaks simply and kindly, you dare to say more. If they talk too fast or correct you harshly, you go quiet. | Make me welcome in simple words / Repeat my mistakes correctly without lecturing / Ask me easy questions / Give me courage and one new word
+
+# c2-12 | كَلِماتٌ صَغيرَة | Hear what the smallest words really say | cafe
+can Use and decode the little words that carry the feeling
+scene Ren has a notebook with words the dictionary explains and doesn't explain: “يا”, “قَدْ”, “طَيِّب”, “هَيّا”, “لَيْتَ”, “لَعَلَّ”. He reads them out like a doctor reading symptoms.
+X(رين): «طَيِّب». القاموسُ يَقول: لَذيذ. = “Tayyib.” The dictionary says: tasty.
+^T: لِلطَّعام، نَعَم. وَفي بِدايَةِ الجُمْلَةِ تَعْني: حَسَناً، لِنُكْمِل. = For food, yes. And at the beginning of a sentence it means: all right, let's go on.
+M: طَيِّب، مَنْ يُساعِدُني؟ = Tayyib, who's going to help me?
+X(رين): … هَلْ هُوَ لَذيذٌ أَمْ يُريدُ أَنْ نُكْمِل؟ = … Is he tasty or does he want us to go on?
+^T: كِلاهُما. = Both.
+X(رين): وَ«لَيْتَ» وَ«لَعَلَّ»؟ كِلاهُما «رُبَّما»؟ = And “layta” and “la‘alla”? Are both “maybe”?
+R: لا يا بُنَيّ! «لَعَلَّ» لِما قَدْ يَحْدُث، وَ«لَيْتَ» لِما لَنْ يَحْدُث. = No, my son! “La‘alla” is for what may happen, and “layta” is for what won't.
+X(رين): مَثَلاً؟ = For example?
+R: لَعَلَّ سَميرَةَ سَمِعَتْني. لَيْتَ الشَّبابَ يَعودُ يَوْماً. = Perhaps Samira heard me. If only youth would come back one day.
+^T: … بَيْنَ الكَلِمَتَيْنِ خَمْسونَ سَنَة. = … There are fifty years between those two words.
+C: هَيّا، يا أَوْلاد. الشّايُ يَبْرُد. = Come on, children. The tea's getting cold.
+X(رين): «هَيّا»… هٰذِهِ فَهِمْتُها. = “Hayya”… that one I understood.
+? What's the difference between Hamdan's two words? = One hopes, the other knows it won't happen / One is polite / There isn't any
+? What does Yusuf's word do at the start of the sentence? = It moves things on / It praises the food / It asks a question
++ طَيِّب… = all right, well… | Closes one thing and opens the next.
++ هَيّا! = Come on! Let's go! | For children, friends and yourself on Monday mornings.
++ لَعَلَّ… = perhaps, hopefully… | “لَعَلَّهُ يَأْتي”, perhaps he'll come. There's hope in it.
++ لَيْتَ… = if only… | “لَيْتَني أَعْرِفُ”, if only I knew. The door is shut, and you're knocking anyway.
++ يا سَلام! = How wonderful! | Said slowly it's admiration. Said quickly it's: oh, really?
+! Small words, big sisters | “إِنَّ”, “أَنَّ”, “لٰكِنَّ”, “كَأَنَّ”, “لَيْتَ” and “لَعَلَّ” are called the sisters of “إِنَّ”. They all take the person straight away: “إِنَّني”, “لٰكِنَّها”, “كَأَنَّكَ”, “لَيْتَنا”, “لَعَلَّهُ”. Six sisters, six tempers: certain, that, but, as if, if only, perhaps. You've known them all for a long time. Now you've met the family.
+g {لَيْتَني|لَعَلَّني|كَأَنَّني} كُنْتُ طائِراً! = If only I were a bird! | It won't happen: “لَيْتَ”.
+g {لَعَلَّهُ|لَيْتَهُ لا|لِأَنَّهُ لَمْ} يَأْتي غَداً، فَقَدْ وَعَدَني. = Perhaps he'll come tomorrow, because he promised me. | Hope with a reason: “لَعَلَّ”.
+g {هَيّا|لَيْتَ|كَأَنَّ}، تَأَخَّرْنا! = Come on, we're late! | “هَيّا”: let's go.
+s Say: if only you knew the answer. = لَيْتَني أَعْرِفُ الجَواب / يا لَيْتَني أَعْرِفُ الجَواب / لَيْتَني أَعْرِفُ الإِجابَة
+s Say hopefully: perhaps she heard us. = لَعَلَّها سَمِعَتْنا / لَعَلَّها قَدْ سَمِعَتْنا / لَعَلَّها تَسْمَعُنا
+X(رين): سُؤال: سَلْمى قالَتْ «يا سَلام» عِنْدَما كَسَرْتُ الصَّحْن. هَلْ كانَتْ سَعيدَة؟ = Question: Salma said “ya salaam” when I broke the plate. Was she happy?
+> (Kindly: that depends on the melody. Quick means: well, great) لا… عِنْدَما تَقولُها بِسُرْعَة، فَهِيَ تَسْخَرُ قَليلاً. = No… when she says it quickly, she's being a bit ironic. ~ A lesson no dictionary gives. He writes: “quick = broken”. / نَعَم، سَعيدَةٌ جِدّاً. ~ And tomorrow he'll break another one to please her. / «سَلام» تَعْني السَّلام. ~ “It means peace.” Correct and no use at all.
+X(رين): آه. وَمَتى أَقول «هَيّا»؟ = Ah. And when do I say “hayya”?
+> (When you want to start or leave with others) عِنْدَما تُريدُ أَنْ نَبْدَأَ أَوْ نَذْهَبَ مَعاً. = When you want us to start or leave together. ~ A whole word in one little scene. / في كُلِّ وَقْت. ~ “All the time.” At a funeral? / لا تَقُلْها. ~ “Don't say it.” Why not?
+X(رين): وَما الفَرْقُ بَيْنَ «لَيْتَ» وَ«لَعَلَّ»؟ مَرَّةً أُخْرى؟ = And what's the difference between “layta” and “la‘alla”? Once more?
+> (Give an example of each from his life) لَعَلَّكَ تَبْقى مَعَنا. وَلَيْتَ الدَّرَجَ أَقْصَر! = Perhaps you'll stay with us. And if only the steps were shorter! ~ A hope, a sigh, and he's understood both of them. / هُما الشَّيْءُ نَفْسُه. ~ Mr Hamdan is standing right behind you. / اِسْأَلْ حَمْدان. ~ He has. That's why he's asking you.
+X(رين): … لَعَلَّني أَبْقى. = … Perhaps I'll stay.
+> (One little word is enough) يا سَلام! = How wonderful! ~ Slowly. All the way through. This time nobody's broken anything. / طَيِّب. ~ “Well then.” He's just told you something big. / لَيْتَكَ تَبْقى. ~ “If only you'd stay.” That's the shut door! He wants to stay.
+X(رين): … هٰذِهِ كانَتْ بَطيئَة. هٰذِهِ سَعيدَة. = … That one was slow. That one's happy.
+t You are Ren, learning Arabic for three months and fascinated by the small words nobody can explain to you. Ask the learner for examples, misunderstand something charmingly and try the words out. | Explain a small word with a scene / Show me the difference between two of them / Tell me about the tone / Let me try and react to it
+
+# c2-cp | الرَّدّ | The answer | sobre
+can play with irony and humour / mediate, console and toast / move between accents and registers / find the exact word / welcome someone else into the language
+scene Thursday, nine in the evening. The new station's first broadcast: new cables, the old door. On the roof sit all those who have become family: Yusuf, Layla, Maryam with two ouds, Abu Samir, Karim, Nazik, Ren with his notebook. Below, in the studio, Salma has the headphones on. A line is blinking. It has been blinking since the music began. Listen first.
+C: مَساءَ الخَيْر. هُنا إِذاعَةُ الياسَمين. هُنا مَنْ يُنْصِتُ إِلَيْكُم. = Good evening. This is Radio Jasmine. Here is someone who hearkens to you.
+M: لِلتّاريخ: الكُنافَةُ جاهِزَة. = For the record: the kunafa's ready.
+C: شُكْراً يا يوسُف، عَلى هٰذا الخَبَرِ العاجِل. = Thank you, Yusuf, for that breaking news.
+T: عِنْدَنا اتِّصال. مِنْ بَغْداد. = We have a call. From Baghdad.
+C: … مَعَكِ الهَواءُ يا سَيِّدَتي. = … You're on air, ma'am.
+Y(سَميرَة): مَساءَ الخَيْر. سَمِعْتُ رِسالَةً، قَبْلَ شَهْر. أَرْسَلَتْها لي حَفيدَتي. = Good evening. I heard a letter a month ago. My granddaughter sent it to me.
+R: … هٰذا الصَّوْت. = … That voice.
+Y(سَميرَة): كانَ فيها خَطَأٌ إِمْلائِيّ. أَسْمَعُهُ حَتّى في الرّاديو. = There was a spelling mistake in it. I can hear it even on the radio.
+R: … ما زِلْتِ لا تَشْتَرينَ الكُتُب؟ = … Do you still not buy the books?
+Y(سَميرَة): بَلى. اِشْتَرَيْتُها كُلَّها، بَعْدَ أَنْ سافَرْت. كانَ خَطُّكَ فيها. = I do. I bought them all after you left. Your handwriting was in them.
+T: … أَنْتُما عَلى الهَواء. = … You two are on air.
+R: يا بُنَيّ، نَحْنُ عَلى الهَواءِ مُنْذُ خَمْسينَ سَنَة. = My son, we've been on air for fifty years.
+C: طَيِّب. موسيقى يا مَرْيَم. وَأَغْلِقوا البابَ بِهُدوء. = Tayyib. Music, Maryam. And close the door quietly.
+? Who's calling? = Samira, from Baghdad / The ministry / Nada
+? How had she kept Hamdan's words? = By buying the books he'd written in / By writing him a letter / On a tape
+? Why does Salma ask for music? = To leave the two of them alone / Because the line's bad / Because the programme's over
+C: … هَلْ أَغْلَقْتُمُ المايْكروفون؟ أَنا لا أَبْكي، إِنَّهُ الغُبار. = … Have you closed the microphone? I'm not crying, it's the dust.
+> (Dryly, tenderly: of course. German dust) طَبْعاً. غُبارٌ أَلْمانِيّ. = Of course. German dust. ~ Irony as a handkerchief. She takes it. / أَنْتِ تَبْكين. ~ “You're crying.” Everybody can see that. Nobody says it. / لا يوجَدُ غُبار. ~ “There isn't any dust.” Oh, Alex.
+C: أَرْبَعونَ سَنَةً وَأَنا أَقْرَأُ رَسائِلَ لَمْ تَصِل. وَهٰذِهِ وَصَلَت. = For forty years I've been reading letters that never arrived. And this one did.
+> (They all did; what they needed was somebody to hearken) لَعَلَّها كُلَّها وَصَلَت. كانَ يَكْفي أَنْ يُنْصِتَ أَحَد. = Perhaps they all did. It was enough for somebody to hearken. ~ “لَعَلَّ”, “يُنْصِتُ”: the exact words at the exact time. She'll have that written under the plate. / لا، واحِدَةٌ فَقَط. ~ Correct, statistically. / لَيْتَها وَصَلَت. ~ “If only it had arrived.” But it has!
+C: اِصْعَد إِلى السَّطْح. رينُ وَحْدَهُ بَيْنَ كُلِّ هٰؤُلاءِ المُتَكَلِّمين. = Go up to the roof. Ren's alone among all those talkers.
+> (You'll go and translate them into slow Arabic) سَأُتَرْجِمُهُمْ لَهُ: مِنَ العَرَبِيَّةِ إِلى العَرَبِيَّة. = I'll translate them for him: from Arabic into Arabic. ~ Four dialects, three proverbs and Yusuf. Somebody's got to do it. / سَيَتَعَوَّد. ~ He will. But quicker with you. / هُوَ يَتَكَلَّمُ جَيِّداً. ~ He speaks well, yes. Tonight he needs somebody who listens.
+C: وَأَنْت؟ هَلْ سَتُسافِرُ يَوْماً؟ = And you? Will you leave one day?
+> (Whatever happens, this house is your house) مَهْما حَدَث، فَالبَيْتُ بَيْتي. = Whatever happens, this house is my house. ~ She said it to you on the first evening, out of politeness. It has been true for a long time. / لا أَدْري. ~ Honest. And under it lies the other sentence. Say it. / غَداً في الثّامِنَة. ~ “Tomorrow at eight.” She drops the headphones.
+C: … إِذَنْ لا تَنْسَ أَنْ تُطْفِئَ الضَّوْءَ الأَحْمَر. = … Then don't forget to switch off the red light.
+t You are Salma, late on the evening of the first broadcast, tired and happy. The learner arrived years ago with twenty words. You talk about the evening, about Hamdan and Samira, about what comes next. You tease in order not to become sentimental, and in the end you do. | Joke with me / Say something true about tonight / Tell me what this house has become for you / Raise your glass of tea to something
