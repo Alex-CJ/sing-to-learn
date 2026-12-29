@@ -75,7 +75,7 @@ const LANGS = {
     light: ['a1', 'b1'], keys: ['ضصثقفغعهخحجد', 'شسيبلاتنمكط', 'ئءؤرىةوزظذ', 'أإآ'], best: 'dalla',
     fine: 'This is formal Modern Standard Arabic, the Arabic of news, books and speeches, understood in every Arab country. At home people speak dialects, which this course doesn’t teach. Voices are synthetic. The characters and their house are invented.',
     guess: 'Know some Arabic already?',
-    party: ['#4a2a7a', '#e2b33c', '#fffdf8', '#c4486a', '#5fb0a5'], drop: /^$/, loose: true, marks: ['Short vowels (بَيْت)', 'English spelling of the sounds (bayt)'], lat: t => arabicSounds(t),
+    party: ['#4a2a7a', '#e2b33c', '#fffdf8', '#c4486a', '#5fb0a5'], drop: /^$/, loose: true, marks: ['Short vowels (بَيْت)', 'English spelling of the sounds (bayt)'], lat: t => arabicSounds(t).replace(/alīks/g, 'Alex'),
     abc: { n: 8, link: 'Alphabet', hint: 'Can’t read Arabic script yet?', go: 'Start with the alphabet', glyph: 'أب', title: 'New to Arabic script? Read it first' },
     board: { name: 'Arabic keyboard', tip: 'You never need to type the small vowel marks.', space: 'مسافة', marks: ['،', '.', '؟'], from: t => t },
     eg: { pairs: 'قَلْب or كَلْب?', endings: 'أَكْتُبُ، تَكْتُبُ، كَتَبْتُ', glyph: 'ـي ـها', lead: 'In Arabic the front of a verb, its end, or both say who’s doing it, and “my”, “her” and “it” are little endings too.' },

@@ -317,7 +317,7 @@ details .moves li{grid-template-columns:56px minmax(0,1fr) auto}
 #pick2 .lab em{font-style:normal;font-weight:700;color:#231621;background:#ffd23f;border-radius:99px;padding:9px 20px;justify-self:center;margin-top:14px}
 
 /* Extra help inside lessons */
-.lat{display:none;font-style:normal;font-size:15.5px;line-height:1.4;color:var(--soft);font-weight:500}
+.lat{display:none;font:500 15.5px/1.4 Figtree,Geologica,system-ui,sans-serif;font-style:normal;color:var(--soft);direction:ltr;unicode-bidi:isolate}
 .lat-on .lat{display:block}
 .opt .lat{font-weight:500}
 .moves .lat{margin:1px 0 2px}
