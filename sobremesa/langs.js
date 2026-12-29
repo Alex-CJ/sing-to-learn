@@ -102,7 +102,7 @@ const LANGS = {
     at: (t, z) => ['', 'هو ', 'هي ', 'إنه ', 'إنها '].map((p, i) => i ? p + z : `${t} ${z}.`),
   },
   zh: {
-    soon: true, name: 'Mandarin', own: '中文', locale: 'zh-CN', persona: 'standard Mandarin as spoken in everyday life in mainland China',
+    name: 'Mandarin', own: '中文', locale: 'zh-CN', persona: 'standard Mandarin as spoken in everyday life in mainland China',
     head: 'Learn Mandarin one conversation at a time',
     pitch: 'You rent a room above a teahouse on the Grand Canal in Hangzhou. Seventy-two lessons later you’re giving the toast.',
     pick: 'A room above Chen Ayi’s teahouse in Hangzhou. Standard Mandarin, simplified characters with pinyin',

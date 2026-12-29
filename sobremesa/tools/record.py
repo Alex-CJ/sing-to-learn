@@ -27,6 +27,7 @@ def spoken(t, name, lang):
     if lang == 'fr': t = re.sub(r"\b(M|Mme)(?:\.|\b) (?=[A-ZÉ])", lambda m: {'M': 'Monsieur ', 'Mme': 'Madame '}[m[1]], t.replace('____', '...').replace("’", "'"))
     if lang == 'ar': t = SIGNS.get(t, t).replace('scarf', 'سْكارْف').replace(':', '،').replace('؛', '،')
     if lang == 'pt': t = re.sub(r'\bT1\b', 'tê um', re.sub(r'\d+', lambda m: NUMBERS.get(m[0], m[0]), t)).replace("I'm fine", 'aime faine').replace("I'll be right back", 'aile bi raite béque').replace('scarf', 'scarfe').replace('Exma.', 'Excelentíssima').replace('Exmos.', 'Excelentíssimos').replace('ALEX', 'Alex').replace('é o M.', 'é o éme.').replace('Senha C ', 'Senha cê ').replace('B cento', 'Bê cento').replace('D, E, G, R, A, U', 'dê, é, guê, erre, á, u').replace('NOSSO', 'nosso')
+    if lang == 'zh' and not re.search(r'\w', t): return '嗯。'  # a line that is only ……
     if lang == 'zh': return re.sub(r'[“”"‘’]', '', t.replace('nǎo', '脑')).replace(' / ', '，').replace('…', '，' if t.strip()[-1:] != '…' else '。').replace('——', '，').replace('—', '，').strip()
     if lang != 'es': return re.sub(r'\s+([,.])', r'\1', re.sub(r'["“”«»]', '', t).replace('…', '...').replace('—', ',')).strip(' ,')
     for a, b in {'Moreau': 'Moró', 'M, O, R, E, A, U': 'eme, o, erre, e, a, u', 'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican',

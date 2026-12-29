@@ -19,7 +19,7 @@ Every lesson runs the same way: a voiced scene, two questions about it, five phr
 - `tools/record.py ru 0 1` records the voices and transcribes the clips to check them. `tools/voices.py` says which voices each language uses: Supertonic 3, or for Portuguese and Mandarin two Kokoro models (Apache 2.0). It only records lines that are new or changed.
 - `langs.js` is everything that differs between languages: names, prompts, keyboards, pronunciation. `art.js` and `art-ru.js` are the pictures and tablecloths. `app.js`, `app.css` and `index.html` are the site. There is no bundler.
 
-After editing Russian lines run `stress.py`, `record.py`, then `build.py` and `words.py`. For Spanish, skip `stress.py`.
+After editing Russian lines run `stress.py`, `record.py`, `shrink.py ru`, then `build.py` and `words.py`. For the other languages, skip `stress.py`. `shrink.py` makes new recordings small enough that all six languages fit in one artifact; it leaves recordings it has already done alone.
 
 ## Arabic and Mandarin
 

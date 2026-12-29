@@ -1823,9 +1823,9 @@ async function route() {
   if (x = k.match(/^choices-([abc][12]b?)$/)) return playChoice(x[1]);
   if (x = k.match(/^memory-([abc][12]-\d\d)$/)) return open(x[1], 'memory');
   if (x = k.match(/^rounds-([abc][12]-\d\d)$/)) return rounds(x[1]);
-  if (x = k.match(/^sounds-([a-z]+)$/)) return earRound(x[1]);
+  if (x = k.match(/^sounds-([a-z\d]+)$/)) return earRound(x[1]);
   if (x = k.match(/^learn-([a-z]+)$/)) return learnWords(x[1]);
-  if (x = k.match(/^endings-([a-z]+)$/)) return endingRound(x[1]);
+  if (x = k.match(/^endings-([a-z\d]+)$/)) return endingRound(x[1]);
   if (x = k.match(/^letter-([abc][12]b?)$/)) return letter(x[1]);
   if (x = k.match(/^story-([a-z]+)$/)) return story(x[1]);
   if (x = k.match(/^case-([a-z]+)$/)) return caseFile(x[1]);
