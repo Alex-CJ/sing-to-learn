@@ -15,7 +15,7 @@
 [lang=ru]{--display:"Vollkorn",Georgia,serif}
 [lang=fr],[lang=pt]{--display:"Shrikhand",Georgia,serif}
 /* Chinese is stored with spaces between its words, so that they can be tapped and shuffled. This font draws a space with no width. */
-@font-face{font-family:"Nospace";src:url(nospace.woff2) format("woff2");unicode-range:U+20}
+@font-face{font-family:"Nospace";src:url(nospace.woff2) format("woff2");font-weight:100 900;unicode-range:U+20}
 [lang=zh]{--display:"Nospace","Noto Serif SC","Songti SC","SimSun",serif;font-family:"Nospace","Figtree","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.6;letter-spacing:.01em;font-style:normal}
 /* Arabic runs from right to left inside pages that run from left to right, needs taller lines for its vowel marks and larger letters for the same reading size. */
 [lang=ar]{--display:"Aref Ruqaa","Noto Naskh Arabic",serif;direction:rtl;unicode-bidi:isolate;font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",serif;line-height:1.85;letter-spacing:0}

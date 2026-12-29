@@ -207,9 +207,13 @@ def arabic(words, base):
     from arabic import explain
     return explain(words, base)
 
+def mandarin(words, base):
+    from chinese import explain
+    return explain(words, base)
+
 if __name__ == '__main__':
     lang = sys.argv[1]; base, own = read(lang); words = forms(lang)
-    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french', 'pt': 'portuguese', 'ar': 'arabic'}[lang]](words, base)
+    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french', 'pt': 'portuguese', 'ar': 'arabic', 'zh': 'mandarin'}[lang]](words, base)
     have = set(words) | {bare(w) for w in words}
     for w, g in own.items():
         if w in have: out[w] = g if g[1] else g[:1]

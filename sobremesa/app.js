@@ -378,7 +378,7 @@ async function phrases() {
 
 /* The tip from every lesson, gathered into one short grammar book. */
 async function grammar() {
-  const at = run, p = page('grammar', `<h1>Grammar</h1><p class="lead">One idea from each lesson, in the order you meet them. To practise the patterns themselves, open <a href="#${LANG}/endings">Endings</a>.</p><div class="find"><input type="search" id="q" placeholder="Search the notes" aria-label="Search the grammar notes"></div><div id="out"><p class="loading">Fetching the notes…</p></div>`);
+  const at = run, p = page('grammar', `<h1>Grammar</h1><p class="lead">One idea from each lesson, in the order you meet them. To practise the patterns themselves, open <a href="#${LANG}/endings">${X.eg.name || 'Endings'}</a>.</p><div class="find"><input type="search" id="q" placeholder="Search the notes" aria-label="Search the grammar notes"></div><div id="out"><p class="loading">Fetching the notes…</p></div>`);
   let all; try { all = await wholeCourse(); } catch { return offline(); }
   if (at !== run || view !== 'grammar') return;
   const draw = () => {
@@ -906,7 +906,7 @@ function studyHub() {
   const any = allLessons().some(l => !l.cp && S.done[l.id]);
   page('study', `<h1>Study</h1><p class="lead">The words and the grammar, when you want to look closely.</p><ul class="tiles">
     ${tile('words', 'Words', 'Nearly four hundred, each in a sentence, five at a time', icon('<path d="M17 8h26v8H17zM20 16c0 6-7 7-7 15v17a5 5 0 0 0 5 5h24a5 5 0 0 0 5-5V31c0-8-7-9-7-15M22 41h16M22 33h10"/>'))}
-    ${tile('endings', 'Endings', `${X.eg.endings}: tables and sentences`, glyph(X.eg.glyph))}
+    ${tile('endings', X.eg.name || 'Endings', `${X.eg.endings}: tables and sentences`, glyph(X.eg.glyph))}
     ${tile('phrases', 'Phrases', 'Every line in the course, and what any word means', icon('<circle cx="25" cy="25" r="16"/><path d="M37 37l15 15"/>'))}
     ${tile('grammar', 'Grammar', 'One idea from each lesson, all on one page', icon('<path d="M14 7h32v46H14zM22 18h16M22 27h16M22 36h10"/>'))}
     ${tile('leftovers', 'Leftovers', due().length ? `${due().length} ${due().length === 1 ? 'phrase is' : 'phrases are'} ready to come back` : 'Your phrases, just before you’d forget them', icon('<path d="M9 27h42l-4 24H13zM6 18h48v9H6zM24 18v-6h12v6"/>'))}
@@ -1214,17 +1214,17 @@ async function alphabet() {
   const n = a.groups.findIndex((g, i) => !S.abc.includes(i)), p = page('abc', `<h1>${X.abc.h1 || 'The alphabet'}</h1><p class="lead">${esc(a.blurb)}</p><ol class="sittings">${a.groups.map((g, i) => `<li><a href="#${LANG}/abc-${i + 1}" class="${S.abc.includes(i) ? 'done' : ''}${i === n ? ' next' : ''}"><span class="glyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</span><b>${esc(g.title)}</b><span>${S.abc.includes(i) ? 'Done. Open it again any time.' : esc(g.blurb)}</span></a></li>`).join('')}</ol>`);
 }
 async function sitting(k) {
-  const me = ++run; let a; try { a = await abcData(); } catch { toast('The alphabet didn’t load. Check your connection.'); return; }
+  const me = ++run; let a; try { a = await abcData(); } catch { toast('This page didn’t load. Check your connection.'); return; }
   if (me !== run) return; view = null; L = { id: 'abc', clips: a.clips }; sound(L); const g = a.groups[k]; frame('a1', X.abc.link); from = 'abc'; let i = 0, good = 0; const host = sheet(), l = L, reads = shuffle(g.read);
   const bar = v => P.querySelector('.track i').style.width = v * 100 + '%';
-  host.innerHTML = `<h2>${esc(g.title)}</h2><p class="lead">${esc(g.blurb)} Tap each letter to hear it in a word.</p><ul class="letters">${g.letters.map((x, j) => `<li><button data-j="${j}"><b lang="${LANG}">${x.l.join('')}</b><span>${esc(x.s)}</span><em lang="${LANG}">${esc(x.w)}</em><small>${esc(x.en)}</small></button></li>`).join('')}</ul>`;
+  host.innerHTML = `<h2>${esc(g.title)}</h2><p class="lead">${esc(g.blurb)} ${X.abc.tap || 'Tap each letter to hear it in a word.'}</p><ul class="letters">${g.letters.map((x, j) => `<li><button data-j="${j}"><b lang="${LANG}">${x.l.join('')}</b><span>${esc(x.s)}</span><em lang="${LANG}">${esc(x.w)}</em><small>${esc(x.en)}</small></button></li>`).join('')}</ul>`;
   host.querySelectorAll('[data-j]').forEach(b => b.onclick = async () => { const x = g.letters[b.dataset.j]; b.classList.add('on', 'seen'); await clip(l, x.a, x.w); b.classList.remove('on'); });
   const step = () => {
     bar((i + 1) / (reads.length + 2)); P.querySelector('.stage').scrollTop = 0;
     if (i >= reads.length) {
       if (!S.abc.includes(k)) S.abc.push(k); mark('abc'); save(); clink(true); petalsFall(); bar(1); const last = S.abc.length >= a.groups.length;
       host.innerHTML = `<div class="end"><p class="bigglyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</p><h2>${last ? X.abc.done || `You can read ${X.name}` : 'You can read these now'}</h2><p class="lead">${good} of ${reads.length} words right. ${last ? 'Slowly at first, and that’s fine.' : ''}</p></div>`;
-      primary(last || k + 1 >= a.groups.length ? 'Start the first lesson' : 'Next letters', () => go(last || k + 1 >= a.groups.length ? nextUp()?.id || 'a1' : `abc-${k + 2}`), '<span class="left"><button class="chip" id="bk">All the letters</button></span>'); $('#bk').onclick = () => go('abc'); return;
+      primary(last || k + 1 >= a.groups.length ? 'Start the first lesson' : X.abc.more || 'Next letters', () => go(last || k + 1 >= a.groups.length ? nextUp()?.id || 'a1' : `abc-${k + 2}`), '<span class="left"><button class="chip" id="bk">' + (X.abc.all || 'All the letters') + '</button></span>'); $('#bk').onclick = () => go('abc'); return;
     }
     const r = reads[i]; host.innerHTML = `<h2>Read it aloud, then choose</h2><p class="bigword" lang="${LANG}">${esc(r.w)}</p>`; foot('');
     options(host, r.o, r.o[0], ok => { good += ok; clink(ok); clip(l, r.a, r.w); i++; primary('Continue', step, `<div class="verdict"><b>${ok ? yes() : `It says “${esc(r.o[0])}”.`}</b></div>`, ok ? 'yes' : 'no').focus({ preventScroll: true }); });
@@ -1377,7 +1377,7 @@ const tableOf = v => `<div class="scroll" tabindex="0" role="region" aria-label=
 async function endings() {
   const at = run; page('endings', '<p class="loading">Laying out the tables…</p>'); let d; try { d = await side('endings'); } catch { return offline(); } if (at !== run || view !== 'endings') return;
   const tried = d.filter(v => S.drills?.[v.id]).length;
-  page('endings', `<h1>Endings</h1><p class="lead">${X.eg.lead} Each topic has one table and ten sentences to finish. Need one form in a hurry? <a href="#${LANG}/forms">Look it up</a></p>
+  page('endings', `<h1>${X.eg.name || 'Endings'}</h1><p class="lead">${X.eg.lead} Each topic has one table and ten sentences to finish. Need one form in a hurry? <a href="#${LANG}/forms">Look it up</a></p>
     <p class="cta"><a class="btn${tried > 1 ? '' : ' quiet'}" href="#${LANG}/endings-mix">${tried > 1 ? 'Mix what you’ve done' : 'Take a mix of the first four'}</a></p>
     <ol class="shelf">${d.map(v => `<li><a href="#${LANG}/endings-${v.id}"><b style="--c:${cloth(v.lv.toLowerCase()).c}" class="${dark(v.lv.toLowerCase()) ? 'dark' : ''}">${v.lv}</b><span><strong>${esc(v.title)}</strong><span>${esc(v.sub)}</span></span><em>${S.drills?.[v.id] ? `Best ${S.drills[v.id]}%` : 'Not tried yet'}</em></a></li>`).join('')}</ol>`);
 }
@@ -1763,7 +1763,7 @@ async function formsPage() {
   const d = await listPage('forms', 'Laying out the tables…', 'forms'); if (!d) return; const list = [...(d.nouns || []), ...d.verbs];
   const { T, W } = X.forms, C = [['Э́то…', 'who, what'], ['Нет…', 'of, none'], ['К…', 'to'], ['Ви́жу…', 'seeing, wanting'], ['С…', 'with'], ['О…', 'about, in, on']];
   const table = x => tableOf({ title: bare(x.w), table: x.f.sing ? [['', 'one', 'several'], ...C.map((c, i) => [`${c[0]} ${c[1]}`, x.f.sing[i], x.f.plur[i]])] : [['', ...T.filter(t => x.f[t[0]]).map(t => t[1])], ...W.map((w, i) => [w, ...T.filter(t => x.f[t[0]]).map(t => x.f[t[0]][i])])] });
-  const p = page('forms', `<p><a class="up" href="#${LANG}/endings">Endings</a></p><h1>Look up a word’s forms</h1><p class="lead">${X.forms.lead}</p><div class="find"><input type="search" id="q" placeholder="Any form, or English" aria-label="Search the words"></div><div id="out"></div>`);
+  const p = page('forms', `<p><a class="up" href="#${LANG}/endings">${X.eg.name || 'Endings'}</a></p><h1>Look up a word’s forms</h1><p class="lead">${X.forms.lead}</p><div class="find"><input type="search" id="q" placeholder="Any form, or English" aria-label="Search the words"></div><div id="out"></div>`);
   const draw = () => { const typed = p.querySelector('#q').value, q = flat(typed), cyr = X.board ? flat(X.board.from(typed)) : q, hit = list.filter(x => !q || x.en.some(e => flat(e).includes(q)) || Object.values(x.f).flat().concat(x.w).some(f => flat(f).startsWith(q) || flat(f).startsWith(cyr))); p.querySelector('#out').innerHTML = hit.map(x => `<details class="peek"${q && hit.length < 4 ? ' open' : ''}><summary><b lang="${LANG}">${esc(x.w)}</b><span>${esc(x.f.sing ? x.en[0] : 'to ' + x.en[0])}</span></summary>${table(x)}</details>`).join('') || '<p class="lead">That one isn’t here yet.</p>'; };
   p.querySelector('#q').oninput = draw; draw();
 }
@@ -1772,7 +1772,7 @@ async function formsPage() {
 const did = (k, day = today()) => S.log?.[day]?.[k] || 0;
 /* The third job of the day changes from day to day, and stays the same all day. */
 function dayJob() {
-  const n = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5), jobs = [['words', 'Learn five words', 'words'], ['talk', 'Talk about yourself', 'own'], ['stories', 'Read a story', 'stories'], ['endings', 'Practise some endings', 'endings'], ['cases', 'Catch a liar', 'cases'], ['words', 'Learn five words', 'words'], ['around', 'Say it another way', 'around'], ['letters', 'Read a letter', 'letters'], ['rescue', 'Get yourself unstuck', 'rescue'], ['replies', 'Ten quick replies', 'replies'], ['rooms', 'Furnish a room', 'rooms'], ['sounds', 'Train your ear', 'sounds'], ['numbers', 'Catch some numbers', 'numbers']];
+  const n = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5), jobs = [['words', 'Learn five words', 'words'], ['talk', 'Talk about yourself', 'own'], ['stories', 'Read a story', 'stories'], ['endings', `Practise ${X.eg.some || 'some endings'}`, 'endings'], ['cases', 'Catch a liar', 'cases'], ['words', 'Learn five words', 'words'], ['around', 'Say it another way', 'around'], ['letters', 'Read a letter', 'letters'], ['rescue', 'Get yourself unstuck', 'rescue'], ['replies', 'Ten quick replies', 'replies'], ['rooms', 'Furnish a room', 'rooms'], ['sounds', 'Train your ear', 'sounds'], ['numbers', 'Catch some numbers', 'numbers']];
   const [k, t, to] = jobs[n % jobs.length]; return { k, t, to };
 }
 function todayPlan(n) {
@@ -1801,7 +1801,7 @@ async function progress() {
   const wire = p => { wireBase(p); p.querySelectorAll('.slips .sound').forEach((b, i) => { const c = slipping[i]; b.onclick = () => { sound(c.l); clip(c.l, c.a, c.es); }; }); };
   wire(draw('')); let w, e, l, s; try { [w, e, l, s] = await Promise.all([side('sets'), side('endings'), side('letters'), pairData()]); } catch { return; } if (at !== run || view !== 'progress') return;
   const nw = w.reduce((n, v) => n + v.items.filter((_, i) => wordOn(v, i)).length, 0), y = scrollY, row = (to, t, n, of, what) => `<li><a href="#${LANG}/${to}"><b>${t}</b><span class="tr"><i style="width:${n / of * 100}%"></i></span><em>${n} of ${of} ${what}</em></a></li>`;
-  wire(draw(`<h2 class="sec">Around the lessons</h2><ul class="lvbars wide">${[['own', 'About you', 'own', 't-', 'talked about'], ['stories', 'Stories', 'story', 's-', 'read'], ['cases', 'Cases', 'case', 'c-', 'solved'], ['rooms', 'Rooms', 'room', 'r-', 'furnished', '-move']].map(([to, t, k, pre, what, end = '']) => { const l = outline.flatMap(v => v.more || []).filter(x => x.k === k); return row(to, t, l.filter(x => S.drills?.[pre + x.id + end]).length, l.length, what); }).join('')}${row('words', 'Words', nw, w.reduce((n, v) => n + v.items.length, 0), 'met')}${row('endings', 'Endings', e.filter(v => S.drills?.[v.id] >= 80).length, e.length, 'at 80% or more')}${row('letters', 'Letters', l.filter(readIt).length, l.length, 'read')}${row('sounds', 'Sound pairs', s.sets.filter(v => S.ears?.[v.id] >= 80).length, s.sets.length, 'at 80% or more')}</ul>`)); scrollTo(0, y);
+  wire(draw(`<h2 class="sec">Around the lessons</h2><ul class="lvbars wide">${[['own', 'About you', 'own', 't-', 'talked about'], ['stories', 'Stories', 'story', 's-', 'read'], ['cases', 'Cases', 'case', 'c-', 'solved'], ['rooms', 'Rooms', 'room', 'r-', 'furnished', '-move']].map(([to, t, k, pre, what, end = '']) => { const l = outline.flatMap(v => v.more || []).filter(x => x.k === k); return row(to, t, l.filter(x => S.drills?.[pre + x.id + end]).length, l.length, what); }).join('')}${row('words', 'Words', nw, w.reduce((n, v) => n + v.items.length, 0), 'met')}${row('endings', X.eg.name || 'Endings', e.filter(v => S.drills?.[v.id] >= 80).length, e.length, 'at 80% or more')}${row('letters', 'Letters', l.filter(readIt).length, l.length, 'read')}${row('sounds', 'Sound pairs', s.sets.filter(v => S.ears?.[v.id] >= 80).length, s.sets.length, 'at 80% or more')}</ul>`)); scrollTo(0, y);
 }
 
 /* ---------- Addresses, keys, start ---------- */

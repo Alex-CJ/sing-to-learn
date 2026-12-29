@@ -81,7 +81,7 @@ const LANGS = {
     at: (t, z) => { const many = /^[oa]s /.test(t), be = many ? 'estão' : 'está'; return [`${up(t)} ${be} ${z}.`, `${up(be)} ${z}.`, `${many ? 'Eles estão' : 'Ele está'} ${z}.`, `${many ? 'Elas estão' : 'Ela está'} ${z}.`]; },
   },
   ar: {
-    soon: true, name: 'Arabic', own: 'العربية', locale: 'ar-SA', persona: 'Modern Standard Arabic, the formal language of news, books and speeches',
+    name: 'Arabic', own: 'العربية', locale: 'ar-SA', persona: 'Modern Standard Arabic, the formal language of news, books and speeches',
     head: 'Learn Arabic one conversation at a time',
     pitch: 'You rent a room on the roof of an old stone house in Amman, from a retired newsreader who only speaks formal Arabic at her table. Seventy-two lessons later you’re giving the toast.',
     pick: 'A room on Salma’s roof in Amman. Formal standard Arabic',
@@ -100,6 +100,26 @@ const LANGS = {
     eg: { pairs: 'قَلْب or كَلْب?', endings: 'أَكْتُبُ، تَكْتُبُ، كَتَبْتُ', glyph: 'ـي ـها', lead: 'In Arabic the front of a verb, its end, or both say who’s doing it, and “my”, “her” and “it” are little endings too.' },
     forms: { lead: 'The verbs you’ll use most, in the forms people speak in.', T: [['pres', 'now'], ['past', 'before'], ['lan', 'after أَنْ, لَنْ'], ['lam', 'after لَمْ'], ['imp', 'do it!']], W: ['أَنا', 'أَنْتَ', 'أَنْتِ', 'هُوَ', 'هِيَ', 'نَحْنُ', 'أَنْتُمْ', 'هُمْ'] },
     at: (t, z) => ['', 'هو ', 'هي ', 'إنه ', 'إنها '].map((p, i) => i ? p + z : `${t} ${z}.`),
+  },
+  zh: {
+    soon: true, name: 'Mandarin', own: '中文', locale: 'zh-CN', persona: 'standard Mandarin as spoken in everyday life in mainland China',
+    head: 'Learn Mandarin one conversation at a time',
+    pitch: 'You rent a room above a teahouse on the Grand Canal in Hangzhou. Seventy-two lessons later you’re giving the toast.',
+    pick: 'A room above Chen Ayi’s teahouse in Hangzhou. Standard Mandarin, simplified characters with pinyin',
+    yes: ['对！', '很好！', '没错！', '真棒！', '就是这样！'],
+    names: /^$/, alex: '艾力',
+    talk: 'Speak standard Mandarin in simplified characters, never pinyin. Put one ordinary space between words and attach punctuation to the word before it, like this: 你 今天 想 吃 什么？ Use 您 only with elders and strangers.',
+    rules: { A2: 'Use simple everyday sentences, 了 and 过, and time words for the future. Two short sentences at most.' },
+    who: { 'Chen Ayi': 'C', 'Xiao Ma': 'M', 'Lin Yue': 'V', 'Uncle Luo': 'R', Xiaoyu: 'I' },
+    cast: [['C', '陈阿姨', 'Chen Ayi, your landlady, who runs the teahouse'], ['M', '小马', 'Xiao Ma, makes dumplings, comes from Lanzhou'], ['V', '林月', 'Lin Yue, captain of a canal boat'], ['R', '罗大爷', 'Uncle Luo, mends porcelain and has a rude bird'], ['I', '小雨', 'Xiaoyu, sings the young heroes in Yue opera']],
+    light: ['a2', 'b1'], keys: ['，。？！'], best: 'longjing',
+    fine: 'This is standard Mandarin in simplified characters, with notes on where people in the north, the south and Taiwan differ. Pinyin and the rarer word meanings come from <a href="https://cc-cedict.org">CC-CEDICT</a> (CC BY-SA 4.0). Voices are synthetic. The characters and their teahouse are invented.',
+    guess: 'Know some Mandarin already?',
+    party: ['#1f6b52', '#fffdf8', '#f2b632', '#c8402f', '#a9d2bd'], drop: /^$/, script: 'In characters', marks: [null, 'Pinyin'], latLong: true, lat: t => pinyin(t), learn: py => { HANZI = py; }, sound: c => (HANZI[c] || c).normalize('NFD').replace(/[\u0300-\u036f’]/g, ''),
+    abc: { n: 8, link: 'Characters', h1: 'First sounds and characters', hint: 'Never seen a character before?', go: 'Start with the first ones', glyph: '你好', title: 'New to Chinese? Take these first', finish: 'Finish the first characters', done: 'You’ve met your first characters', tap: 'Tap each one to hear it in a word.', more: 'Next characters', all: 'All eight sittings' },
+    eg: { pairs: '买 or 卖?', endings: '了，过，得，把', name: 'Patterns', some: 'some patterns', glyph: '了过', lead: 'Chinese words never change their form. Small words and the order of the sentence do the work instead: when, how, how many, and what was done to what.' },
+    forms: { lead: 'Chinese verbs have no endings, only little helpers. Here are forty everyday verbs with theirs: a habit, something done, something you’ve ever done, and whether it can be managed.', T: [['now', 'do'], ['did', 'did'], ['ever', 'ever did'], ['can', 'manage to']], W: ['yes', 'no', '?'] },
+    at: (t, z) => ['', '它 ', '他 ', '她 '].map((p, i) => i ? p + z : `${t} ${z}。`),
   },
 };
 
@@ -211,3 +231,13 @@ const arabicSounds = (() => {
     if (ALLAH.test(bareW) && /llāh$/.test(r) && end) r += { [A]: 'a', [U]: 'u', [I]: 'i' }[end];
     last = /[aiuāīū]$/.test(r) ? 1 : ''; return r; }); };
 })();
+
+/* ---------- Mandarin helpers ---------- */
+/* Characters to pinyin, word by word, from data/zh/pinyin.json: "你 叫 什么 名字？" gives "Nǐ jiào shénme míngzi?". 不 and 一 bend to the tone after them. */
+let HANZI = {};
+const pinyin = t => {
+  const falls = /^[^āáǎēéěīíǐōóǒūúǔǖǘǚaeiouü]*[aeiouü]?[àèìòùǜ]/, flatTone = /^[^aeiouüàèìòùǜ]*[aeiouü]?[āáǎēéěīíǐōóǒūúǔǖǘǚ]/;
+  const PIN = HANZI, cut = w => { if (PIN[w]) return w; const o = []; for (let i = 0; i < w.length;) { let n = Math.min(5, w.length - i); while (n > 1 && !PIN[w.slice(i, i + n)]) n--; o.push(w.slice(i, i + n)); i += n; } return o.join(' '); }, ws = t.replace(/([，。？！：；、…》”）])(?=[\p{L}\p{N}“《（])/gu, '$1 ').replace(/\p{Script=Han}{2,}/gu, cut).replace(/(\p{Script=Han})(?=[^\p{Script=Han}\s\p{P}])/gu, '$1 ').split(/\s+/).map(w => { const m = w.match(/^(\P{Script=Han}*)(\p{Script=Han}+)(.*)$/su); return m ? [m[1], PIN[m[2]] || [...m[2]].map(c => PIN[c] || c).join(''), m[3], m[2]] : ['', w, '', '']; });
+  ws.forEach((w, i) => { const next = !w[2] && ws[i + 1]?.[1]; if (!next) return; if (w[3] === '不' && falls.test(next)) w[1] = 'bú'; if (w[3] === '一' && !/^[月号楼]/.test(ws[i + 1][3])) w[1] = falls.test(next) || ws[i + 1][3] === '个' ? 'yí' : flatTone.test(next) ? 'yì' : 'yī'; });
+  return ws.map(w => w[0] + w[1] + w[2]).join(' ').replace(/[，。？！：；、（）《》]/g, c => ({ '，': ',', '。': '.', '？': '?', '！': '!', '：': ':', '；': ';', '、': ',', '（': '(', '）': ')', '《': '“', '》': '”' })[c]).replace(/([,;:.?!])(?=[\p{L}“])/gu, '$1 ').replace(/(^|[.?!…:]["”]? +|[“"])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()).trim();
+};
