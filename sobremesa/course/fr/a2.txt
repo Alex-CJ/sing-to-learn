@@ -1,0 +1,495 @@
+% A2 | Settling in | S'installer | The city stops being new. You can talk about yesterday, sort out problems, ask favours and turn people down without hurting them.
+
+# a2-01 | Tu as fait quoi, ce week-end ? | Tell someone about your weekend | paleta
+can Say what you did and ask about someone else's weekend
+scene Monday, seven in the morning. Nour is coming home from work just as you're going out. She has ten minutes and wants details.
+V: Alors, tu as fait quoi, ce week-end ? = So, what did you do this weekend?
+T: Samedi, j'ai pris le train pour Annecy. = On Saturday I took the train to Annecy.
+V: Tout seul, comme ça ? = Just like that, on your own?
+T: Avec Juliette. On a fait le tour du lac à vélo. = With Juliette. We cycled round the lake.
+V: Quarante kilomètres ! Et vous avez survécu ? = Forty kilometres! And you survived?
+^T: Presque. J'ai mangé trois glaces. = Almost. I ate three ice creams.
+V: Et dimanche ? = And Sunday?
+T: Dimanche, j'ai dormi. Et toi, tu as travaillé ? = On Sunday I slept. And you, did you work?
+V: Deux nuits. Mais ce matin, un bébé est né dans l'ascenseur ! = Two nights. But this morning a baby was born in the lift!
+^T: Non ! Et comment va la maman ? = No! And how's the mother?
+V: Très bien. C'est le papa qui est tombé. = Very well. It was the father who fell over.
+? What did Alex do on Saturday? = Cycled round a lake / Went to the cinema / Slept all day
+? What happened at Nour's work? = A baby was born in the lift / The lift broke down / A father had an accident by car
++ Tu as fait quoi, ce week-end ? = What did you do this weekend? | The Monday question. Have two sentences ready.
++ J'ai pris le train. = I took the train. | "Prendre" becomes "pris". You take a train, a coffee and a shower.
++ On a fait le tour du lac. = We went round the lake. | "Faire" becomes "fait". It covers half of all weekends.
++ Et toi ? = And you? | The best second sentence in any language.
++ Presque. = Almost. | A whole answer in one word.
+! The past is have plus a piece | "J'ai mangé", "j'ai dormi", "j'ai pris": "avoir" first, then the past form. In talking, this is the only past you need for things that happened.
+g Hier, j'ai {mangé|manger|mange} au restaurant. = Yesterday I ate at a restaurant. | After "j'ai", the past form. It sounds just like "manger", but it's written -é.
+g On {a|est|ont} dormi jusqu'à midi. = We slept until noon. | "On" takes "a".
+g Tu as {pris|prendu|prendre} le bus ? = Did you take the bus? | "Prendre" is irregular: "pris".
+s Ask a friend what they did yesterday. = Tu as fait quoi hier / Qu'est-ce que tu as fait hier / Tu as fait quoi, hier
+s Say you worked on Saturday and slept on Sunday. = Samedi j'ai travaillé et dimanche j'ai dormi / J'ai travaillé samedi et j'ai dormi dimanche / Samedi, j'ai travaillé, et dimanche, j'ai dormi
+M: Alors, ce week-end ? = So, the weekend?
+> (You saw a film with Nour) J'ai vu un film avec Nour. = I saw a film with Nour. ~ "Voir" becomes "vu". Clean. / Je vois un film avec Nour. ~ That's now. For Saturday: "j'ai vu". / J'ai voir un film. ~ After "j'ai" you need the past form: "vu".
+M: Et c'était bien ? = And was it good?
+> (Long, but beautiful) Un peu long, mais très beau. = A bit long, but very beautiful. ~ An opinion with a "but" in it. People lean in. / Oui, il était un film. ~ Yes, it was certainly a film. / Un peu loin, mais beau. ~ "Loin" is far. A film is "long".
+M: Moi, j'ai fait quatre cents brioches. = Me, I made four hundred brioches.
+> (React, and ask if he slept) Quatre cents ! Et tu as dormi ? = Four hundred! And did you sleep? ~ You reacted and asked about him. That's how friends are made. / Quatre cents ! Et tu es dormi ? ~ "Dormir" goes with "avoir": "tu as dormi". / D'accord. ~ Four hundred brioches deserve more than that.
+M: Dormir ? C'est quoi, dormir ? = Sleep? What's sleep?
+> (Suggest a coffee) Allez, on prend un café. C'est moi qui t'invite. = Come on, let's have a coffee. It's on me. ~ "C'est moi qui t'invite": I'm paying. Lovely words. / Allez, je suis un café. ~ You'd be a coffee again. / Allez, j'ai pris un café. ~ That says you've already had one. Without him.
+M: Ça, c'est un bon lundi. = Now that's a good Monday.
+t You are Nour, 29, a night nurse from Marseille, chatting on the stairs on a Monday morning. You had a wild weekend at the hospital. Ask lots of short questions about the learner's weekend. Use "tu". | Say two things you did / Say how one of them was / Ask Nour about her weekend
+
+# a2-02 | J'ai mal à la gorge | Describe symptoms at the pharmacy | limon
+can Explain what's wrong and understand simple advice
+scene Three days of coughing. The whole staircase can hear you, so Colette has sent you to the green cross on the corner.
+Y(La pharmacienne): Bonjour. Qu'est-ce qui vous arrive ? = Good morning. What's the matter?
+^T: J'ai mal à la gorge et je tousse beaucoup. = I have a sore throat and I'm coughing a lot.
+Y(La pharmacienne): Depuis combien de temps ? = How long for?
+T: Depuis trois jours. = For three days.
+Y(La pharmacienne): Vous avez de la fièvre ? = Do you have a temperature?
+T: Un peu, le soir. = A little, in the evening.
+Y(La pharmacienne): Vous êtes allergique à quelque chose ? = Are you allergic to anything?
+T: Non, à rien. = No, to nothing.
+Y(La pharmacienne): Prenez ce sirop trois fois par jour, après les repas. = Take this syrup three times a day, after meals.
+^T: Trois fois par jour, après les repas. Et si ça ne passe pas ? = Three times a day, after meals. And if it doesn't go away?
+Y(La pharmacienne): Dans ce cas, il faut voir un médecin. = In that case you need to see a doctor.
+Y(La pharmacienne): Et reposez-vous. = And rest.
+? How long has Alex been ill? = Three days / Three weeks / Since this morning
+? When should Alex take the syrup? = After meals / Before bed / When it hurts
++ J'ai mal à la gorge. = I have a sore throat. | "J'ai mal à…" plus the part: "à la tête", "au dos", "aux dents".
++ Depuis trois jours. = For three days. | If it's still going on, use "depuis" and the present: "je tousse depuis trois jours".
++ Trois fois par jour. = Three times a day. | Repeat it back to the pharmacist.
++ Je suis allergique à… = I'm allergic to … | Learn the end of this sentence before anything else.
++ Il faut voir un médecin. = You need to see a doctor. | "Il faut" is "it's necessary". It never changes.
+! Your body has "the" | French says "I have pain at the head", not "my head hurts": "j'ai mal à la tête". Remember that "à le" becomes "au" and "à les" becomes "aux".
+g J'ai mal {au|à le|du} dos. = My back hurts. | "À" and "le" become "au".
+g Je tousse {depuis|pendant|il y a} lundi. = I've been coughing since Monday. | Still coughing: "depuis".
+g Il {faut|doit|faire} boire beaucoup d'eau. = You need to drink a lot of water. | "Il faut" plus a verb: it's necessary, for anyone.
+s Say you have a headache. = J'ai mal à la tête / J'ai très mal à la tête / J'ai un mal de tête
+s Say you've had a temperature since yesterday. = J'ai de la fièvre depuis hier / Depuis hier, j'ai de la fièvre
+Y(Le médecin): Entrez. Alors, qu'est-ce qui ne va pas ? = Come in. So, what's wrong?
+> (Your back hurts) J'ai mal au dos. = My back hurts. ~ Six floors with a suitcase will do that. / Mon dos est mal. ~ He'd guess, but it's "j'ai mal au dos". / Je suis mal au dos. ~ You have pain in French: "j'ai mal".
+Y(Le médecin): Depuis quand ? = Since when?
+> (Since Saturday) Depuis samedi. = Since Saturday. ~ Short and exact. / Pour samedi. ~ That's "for Saturday", like an appointment. / Il y a samedi. ~ "Il y a" needs an amount of time: "il y a trois jours". It started and goes on: "depuis samedi".
+Y(Le médecin): Vous avez porté quelque chose de lourd ? = Did you carry something heavy?
+> (Yes, boxes of books) Oui, des cartons de livres. = Yes, boxes of books. ~ In a bookseller's house, he's heard it before. / Oui, je porte des lunettes. ~ "Porter" is also "to wear", but glasses aren't the problem. / Oui, je suis lourd. ~ That says you're heavy.
+Y(Le médecin): Je vois. Un comprimé matin et soir, et du repos. = I see. One tablet morning and evening, and rest.
+> (Repeat, and ask how many days) Matin et soir. Pendant combien de jours ? = Morning and evening. For how many days? ~ The question everyone forgets to ask. / Matin et soir. Depuis combien de jours ? ~ "Depuis" looks back. For how long from now: "pendant". / D'accord, au revoir. ~ For how long? He hasn't said.
+Y(Le médecin): Cinq jours. Et pas de cartons ! = Five days. And no boxes!
+t You are a pharmacist in Lyon. A customer isn't feeling well. Ask what hurts, since when, about temperature and allergies, then recommend something simple and say how often to take it. This is a language exercise, not medical advice. Use "vous". | Describe two symptoms / Say how long you've had them / Repeat the instructions back
+
+# a2-03 | Tu peux me rendre un service ? | Ask for favours politely | llave
+can Ask for help at the right level of politeness and respond to a request
+scene You're away until Monday, and there's a plant on your windowsill that Colette gave you. It would be bad if it died. Juliette's door is open.
+T: Juliette, tu peux me rendre un service ? = Juliette, can you do me a favour?
+I: Ça dépend. C'est quoi ? = It depends. What is it?
+^T: Tu pourrais arroser ma plante samedi ? = Could you water my plant on Saturday?
+I: Celle de Colette ? C'est une grosse responsabilité. = Colette's one? That's a big responsibility.
+T: Je sais. Un seul verre d'eau. = I know. Just one glass of water.
+I: D'accord. Tu me laisses la clé ? = OK. Will you leave me the key?
+T: Tiens, la voilà. = Here it is.
+I: Et moi, je peux te demander quelque chose ? = And can I ask you something?
+T: Bien sûr, dis-moi. = Of course, tell me.
+^I: Tu pourrais prêter tes mains à un loup ? = Could you lend your hands to a wolf?
+T: Pardon ? = Sorry?
+I: C'est pour une marionnette ! = It's for a puppet!
+? What must Juliette do on Saturday? = Water a plant / Feed a cat / Clean the room
+? What does she want in return? = Help with a puppet / A key / A glass of water
++ Tu peux me rendre un service ? = Can you do me a favour? | "Rendre un service": literally "give back a service".
++ Tu pourrais… ? = Could you …? | Softer than "tu peux". With "vous": "vous pourriez…".
++ Ça dépend. = It depends. | An honest answer before you know what it is.
++ Bien sûr, dis-moi. = Of course, tell me. | Invites the other person to ask.
++ Tiens. = Here you go. | When you hand something to a friend. To "vous": "tenez".
+! Three steps of politeness | "Tu peux…" for friends, "tu pourrais…" when it's a bit of trouble, "est-ce que vous pourriez…, s'il vous plaît" for strangers and big favours. The more it costs them, the longer your sentence.
+g Tu {pourrais|pouvais|peut} m'aider demain ? = Could you help me tomorrow? | "Pourrais" is "could you?" as a request.
+g Je peux {te|toi|tu} demander quelque chose ? = Can I ask you something? | Before the verb: "te".
+g Vous {pourriez|pourrais|pouvoir} répéter, s'il vous plaît ? = Could you repeat that, please? | The "vous" form ends in -iez.
+s Ask a friend for a favour, before you say what it is. = Tu peux me rendre un service / Tu pourrais me rendre un service / Je peux te demander un service / Est-ce que tu peux me rendre un service
+s Politely ask a stranger to help you. = Vous pourriez m'aider, s'il vous plaît / Est-ce que vous pourriez m'aider, s'il vous plaît / Excusez-moi, vous pourriez m'aider / Pourriez-vous m'aider, s'il vous plaît / Vous pouvez m'aider, s'il vous plaît
+R: Ah, Alex. Vous descendez ? = Ah, Alex. Are you going down?
+> (Yes. Does he need something?) Oui. Vous avez besoin de quelque chose ? = Yes. Do you need something? ~ You offered before he had to ask. / Oui. Tu veux quoi ? ~ To Monsieur Armand? "Vous", and gently. / Oui, je descends les escaliers en bas. ~ True, and he can see it. Ask if he needs something.
+R: Vous pourriez me prendre le journal ? = Could you get me the paper?
+> (Of course. Which one?) Bien sûr. Lequel ? = Of course. Which one? ~ "Lequel": which one, for a masculine thing. / Bien sûr. Laquelle ? ~ "Le journal" is masculine: "lequel". / Ça dépend. ~ It's a newspaper, not a kidney.
+R: Le Progrès. Tenez, voilà deux euros. = Le Progrès. Here, take two euros.
+> (He can pay you later) Vous me paierez plus tard. = You can pay me later. ~ Kind, and he'll insist anyway. / Je suis deux euros. ~ You're worth more than that. / Non, je ne veux pas votre argent. ~ It sounds offended. "Plus tard" is lighter.
+R: Vous êtes bien aimable. = You're very kind.
+> (Ask him for something: will he teach you to play cards?) Et vous, vous pourriez m'apprendre à jouer à la belote ? = And could you teach me to play belote? ~ He's been waiting years for someone to ask. / Et vous, vous pourriez m'apprendre jouer belote ? ~ "Apprendre à" plus a verb, and "jouer à la belote". / Et toi, tu peux m'apprendre ? ~ Lovely idea, but stay with "vous".
+R: Enfin quelqu'un de sérieux ! Demain, quinze heures. = At last, a serious person! Tomorrow, three o'clock.
+t You are Juliette, 23, a puppetry student in Lyon. Your neighbour asks you for a favour and you ask for an odd one in return, to do with a puppet. Use "tu". | Ask for a favour politely / Explain the details / Answer her request
+
+# a2-04 | J'ai perdu mon téléphone | Report something you lost | celular
+can Explain what you lost, where, and what it looks like
+scene You got off the funicular and your pocket was empty. The lost property office is a small window with a large man behind it.
+Y(L'employé): Suivant ! = Next!
+^T: Bonjour. J'ai perdu mon téléphone dans le funiculaire. = Hello. I lost my phone on the funicular.
+Y(L'employé): Quand ça ? = When was that?
+T: Ce matin, vers dix heures. = This morning, around ten.
+Y(L'employé): Il est comment ? = What does it look like?
+T: Noir, avec une coque jaune. = Black, with a yellow case.
+Y(L'employé): J'en ai six comme ça. = I have six like that.
+T: L'écran est cassé en haut, à droite. = The screen's cracked at the top right.
+Y(L'employé): Et qu'est-ce qu'il y a sur la coque ? = And what's on the case?
+^T: Un autocollant en forme de croissant. = A sticker in the shape of a croissant.
+Y(L'employé): Ah ! Le croissant ! On l'a trouvé sous un siège. = Ah! The croissant! We found it under a seat.
+T: Oh, merci ! Vous me sauvez la vie. = Oh, thank you! You're saving my life.
+? Where did Alex lose the phone? = On the funicular / In the bakery / On the metro stairs
+? How did the man know which one it was? = By the sticker / By the colour of the screen / By the number
++ J'ai perdu mon téléphone. = I've lost my phone. | "Perdre" becomes "perdu". So do "voir, vu" and "boire, bu".
++ Vers dix heures. = Around ten. | "Vers" for a time you aren't sure of.
++ Il est comment ? = What does it look like? | Also for people, flats and cheeses.
++ Avec une coque jaune. = With a yellow case. | Colours go after the thing: "une coque jaune".
++ On l'a trouvé. = We found it. | "L'" is "it". It goes before "a".
+! Put it in front | "Je l'ai trouvé", "je le vois", "je les prends": the little word for "it" or "them" comes before the verb. In the past it goes before "ai".
+g Mon sac ? Je {l'ai|ai le|l'} laissé dans le train. = My bag? I left it on the train. | "Le" goes before "ai" and loses its e.
+g C'est un sac {bleu|bleue|bleues}. = It's a blue bag. | "Un sac" is masculine: "bleu".
+g Je l'ai perdu {vers|environ de|près} midi. = I lost it around noon. | "Vers" with clock times.
+s Say you've lost your keys. = J'ai perdu mes clés / J'ai perdu mes clefs / Je crois que j'ai perdu mes clés
+s Say your bag is black, with a red pocket. = Mon sac est noir, avec une poche rouge / Mon sac est noir avec une poche rouge / Il est noir, avec une poche rouge / C'est un sac noir avec une poche rouge
+Y(La vendeuse): Bonjour, je peux vous aider ? = Hello, can I help you?
+> (You left your umbrella here yesterday) Bonjour. J'ai oublié mon parapluie ici hier. = Hello. I left my umbrella here yesterday. ~ "Oublier" is the right word for things you leave behind. / Bonjour. Je suis perdu mon parapluie. ~ You want "j'ai perdu" or, for leaving it, "j'ai oublié". / Bonjour. J'oublie mon parapluie. ~ That says you're forgetting it right now.
+Y(La vendeuse): Il est comment ? = What does it look like?
+> (Big and green, with a wooden handle) Grand et vert, avec un manche en bois. = Big and green, with a wooden handle. ~ "En bois": made of wood. She can see it already. / Il est très bien, merci. ~ It isn't a person. She wants to know what it looks like. / Vert grand, avec bois. ~ Understandable. "Grand et vert, avec un manche en bois."
+Y(La vendeuse): Vous êtes venu à quelle heure ? = What time did you come?
+> (Around five) Vers cinq heures. = Around five. ~ That's all she needs. / À vers cinq heures. ~ Either "à" or "vers", not both. / Pendant cinq heures. ~ For five hours? In an umbrella shop?
+Y(La vendeuse): Je crois que je l'ai vu… C'est celui-ci ? = I think I saw it… Is it this one?
+> (Yes, that's it!) Oui, c'est lui ! Merci beaucoup ! = Yes, that's the one! Thank you so much! ~ "C'est lui" works for a lost umbrella and a lost cousin. / Oui, c'est moi ! ~ You are not the umbrella. / Oui, il est ! ~ It needs an end: "c'est lui" or "c'est ça".
+Y(La vendeuse): Il vous a attendu toute la nuit. = It waited for you all night.
+t You work at the lost property office of the Lyon transport network. You've seen everything and you need details. Ask what was lost, where, when and what it looks like, and at the end you find it. Use "vous". | Say what you lost and where / Say when it happened / Describe it with two details
+
+# a2-05 | C'est gentil, mais… | Turn down an invitation gracefully | pastel
+can Refuse without saying a bare "no" and suggest something else
+scene Malik's little sister is getting married on Saturday: two days, three hundred people, one DJ who is also an uncle. You have photos to deliver on Sunday morning.
+M: Alex, samedi, tu viens au mariage de ma sœur ! = Alex, on Saturday you're coming to my sister's wedding!
+T: Oh, c'est gentil ! Samedi, tu dis ? = Oh, that's kind! Saturday, you say?
+M: Toute la journée. Et la nuit. Et dimanche. = All day. And the night. And Sunday.
+^T: Ça me ferait très plaisir, mais je ne peux pas. = I'd really love to, but I can't.
+M: Comment ça, tu ne peux pas ? = What do you mean, you can't?
+T: Je dois rendre un travail dimanche matin. = I have to hand in some work on Sunday morning.
+M: Tu travailles trop. Une petite heure ? = You work too much. One little hour?
+T: Vraiment, je suis désolé. = Really, I'm sorry.
+M: Même pas pour le gâteau ? Je le fais moi-même. = Not even for the cake? I'm making it myself.
+^T: Garde-moi une part ! Et on se voit mardi ? = Save me a slice! And shall we meet on Tuesday?
+M: Mardi. Et tu regardes les quatre cents photos ! = Tuesday. And you'll look at all four hundred photos!
+? Why can't Alex go? = There's work to hand in / There's a train to catch / Alex doesn't like weddings
+? What do they agree? = To meet on Tuesday / To go for one hour / To send flowers
++ C'est gentil, mais… = That's kind, but … | Thank first. The "but" lands on something soft.
++ Ça me ferait très plaisir. = I'd really love to. | "Would give me pleasure". You can use it for a no or a yes.
++ Je dois travailler. = I have to work. | One true reason is enough. Three sound like a lie.
++ Je suis désolé. = I'm sorry. | A woman writes "désolée". It sounds the same.
++ On se voit mardi ? = Shall we meet on Tuesday? | An offer of another day turns a no into a later.
+! The soft no | French people rarely answer an invitation with "non". The usual shape is: thanks, wish, reason, other day. "C'est gentil, ça me ferait plaisir, mais je travaille. On se voit mardi ?"
+g C'est {gentil|gentille|gentiment}, mais je ne peux pas. = That's kind, but I can't. | After "c'est", the masculine form.
+g Je {dois|doit|devoir} finir un travail. = I have to finish some work. | "Je dois", "il doit".
+g Garde-{moi|me|mon} une part ! = Save me a slice! | In an order, "me" becomes "moi" and goes after.
+s Someone invites you to dinner on Friday. Thank them and say you can't. = C'est gentil, mais je ne peux pas / C'est très gentil, mais vendredi je ne peux pas / Merci, c'est gentil, mais je ne peux pas / C'est gentil, mais vendredi, je ne peux pas
+s Suggest meeting on Sunday instead. = On se voit dimanche / On peut se voir dimanche / Dimanche, peut-être / Et dimanche, ça te va / Plutôt dimanche
+I: Alex ! Ce soir, je présente mon loup à l'école. Tu viens ? = Alex! Tonight I'm showing my wolf at school. Are you coming?
+> (Kind of her. But you're working tonight.) Oh, c'est gentil, mais ce soir je travaille. = Oh, that's kind, but I'm working tonight. ~ Thanks, then one honest reason. / Non. ~ Ouch. Even the wolf is hurt. / Je ne veux pas, merci. ~ "I don't want to". It's clear, but it closes the door. "Je ne peux pas" is kinder.
+I: Oh… C'est à vingt heures. Tu finis tard ? = Oh… It's at eight. Do you finish late?
+> (Yes, around ten. You're sorry.) Oui, vers dix heures. Je suis désolé. = Yes, around ten. I'm sorry. ~ Short and sincere. / Oui, très tard, et j'ai mal, et il pleut. ~ Three excuses. Now she doesn't believe any of them. / Je suis désolé pour toi. ~ That sounds like you pity her.
+I: C'est dommage. Le loup a tes mains. = That's a shame. The wolf has your hands.
+> (You'd have loved to. Is there another show?) Ça me ferait plaisir de le voir. Il y a une autre fois ? = I'd love to see him. Is there another time? ~ You want to come, and she can hear it. / Je le vois une autre vie. ~ "In another life". A little dramatic. / Il y a un autre loup ? ~ She has one wolf. He took two months.
+I: Oui, jeudi, à dix-neuf heures ! = Yes, Thursday, at seven!
+> (Thursday's perfect. Promise.) Jeudi, c'est parfait. Je viens, promis ! = Thursday's perfect. I'll come, promise! ~ "Promis" seals it. Now you really have to go. / Jeudi, je suis parfait. ~ On Thursdays you're perfect? Good for you. / Peut-être, je verrai. ~ After one no, a "maybe" sounds like a second one.
+I: Génial. Je dis au loup. = Great. I'll tell the wolf.
+t You are Malik, 34, a generous baker in Lyon who takes no for an answer only after three tries. Invite the learner to a family party this weekend. Use "tu". | Thank him and say you can't come / Give one reason and hold your ground / Suggest another day
+
+# a2-06 | Quand j'étais petite | Ask an older person about the past | foto
+can Talk about how things used to be and ask about childhood
+scene Rain on the shop window, no customers. Behind the dictionaries Colette has found a tin of photographs.
+C: Regardez. C'est moi, ici même, en 1965. = Look. That's me, right here, in 1965.
+T: Vous habitiez déjà dans cette maison ? = Were you already living in this house?
+C: J'étais au troisième, avec mes parents. = I was on the third floor, with my parents.
+^T: C'était comment, le quartier ? = What was the neighbourhood like?
+C: Bruyant ! Il y avait des métiers à tisser partout. = Noisy! There were looms everywhere.
+C: On entendait « bistanclaque » toute la journée. = You heard "bistanclaque" all day long.
+T: C'est le bruit du métier ? = Is that the sound of the loom?
+C: Exactement. Quand il s'arrêtait, on avait peur. = Exactly. When it stopped, we were scared.
+^T: Et vous, vous jouiez où ? = And you, where did you play?
+C: Dans les traboules. On connaissait tous les passages. = In the traboules. We knew all the passages.
+T: Il y en avait une ici ? = Was there one here?
+C: Oui… Mais elle est fermée depuis longtemps. = Yes… But it's been closed for a long time.
+? What was the sound all day long? = Weaving looms / Church bells / Trams
+? Where did Colette play as a child? = In the hidden passages / In the park / In the bookshop
++ Quand j'étais petite… = When I was little … | A man says "petit". The door to every story over seventy.
++ C'était comment ? = What was it like? | Ask this about the past and sit back.
++ Il y avait… = There was, there were … | "Il y a", in the past.
++ On jouait dans la rue. = We used to play in the street. | -ait: what happened again and again.
++ Depuis longtemps. = For a long time. | Still true today, so the verb is in the present: "elle est fermée".
+! The film and the photo | "Je jouais" is a film running in the background: how things were, what people used to do. "J'ai joué" is a photo: it happened, click, done. Old stories are mostly film.
+g Quand j'{étais|ai été|suis} petite, j'habitais ici. = When I was little, I lived here. | The background of a life: "j'étais".
+g Il y {avait|a eu|avais} des enfants partout. = There were children everywhere. | How things were: "il y avait".
+g Le dimanche, on {mangeait|a mangé|mangeons} chez ma grand-mère. = On Sundays we used to eat at my grandmother's. | Every Sunday, so the "used to" form.
+s Ask an old lady what the city was like. = C'était comment, la ville / Comment était la ville / La ville, c'était comment / Elle était comment, la ville
+s Say you used to play in the garden when you were little. = Quand j'étais petit, je jouais dans le jardin / Quand j'étais petite, je jouais dans le jardin / Je jouais dans le jardin quand j'étais petit / Je jouais dans le jardin quand j'étais petite
+R: Vous savez, moi, j'ai commencé à quatorze ans. = You know, I started at fourteen.
+> (Ask what work was like) C'était comment, le travail ? = What was the work like? ~ Four words, and he's sitting down. / C'est comment, le travail ? ~ He retired in 1998. "C'était". / Il a été comment, le travail ? ~ How things were over years: "c'était".
+R: Dur. On travaillait douze heures par jour. = Hard. We worked twelve hours a day.
+> (Twelve hours! Did he like it?) Douze heures ! Et vous aimiez ça ? = Twelve hours! And did you like it? ~ You repeated the number and asked about him. / Douze heures ! Il est midi. ~ "Twelve hours" isn't "twelve o'clock". / Et vous aimez ça ? ~ That asks about now. Then: "vous aimiez".
+R: J'adorais ça. La soie, c'est vivant. = I loved it. Silk is alive.
+> (Ask if he still has his loom) Vous avez encore votre métier ? = Do you still have your loom? ~ He's quiet for a moment. You've found the right question. / Vous avez toujours votre travail ? ~ His job? He's 81. "Métier" is also a loom here. / Vous aviez un métier ? ~ He's just told you he did. Ask if he still has it: "vous avez encore".
+R: Il est chez moi. Il dort sous un drap. = It's in my flat. It's sleeping under a sheet.
+> (Say you'd like to see it one day) J'aimerais bien le voir, un jour. = I'd like to see it one day. ~ Polite, no pressure. He's already thinking about it. / Je veux le voir maintenant ! ~ That's too fast. This is a secret he's just handed you. / J'aimais bien le voir. ~ One letter off: that says you used to like seeing it. "J'aimerais".
+R: Un jour, peut-être. = One day, perhaps.
+t You are Colette, 68, showing old photos in your bookshop in Lyon on a rainy afternoon. You love telling how the silk weavers' neighbourhood used to be, but you want to be asked. Use "vous". | Ask what something was like / Ask what she used to do / Say what your own childhood was like
+
+# a2-07 | Qu'est-ce que vous me conseillez ? | Choose from a menu with the waiter | tacos
+can Ask for recommendations, compare options and change an order
+scene A bouchon, which is a small restaurant with checked tablecloths and no mercy. The menu says things like "silk worker's brain".
+Y(La serveuse): Vous avez choisi ? = Have you chosen?
+T: Pas encore. Qu'est-ce que vous me conseillez ? = Not yet. What do you recommend?
+Y(La serveuse): Les quenelles. Ou la cervelle de canut. = The quenelles. Or the silk worker's brain.
+T: La… cervelle ? = The… brain?
+Y(La serveuse): N'ayez pas peur, c'est du fromage blanc ! = Don't be scared, it's soft white cheese!
+^T: Ouf ! Et les quenelles, c'est à quoi ? = Phew! And the quenelles, what are they made with?
+Y(La serveuse): Au brochet. C'est un poisson. = Pike. It's a fish.
+T: C'est plus lourd que la salade ? = Is it heavier than the salad?
+Y(La serveuse): Tout est plus lourd que la salade. = Everything's heavier than the salad.
+^T: Alors, je vais prendre les quenelles. = Then I'll have the quenelles.
+Y(La serveuse): Très bien. Et comme boisson ? = Very good. And to drink?
+T: Une carafe d'eau, s'il vous plaît. = A jug of water, please.
+? What is "silk worker's brain"? = Soft white cheese / A fish / A kind of salad
+? What does Alex drink? = Tap water / Red wine / Coffee
++ Qu'est-ce que vous me conseillez ? = What do you recommend? | Then trust them. It's a compliment to the kitchen.
++ C'est à quoi ? = What flavour is it? What's in it? | "À" for the main ingredient: "une glace à la vanille", "un gâteau au chocolat".
++ Je vais prendre… = I'll have … | You "take" food in a restaurant.
++ Pas encore. = Not yet. | "Encore" is "still" or "again". With "pas" it's "not yet".
++ Une carafe d'eau. = A jug of tap water. | It's free. If you only say "de l'eau", a bottle may arrive.
+! More than, less than | "Plus … que" and "moins … que": "plus léger que", "moins cher que". The odd ones are "bon", which becomes "meilleur", and "bien", which becomes "mieux".
+g C'est {meilleur|plus bon|mieux} que chez moi ! = It's better than at my place! | Food is "bon", so better is "meilleur".
+g La salade est moins chère {que|de|comme} le poisson. = The salad is cheaper than the fish. | Compare with "que".
+g Une glace {au|du|avec} chocolat, s'il vous plaît. = A chocolate ice cream, please. | Flavours take "à", so "au chocolat".
+s Ask the waiter what they recommend. = Qu'est-ce que vous me conseillez / Vous me conseillez quoi / Que me conseillez-vous / Qu'est-ce que vous conseillez
+s Say you'll have the fish. = Je vais prendre le poisson / Je prends le poisson / Je voudrais le poisson, s'il vous plaît / Pour moi, le poisson, s'il vous plaît
+Y(La serveuse): Et comme dessert ? = And for dessert?
+> (Ask what there is) Qu'est-ce que vous avez ? = What do you have? ~ Simple and right. / Qu'est-ce que vous êtes ? ~ "What are you?" A waitress, and she's in a hurry. / Je n'ai pas de dessert. ~ That says you have none. She'd like to change that.
+Y(La serveuse): Tarte aux pralines, ou mousse au chocolat. = Praline tart, or chocolate mousse.
+> (Which is lighter?) Laquelle est la plus légère ? = Which is the lightest? ~ She laughs, and points at the coffee. / Quel est plus léger que ? ~ The "que" needs something after it. "Laquelle est la plus légère ?" / C'est loin ? ~ "Is it far?" Not from the kitchen.
+Y(La serveuse): Aucune ! Mais la tarte, c'est la spécialité. = Neither! But the tart is the speciality.
+> (Then you'll have the tart) Alors, je vais prendre la tarte. = Then I'll have the tart. ~ When in Lyon. It's pink, by the way. / Alors, je vais manger à la tarte. ~ No "à": "je vais prendre la tarte". / Alors, je suis la tarte. ~ You'd be delicious.
+Y(La serveuse): Et un café avec ? = And a coffee with it?
+> (Change your mind: tea, please) Oui… non, un thé, finalement. = Yes… no, a tea, actually. ~ "Finalement" is how you change your mind politely. / Oui, un café non. ~ She's writing down "one coffee no". / Oui, un thé finalement, à la fin. ~ "Finalement" alone is enough here. It isn't about the end of the meal.
+Y(La serveuse): Un thé, et une tarte. C'est parti ! = One tea and one tart. Coming up!
+t You are a waitress in a small traditional restaurant in Lyon. You're quick, funny and proud of heavy food. Explain dishes simply. Use "vous". | Ask what they recommend / Ask what's in a dish / Order, then change one thing
+
+# a2-08 | C'est de la part de qui ? | Survive a phone call | celular
+can Call, ask for someone, make an appointment and leave a message
+scene Your tooth hurts. The dentist only takes appointments by phone, and phones have no faces.
+Y(Le secrétaire): Cabinet du docteur Mercier, bonjour. = Doctor Mercier's surgery, good morning.
+^T: Bonjour, je voudrais prendre rendez-vous, s'il vous plaît. = Good morning, I'd like to make an appointment, please.
+Y(Le secrétaire): C'est pour une urgence ? = Is it an emergency?
+T: J'ai mal à une dent depuis deux jours. = I've had toothache for two days.
+Y(Le secrétaire): Jeudi à onze heures, ça vous va ? = Thursday at eleven, does that suit you?
+T: Vous n'avez rien plus tôt ? = Don't you have anything earlier?
+Y(Le secrétaire): Demain à huit heures quinze. = Tomorrow at a quarter past eight.
+^T: C'est parfait. Je le prends. = That's perfect. I'll take it.
+Y(Le secrétaire): C'est à quel nom ? = What name is it?
+T: Martin. Alex Martin. = Martin. Alex Martin.
+Y(Le secrétaire): Vous pouvez épeler ? = Can you spell it?
+T: M, A, R, T, I, N. Comme ma professeure de français. = M, A, R, T, I, N. Like my French teacher.
+? When's the appointment? = Tomorrow morning / Thursday at eleven / In two days
+? What does the secretary ask at the end? = To spell the name / For a phone number / For the address
++ Je voudrais prendre rendez-vous. = I'd like to make an appointment. | You "take" appointments. A "rendez-vous" is any arranged time, not only romance.
++ C'est de la part de qui ? = Who's calling? | Literally "it's on whose behalf?". Answer with "c'est Alex".
++ Ça vous va ? = Does that suit you? | "Ça te va ?" for friends. It also means "does it fit?"
++ Vous n'avez rien plus tôt ? = Don't you have anything earlier? | Always worth asking.
++ Ne quittez pas. = Hold the line. | "Don't leave". Nobody is leaving you.
+! Phone French is fixed | The same ten sentences come back in every call. Learn them as pieces: "c'est de la part de qui ?", "ne quittez pas", "je vous le passe", "je peux laisser un message ?".
+g Je voudrais {parler à|parler|dire à} madame Roche. = I'd like to speak to Madame Roche. | You speak "to" someone: "parler à".
+g Vous pouvez {rappeler|rappelez|rappelé} demain ? = Can you ring back tomorrow? | After "pouvez", the dictionary form.
+g Je peux {laisser|quitter|partir} un message ? = Can I leave a message? | You leave a message: "laisser". You leave a place: "quitter".
+s Say you'd like to make an appointment. = Je voudrais prendre rendez-vous / Bonjour, je voudrais prendre rendez-vous / Je voudrais un rendez-vous, s'il vous plaît / Je voudrais prendre rendez-vous, s'il vous plaît / Je voudrais prendre un rendez-vous
+s Ask if you can leave a message. = Je peux laisser un message / Est-ce que je peux laisser un message / Puis-je laisser un message / Je pourrais laisser un message
+Y(Une voix): Galerie Morel, bonjour. = Morel Gallery, good morning.
+> (Ask to speak to Madame Morel) Bonjour, je voudrais parler à madame Morel, s'il vous plaît. = Good morning, I'd like to speak to Madame Morel, please. ~ The perfect opening. / Bonjour, madame Morel est où ? ~ It sounds like you're looking for her under the table. / Bonjour, je veux madame Morel. ~ "I want Madame Morel". A bit much for a Tuesday.
+Y(Une voix): C'est de la part de qui ? = Who's calling?
+> (Say who you are) C'est Alex Martin, au sujet des photos. = It's Alex Martin, about the photos. ~ Name and reason in one line. / De la part de moi. ~ It fits the question, but nobody says it. Give your name. / Oui, c'est de la part. ~ That's half her question. She needs a name.
+Y(Une voix): Ne quittez pas… Elle est en réunion. = Hold the line… She's in a meeting.
+> (Can you leave a message?) Je peux laisser un message ? = Can I leave a message? ~ Good. A meeting never stopped a message. / Je peux quitter un message ? ~ "Quitter" is to leave a place. "Laisser un message". / Alors, je quitte. ~ That sounds like you're breaking up.
+Y(Une voix): Bien sûr, je note. = Of course, I'm writing it down.
+> (The photos are ready. She can call you back.) Les photos sont prêtes. Elle peut me rappeler. = The photos are ready. She can call me back. ~ Two short facts. Ideal for a message. / Les photos sont près. ~ "Près" is "near". Ready is "prêtes", with the T sound. / Elle doit me rappeler maintenant ! ~ She's in a meeting, and you'd like the job.
+Y(Une voix): C'est noté. Bonne journée ! = I've got that. Have a good day!
+t You are the secretary at a busy dentist's in Lyon, on the phone. You're friendly but fast, and the first time you offer never suits. Ask for the name and have it spelled. Use "vous". | Ask for an appointment and say why / Turn down the first time and agree another / Spell your name
+
+# a2-09 | Internet ne marche plus | Complain and get it fixed | foco
+can Describe a fault, insist politely and arrange a repair
+scene The internet has been dead for two days. You've been listening to pan pipes for twenty minutes when a human answers.
+Y(Le conseiller): Bonjour, ici Kevin. Que puis-je faire pour vous ? = Hello, Kevin here. What can I do for you?
+^T: Bonjour. Je n'ai plus Internet depuis deux jours. = Hello. I haven't had internet for two days.
+Y(Le conseiller): Vous avez redémarré la box ? = Have you restarted the box?
+T: Oui, quatre fois. = Yes, four times.
+Y(Le conseiller): Et la lumière est de quelle couleur ? = And what colour's the light?
+T: Rouge. Elle clignote. = Red. It's flashing.
+Y(Le conseiller): Vous pouvez la redémarrer encore une fois ? = Can you restart it once more?
+^T: Je l'ai déjà fait. Je voudrais un technicien, s'il vous plaît. = I've already done that. I'd like a technician, please.
+Y(Le conseiller): Je peux vous proposer le 14. = I can offer you the 14th.
+T: Dans dix jours ? Ce n'est pas possible. = In ten days? That's not possible.
+Y(Le conseiller): Attendez… Il y a une place demain, entre huit heures et treize heures. = Wait… There's a slot tomorrow, between eight and one.
+T: Demain, c'est très bien. Merci, Kevin. = Tomorrow is very good. Thank you, Kevin.
+? What did Kevin suggest twice? = Restarting the box / Buying a new box / Waiting ten days
+? When is the technician coming? = Tomorrow / On the 14th / In two days
++ Internet ne marche plus. = The internet's stopped working. | "Ne … plus": it used to, and now it doesn't.
++ Je l'ai déjà fait. = I've already done that. | Say it kindly and as often as necessary.
++ Ce n'est pas possible. = That's not possible. | Calm, firm and very French. Then wait in silence.
++ Que puis-je faire pour vous ? = What can I do for you? | You'll hear it on every hotline.
++ Encore une fois. = Once more. | Also what you say to a dentist, with "pas" in front.
+! Not any more, never, nothing | They all work like "ne … pas": "je ne fume plus" (not any more), "il ne vient jamais" (never), "je n'entends rien" (nothing). In fast speech you only hear the second half.
+g Le chauffage ne marche {plus|encore|toujours}. = The heating doesn't work any more. | "Ne … plus": not any more.
+g Je l'ai {déjà|encore|plus} fait ce matin. = I already did it this morning. | "Déjà" goes between "ai" and the past form.
+g Personne {ne|n'|pas} répond. = Nobody's answering. | "Personne" also needs its "ne".
+s Say your phone doesn't work any more. = Mon téléphone ne marche plus / Le téléphone ne marche plus / Mon téléphone ne fonctionne plus
+s Say you've already tried that. = J'ai déjà essayé / Je l'ai déjà fait / J'ai déjà essayé ça / J'ai déjà fait ça
+Y(Le plombier): Allô, plomberie Garnier. = Hello, Garnier Plumbing.
+> (The sink is leaking) Bonjour, l'évier fuit dans ma cuisine. = Hello, the sink's leaking in my kitchen. ~ What and where. He's already picked up his pen. / Bonjour, l'évier pleure. ~ "It's crying". Poetic, and he likes it, but say "fuit". / Bonjour, je fuis dans ma cuisine. ~ That says you're running away into your kitchen.
+Y(Le plombier): Ça fuit beaucoup ? = Is it leaking a lot?
+> (Yes, and it's getting to the neighbour) Oui, et ça coule chez la voisine. = Yes, and it's running into the neighbour's place. ~ Now it's urgent, and you never raised your voice. / Oui, beaucoup de fuite de l'eau de l'évier. ~ He gets it. Shorter is stronger. / Non, ça va. ~ Then why are you ringing?
+Y(Le plombier): Je peux passer lundi. = I can come by on Monday.
+> (Not possible. You need someone today.) Lundi, ce n'est pas possible. Il me faut quelqu'un aujourd'hui. = Monday isn't possible. I need someone today. ~ "Il me faut": I need. Firm and civil. / Lundi, c'est nul ! ~ "That's rubbish." You'd feel better, but he'd come on Tuesday. / D'accord, lundi. ~ The neighbour now has a swimming pool.
+Y(Le plombier): Bon… Ce soir, à dix-neuf heures ? = All right… Tonight at seven?
+> (Perfect. Ask how much it costs.) Parfait, merci. Ça coûte combien, le déplacement ? = Perfect, thank you. How much is the call-out? ~ "Le déplacement", the trip, is always charged. Smart to ask first. / Parfait, merci. Combien vous êtes ? ~ "How many of you are there?" / Parfait, merci. C'est gratuit ? ~ Bold. He's still laughing.
+Y(Le plombier): Quarante euros. Et mettez un seau ! = Forty euros. And put a bucket under it!
+t You work on a phone company's helpline. You keep suggesting that the customer restart the box, and you first offer a technician in ten days. You give in if they stay calm and firm. Use "vous". | Say what's broken and since when / Say what you've already tried / Get an earlier appointment
+
+# a2-11 | Je peux l'essayer ? | Buy clothes that fit | camisa
+can Ask for a size or colour, try something on and say how it fits
+scene The wedding photos paid well, and your only good shirt has beetroot on it. Nour comes along to the shop to say what she thinks. She always says what she thinks.
+Y(Le vendeur): Bonjour, je peux vous renseigner ? = Hello, can I help you?
+T: Oui, je cherche une chemise. = Yes, I'm looking for a shirt.
+Y(Le vendeur): Quelle taille faites-vous ? = What size are you?
+^T: Je fais du quarante, je crois. = I'm a forty, I think.
+Y(Le vendeur): On a celle-ci en bleu, et celle-là en orange. = We have this one in blue and that one in orange.
+V: Pas l'orange. Jamais l'orange. = Not the orange. Never the orange.
+T: Je peux essayer la bleue ? = Can I try the blue one on?
+Y(Le vendeur): Bien sûr, les cabines sont au fond. = Of course, the fitting rooms are at the back.
+^T: Alors ? Elle n'est pas trop grande ? = So? Isn't it too big?
+V: Les manches, un peu. Mais la couleur te va super bien. = The sleeves, a bit. But the colour really suits you.
+T: Vous l'avez en plus petit ? = Do you have it in a smaller size?
+Y(Le vendeur): Oui, et elle est en solde. = Yes, and it's in the sale.
+? What's wrong with the first shirt? = It's a bit big / It's the wrong colour / It's too expensive
+? What does Nour never want to see? = Orange / Blue / Sleeves
++ Je cherche une chemise. = I'm looking for a shirt. | No "pour": you just "cherche" a thing. If you're only looking around: "je regarde, merci".
++ Je peux l'essayer ? = Can I try it on? | "L'" is the shirt.
++ Ça te va bien. = That suits you. | "Ça vous va bien" to a stranger. Free, and it makes someone's day.
++ Vous l'avez en plus petit ? = Do you have it in a smaller size? | Also "en plus grand" and "en noir".
++ C'est en solde ? = Is it in the sale? | "Les soldes" come twice a year, in January and in summer.
+! This one, that one | "Celui-ci" for a masculine thing, "celle-ci" for a feminine one, and "-là" for the one further away. You can point at anything in a shop without knowing its name.
+g Cette veste ? Non, je préfère {celle|celui|ceux}-là. = This jacket? No, I prefer that one. | "Veste" is feminine: "celle".
+g Ce pantalon est {trop|très de|beaucoup} court. = These trousers are too short. | "Trop" plus a word: too much of it. Trousers are singular in French.
+g La couleur {te|toi|tu} va bien. = The colour suits you. | "Ça te va": it goes to you.
+s You like a jumper. Ask if you can try it on. = Je peux l'essayer / Est-ce que je peux l'essayer / Je peux essayer ce pull / Je pourrais l'essayer
+s Tell the assistant you're just looking. = Je regarde, merci / Je regarde seulement, merci / Non merci, je regarde / Je regarde juste, merci
+Y(La vendeuse): Bonjour ! Je peux vous aider ? = Hello! Can I help you?
+> (You're looking for shoes) Oui, je cherche des chaussures. = Yes, I'm looking for shoes. ~ Straight to the point, no "pour". / Oui, je cherche pour des chaussures. ~ French "cherche" already contains the "for". / Oui, je regarde des chaussures. ~ That says you're looking at them. She'll leave you alone.
+Y(La vendeuse): Quelle pointure ? = What size?
+> (Size 41) Je fais du quarante et un. = I'm a forty-one. ~ "Pointure" is for shoes, "taille" for clothes. "Je fais du" works for both. / J'ai quarante et un ans. ~ That's your age. / Je suis quarante et un. ~ She'd understand. "Je fais du quarante et un."
+Y(La vendeuse): Tenez. Alors, ça va ? = Here. So, are they all right?
+> (A bit small. Do they have them bigger?) Un peu petites. Vous les avez en plus grand ? = A bit small. Do you have them in a bigger size? ~ "Les" for shoes, "en plus grand". Neat. / Un peu petites. Vous avez les en plus grand ? ~ "Les" goes before the verb: "vous les avez". / Ça va, et vous ? ~ She meant the shoes.
+Y(La vendeuse): Voilà du quarante-deux. = Here's a forty-two.
+> (They're perfect. You'll take them.) Elles sont parfaites. Je les prends. = They're perfect. I'll take them. ~ "Je les prends" is how you buy anything plural. / Elles sont parfaites. Je prends les. ~ "Je les prends." / Elles sont parfaites. Je les porte à la maison. ~ That says you wear them at home. "Je les prends."
+Y(La vendeuse): Très bon choix. = Very good choice.
+t You are a sales assistant in a clothes shop in Lyon. You find that everything looks wonderful on everyone. Ask about size and colour and offer another version. Use "vous". | Say what you're looking for and your size / Try something on and say how it fits / Ask for a different size or colour and decide
+
+# a2-12 | Elle est comment ? | Describe a person so others can spot them | sombrero
+can Describe what someone looks like and what they're like, and recognise a stranger
+scene Colette's friend Simone is coming on the train from Marseille. The shop is full of schoolchildren, so you're off to the station to meet a woman you've never seen.
+C: Vous pouvez aller chercher Simone à la gare ? = Can you go and fetch Simone from the station?
+T: Bien sûr. Elle est comment ? = Of course. What does she look like?
+C: Petite, les cheveux blancs, très courts. = Small, with white hair, very short.
+^T: Elle porte des lunettes ? = Does she wear glasses?
+C: Oui, rouges. Et toujours un chapeau. = Yes, red ones. And always a hat.
+T: Quel genre de chapeau ? = What kind of hat?
+C: Vous verrez. On ne peut pas le rater. = You'll see. You can't miss it.
+^T: Et elle est comment, de caractère ? = And what's she like, as a person?
+C: Bavarde. Drôle. Un peu sourde. = Chatty. Funny. A bit deaf.
+T: Donc, je dois parler fort. = So I have to speak loudly.
+C: Non. Vous devez écouter. = No. You have to listen.
+? How will Alex recognise Simone? = By her red glasses and hat / By her long hair / By her red coat
+? What's Simone like? = She talks a lot / She's shy / She's strict
++ Elle a les cheveux courts. = She has short hair. | French uses "les" here: "les cheveux courts", "les yeux verts".
++ Elle porte des lunettes. = She wears glasses. | "Porter" is to wear and to carry.
++ Aller chercher quelqu'un. = To go and fetch someone. | From the station, from school, from the airport.
++ Quel genre de… ? = What kind of …? | One question that saves ten.
++ Bavard, bavarde. = Chatty. | You can also say "réservé" (reserved) and "marrant" (fun).
+! Before or after | Most describing words come after: "un chapeau rouge". A few short, common ones come before: "petit", "grand", "beau", "bon", "vieux", "jeune", "nouveau". "Une petite dame élégante" shows both.
+g Il a {les|ses|des} yeux bleus. = He has blue eyes. | Parts of the body with "avoir": "les yeux".
+g C'est une {vieille|vieux|vieil} dame très drôle. = She's a very funny old lady. | "Vieux" becomes "vieille" for a woman.
+g Elle est plus {bavarde|bavard|bavarder} que moi. = She's chattier than me. | About a woman: add the -e, and now you hear the D.
+s Say your brother is tall and has brown hair. = Mon frère est grand et il a les cheveux bruns / Mon frère est grand et a les cheveux bruns / Il est grand et il a les cheveux bruns / Mon frère est grand, il a les cheveux bruns / Mon frère est grand et il a les cheveux châtains
+s Ask a friend what their boss is like. = Il est comment, ton patron / Il est comment, ton chef / Elle est comment, ta patronne / Elle est comment, ta chef / Ton chef est comment / Ton patron est comment
+Y(Simone): Jeune homme ! Jeune fille ! Quelqu'un ! Je cherche un Alex ! = Young man! Young lady! Somebody! I'm looking for an Alex!
+> (You're Alex. Ask if she's Simone.) C'est moi, Alex ! Vous êtes Simone ? = That's me, Alex! Are you Simone? ~ The hat has a bird on it. Of course she's Simone. / C'est je, Alex ! ~ On its own, "je" becomes "moi". / Il est moi ! ~ "C'est moi !"
+Y(Simone): Colette m'a dit : grand, avec un appareil photo. = Colette told me: tall, with a camera.
+> (And she told you: red glasses and a hat) Et à moi : des lunettes rouges et un chapeau ! = And me: red glasses and a hat! ~ She's laughing. You've made a friend for life. / Et vous êtes petite et sourde ! ~ True, and Colette did say it. But no. / Et moi, je porte des lunettes rouges. ~ That's her, not you.
+Y(Simone): Et comment va-t-elle, ma Colette ? Toujours têtue ? = And how is she, my Colette? Still stubborn?
+> (Diplomatically: a little) Un peu… Mais très généreuse. = A little… But very generous. ~ You told the truth and kept your room. / Oui, elle est très fatigante. ~ "Fatigante" is tiring. Simone will repeat it word for word. / Un peu… Mais très généreux. ~ Colette is a woman: "généreuse".
+Y(Simone): Ha ! Elle n'a pas changé. = Ha! She hasn't changed.
+> (Offer to carry her suitcase) Je peux porter votre valise ? = Can I carry your suitcase? ~ It weighs thirty kilos. She's brought cheese. / Je peux porter ta valise ? ~ She's just met you: "votre valise". / Je peux apporter votre valise ? ~ "Apporter" brings a thing to someone. The one on your shoulder is "porter".
+Y(Simone): Volontiers ! Attention, il y a du fromage dedans. = Gladly! Careful, there's cheese in it.
+t You are Colette, 68. You're sending the learner to the station in Lyon to fetch an old friend they've never met. Describe the person only when asked, one detail at a time. Use "vous". | Ask what the person looks like / Ask what they're like as a person / Describe yourself so they can spot you
+
+# a2-10 | On part où ? | Plan a trip together | maleta
+can Talk about plans, weigh options and divide up jobs
+scene A long weekend is coming. Nour wants the sea, Malik wants mountains, Juliette has a map from 1974.
+V: Bon, on part où ? À la mer ? = Right, where are we going? To the sea?
+M: En train, c'est trop cher. On va en Ardèche ! = By train it's too expensive. Let's go to the Ardèche!
+I: On peut faire du canoë ! = We can go canoeing!
+V: Moi, je ne sais pas nager. = I can't swim.
+^T: On pourrait louer une petite maison, près de la rivière. = We could rent a little house near the river.
+M: Bonne idée. Qui conduit ? = Good idea. Who's driving?
+V: Moi ! J'ai la voiture de ma cousine. = Me! I've got my cousin's car.
+^T: Je m'occupe de la maison. Et toi, Malik ? = I'll take care of the house. And you, Malik?
+M: Du pain, évidemment. = Of the bread, obviously.
+I: Et moi, de la musique ! = And me, of the music!
+V: S'il pleut, on fera quoi ? = If it rains, what will we do?
+T: S'il pleut, on jouera à la belote. = If it rains, we'll play belote.
+? How are they getting there? = By car / By train / By canoe
+? What's Alex's job? = Finding a house / Driving / The music
++ On pourrait… = We could … | A suggestion with no pressure in it.
++ Je m'occupe de… = I'll take care of … | The best sentence in any group.
++ S'il pleut… = If it rains … | "Si il" is always "s'il".
++ On va en Ardèche. = We're going to the Ardèche. | "En" for regions and countries that are feminine, "à" for cities.
++ Bonne idée ! = Good idea! | Say it even when you'll suggest something else in a second.
+! If plus present | After "si" French uses the present, then the future: "s'il pleut, on restera", "si tu veux, on ira". The future always has an R in it: "je ferai", "tu seras", "on ira".
+g S'il {fait|fera|ferait} beau, on ira nager. = If the weather's nice, we'll go swimming. | After "si", the present.
+g Demain, on {sera|est|était} à la mer ! = Tomorrow we'll be at the sea! | The future of "être": "sera".
+g Je m'occupe {des|les|de les} billets. = I'll take care of the tickets. | "De les" becomes "des".
+s Suggest that you could all go to the mountains. = On pourrait aller à la montagne / On peut aller à la montagne / Et si on allait à la montagne / On va à la montagne
+s Say: if it rains, we'll stay at home. = S'il pleut, on restera à la maison / S'il pleut, on reste à la maison / On restera à la maison s'il pleut / S'il pleut, nous resterons à la maison
+V: J'ai regardé la météo. Il va pleuvoir samedi. = I looked at the forecast. It's going to rain on Saturday.
+> (Then you'll go to the river on Sunday) Alors, on ira à la rivière dimanche. = Then we'll go to the river on Sunday. ~ Calm, future tense, problem solved. / Alors, on allait à la rivière dimanche. ~ That's the past. Sunday hasn't happened: "on ira". / Alors, on ne part pas. ~ One cloud, and you've cancelled Ardèche.
+V: Et samedi, on fait quoi ? = And on Saturday, what do we do?
+> (You could visit a cave) On pourrait visiter une grotte. = We could visit a cave. ~ It's always thirteen degrees and dry in there. Clever. / On pouvait visiter une grotte. ~ That's "we were able to". To suggest: "on pourrait". / Visitez une grotte. ~ That sends them without you.
+V: Pas bête ! Qui réserve ? = Not stupid! Who's booking?
+> (You'll take care of it) Je m'en occupe. = I'll take care of it. ~ "En" stands for "of it". Learn it whole and you'll sound at home. / Je suis occupé. ~ That says you're busy. Quite the opposite. / Je m'occupe de moi. ~ You'll look after yourself? Good, but who books?
+V: Tu es un ange. On part à quelle heure ? = You're an angel. What time are we leaving?
+> (At eight, if Malik wakes up) À huit heures, si Malik se réveille. = At eight, if Malik wakes up. ~ "Si" and the present. And a joke at Malik's expense. / À huit heures, si Malik se réveillera. ~ No future after "si": "se réveille". / À huit heures, si Malik se lève tôt hier. ~ Yesterday won't help.
+V: Un boulanger ? Il sera debout avant toi ! = A baker? He'll be up before you!
+t You are Nour, 29, planning a long weekend with friends in Lyon. You have a car, no money and strong opinions. Disagree with the first idea. Use "tu". | Suggest a place and say why / Plan for bad weather with "si" / Share out two jobs
+
+# a2-cp | La panne | Things go wrong on the road | camino
+can Tell people what happened / Handle problems by phone and in person / Ask for favours and turn things down / Compare options and make plans / Talk about how things used to be
+scene You made it to the Ardèche, almost. The car has stopped between two hills, it's raining a day early, and Malik's bread is the only dry thing. Listen first.
+V: Elle ne démarre plus. C'est la batterie. = It won't start any more. It's the battery.
+M: Tu as laissé les phares allumés ! = You left the headlights on!
+V: C'est toi qui voulais t'arrêter pour les cerises ! = It was you who wanted to stop for the cherries!
+I: Il y a une ferme, là-haut. J'ai vu de la lumière. = There's a farm up there. I saw a light.
+^T: J'y vais. Appelez la dame de la maison, on sera en retard. = I'll go. Call the lady at the house, we'll be late.
+V: Prends un pain. On n'arrive pas les mains vides. = Take a loaf. You don't turn up empty-handed.
+? Why won't the car start? = The battery is flat / There's no petrol / It's stuck in the mud
+? Where is Alex going? = To a farm / Back to the village / To the rented house
+? What does Alex take along? = Bread / Cherries / An umbrella
+Y(Le fermier): Bonsoir… Qui êtes-vous ? = Good evening… Who are you?
+> (Greet him, say what happened) Bonsoir, monsieur. On est tombés en panne, en bas. = Good evening. We've broken down, just below. ~ "Tomber en panne": what cars do. Clear and polite. / Bonsoir, monsieur. On a tombé la voiture. ~ That sounds like you dropped it. "On est tombés en panne". / Salut ! On a une panne. ~ It's a stranger's farm at night. "Bonsoir, monsieur" opens the door wider.
+Y(Le fermier): Avec ce temps ! Qu'est-ce qu'elle a, la voiture ? = In this weather! What's wrong with the car?
+> (It won't start any more. It's the battery.) Elle ne démarre plus. C'est la batterie. = It won't start any more. It's the battery. ~ "Ne … plus" and a cause. He's reaching for his boots. / Elle ne démarre jamais. ~ "Never"? Then how did you get here? "Ne … plus". / Elle est malade. ~ He smiles, but he'll need more than that.
+Y(Le fermier): J'ai des câbles, mais mon fils a pris le tracteur. = I've got leads, but my son has taken the tractor.
+> (Politely ask if he could call him) Est-ce que vous pourriez l'appeler, s'il vous plaît ? = Could you call him, please? ~ A big favour gets the longest, softest question. / Appelez-le ! ~ That's an order, in the rain, to a man in slippers. / Est-ce que vous pouviez lui appeler ? ~ "Pourriez", and "appeler" takes "le": "l'appeler".
+Y(Le fermier): Bien sûr. Entrez, vous êtes trempés. Une petite prune ? = Of course. Come in, you're all soaked. A little plum brandy?
+> (Turn it down nicely; perhaps a coffee?) C'est gentil, mais j'ai encore de la route. Un café, peut-être ? = That's kind, but I still have a road ahead. A coffee, perhaps? ~ Thanks, reason, alternative. A perfect no. / Non, je n'aime pas ça. ~ He made it himself in 1989. / C'est gentil, mais je suis une route. ~ "Je suis" is "I am". You still have a road: "j'ai encore de la route".
+Y(Le fermier): Ça sent le bon pain, dites donc ! = I say, that smells like good bread!
+> (It's for him. Your friend is a baker.) C'est pour vous. Mon ami est boulanger. = It's for you. My friend's a baker. ~ And the tractor just got faster. / C'est pour vous. Mon ami est un pain. ~ He's a loaf? / C'est à moi. ~ "It's mine". You came with it as a present!
+Y(Le fermier): Avant, il y avait une boulangerie au village… = There used to be a bakery in the village…
+> (Ask what it was like) C'était comment, le village, avant ? = What was the village like before? ~ He puts a log on the fire. You have until the tractor comes. / C'est comment, le village ? ~ He's talking about before: "c'était". / Il y a une boulangerie ? ~ There was. That's his sadness.
+Y(Le fermier): Vivant ! Ah, mon fils arrive. Vous dormez où ? = Alive! Ah, here's my son. Where are you sleeping?
+> (In a house by the river. If it rains tomorrow, you'll play cards.) Dans une maison près de la rivière. S'il pleut demain, on jouera aux cartes ! = In a house near the river. If it rains tomorrow, we'll play cards! ~ "Si" plus present, then the future. And a smile. / Dans une maison près de la rivière. S'il pleuvra, on joue. ~ No future after "si": "s'il pleut". / Je dors bien, merci. ~ He asked where, not how.
+Y(Le fermier): Alors, revenez avec vos cartes. Et du pain ! = Then come back with your cards. And some bread!
+t You are a farmer in the Ardèche. It's raining, it's late, and a stranger knocks because their car has broken down. You're gruff at first, then warm. Ask what happened, offer a drink, talk about how the village used to be. Use "vous". | Explain what happened / Ask politely for help / Turn something down kindly / Say what you'll do tomorrow

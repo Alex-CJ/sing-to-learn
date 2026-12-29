@@ -1,0 +1,492 @@
+% A1 | Arriving | Arriver | You land in Lyon with a suitcase and an address. By the end you can introduce yourself, order, ask the way, shop and make a simple plan.
+
+# a1-01 | Bonjour ! | Meet your landlady at the door | llave
+can Greet someone politely, say your name and accept a cup of coffee
+scene You're Alex. You've rented the room on the top floor of an old silk weavers' house in Lyon, above a small bookshop. You push the bookshop door and a bell rings. Colette looks up from a pile of books.
+C: Bonjour ! = Hello!
+T: Bonjour, madame. Je suis Alex. = Hello. I'm Alex.
+C: Ah, Alex ! Moi, c'est Colette. = Ah, Alex! I'm Colette.
+^T: Enchanté, madame. = Pleased to meet you.
+C: Bienvenue à Lyon ! Voici la clé. = Welcome to Lyon! Here's the key.
+T: Merci, madame. = Thank you.
+C: La chambre est en haut. Au sixième étage. = The room is upstairs. On the sixth floor.
+T: Au sixième ? D'accord… = On the sixth? OK…
+C: Un café d'abord ? = A coffee first?
+^T: Oui, je veux bien. Merci. = Yes, I'd love one. Thank you.
+? What does Colette give you? = The key / A book / The bill
+? Where is your room? = On the sixth floor / Behind the bookshop / On the first floor
++ Bonjour ! = Hello! | Say it every time you walk into a shop, a lift or a waiting room. Skipping it is the one thing people really mind.
++ Je suis Alex. = I'm Alex. | "Moi, c'est Alex" is what people your age say. "Je m'appelle Alex" works everywhere.
++ Enchanté. = Pleased to meet you. | A woman writes "enchantée". It sounds the same.
++ D'accord. = OK. | The word you'll hear most this week.
++ Je veux bien. = I'd love some. | A warm yes to an offer. "Oui, merci" works too, but "merci" alone can mean no.
+! Vous first | French has two words for "you": "vous" for people you don't know and "tu" for friends. With Colette, start with "vous". She'll tell you when to change.
+g Je {suis|est|es} Alex. = I'm Alex. | "Je" goes with "suis". "Est" is for he or she.
+g La chambre est {en haut|le haut|au haut}. = The room is upstairs. | "En haut" is one fixed piece: upstairs. Its opposite is "en bas".
+g Un café ? Oui, je veux {bien|bon|bonne}. = A coffee? Yes, please. | "Je veux bien" is a set phrase for accepting.
+s Say hello to an older woman you don't know, and say who you are. = Bonjour, madame. Je suis Alex / Bonjour madame, je m'appelle Alex / Bonjour, je suis Alex / Bonjour, je m'appelle Alex / Bonjour madame, moi c'est Alex
+s Someone offers you a coffee. Accept warmly. = Oui, je veux bien / Oui, je veux bien, merci / Je veux bien, merci / Oui, merci / Oui, s'il vous plaît
+C: Bonjour ! = Hello!
+> (Greet her and say who you are) Bonjour, madame. Je suis Alex. = Hello. I'm Alex. ~ Polite and complete. She's already smiling. / Salut ! Je suis Alex. ~ "Salut" is "hi", for friends. Start with "bonjour, madame". / Bonjour, madame. Je est Alex. ~ "Je" needs "suis": "je suis Alex".
+C: Moi, c'est Colette. = I'm Colette.
+> (Say you're pleased to meet her) Enchanté, madame. = Pleased to meet you. ~ Just right. / D'accord, madame. ~ That's "OK". Fine for a rule, a little cold for a person. / Je veux bien, madame. ~ That accepts an offer. She has only told you her name.
+C: Un café ? = A coffee?
+> (Yes, please) Oui, je veux bien. Merci. = Yes, I'd love one. Thank you. ~ Warm and natural. / Oui, je suis café. ~ That says "yes, I am coffee". / Merci. ~ Careful. On its own, "merci" to an offer often means "no, thank you".
+C: Voilà. Et voici la clé. = There you go. And here's the key.
+> (Thank her) Merci beaucoup, madame. = Thank you very much. ~ Exactly. / Bonjour, madame. ~ You've already said hello. Now you need "merci". / S'il vous plaît, madame. ~ That's "please". You already have the key in your hand.
+C: Bienvenue à la maison, Alex. = Welcome home, Alex.
+t You are Colette, 68, who owns a small second-hand bookshop on the Croix-Rousse hill in Lyon and lets the room upstairs. You are warm, quick and a little ironic. The learner, Alex, has just walked in. Use "vous". | Greet her and say who you are / Say you're pleased to meet her / Accept or turn down a coffee
+
+# a1-02 | Un croissant, s'il vous plaît | Buy breakfast at the bakery | croissant
+can Order at a counter, answer the follow-up questions and pay
+scene Half past seven. The bakery next door smells of butter. Malik has been up since three in the morning, and there are six people behind you.
+M: Bonjour ! Vous désirez ? = Good morning! What would you like?
+T: Bonjour. Un croissant, s'il vous plaît. = Good morning. A croissant, please.
+M: Au beurre ? = A butter one?
+^T: Oui, au beurre. = Yes, a butter one.
+M: Et avec ceci ? = Anything else?
+T: Je voudrais aussi un café. = I'd like a coffee too.
+M: Sur place ou à emporter ? = To have here or take away?
+T: Pardon ? = Sorry?
+M: Vous mangez ici ou vous partez ? = Are you eating here or leaving?
+^T: Ah ! Ici, s'il vous plaît. = Ah! Here, please.
+M: Très bien. Trois euros vingt. = Very good. Three euros twenty.
+T: Voilà. Merci, bonne journée ! = Here you are. Thanks, have a good day!
+? What does Alex buy? = A croissant and a coffee / Two croissants / A baguette and a coffee
+? Where will Alex have breakfast? = In the bakery / At home / On the bus
++ Un croissant, s'il vous plaît. = A croissant, please. | Name the thing, then "s'il vous plaît". You don't need a verb.
++ Je voudrais… = I'd like … | Softer than "je veux", which sounds like a child asking.
++ Et avec ceci ? = Anything else? | Every shopkeeper says it. Answer with one more thing, or "c'est tout, merci".
++ Sur place ou à emporter ? = To have here or take away? | You'll hear it at every counter. Repeat the one you want.
++ Bonne journée ! = Have a good day! | Say it as you leave. In the evening it's "bonne soirée".
+! Un, une | Every French thing is masculine or feminine: "un croissant", "un café", but "une baguette", "une clé". Nobody can work it out from the thing itself, so learn the little word together with the big one.
+g Je {voudrais|veut|voudrait} un café. = I'd like a coffee. | "Je voudrais" ends in -ais. "Voudrait" is he or she.
+g {Une|Un|Des} baguette, s'il vous plaît. = A baguette, please. | "Baguette" is feminine: une.
+g C'est {tout|tous|toute}, merci. = That's all, thanks. | "C'est tout" is fixed. It closes your order.
+s Order a baguette politely. = Une baguette, s'il vous plaît / Je voudrais une baguette, s'il vous plaît / Bonjour, une baguette, s'il vous plaît
+s You're leaving the shop. Say thanks and wish them a good day. = Merci, bonne journée / Merci, bonne journée ! Au revoir / Merci, au revoir, bonne journée
+M: Bonjour ! Vous désirez ? = Good morning! What would you like?
+> (Say hello, then order a croissant) Bonjour. Un croissant, s'il vous plaît. = Good morning. A croissant, please. ~ Hello first, order second. That's the whole secret. / Un croissant. ~ He'll give you one, but without "bonjour" it sounds like an order. / Je veux un croissant ! ~ "Je veux" is blunt. "Je voudrais" is what adults say.
+M: Et avec ceci ? = Anything else?
+> (A coffee as well) Je voudrais aussi un café. = I'd like a coffee too. ~ "Aussi" adds to the order. / Avec ceci un café. ~ That's his line, not yours. / Je suis un café. ~ That says "I am a coffee".
+M: Sur place ou à emporter ? = To have here or take away?
+> (You're staying) Sur place, s'il vous plaît. = To have here, please. ~ You repeated the half you wanted. Easy. / Oui, s'il vous plaît. ~ Yes to which one? Pick a half: "sur place" or "à emporter". / À la place, s'il vous plaît. ~ "À la place" means "instead".
+M: Trois euros vingt, s'il vous plaît. = Three euros twenty, please.
+> (Pay and wish him a good day) Voilà. Merci, bonne journée ! = Here you are. Thanks, have a good day! ~ He'll remember you tomorrow. / Voilà. Merci, bonne nuit ! ~ That's for bedtime. It's half past seven in the morning. / Voilà. Merci, bon jour ! ~ "Bonjour" only opens a conversation. To leave: "bonne journée".
+M: À vous aussi ! = You too!
+t You are Malik, 34, a cheerful baker in Lyon with a queue out of the door. The learner is a new customer. Use "vous", ask the usual questions ("Et avec ceci ?", "Sur place ou à emporter ?") and give a price. | Say hello and order something / Add one more thing / Pay and wish him a good day
+
+# a1-03 | Plus lentement | Rescue a conversation you can't follow | libro
+can Say you don't understand, ask for a word and slow someone down
+scene You're carrying a box of books for Colette. Monsieur Armand, from the second floor, stops you on the stairs and talks very fast.
+R: Alors, c'est vous, au sixième ? Vous êtes locataire ? = So it's you, on the sixth floor? Are you a tenant?
+T: Pardon, monsieur, je ne comprends pas. = Sorry, I don't understand.
+R: Lo-ca-taire. Vous habitez ici ? = Ten-ant. Do you live here?
+^T: Ah, oui ! J'habite au sixième. = Oh, yes! I live on the sixth floor.
+R: Sans ascenseur ! Quel courage ! = Without a lift! How brave!
+T: Plus lentement, s'il vous plaît. = More slowly, please.
+R: Il n'y a pas d'as-cen-seur. = There is no lift.
+^T: Qu'est-ce que ça veut dire, « ascenseur » ? = What does "ascenseur" mean?
+R: C'est une machine qui monte. = It's a machine that goes up.
+T: Ah, d'accord ! Non, pas d'ascenseur. = Ah, OK! No, no lift.
+R: Voilà. Vous parlez bien français ! = There you go. You speak good French!
+? What did Alex not understand? = The word for lift / The word for book / The man's name
+? How does he explain it? = A machine that goes up / A box for books / A person who rents
++ Je ne comprends pas. = I don't understand. | In fast speech the "ne" disappears: "je comprends pas".
++ Plus lentement, s'il vous plaît. = More slowly, please. | Your best friend this month.
++ Qu'est-ce que ça veut dire ? = What does that mean? | Say the word you heard, then this.
++ Pardon ? = Sorry? | The polite way to say "what?". "Quoi ?" is only for friends.
++ Comment on dit… ? = How do you say …? | Finish it in English and somebody will help.
+! Ne … pas | French says no with two pieces, one on each side of the verb: "je comprends", "je ne comprends pas". When people talk fast you only hear the "pas", so listen for that one.
+g Je ne comprends {pas|non|rien pas}. = I don't understand. | "Ne" and "pas" work as a pair around the verb.
+g Plus {lentement|lent|lente}, s'il vous plaît. = More slowly, please. | "Lentement" is "slowly". "Lent" describes a thing: a slow bus.
+g Qu'est-ce que ça {veut|veux|vouloir} dire ? = What does that mean? | "Ça veut dire" is literally "that wants to say".
+s You didn't understand. Say so politely, and ask for it more slowly. = Je ne comprends pas, plus lentement s'il vous plaît / Pardon, je ne comprends pas. Plus lentement, s'il vous plaît / Je ne comprends pas. Plus lentement, s'il vous plaît / Plus lentement, s'il vous plaît, je ne comprends pas
+s Ask what "clé" means. = Qu'est-ce que ça veut dire, clé / Qu'est-ce que ça veut dire « clé » / Que veut dire clé / Ça veut dire quoi, clé / C'est quoi, clé
+R: Attention, la minuterie est capricieuse ! = Careful, the stair light timer is temperamental!
+> (You understood nothing. Say so.) Pardon, je ne comprends pas. = Sorry, I don't understand. ~ Honest and polite. He'll try again. / Oui, oui. ~ Tempting, but in ten seconds you'll be in the dark. / Je ne pas comprends. ~ "Ne" before the verb, "pas" after it: "je ne comprends pas".
+R: La minuterie. Pour la lumière. = The timer. For the light.
+> (Ask what the word means) Qu'est-ce que ça veut dire, « minuterie » ? = What does "minuterie" mean? ~ You asked about the exact word. That's how you learn. / Qu'est-ce que tu dis ? ~ That's "what are you saying?", and to a man of eighty it should be "vous". / Où est la minuterie ? ~ That asks where it is. Good question, but first find out what it is.
+R: Vous appuyez, une minute, et hop ! Tout est noir. = You press it, one minute, and whoops! All dark.
+> (More slowly, please) Plus lentement, s'il vous plaît. = More slowly, please. ~ Perfect. / Plus lent, monsieur ! ~ He'd understand, but it sounds as if he himself is slow. / Plus tard, s'il vous plaît. ~ "Plus tard" is "later". He'll go away.
+R: Une minute de lumière. Et après, noir. = One minute of light. And then, dark.
+> (Now you've got it) Ah, d'accord ! Merci, monsieur. = Ah, OK! Thank you. ~ "Ah, d'accord" is the sound of understanding. / Ah, enchanté ! ~ That's for meeting people, not switches. / Ah, je veux bien ! ~ That accepts an offer.
+R: Voilà. Bon courage pour les six étages ! = There you go. Good luck with the six floors!
+t You are Monsieur Armand, 81, a retired silk weaver in Lyon who loves talking to people on the stairs. You use one slightly difficult word at a time and explain it simply when asked. Use "vous". | Say you don't understand something / Ask what a word means / Ask him to slow down
+
+# a1-04 | Tu viens d'où ? | Small talk with someone your age | kruzhka
+can Say where you're from and what you do, and ask back
+scene The kitchen on the fifth floor belongs to Nour, a nurse. She heard your suitcase go by and made too much tea.
+V: Salut ! C'est toi qui habites en haut ? = Hi! Is it you who lives upstairs?
+T: Oui, salut ! Moi, c'est Alex. = Yes, hi! I'm Alex.
+V: Moi, c'est Nour. Tu viens d'où ? = I'm Nour. Where are you from?
+^T: Je viens du Canada, de Toronto. Et toi ? = I'm from Canada, from Toronto. And you?
+V: De Marseille. Ça s'entend, non ? = From Marseille. You can hear it, can't you?
+T: Un peu ! Tu fais quoi dans la vie ? = A little! What do you do?
+V: Je suis infirmière à l'hôpital. Et toi ? = I'm a nurse at the hospital. And you?
+^T: Je suis photographe. = I'm a photographer.
+V: Ah, c'est chouette ! Tu restes combien de temps ? = Oh, that's great! How long are you staying?
+T: Un an, je pense. = A year, I think.
+V: Alors, bienvenue ! Tu veux du thé ? = Welcome, then! Do you want some tea?
+? Where is Nour from? = Marseille / Lyon / Canada
+? What does Alex do? = Photography / Nursing / Teaching
++ Tu viens d'où ? = Where are you from? | With "vous": "Vous venez d'où ?"
++ Je viens du Canada. = I'm from Canada. | "Du" for le Canada, "de" for la France, "des" for les États-Unis.
++ Tu fais quoi dans la vie ? = What do you do? | Literally "what do you do in life?". Kinder than "what's your job?".
++ Et toi ? = And you? | Two words that keep any conversation alive. "Et vous ?" when you're being polite.
++ C'est chouette ! = That's great! | "Chouette" is also an owl. Friendly, never rude.
+! No "a" with jobs | "Je suis photographe", "elle est infirmière": French leaves out "a" before a job. The word often changes for a woman: "un infirmier", "une infirmière".
+g Je viens {du|de la|de le} Canada. = I'm from Canada. | "De" and "le" always melt into "du".
+g Je {suis|suis un|fais} photographe. = I'm a photographer. | No little word before the job.
+g Et {toi|tu|te} ? = And you? | On its own, "tu" becomes "toi".
+s Ask a new friend where they're from. = Tu viens d'où / D'où tu viens / Tu viens d'où, toi / D'où viens-tu
+s Say you're from Canada and ask back, to a friend. = Je viens du Canada. Et toi / Je viens du Canada, et toi / Moi, je viens du Canada. Et toi / Je suis du Canada, et toi
+V: Alors, tu viens d'où ? = So, where are you from?
+> (Canada, and ask back) Je viens du Canada. Et toi ? = I'm from Canada. And you? ~ Answer, then hand it back. That's small talk. / Je viens de le Canada. ~ "De le" doesn't exist. It's "du Canada". / Canada. ~ She knows now, but the conversation has just died. Add "et toi ?".
+V: De Marseille. Tu fais quoi dans la vie ? = From Marseille. What do you do?
+> (You're a photographer) Je suis photographe. Et toi ? = I'm a photographer. And you? ~ No "un", and a question back. Lovely. / Je suis un photographe. ~ Understandable, but jobs go without "un". / Je fais la vie. ~ That sounds like you party for a living.
+V: Je suis infirmière. Je travaille la nuit. = I'm a nurse. I work nights.
+> (React!) Ah oui ? C'est chouette ! = Oh yes? That's great! ~ A reaction before the next question. People feel it. / D'accord. ~ Correct, and a little flat. / Bonne nuit ! ~ She isn't going to bed. She's telling you about her job.
+V: Tu veux du thé ? Il est à la menthe. = Do you want some tea? It's mint.
+> (Yes, please) Oui, je veux bien ! = Yes, I'd love some! ~ Now you have a friend in the building. / Oui, je suis thé. ~ That says "I am tea". / Tu veux du thé ? ~ You've handed the question back before drinking anything.
+V: Fais attention, c'est chaud. = Careful, it's hot.
+t You are Nour, 29, a night nurse from Marseille who lives on the fifth floor in Lyon. You're funny and direct. The learner is your new neighbour. Use "tu". | Say where you're from / Say what you do / Ask Nour two questions
+
+# a1-05 | C'est où, le métro ? | Ask for directions and follow them | mapa
+can Ask where something is and follow simple directions
+scene Your phone is dead and you've walked down the wrong hill. You stop a woman with a dog.
+T: Excusez-moi, madame. Où est le métro, s'il vous plaît ? = Excuse me. Where's the metro, please?
+Y(Une dame): Le métro ? Ce n'est pas loin. = The metro? It isn't far.
+Y(Une dame): Vous allez tout droit, puis à gauche. = You go straight on, then left.
+^T: Tout droit, puis à gauche ? = Straight on, then left?
+Y(Une dame): Oui. Après la pharmacie, vous tournez à droite. = Yes. After the chemist's, you turn right.
+T: D'accord. C'est loin à pied ? = OK. Is it far on foot?
+Y(Une dame): Non, cinq minutes. = No, five minutes.
+T: Et il y a un café près d'ici ? = And is there a café near here?
+Y(Une dame): Oui, juste en face. = Yes, just opposite.
+^T: Merci beaucoup, madame ! = Thank you very much!
+Y(Une dame): De rien. Bonne journée ! = You're welcome. Have a good day!
+? What comes after the chemist's? = Turn right / Turn left / Cross the bridge
+? How far is the metro? = Five minutes on foot / Fifteen minutes on foot / Two stops
++ Excusez-moi, madame. = Excuse me. | Stop people with this, then "où est…". "Monsieur" for a man.
++ Où est le métro ? = Where's the metro? | "C'est où, le métro ?" is just as common.
++ Tout droit. = Straight on. | Don't confuse "droit" (straight) with "à droite" (right). You hear the T in "droite".
++ À gauche, à droite. = On the left, on the right. | Point as you repeat it. It helps you both.
++ Il y a un café près d'ici ? = Is there a café near here? | "Il y a" is "there is" and "there are". Said fast it's "ya".
+! Repeat it back | "Tout droit, puis à gauche ?" Saying the directions again costs two seconds and saves you a hill. If you got it wrong, people correct you at once.
+g Vous tournez à {gauche|droit|la gauche}. = You turn left. | "À gauche" has no "la". And "droit" is straight, not a turn.
+g Il y {a|est|as} une pharmacie ici ? = Is there a chemist's here? | "Il y a" never changes.
+g La gare est {loin|long|longue} ? = Is the station far? | "Loin" is far. "Long" is the length of a thing.
+s Stop a man and ask where the station is. = Excusez-moi, monsieur, où est la gare / Excusez-moi monsieur, où est la gare, s'il vous plaît / Pardon monsieur, où est la gare / Excusez-moi, où est la gare, s'il vous plaît / Excusez-moi monsieur, la gare, s'il vous plaît
+s Ask if there's a bank near here. = Il y a une banque près d'ici / Est-ce qu'il y a une banque près d'ici / Y a-t-il une banque près d'ici
+Y(Un monsieur): Oui ? = Yes?
+> (Ask politely for the station) Excusez-moi, monsieur. Où est la gare, s'il vous plaît ? = Excuse me. Where's the station, please? ~ He'd walk you there himself now. / Où gare ? ~ He gets it, but you can do better: "où est la gare ?". / Il est où, gare ? ~ "Gare" is feminine and needs its "la": "elle est où, la gare ?".
+Y(Un monsieur): Vous allez tout droit, et après le pont, à gauche. = You go straight on, and after the bridge, left.
+> (Repeat it to check) Tout droit, et à gauche après le pont ? = Straight on, and left after the bridge? ~ Repeating is how you don't get lost. / À droite, d'accord. ~ "Tout droit" isn't "à droite". You're about to walk into the river. / Merci, au revoir. ~ Sure you've got it?
+Y(Un monsieur): Voilà, c'est ça. = That's it.
+> (Ask if it's far) C'est loin à pied ? = Is it far on foot? ~ "À pied", on foot. Useful in a city of hills. / C'est long ? ~ That asks about length, as in a film. "C'est loin ?" / Il est loin de pied ? ~ "C'est loin à pied ?" is the natural way.
+Y(Un monsieur): Dix minutes. Mais ça monte ! = Ten minutes. But it's uphill!
+> (Thank him and say goodbye) Merci beaucoup. Bonne journée ! = Thank you very much. Have a good day! ~ Perfect ending. / De rien ! ~ That's his line: "you're welcome". / Merci, enchanté ! ~ "Enchanté" is for introductions.
+Y(Un monsieur): Bon courage ! = Good luck!
+t You are a friendly passer-by in Lyon. A visitor stops you to ask the way. Give short directions (left, right, straight on, after the bridge) and answer follow-up questions. Use "vous". | Stop the person politely and ask the way / Repeat the directions to check / Ask how far it is
+
+# a1-06 | Ça fait combien ? | Buy cheese and fruit at the market | fromage
+can Ask for amounts, ask prices and finish a purchase
+scene Sunday, the big market on the boulevard. The cheese seller has a moustache and holds out a piece on the end of a knife before you've said a word.
+Y(Le fromager): Goûtez-moi ça ! = Taste this!
+T: Mmm, c'est très bon ! C'est quoi ? = Mmm, it's very good! What is it?
+Y(Le fromager): Du saint-marcellin. C'est de la région. = Saint-marcellin. It's from round here.
+^T: J'en voudrais deux, s'il vous plaît. = I'd like two, please.
+Y(Le fromager): Et avec ceci ? Du comté ? = Anything else? Some comté?
+T: Oui, un petit morceau. = Yes, a small piece.
+Y(Le fromager): Comme ça ? = Like this?
+T: Un peu moins, s'il vous plaît. = A little less, please.
+Y(Le fromager): Voilà. Ce sera tout ? = There. Will that be all?
+^T: Oui, c'est tout. Ça fait combien ? = Yes, that's all. How much is it?
+Y(Le fromager): Neuf euros cinquante. = Nine euros fifty.
+T: Je peux payer par carte ? = Can I pay by card?
+? How much comté does Alex want? = A small piece / Half a kilo / None
+? How does Alex want to pay? = By card / In coins / Tomorrow
++ C'est quoi ? = What is it? | Point and ask. "Qu'est-ce que c'est ?" is the careful version.
++ J'en voudrais deux. = I'd like two of them. | "En" stands for the thing you've already named. Learn the sentence whole.
++ Un petit morceau. = A small piece. | For cheese, cake, meat and pianos.
++ Un peu moins. = A little less. | Its twin is "un peu plus", a little more.
++ Ça fait combien ? = How much does that come to? | For the total. For one thing: "c'est combien ?".
+! Some | You want cheese, but not all the cheese there is, so French says "some": "du fromage", "de la confiture", "des pommes". English can leave it out. French can't.
+g Je voudrais {du|le|un} fromage et du pain. = I'd like some cheese and some bread. | An amount of cheese: "du". "Le fromage" is cheese in general.
+g Un kilo {de|des|du} pommes, s'il vous plaît. = A kilo of apples, please. | After an amount it's always just "de".
+g Ça {fait|est|a} combien ? = How much is it? | "Ça fait" is literally "that makes".
+s Ask for half a kilo of tomatoes. = Un demi-kilo de tomates, s'il vous plaît / Je voudrais un demi-kilo de tomates / Je voudrais un demi-kilo de tomates, s'il vous plaît / Une livre de tomates, s'il vous plaît
+s Ask if you can pay by card. = Je peux payer par carte / Est-ce que je peux payer par carte / On peut payer par carte / Vous prenez la carte
+Y(La marchande): Bonjour ! Elles sont belles, mes pêches ! = Good morning! They're lovely, my peaches!
+> (Ask for a kilo) Bonjour ! Un kilo de pêches, s'il vous plaît. = Good morning! A kilo of peaches, please. ~ Amount, "de", thing. Exactly. / Bonjour ! Un kilo des pêches. ~ After an amount: "de". "Un kilo de pêches". / Bonjour ! Je suis un kilo. ~ You're a kilo? You've lost weight.
+Y(La marchande): Pour aujourd'hui ou pour demain ? = For today or for tomorrow?
+> (For today) Pour aujourd'hui, s'il vous plaît. = For today, please. ~ She'll pick ripe ones, one by one. / Oui, pour demain aujourd'hui. ~ Choose one. She's asking how ripe you want them. / Je ne parle pas. ~ You do! Just repeat the half you want.
+Y(La marchande): Et avec ceci ? = Anything else?
+> (That's all. How much?) C'est tout, merci. Ça fait combien ? = That's all, thanks. How much is it? ~ Closed the order, asked the price. / C'est tout, merci. Combien ça ? ~ She understands. "Ça fait combien ?" is the full shape. / Tout, merci. ~ That sounds like "everything". She has forty kilos.
+Y(La marchande): Quatre euros. = Four euros.
+> (Pay) Voilà. Merci, bon dimanche ! = Here you are. Thanks, have a good Sunday! ~ "Bon dimanche" is the market's favourite goodbye. / Voilà. Bon appétit ! ~ That wishes her a nice meal. Kind, but strange. / Quatre euros ? D'accord, au revoir. ~ You've forgotten to pay.
+Y(La marchande): Bon dimanche ! Et tenez, un abricot. = Have a good Sunday! And here, an apricot.
+t You are a stallholder at the Croix-Rousse market in Lyon selling fruit and cheese. You're loud, funny and generous with samples. Use "vous". | Ask what something is / Buy an amount of something / Ask for the total and pay
+
+# a1-07 | C'est ma famille | Talk about family over a photo | foto
+can Say who's who, how old they are and what they're like
+scene A slow afternoon in the bookshop. A photo falls out of your notebook, and Colette picks it up.
+C: Qui est-ce ? = Who's this?
+T: C'est ma famille. Voilà ma mère. = It's my family. That's my mother.
+C: Elle est belle. Et lui ? = She's beautiful. And him?
+^T: C'est mon frère, Sam. Il a trente ans. = That's my brother, Sam. He's thirty.
+C: Il est marié ? = Is he married?
+T: Oui. Sa femme s'appelle Kim. = Yes. His wife's called Kim.
+C: Et ce petit monstre ? = And this little monster?
+T: C'est leur fille. Elle a quatre ans. = That's their daughter. She's four.
+C: Elle est très drôle, je le vois. = She's very funny, I can tell.
+^T: Oui ! Et vous, vous avez des enfants ? = Yes! And you, do you have children?
+C: J'ai un fils. Il habite à Bruxelles. = I have a son. He lives in Brussels.
+T: C'est loin… = That's far…
+? Who is Kim? = Sam's wife / Alex's sister / Colette's daughter
+? Where does Colette's son live? = In Brussels / In Lyon / In Toronto
++ C'est mon frère. = That's my brother. | "C'est" introduces people. "Il est" describes them.
++ Il a trente ans. = He's thirty. | In French you have your age. Don't leave out "ans".
++ Elle s'appelle Kim. = Her name is Kim. | Literally "she calls herself".
++ Vous avez des enfants ? = Do you have children? | Fine among neighbours, once you've shown your own photo.
++ Il est drôle. = He's funny. | Also "gentil" (kind), "timide" (shy), "têtu" (stubborn).
+! Mon, ma, mes | "My" follows the thing, not you: "mon frère", "ma mère", "mes parents". The same goes for "son, sa, ses", so "sa femme" is his wife and "son mari" is her husband.
+g C'est {ma|mon|mes} mère. = That's my mother. | "Mère" is feminine: ma.
+g Elle {a|est|fait} quatre ans. = She's four. | You have years in French: "elle a".
+g {C'est|Il est|Elle est} mon frère. = That's my brother. | To say who someone is: "c'est".
+s Say: this is my sister. She's twenty. = C'est ma sœur. Elle a vingt ans / Voilà ma sœur. Elle a vingt ans / Voici ma sœur, elle a vingt ans / C'est ma sœur, elle a vingt ans
+s Ask an older neighbour if they have children. = Vous avez des enfants / Est-ce que vous avez des enfants / Avez-vous des enfants
+C: Oh, une autre photo ! Qui est-ce ? = Oh, another photo! Who's this?
+> (Your sister) C'est ma sœur, Emma. = That's my sister, Emma. ~ "C'est", "ma", a name. Done. / Elle est ma sœur, Emma. ~ Close. To introduce someone: "c'est ma sœur". / C'est mon sœur. ~ "Sœur" is feminine: "ma sœur".
+C: Elle a quel âge ? = How old is she?
+> (She's 25) Elle a vingt-cinq ans. = She's twenty-five. ~ "Avoir" and "ans". Both there. / Elle est vingt-cinq. ~ In French you have your age: "elle a vingt-cinq ans". / Elle a vingt-cinq années. ~ For ages it's "ans".
+C: Et elle est comment ? = And what's she like?
+> (Funny and a bit stubborn) Elle est drôle et un peu têtue. = She's funny and a bit stubborn. ~ "Un peu" makes "stubborn" affectionate. / Elle est bien, merci. ~ That says how she's doing. Colette asked what she's like. / Elle a drôle. ~ Descriptions take "être": "elle est drôle".
+C: Comme moi, alors. = Like me, then.
+> (Ask about her son) Et votre fils, il est comment ? = And your son, what's he like? ~ You remembered. Colette is quiet for a second, then smiles. / Et ton fils ? ~ She hasn't offered "tu" yet, so "votre fils". / Vous êtes têtue. ~ She said it first, but let her have that one.
+C: Mon fils ? Gentil. Il téléphone le dimanche. = My son? Kind. He phones on Sundays.
+t You are Colette, 68, a bookseller in Lyon, looking at the learner's family photos on a quiet afternoon. You have a son in Brussels who doesn't visit enough. Ask who people are, their ages and what they're like. Use "vous". | Introduce two people in your family / Say how old someone is / Ask Colette about her family
+
+# a1-08 | On se retrouve où ? | Make a plan and agree a time | reloj
+can Suggest something, agree a time and place, and confirm
+scene Your phone buzzes on the stairs. It's Nour, two floors away, calling because the stairs are too long.
+V: Alex ? Tu fais quoi ce soir ? = Alex? What are you doing tonight?
+T: Rien de spécial. Pourquoi ? = Nothing special. Why?
+V: Il y a un concert gratuit. Tu viens ? = There's a free concert. Are you coming?
+^T: Oui, avec plaisir ! À quelle heure ? = Yes, with pleasure! What time?
+V: À neuf heures. On se retrouve à huit heures et demie ? = At nine. Shall we meet at half past eight?
+T: D'accord. Où ? = OK. Where?
+V: Devant la mairie. = In front of the town hall.
+^T: Huit heures et demie devant la mairie. Ça marche ! = Half past eight in front of the town hall. Great!
+V: Et prends un pull, il fait froid. = And bring a jumper, it's cold.
+T: Oui, docteur. = Yes, doctor.
+V: Infirmière ! À ce soir ! = Nurse! See you tonight!
+? When does the concert start? = At nine / At half past eight / At eight
+? Where do they meet? = In front of the town hall / At the metro / In the bookshop
++ Tu fais quoi ce soir ? = What are you doing tonight? | The usual way in. "Rien de spécial" leaves the door open.
++ Avec plaisir ! = With pleasure! | A yes for invitations.
++ On se retrouve où ? = Where shall we meet? | "On" is "we" in everyday French, and it takes the same verb as "il".
++ À quelle heure ? = What time? | Ask this for plans. "Quelle heure est-il ?" asks for the time now.
++ Ça marche ! = Great, that works! | Literally "that walks". The normal way to seal a plan.
+! On is we | Your books say "nous", and people understand it. In the kitchen, though, everyone says "on": "on se retrouve", "on mange", "on y va". One less verb form to learn.
+g On {se retrouve|se retrouvons|nous retrouvons} à huit heures. = We're meeting at eight. | "On" takes the same form as "il" and "elle".
+g Le concert est {à|en|sur} neuf heures. = The concert's at nine. | Clock times take "à".
+g Il est huit heures et {demie|demi heure|trente et}. = It's half past eight. | "Et demie": and a half.
+s Ask a friend what they're doing tomorrow. = Tu fais quoi demain / Qu'est-ce que tu fais demain / Tu fais quoi, demain
+s Say: we're meeting at seven in front of the cinema. = On se retrouve à sept heures devant le cinéma / On se retrouve devant le cinéma à sept heures / Nous nous retrouvons à sept heures devant le cinéma / Alors, sept heures devant le cinéma
+V: Tu fais quoi samedi ? = What are you doing on Saturday?
+> (Nothing special. Why?) Rien de spécial. Pourquoi ? = Nothing special. Why? ~ Free, and curious. She'll tell you. / Rien. ~ True, but it sounds like you want to be left alone. / Je suis samedi. ~ That says "I am Saturday".
+V: On fait un pique-nique au parc. Tu viens ? = We're having a picnic in the park. Are you coming?
+> (Yes! What time?) Avec plaisir ! À quelle heure ? = With pleasure! What time? ~ A yes and the next question. / Avec plaisir ! Quelle heure est-il ? ~ That asks what time it is now. "À quelle heure ?" / Je viens de Toronto. ~ That's where you're from. She's asking if you'll come: "oui, je viens".
+V: À midi. On se retrouve devant la boulangerie ? = At noon. Shall we meet in front of the bakery?
+> (Confirm time and place) Ça marche. Midi devant la boulangerie. = Great. Noon in front of the bakery. ~ Repeated, so nobody waits at the wrong door. / Ça marche à pied. ~ That means it works on foot. / Midi, c'est midi. ~ Undeniable. Now say where.
+V: Tu apportes du fromage ? = Will you bring some cheese?
+> (Of course. See you Saturday!) Bien sûr. À samedi ! = Of course. See you Saturday! ~ "À" plus a day is "see you then". / Bien sûr. Bon samedi ! ~ That wishes her a nice Saturday, without you. / Bien sûr. En samedi ! ~ "À samedi !"
+V: À samedi ! = See you Saturday!
+t You are Nour, 29, phoning your neighbour in Lyon to invite them to something this weekend. Suggest an activity, a time and a place, and change one of them halfway through. Use "tu". | Ask or answer about plans / Agree a time / Agree a place and repeat it
+
+# a1-09 | J'adore ça | Talk about what you like | baguette
+can Say what you like, love and don't like, and react to others
+scene Tuesday evening. Malik has brought up the bread he didn't sell, and Nour has cheese that you can smell from the stairs.
+M: Alors, Alex, tu aimes la cuisine française ? = So, Alex, do you like French food?
+T: Oui, j'adore le pain ! = Yes, I love bread!
+M: Bonne réponse. Et le fromage ? = Good answer. And cheese?
+^T: J'aime bien le comté. = I quite like comté.
+V: Et ça ? C'est du bleu. = And this? It's blue cheese.
+T: Euh… non merci. Je n'aime pas trop le bleu. = Er… no thanks. I don't really like blue cheese.
+V: Moi non plus, avant. Maintenant, j'adore ! = Neither did I, before. Now I love it!
+M: Moi, je préfère le chocolat. = Me, I prefer chocolate.
+^T: Moi aussi ! = Me too!
+V: Goûte au moins une fois. = At least taste it once.
+T: Bon, d'accord… Ah. Ah ! C'est fort ! = Well, OK… Oh. Oh! It's strong!
+? What does Alex think of blue cheese? = Doesn't like it much / Loves it / Has never heard of it
+? What does Malik prefer? = Chocolate / Blue cheese / Comté
++ J'adore le pain. = I love bread. | In French you love things "le, la, les": bread in general.
++ J'aime bien… = I quite like … | Weaker than "j'aime". For a person, "je t'aime bien" is friendship, and "je t'aime" is love.
++ Je n'aime pas trop ça. = I don't like that much. | Polite. "Je déteste" is for traffic.
++ Moi aussi. = Me too. | When somebody likes what you like.
++ Moi non plus. = Me neither. | When neither of you does.
+! Liking takes the | "J'aime le café" is about all coffee everywhere, so it's "le". "Je bois du café" is about the amount in the cup, so it's "du". Likes take "le, la, les", even after "ne … pas".
+g J'adore {le|du|un} chocolat. = I love chocolate. | Likes are about the whole thing: "le chocolat".
+g Je n'aime pas {les|des|de} olives. = I don't like olives. | Still "les", even in the negative.
+g Je n'aime pas ça. — Moi {non plus|aussi|pas}. = I don't like it. Me neither. | Agreeing with a no: "moi non plus".
+s Say you love music. = J'adore la musique / J'aime beaucoup la musique / Moi, j'adore la musique
+s A friend says "je n'aime pas le lundi". You don't either. = Moi non plus / Moi non plus, je n'aime pas le lundi / Moi non plus, je n'aime pas ça
+M: Tu aimes le chocolat ? = Do you like chocolate?
+> (You love it) Oui, j'adore ça ! = Yes, I love it! ~ "Ça" stands for the chocolate, which is about to appear. / Oui, je t'aime ! ~ That's "I love you". Malik is blushing. / Oui, j'adore du chocolat. ~ "J'adore le chocolat". Likes take "le".
+M: Et le café ? = And coffee?
+> (You quite like it, but prefer tea) J'aime bien, mais je préfère le thé. = I quite like it, but I prefer tea. ~ A small opinion with a bit of colour. / J'aime bien, mais je préfère du thé. ~ In general: "le thé". / Non merci. ~ He isn't offering. He's asking what you like.
+V: Moi, je n'aime pas le thé froid. = I don't like cold tea.
+> (Neither do you) Moi non plus. = Me neither. ~ Right word for agreeing with a no. / Moi aussi. ~ "Moi aussi" agrees with a yes. Here: "moi non plus". / Moi, pas. ~ That says the opposite: "not me".
+V: Tiens, goûte ce fromage. = Here, taste this cheese.
+> (You don't much like it. Be nice.) Merci, mais je n'aime pas trop le bleu. = Thanks, but I don't like blue cheese much. ~ "Pas trop" is how to say no at a French table. / Beurk ! ~ "Yuck". She's bought it specially. / Je déteste ça. ~ Clear, but heavy between friends. "Je n'aime pas trop."
+V: Pas grave. Il y a du comté ! = Never mind. There's comté!
+t You are Malik, 34, a baker sharing leftover bread and cheese with the neighbours in Lyon. You have strong opinions about food. Ask what the learner likes and tease them kindly. Use "tu". | Say what you love / Say politely what you don't like / Agree or disagree with Malik
+
+# a1-11 | Il n'y a pas d'eau chaude | Sort out your room | grifo
+can Say what's missing or broken and ask someone to come
+scene Seven in the morning, sixth floor. You turn the tap. It coughs, and what comes out is from the Alps. You ring Colette.
+C: Allô ? = Hello?
+T: Bonjour, Colette. C'est Alex. J'ai un problème. = Good morning, Colette. It's Alex. I have a problem.
+C: Qu'est-ce qui se passe ? = What's happening?
+^T: Il n'y a pas d'eau chaude. = There's no hot water.
+C: Ah, ce chauffe-eau ! Et la lumière, ça marche ? = Ah, that boiler! And the light, does it work?
+T: Oui, mais la fenêtre ne ferme pas. = Yes, but the window doesn't close.
+C: Mon Dieu. Et le lit ? = Good heavens. And the bed?
+T: Le lit est très bien ! = The bed is very nice!
+C: Je monte dans dix minutes. = I'll come up in ten minutes.
+^T: Merci. Il y a une couverture en plus ? = Thank you. Is there an extra blanket?
+C: Dans l'armoire, en bas. = In the wardrobe, at the bottom.
+T: Je l'ai. À tout de suite ! = I've got it. See you in a minute!
+? What's wrong with the window? = It doesn't close / It's broken / It doesn't open
+? Where is the blanket? = In the wardrobe / On the bed / Downstairs in the shop
++ J'ai un problème. = I have a problem. | Start here, then the details.
++ Il n'y a pas d'eau chaude. = There's no hot water. | After "pas", "du, de la, des" all become "de" or "d'".
++ Ça ne marche pas. = It doesn't work. | For taps, phones, plans and lifts.
++ Qu'est-ce qui se passe ? = What's happening? | What you'll hear first when you ring with trouble.
++ À tout de suite ! = See you in a minute! | "À tout à l'heure" is later today, "à demain" is tomorrow.
+! There is, there isn't | "Il y a une couverture" becomes "il n'y a pas de couverture". The "une" turns into "de" because the amount is zero. It's the same with "du pain": "il n'y a pas de pain".
+g Il n'y a pas {de|une|la} serviette. = There's no towel. | After "pas": de.
+g La lumière ne {marche|marcher|marchent} pas. = The light doesn't work. | One light: "marche".
+g La fenêtre {ne|n'|non} ferme pas. = The window doesn't close. | "Ne" keeps its e before a consonant.
+s Say the radiator doesn't work. = Le radiateur ne marche pas / Le chauffage ne marche pas / Mon radiateur ne marche pas / Le radiateur ne fonctionne pas
+s Say there's no soap. = Il n'y a pas de savon / Il n'y a plus de savon
+C: Allô, Alex ? = Hello, Alex?
+> (Say hello and that there's a problem) Bonjour, Colette. J'ai un problème. = Good morning, Colette. I have a problem. ~ Calm and clear. She's already looking for her glasses. / Bonjour, Colette. Je suis un problème. ~ That says "I am a problem". / L'eau ! ~ Now she thinks the building is flooding.
+C: Qu'est-ce qui se passe ? = What's happening?
+> (No hot water) Il n'y a pas d'eau chaude. = There's no hot water. ~ Exactly the sentence. / Il n'y a pas de l'eau chaude. ~ After "pas" it shrinks: "pas d'eau". / L'eau est chaude. ~ That's the opposite. She'll congratulate you.
+C: Et le radiateur ? = And the radiator?
+> (It doesn't work either) Il ne marche pas non plus. = It doesn't work either. ~ "Non plus" in a full sentence. Very nice. / Il ne marche pas aussi. ~ With a no, "aussi" becomes "non plus". / Il marche à pied. ~ It goes on foot? Lucky radiator.
+C: Quelle maison ! J'arrive. = What a house! I'm coming.
+> (See you in a minute) Merci. À tout de suite ! = Thank you. See you in a minute! ~ Perfect. / Merci. À l'année prochaine ! ~ "See you next year". Let's hope not. / Merci. Bonne nuit ! ~ It's seven in the morning.
+C: Et mettez un pull ! = And put on a jumper!
+t You are Colette, 68, the landlady of an old house in Lyon where something is always broken. The learner phones you from the sixth floor. Ask what's wrong, suggest something and say when you'll come. Use "vous". | Say who you are and that there's a problem / Describe two things that don't work / Ask for something you need
+
+# a1-12 | Il va pleuvoir | Talk about the weather, and the week | zont
+can Talk about today's weather and what you're going to do
+scene Monsieur Armand is at the street door with an umbrella, looking at a perfectly blue sky.
+R: Il va pleuvoir. = It's going to rain.
+T: Vous croyez ? Il fait beau ! = Do you think so? It's lovely!
+R: Mon genou dit non. = My knee says no.
+^T: Votre genou parle français ? = Your knee speaks French?
+R: Mieux que la télévision. Vous allez où ? = Better than the television. Where are you going?
+T: Je vais au parc. Je vais faire des photos. = I'm going to the park. I'm going to take photos.
+R: Prenez mon parapluie. = Take my umbrella.
+T: Mais il y a du soleil ! = But the sun's out!
+R: À Lyon, en avril, il fait chaud à midi et froid à cinq heures. = In Lyon, in April, it's warm at noon and cold at five.
+^T: Bon, je prends le parapluie. Merci. = All right, I'll take the umbrella. Thank you.
+R: Vous allez voir. = You'll see.
+? How does Monsieur Armand know it will rain? = His knee tells him / The television said so / The sky is grey
+? What's Alex going to do in the park? = Take photos / Run / Meet Nour
++ Il fait beau. = The weather's nice. | "Il fait" for weather: "il fait chaud", "il fait froid", "il fait gris".
++ Il va pleuvoir. = It's going to rain. | "Il pleut" is "it's raining now".
++ Il y a du soleil. = It's sunny. | "Il y a du vent" is windy.
++ Je vais faire des photos. = I'm going to take photos. | "Je vais" plus a verb is your future, for free.
++ Vous croyez ? = Do you think so? | Polite doubt. "Tu crois ?" to a friend.
+! The easy future | "Je vais", "tu vas", "il va", "on va", "vous allez", "ils vont", and then any verb just as the dictionary has it: "je vais manger", "il va pleuvoir". You can talk about next week today.
+g Il {fait|est|a} froid ce matin. = It's cold this morning. | Weather uses "faire".
+g Je {vais|va|vas} dormir. = I'm going to sleep. | "Je vais", "tu vas", "il va".
+g Demain, il va {pleuvoir|pleut|plu}. = Tomorrow it's going to rain. | After "va", the dictionary form.
+s Say it's hot today. = Il fait chaud aujourd'hui / Aujourd'hui, il fait chaud / Il fait très chaud aujourd'hui
+s Say you're going to work tomorrow. = Je vais travailler demain / Demain, je vais travailler
+R: Quel temps, hein ? = What weather, eh?
+> (Agree: it's cold) Oui, il fait froid ! = Yes, it's cold! ~ Weather is how neighbours say hello. / Oui, je suis froid ! ~ That sounds like you have no heart. For the weather: "il fait froid". / Oui, il est trois heures. ~ "Temps" is weather here, not the hour.
+R: Et demain, ce sera pire. = And tomorrow will be worse.
+> (Is it going to rain?) Il va pleuvoir ? = Is it going to rain? ~ "Il va" plus the verb. Future solved. / Il va pleut ? ~ After "va": "pleuvoir". / Il pleut ? ~ That asks about right now.
+R: Mon genou est formel. Vous faites quoi, demain ? = My knee is certain. What are you doing tomorrow?
+> (You're going to work in the bookshop) Je vais travailler à la librairie. = I'm going to work in the bookshop. ~ And "librairie" is a bookshop, not a library. / Je travailler à la librairie. ~ You need the "vais": "je vais travailler". / Je vais à travailler. ~ No "à" between the two verbs.
+R: Très bien. On va jouer aux cartes, alors. = Very good. We'll play cards, then.
+> (Good idea!) Bonne idée ! = Good idea! ~ Two words, and you have a rainy afternoon sorted. / Bon idée ! ~ "Idée" is feminine: "bonne idée". / Je n'ai pas d'idée. ~ That says you have no ideas.
+R: Je vous préviens, je gagne toujours. = I warn you, I always win.
+t You are Monsieur Armand, 81, who trusts his knee more than the weather forecast. You meet the learner at the street door in Lyon. Talk about the weather today and tomorrow, and ask about their plans. Use "vous". | Say what the weather's like / Say what you're going to do tomorrow / Ask him a question about his plans
+
+# a1-10 | Ta journée, ça va ? | Chat about an ordinary day | bobine
+can Say how you are, describe a routine and keep a chat going
+scene Eight in the evening, on the stairs. Juliette lives on the fourth floor, studies puppetry and is sitting outside her door with a wooden head on her knee.
+I: Salut, Alex ! Ça va ? = Hi, Alex! How are you?
+T: Ça va, et toi ? = Fine, and you?
+I: Bof. Je suis fatiguée. = Meh. I'm tired.
+T: Pourquoi ? = Why?
+I: Je me lève à six heures et je finis à sept heures du soir. = I get up at six and I finish at seven in the evening.
+^T: C'est long ! Tu déjeunes où ? = That's long! Where do you have lunch?
+I: À l'école. Et toi, ta journée ? = At school. And you, your day?
+^T: Le matin, je travaille à la librairie. L'après-midi, je me promène. = In the morning I work in the bookshop. In the afternoon I go for a walk.
+I: La belle vie ! = The good life!
+T: Le soir, je n'ai plus de jambes, avec ces escaliers ! = In the evening I have no legs left, with these stairs!
+I: Ha ! Allez, bonne soirée ! = Ha! Right, have a good evening!
+? Why is Juliette tired? = Long days / Bad neighbours / Too much coffee
+? What does Alex do in the afternoon? = Walks / Works / Sleeps
++ Ça va ? = How are you? | Question and answer in one: "ça va ? Ça va."
++ Bof. = Meh. | One syllable and a shrug. Very French.
++ Je me lève à six heures. = I get up at six. | "Se lever": you raise yourself. The little "me" belongs there.
++ Le matin, je travaille. = In the morning, I work. | No "in": "le matin", "l'après-midi", "le soir".
++ Bonne soirée ! = Have a good evening! | "Bonne nuit" is only when somebody's going to bed.
+! Verbs that come back to you | "Je me lève", "je me promène", "je me couche": the little word points back at you. It changes with the person: "je me", "tu te", "il se", "on se".
+g Je {me|te|se} lève à sept heures. = I get up at seven. | "Je" goes with "me".
+g {Le|Au|Dans le} soir, je lis. = In the evening, I read. | Parts of the day need only "le" or "la".
+g Tu {finis|finit|finissez} à quelle heure ? = What time do you finish? | "Tu" forms almost always end in -s.
+s Say you get up at eight. = Je me lève à huit heures / Moi, je me lève à huit heures
+s It's seven in the evening and you're leaving. Wish a friend a good evening. = Bonne soirée / Salut, bonne soirée / Allez, bonne soirée / Bonne soirée ! À demain
+I: Salut ! Ça va ? = Hi! How are you?
+> (Fine, and you?) Ça va, et toi ? = Fine, and you? ~ The full ritual in four words. / Je suis bien. ~ That says you're comfortable, or a good person. "Ça va." / Oui. ~ Technically an answer. Add "et toi ?".
+I: Un peu fatiguée. Tu te lèves à quelle heure, toi ? = A bit tired. What time do you get up?
+> (At seven) Je me lève à sept heures. = I get up at seven. ~ With the "me". Excellent. / Je lève à sept heures. ~ What do you lift at seven? Add "me": "je me lève". / Je te lève à sept heures. ~ That offers to get her up at seven.
+I: Et le soir, tu fais quoi ? = And in the evening, what do you do?
+> (You read, or eat with Nour) Je lis, ou je mange avec Nour. = I read, or I eat with Nour. ~ Two small pictures of your life. / À le soir, je lis. ~ Just "le soir". / Je suis lit. ~ That says "I am bed".
+I: Un jour, tu viens voir mes marionnettes ? = Will you come and see my puppets one day?
+> (With pleasure!) Avec plaisir ! Bonne soirée, Juliette. = With pleasure! Have a good evening, Juliette. ~ She's making one that looks like you. / Avec plaisir ! Bonne nuit, Juliette. ~ It's eight o'clock. "Bonne soirée". / Bof. ~ Ouch.
+I: Bonne soirée ! = Have a good evening!
+t You are Juliette, 23, who studies puppetry in Lyon and lives on the fourth floor. You're dreamy and curious. You meet the learner on the stairs in the evening. Use "tu". | Say how you are and ask back / Describe your day / Ask about hers
+
+# a1-cp | Le repas du dimanche | Your first Sunday lunch with the whole house | fromage
+can Introduce yourself to anyone / Order, shop and pay / Ask for help and directions / Talk about family, tastes and your day / Make a simple plan
+scene Sunday, one o'clock. Colette has pushed the bookshelves back and put a long table in the middle of the shop. Everyone is here, and so is her cousin Bernard, who has never met you. No translations this time. Listen first, then hold your own.
+C: Alex, voici mon cousin, Bernard. Il habite à Grenoble. = Alex, this is my cousin, Bernard. He lives in Grenoble.
+X(Bernard): Enchanté ! C'est vous qui faites des photos ? = Pleased to meet you! Is it you who takes photos?
+T: Oui, enchanté. Vous venez en train ? = Yes, pleased to meet you. Do you come by train?
+X(Bernard): En voiture. Une heure et demie, et une heure pour trouver une place ! = By car. An hour and a half, and an hour to find a parking space!
+M: Le gratin est prêt ! = The gratin's ready!
+R: Enfin. Il est deux heures, Malik. = At last. It's two o'clock, Malik.
+M: Un bon gratin ne regarde pas sa montre, monsieur Armand. = A good gratin doesn't look at its watch, Monsieur Armand.
+? How did Bernard get here? = By car / By train / On foot
+? What took him an hour? = Finding a parking space / Finding the street / Buying bread
+? What is Monsieur Armand complaining about? = Lunch is late / The gratin is cold / There's no bread
+X(Bernard): Alors, vous venez d'où ? = So, where are you from?
+> (Answer, add, ask) Je viens du Canada, de Toronto. Et vous, vous êtes de Grenoble ? = I'm from Canada, from Toronto. And are you from Grenoble? ~ Answer, detail, question, and "vous" for someone you've just met. / Je suis de le Canada. ~ "De le" becomes "du": "je viens du Canada". / J'habite en haut. ~ True, but he asked where you're from.
+X(Bernard): Oui, de Grenoble. Vous avez des frères et sœurs ? = Yes, from Grenoble. Do you have brothers and sisters?
+> (One brother, he's 30) Oui, j'ai un frère. Il a trente ans. = Yes, I have a brother. He's thirty. ~ "Avoir" twice, right both times. / Oui, j'ai un frère. Il est trente ans. ~ Age takes "avoir": "il a trente ans". / Oui, je suis un frère. ~ That says "I'm a brother".
+M: Alex, du gratin ou de la salade ? = Alex, gratin or salad?
+> (Ask for a bit of gratin) Un peu de gratin, s'il vous plaît. = A little gratin, please. ~ After an amount, "de". Smooth. / Un peu du gratin. ~ "Un peu de" stays "de". / Je suis gratin. ~ That says "I am gratin".
+R: Et vous n'avez pas le mal du pays ? = And you aren't homesick?
+> (You didn't catch it) Pardon, monsieur Armand, je ne comprends pas. Le mal du pays ? = Sorry, Monsieur Armand, I don't understand. "Le mal du pays"? ~ You repeated exactly what you missed. He'll explain gladly. / Non, je n'ai pas mal. ~ That says you aren't in pain. "Le mal du pays" is homesickness. / Oui, oui. ~ Now he thinks you're sad.
+R: Le Canada. Votre famille. Vous êtes triste ? = Canada. Your family. Are you sad?
+> (Ah! No, you love it here) Ah, d'accord ! Non, j'adore Lyon. = Ah, OK! No, I love Lyon. ~ The whole table lifts its glasses. / Ah ! Non, j'adore à Lyon. ~ You love the city itself: "j'adore Lyon". / Ah ! Je préfère le Canada. ~ Honest, but the gratin has gone quiet.
+C: Encore un peu, Alex ? = A little more, Alex?
+> (Politely stop) Non merci, c'était très bon ! = No thank you, it was very good! ~ A no with a compliment. She'll still give you more. / Non, je n'aime pas. ~ She'd hear that you didn't like it. / Non, l'addition. ~ It's a family table, not a restaurant.
+I: Alex, tu fais quoi demain ? Tu veux voir mes marionnettes ? = Alex, what are you doing tomorrow? Do you want to see my puppets?
+> (Yes. What time?) Oui, avec plaisir ! À quelle heure ? = Yes, with pleasure! What time? ~ Warm yes, useful question. / Oui ! Quelle heure est-il ? ~ That asks the time now. / Je suis demain. ~ That says "I am tomorrow".
+I: À six heures, devant l'école ? = At six, in front of the school?
+> (Confirm it) Ça marche. Six heures devant l'école. = Great. Six o'clock in front of the school. ~ Time, place, done. / Ça marche. Il est six heures. ~ "It's six o'clock". You want "à six heures". / Ça ne marche pas. ~ You've just cancelled.
+I: Super ! = Great!
+t You are Bernard, Colette's talkative cousin from Grenoble, meeting Alex for the first time at Sunday lunch in a Lyon bookshop. Ask about origins, family, work, tastes and routine, one question at a time. Use "vous". | Introduce yourself and answer his questions / Ask him at least three questions / Say something about the food / Make a plan to see each other again

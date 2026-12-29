@@ -21,7 +21,11 @@ Lesson format (one item per line):
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CAST = {'es': {'C': 'Carmen', 'T': 'Alex', 'M': 'Mateo', 'V': 'Valeria', 'R': 'Ramiro', 'I': 'Inés'},
-        'ru': {'C': 'Нина Павловна', 'T': 'Алекс', 'M': 'Костя', 'V': 'Лена', 'R': 'Борис Аркадьевич', 'I': 'Тимур'}}
+        'ru': {'C': 'Нина Павловна', 'T': 'Алекс', 'M': 'Костя', 'V': 'Лена', 'R': 'Борис Аркадьевич', 'I': 'Тимур'},
+        'fr': {'C': 'Colette', 'T': 'Alex', 'M': 'Malik', 'V': 'Nour', 'R': 'Monsieur Armand', 'I': 'Juliette'},
+        'ar': {'C': 'السيدة سلمى', 'T': 'أليكس', 'M': 'يوسف', 'V': 'ليلى', 'R': 'الأستاذ حمدان', 'I': 'مريم'},
+        'pt': {'C': 'Dona Amélia', 'T': 'Alex', 'M': 'Tiago', 'V': 'Inês', 'R': 'Senhor Joaquim', 'I': 'Leonor'},
+        'zh': {'C': '陈阿姨', 'T': '艾力', 'M': '小马', 'V': '林月', 'R': '罗大爷', 'I': '小雨'}}
 LINE = re.compile(r'^(\^?)([CTMVRIXY])(?:\(([^)]+)\))?: (.*)$')
 
 def two(s, sep=' = '):
@@ -70,6 +74,7 @@ def parse(path):
                 m = re.match(r'> \((.+?)\) (.*)$', s)
                 o = [dict(zip(('es', 'fb'), two(x, ' ~ '))) for x in m.group(2).split(' / ')]
                 if len(o) != 3: bad('needs 3 replies')
+                if ' = ' in o[0]['es']: o[0]['es'], o[0]['en'] = two(o[0]['es'])  # the meaning can also stand right here instead of in role-en.txt
                 cur['role'].append(dict(hint=m.group(1), o=o))
             elif s.startswith('t '):
                 b, g = two(s[2:], ' | '); cur['talk'] = dict(brief=b, goals=[x.strip() for x in g.split(' / ')])
@@ -256,12 +261,13 @@ if __name__ == '__main__':
     out = ROOT / 'data' / lang; out.mkdir(parents=True, exist_ok=True)
     outline, total, S = [], 0, marks(lang)
     said = {}  # what the learner's own role-play lines mean, from role-en.txt
-    for x in (ROOT / 'course' / lang / 'role-en.txt').read_text().splitlines():
+    said_in = ROOT / 'course' / lang / 'role-en.txt'
+    for x in said_in.read_text().splitlines() if said_in.exists() else []:
         if re.fullmatch(r'[abc][12]-(\d\d|cp)', x): said[x] = cur = []
         elif x.strip(): cur.append(x.strip())
     for lv in levels:
         for l in lv['lessons']:
-            mine = [r for r in l['role'] if 'o' in r]
+            mine = [r for r in l['role'] if 'o' in r and 'en' not in r['o'][0]]
             if len(mine) != len(said.get(l['id'], [])): sys.exit(f"role-en.txt: {l['id']} has {len(said.get(l['id'], []))} lines, the lesson has {len(mine)}")
             for r, en in zip(mine, said[l['id']]): r['o'][0]['en'] = en
             stressed(l, S); total += len(clips(l))
