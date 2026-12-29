@@ -174,7 +174,7 @@ col wish | ماذا يُريدُ أَنْ يَفْعَل؟ = What would they lik
 ? هَلْ تَشُكّينَ في أَحَد؟ = Do you suspect anyone?
 > لا أُريدُ أَنْ أَتَّهِمَ أَحَداً، لٰكِنَّ الجَميعَ في هٰذِهِ المِهْنَةِ يُريدونَ مَقْلوبَتي. = I don’t want to accuse anyone, but in this business everybody wants my maqluba.
 @ rodrigo رَشيد | مُساعِدُ الطَّبّاخ = the sous-chef | M1 1 | chef | 2 2
-- أَعْمَلُ في هٰذا المَطْبَخِ مُنْذُ ثَماني سَنَوات، وَلَمْ أَلْمَسْ قَطُّ شَيْئاً لَيْسَ لي. = I’ve been in this kitchen for eight years and I’ve never touched anything that wasn’t mine.
+- أَعْمَلُ في هٰذا المَطْبَخِ مُنْذُ ثَماني سَنَوات، وَلَمْ أَلْمِسْ قَطُّ شَيْئاً لَيْسَ لي. = I’ve been in this kitchen for eight years and I’ve never touched anything that wasn’t mine.
 - آخِرَ مَرَّةٍ دَخَلْتُ المَكْتَبَ كانَتْ أَمْس، لِأَطْلُبَ إِجازَة. = The last time I went into the office was yesterday, to ask for time off.
 ? هَلْ تَعْرِفُ كَيْفَ تَطْبُخُ المَقْلوبَة؟ = Do you know how to make the maqluba?
 > تَقْريباً. [يَنْقُصُها] شَيْءٌ دائِماً، وَهِيَ تَضْحَكُ عِنْدَما أَسْأَلُها ما هُوَ. = Almost. I’m always missing something, and she laughs when I ask her what it is.
@@ -255,7 +255,7 @@ col want | ماذا يُريد؟ = What do they want? | البَيْت = the hou
 > أَقَلَّ مِمّا كُنْتُ أُريد. أَنْتَ تَعْرِفُ كَيْفَ هِيَ الحَياة. = Less than I’d have liked. You know how life is.
 @ teresa ثُرَيّا | سَيِّدَةٌ في ثِيابِ الحِداد = a woman in mourning | F2 1 | daughter | 1 2
 - كانَ أَبي. بِالكادِ كانَ هُوَ وَبُرْهانُ يَتَكَلَّمان، لِذٰلِكَ أَسْتَغْرِبُ أَنْ يَتْرُكَ لَهُ وَلَوْ مِلْعَقَة. = He was my father. He and Burhan barely spoke, so I’m surprised he left him so much as a spoon.
-- البَيْتُ لا يُهِمُّني. الشَّيْءُ الوَحيدُ الَّذي أَوَدُّ أَنْ [أَحْتَفِظَ] بِهِ هُوَ ساعَتُه. = I don’t care about the house. The only thing I’d like to keep is his watch.
+- البَيْتُ لا يَهُمُّني. الشَّيْءُ الوَحيدُ الَّذي أَوَدُّ أَنْ [أَحْتَفِظَ] بِهِ هُوَ ساعَتُه. = I don’t care about the house. The only thing I’d like to keep is his watch.
 ? هَلْ تَعْرِفينَ هٰذا الخَطّ؟ = Do you recognise the handwriting?
 > يُشْبِهُ خَطَّهُ كَثيراً. إِنْ كانَتْ نُسْخَة، فَمَنْ كَتَبَها مَوْهوب. = It looks a lot like his. If it’s a copy, whoever made it was talented.
 ? هَلْ حَدَّثَكِ والِدُكِ عَنْ هٰذِهِ الرِّسالَة؟ = Did your father ever mention this letter?

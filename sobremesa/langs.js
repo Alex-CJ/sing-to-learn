@@ -61,10 +61,32 @@ const LANGS = {
     forms: { lead: 'The 35 verbs you’ll use most, in the tenses people speak in.', T: [['pres', 'now'], ['perf', 'happened'], ['imp', 'used to'], ['fut', 'will'], ['cond', 'would'], ['subj', 'que…']], W: ['je', 'tu', 'il, elle, on', 'nous', 'vous', 'ils, elles'] },
     at: (t, z) => { const many = /^les /.test(t), be = many ? 'sont' : 'est'; return [`${up(t)} ${be} ${z}.`, `${many ? 'Ils sont' : 'Il est'} ${z}.`, `${many ? 'Elles sont' : 'Elle est'} ${z}.`]; },
   },
+  ar: {
+    name: 'Arabic', own: 'العربية', locale: 'ar-SA', persona: 'Modern Standard Arabic, the formal language of news, books and speeches',
+    head: 'Learn Arabic one conversation at a time',
+    pitch: 'You rent a room on the roof of an old stone house in Amman, from a retired newsreader who only speaks formal Arabic at her table. Seventy-two lessons later you’re giving the toast.',
+    pick: 'A room on Salma’s roof in Amman. Formal standard Arabic',
+    yes: ['أَحْسَنْتَ!', 'مُمْتاز!', 'صَحيح.', 'بِالضَّبْط.', 'رائِع!'],
+    names: /^$/, alex: 'أَلِيكْس',
+    talk: 'Speak Modern Standard Arabic (fuṣḥā), never dialect, in natural and friendly sentences. Write every word with its full short vowel marks (tashkīl).',
+    rules: { A2: 'Use simple everyday sentences, the basic past and the future with سَ. Two short sentences at most.' },
+    who: { Salma: 'C', Yusuf: 'M', Layla: 'V', Hamdan: 'R', Maryam: 'I' },
+    cast: [['C', 'سَلْمى', 'your landlady, forty years a newsreader'], ['M', 'يوسُف', 'the cook from Aleppo, with bees on his roof'], ['V', 'لَيْلى', 'a doctor from Tunis'], ['R', 'الأُسْتاذ حَمْدان', 'a calligrapher from Baghdad'], ['I', 'مَرْيَم', 'plays the oud, comes from Cairo']],
+    light: ['a1', 'b1'], keys: ['ضصثقفغعهخحجد', 'شسيبلاتنمكط', 'ئءؤرىةوزظذ', 'أإآ'], best: 'dalla',
+    fine: 'This is formal Modern Standard Arabic, the Arabic of news, books and speeches, understood in every Arab country. At home people speak dialects, which this course doesn’t teach. Voices are synthetic. The characters and their house are invented.',
+    guess: 'Know some Arabic already?',
+    party: ['#4a2a7a', '#e2b33c', '#fffdf8', '#c4486a', '#5fb0a5'], drop: /^$/, loose: true, marks: ['Short vowels (بَيْت)', 'English spelling of the sounds (bayt)'], lat: t => arabicSounds(t),
+    abc: { n: 8, link: 'Alphabet', hint: 'Can’t read Arabic script yet?', go: 'Start with the alphabet', glyph: 'أب', title: 'New to Arabic script? Read it first' },
+    board: { name: 'Arabic keyboard', tip: 'You never need to type the small vowel marks.', space: 'مسافة', marks: ['،', '.', '؟'], from: t => t },
+    eg: { pairs: 'قَلْب or كَلْب?', endings: 'أَكْتُبُ، تَكْتُبُ، كَتَبْتُ', glyph: 'ـي ـها', lead: 'In Arabic the front of a verb, its end, or both say who’s doing it, and “my”, “her” and “it” are little endings too.' },
+    forms: { lead: 'The verbs you’ll use most, in the forms people speak in.', T: [['pres', 'now'], ['past', 'before'], ['lan', 'after أَنْ, لَنْ'], ['lam', 'after لَمْ'], ['imp', 'do it!']], W: ['أَنا', 'أَنْتَ', 'أَنْتِ', 'هُوَ', 'هِيَ', 'نَحْنُ', 'أَنْتُمْ', 'هُمْ'] },
+    at: (t, z) => ['', 'هو ', 'هي ', 'إنه ', 'إنها '].map((p, i) => i ? p + z : `${t} ${z}.`),
+  },
 };
 
 /* ---------- Russian helpers ---------- */
-const STRESS = /\u0301/g;
+/* The marks a learner can switch off: Russian stress, Arabic short vowels. */
+const STRESS = /[\u0301\u064b-\u0652\u0670]/g;
 
 /* A rough English spelling of how a stressed Russian sentence sounds: "Меня́ зову́т" gives "minyá zavút". */
 const soundsLike = (() => {
@@ -124,4 +146,49 @@ const toCyrillic = (() => {
     }
     return o;
   };
+})();
+
+/* ---------- Arabic helpers ---------- */
+/* A rough English spelling of fully vowelled Arabic: "كَيْفَ حالُكَ" gives "kayfa ḥāluka". A letter with no mark before ا, و or ي makes a long vowel. */
+const arabicSounds = (() => {
+  const C = { ب: 'b', ت: 't', ث: 'th', ج: 'j', ح: 'ḥ', خ: 'kh', د: 'd', ذ: 'dh', ر: 'r', ز: 'z', س: 's', ش: 'sh', ص: 'ṣ', ض: 'ḍ', ط: 'ṭ', ظ: 'ẓ', ع: 'ʿ', غ: 'gh', ف: 'f', ق: 'q', ك: 'k', ل: 'l', م: 'm', ن: 'n', ه: 'h', و: 'w', ي: 'y', ء: 'ʾ', أ: 'ʾ', إ: 'ʾ', ؤ: 'ʾ', ئ: 'ʾ' };
+  const A = '\u064e', U = '\u064f', I = '\u0650', TW = '\u0651', O = '\u0652', DAG = '\u0670', AN = { '\u064b': 'an', '\u064c': 'un', '\u064d': 'in' };
+  function word(w, after) {
+    const ch = []; for (const c of w) { if (/[\u064b-\u0652\u0670]/.test(c)) ch.at(-1) && (ch.at(-1).m += c); else ch.push({ c, m: '' }); }
+    const vowel = m => m.includes(DAG) ? 'ā' : m.includes(A) ? 'a' : m.includes(U) ? 'u' : m.includes(I) ? 'i' : Object.entries(AN).find(([k]) => m.includes(k))?.[1] || '';
+    let out = '';
+    for (let i = 0; i < ch.length; i++) {
+      const { c, m } = ch[i], p = ch[i - 1], n = ch[i + 1], v = vowel(m), open = p && !m && p.m.replace(TW, '') === '' && C[p.c] && !(p.c === 'و' && !p.m && ch[i - 2] && !ch[i - 2].m && c === 'ا');
+      if (c === 'ا' || c === 'ٱ') {
+        if (v === 'an') { out += 'an'; continue; }
+        if (v) { out += v; continue; }                                                       /* اِسْم, اُنْظُر */
+        const art = n?.c === 'ل' && /^[\u0652]?$/.test(n.m) && ch[i + 2] && (!p || /^[\u064e\u0650]$/.test(p.m) && i <= 2);
+        if (art) { const x = ch[i + 2], sun = x.m.includes(TW) && C[x.c] && x.c !== 'ل' ? C[x.c] : 'l'; out += (p || after ? '' : 'a') + sun + '-'; if (x.m.includes(TW)) x.m = x.m.replace(TW, ''); i++; continue; }
+        if (open) { out += 'ā'; continue; }
+        if (p && p.m.includes(A) && !(n && n.m.includes(O))) { out = out.replace(/a$/, 'ā'); continue; }
+        if (!p && !after) out += n?.c === 'ل' ? 'a' : 'i';
+        continue;                                                                            /* silent: after ـوا, or run together with the word before */
+      }
+      if (c === 'آ') { out += (i ? 'ʾ' : '') + 'ā'; continue; }
+      if (c === 'ى') { out += v === 'an' ? 'an' : 'ā'; continue; }
+      if (c === 'ة') { out += v ? 't' + v : p && /[اآ]/.test(p.c) ? 'h' : ''; continue; }
+      if ((c === 'و' || c === 'ي') && !m) {
+        const long = c === 'و' ? 'ū' : 'ī', own = c === 'و' ? U : I;
+        if (open) { out += long; continue; }
+        if (p && p.m.includes(own)) { out = out.slice(0, -1) + long; continue; }
+      }
+      if (c === 'ل' && !i && m === I && n?.c === 'ل' && /^[\u0652]?$/.test(n.m) && ch[2] && ch.length > 3) { const x = ch[2], sun = x.m.includes(TW) && x.c !== 'ل' ? C[x.c] : 'l'; out += 'li' + sun + '-'; x.m = x.m.replace(TW, ''); i++; continue; }
+      const k = C[c]; if (!k) { out += c; continue; }
+      if (c === 'ي' && m.includes(TW) && !v && !n && out.endsWith('i')) { out = out.slice(0, -1) + 'ī'; continue; }
+      out += (i || !'أإ'.includes(c) ? (m.includes(TW) ? k + k : k) : '') + v;
+    }
+    return out;
+  }
+  const ALLAH = /ا?للّ?ٰ?ه/;
+  return s => { let last = ''; return s.replace(/[\u0621-\u0652\u0670\u0671]+|[^\u0621-\u0652\u0670\u0671]+/g, w => {
+    if (!/[\u0621-\u064a]/.test(w)) { if (/[^\s«»]/.test(w)) last = ''; return w.replace(/[«»]/g, '').replace(/،/g, ',').replace(/؟/g, '?').replace(/؛/g, ';'); }
+    const bareW = w.replace(STRESS, ''), end = w.match(/[\u064e-\u0650]$/)?.[0]; let r;
+    if (ALLAH.test(bareW) && /^(و|ب|ل)?ا?لله$/.test(bareW)) r = { و: 'wa-llāh', ب: 'bi-llāh' }[bareW[0]] || (bareW[0] === 'ل' ? 'li-llāh' : last ? 'llāh' : 'allāh'); else { r = word(w, last); end; }
+    if (ALLAH.test(bareW) && /llāh$/.test(r) && end) r += { [A]: 'a', [U]: 'u', [I]: 'i' }[end];
+    last = /[aiuāīū]$/.test(r) ? 1 : ''; return r; }); };
 })();

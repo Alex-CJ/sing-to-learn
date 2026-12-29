@@ -17,7 +17,7 @@ def forms(lang):
     """Every word a learner can tap, with its stress marks."""
     out, D = OrderedDict(), ROOT / 'data' / lang
     def add(t):
-        for w in re.findall(r"[^\W\d_](?:[^\W\d_]|\u0301|-(?=[^\W\d_]))*", t): out[w.lower()] = 1
+        for w in re.findall(r"[^\W\d_](?:[^\W\d_]|[\u0301\u064b-\u0652\u0670]|-(?=[^\W\d_]))*", t): out[w.lower()] = 1
     def walk(x):
         if isinstance(x, dict):
             for k, v in x.items():
@@ -158,12 +158,18 @@ def russian(words, base):
         out[w] = [base[p.normal_form], p.normal_form if p.normal_form != w else '', note]
     return out, bad
 
+def arabic(words, base):
+    from arabic import explain
+    return explain(words, base)
+
 if __name__ == '__main__':
     lang = sys.argv[1]; base, own = read(lang); words = forms(lang)
-    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french'}[lang]](words, base)
+    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french', 'ar': 'arabic'}[lang]](words, base)
     have = set(words) | {bare(w) for w in words}
     for w, g in own.items():
         if w in have: out[w] = g if g[1] else g[:1]
+    if lang == 'ar':  # and without its vowel marks, for text that has none
+        for w in list(out): out.setdefault(re.sub('[\u064b-\u0652\u0670]', '', w), out[w])
     for w in out:
         while out[w] and not out[w][-1]: out[w] = out[w][:-1]
     bad = [b for b in bad if b not in out]

@@ -19,9 +19,11 @@ VOICE = {'C': ('F1', .93), 'T': ('M4', 1), 'M': ('M1', 1), 'V': ('F4', 1), 'R': 
 EXTRA = {'X': ['M3', 'M5'], 'Y': ['F3', 'F5']}
 PACE = dict(a1=.9, a2=.95, b1=1.0, b2=1.03, c1=1.05, c2=1.05)
 
+SIGNS = {'مطعم': 'مَطْعَم', 'صيدلية': 'صَيْدَلِيَّة', 'مخرج': 'مَخْرَج', 'مدخل': 'مَدْخَل', 'مفتوح': 'مَفْتوح', 'مغلق': 'مُغْلَق', 'مطار': 'مَطار', 'فندق': 'فُنْدُق', 'متحف': 'مُتْحَف', 'شارع الزيتون': 'شارِعُ الزَّيْتون'}  # street signs are printed without vowel marks
 def spoken(t, name, lang):
     """Spelling that makes the voice sound Mexican: s for c/z, Oaxaca and México with a j sound."""
     if lang == 'fr': t = re.sub(r"\b(M|Mme)(?:\.|\b) (?=[A-ZÉ])", lambda m: {'M': 'Monsieur ', 'Mme': 'Madame '}[m[1]], t.replace('____', '...').replace("’", "'"))
+    if lang == 'ar': t = SIGNS.get(t, t).replace('scarf', 'سْكارْف').replace(':', '،')
     if lang != 'es': return re.sub(r'\s+([,.])', r'\1', re.sub(r'["“”«»]', '', t).replace('…', '...').replace('—', ',')).strip(' ,')
     for a, b in {'Moreau': 'Moró', 'M, O, R, E, A, U': 'eme, o, erre, e, a, u', 'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican',
                  'Lic.': 'Licenciada', '____': '...', '…': '...', '1940': 'mil novecientos cuarenta', 'Sam ': 'Sam '}.items(): t = t.replace(a, b)
@@ -32,6 +34,10 @@ def spoken(t, name, lang):
 
 def norm(t, lang):
     if lang == 'ru': return re.sub(r'[^а-яa-z0-9]', '', t.lower().replace('ё', 'е').replace('\u0301', ''))
+    if lang == 'ar':  # vowel marks, the seats of hamza and the like are spelling, not sound
+        t = re.sub(r'[\u064b-\u0652\u0670\u0640]', '', t)
+        for a, b in {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ة': 'ه', 'ؤ': 'و', 'ئ': 'ي', 'ء': ''}.items(): t = t.replace(a, b)
+        return re.sub(r'[^\u0621-\u064a0-9]', '', t)
     t = t.replace('œ', 'oe').replace('Œ', 'oe'); t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
     return re.sub(r'[^a-z0-9]', '', t).replace('z', 's').replace('ce', 'se').replace('ci', 'si').replace('h', '').replace('v', 'b').replace('ll', 'y')
 
@@ -73,7 +79,7 @@ def main(lang, k, n):
                 if id == 'abc' or c.get('short') and len(c['t']) < 12: r = max(r, .89 if w.size > 11000 else 0)  # single words are too short for the check to be fair
                 if c.get('digits') and re.sub(r'\D', '', got) == c['digits']: r = 1  # Whisper writes numbers as digits
                 if best is None or r > best[0]: best = (r, w, got)
-                if r > .88: break
+                if r > (.8 if lang == 'ar' else .88): break  # the checker's own Arabic spelling is shakier
             if best[0] < .8: weak.append((round(best[0], 2), c['t'], best[2]))
             mp3 = ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '24000', '-b:a', '40k', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', '-'], best[1].tobytes())
             idx.append([len(blob), len(mp3), c['w'], c['n'], c['t']]); blob += mp3

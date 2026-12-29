@@ -100,7 +100,7 @@ const CLOTH = { es: {
 /* The set table in the header. */
 function heroTable() {
   const pl = (art, lv, x, y, s, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${plate(art, lv).replace(/<svg[^>]*>|<\/svg>/g, '')}</g>`;
-  const bubble = (x, y, w, t, flip, bg, ink) => `<g transform="translate(${x} ${y})"><path d="M${flip ? w - 34 : 14} 40h22l-${flip ? 2 : 20} 22z" fill="${bg}"/><rect width="${w}" height="46" rx="23" fill="${bg}"/><text x="${w / 2}" y="30" text-anchor="middle" font-family="Figtree,Geologica,system-ui,sans-serif" font-weight="700" font-size="19" fill="${ink}">${t}</text></g>`;
+  const bubble = (x, y, w, t, flip, bg, ink) => `<g transform="translate(${x} ${y})"><path d="M${flip ? w - 34 : 14} 40h22l-${flip ? 2 : 20} 22z" fill="${bg}"/><rect width="${w}" height="46" rx="23" fill="${bg}"/><text x="${w / 2}" y="30" text-anchor="middle" font-family="Figtree,Geologica,Noto Naskh Arabic,system-ui,sans-serif" font-weight="700" font-size="19" fill="${ink}"${/[\u0600-\u06ff]/.test(t) ? ' direction="rtl"' : ''}>${t}</text></g>`;
   const s = SETTINGS[KITCHEN];
   return `<svg viewBox="0 0 640 520" role="img" aria-label="${s.alt}">${s.draw(pl, bubble)}</svg>`;
 }
