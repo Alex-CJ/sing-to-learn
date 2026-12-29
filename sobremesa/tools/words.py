@@ -139,6 +139,51 @@ def french(words, base):
         else: bad.append(w)
     return out, bad
 
+P_TENSES = [('indicativo', 'presente', 'present'), ('indicativo', 'pretérito-perfeito', 'past'), ('particípio', 'particípio', 'past form'), ('indicativo', 'pretérito-imperfeito', 'past, ongoing or usual'), ('gerúndio', 'gerúndio', '-ing form'), ('indicativo', 'futuro-do-presente', 'future'), ('condicional', 'futuro-do-pretérito', 'would'),
+            ('subjuntivo', 'presente', 'after “que”, or a polite command'), ('subjuntivo', 'pretérito-imperfeito', 'after “se”, imagined'), ('infinitivo', 'infinitivo-pessoal-presente', 'plain form with a person'), ('subjuntivo', 'futuro', 'after “se” or “quando”, still to come')]
+P_WHO = {'eu': 'I', 'tu': 'you', 'ele': 'he, she, it, you (polite)', 'nós': 'we', 'eles': 'they, you all'}
+def portuguese(words, base):
+    from verbecc import CompleteConjugator
+    cg, V, out, bad = CompleteConjugator('pt'), {}, {}, []
+    for v in base:
+        if not re.search(r'([aei]r|ôr|por|air)$', v) or not base[v].startswith(('to ', 'there is', 'not to')): continue
+        V.setdefault(v, {}).setdefault(v, {})
+        try: moods = json.loads(cg.conjugate(v).to_json())['moods']
+        except Exception: print('no forms for', v); continue
+        for mood, tense, name in P_TENSES:
+            for r in moods.get(mood, {}).get(tense, []):
+                pr = r.get('pr')
+                if pr and pr not in P_WHO: continue
+                for c in r['c']:
+                    f = re.sub(r'^(por|que|se|quando) ', '', c); f = re.sub(r' ?\b(eu|tu|ele|nós|eles)\b ?', '', f)
+                    if ' ' in f or not f: continue
+                    for f in [v[:-2] + 'ámos' if pr == 'nós' and name == 'past' and v.endswith('ar') and v != 'dar' else f]:  # verbecc has a typo here, and Portugal writes the accent
+                        who = V.setdefault(f, {}).setdefault(v, {}).setdefault(name, [])
+                        if pr and P_WHO[pr] not in who: who.append(P_WHO[pr])
+    PM = dict(me='me', te='you', se='himself, herself, you, them', lhe='him, her, you', o='it, him', a='it, her', os='them', **{'as': 'them'}, lo='it, him', la='it, her', los='them', las='them', no='it, him', na='it, her', nos='us', vos='you all', lhes='them, you all', mo='it, me', ma='it, me', to='it, you', lho='it, him or her', lha='it, him or her')
+    BEND = [(r's$', ''), (r'es$', ''), (r'a$', 'o'), (r'as$', 'o'), (r'ões$', 'ão'), (r'ães$', 'ão'), (r'ns$', 'm'), (r'ais$', 'al'), (r'éis$', 'el'), (r'eis$', 'el'), (r'eis$', 'il'), (r'óis$', 'ol'), (r'ora$', 'or'), (r'oras$', 'or'), (r'esas?$', 'ês'), (r'eses$', 'ês'), (r'ã$', 'ão'), (r'as?$', 'e')]
+    def noun(w):
+        for a, b in BEND:
+            s = re.sub(a, b, w)
+            if s != w and s in base and not base[s].startswith('to '): return [base[s], s]
+    order = [n for *_, n in P_TENSES]
+    def verb(w):
+        if w not in V: return None
+        v = min(V[w], key=lambda v: order.index(next(iter(V[w][v]), 'present'))); name, who = next(iter(V[w][v].items()), ('', []))
+        return [base[v], v, ', '.join([*who, name]).strip(', ')]
+    def pronoun(w):  # dou-lhe, comprá-lo, fê-la, faz-se
+        a, *rest = w.split('-')
+        if any(r not in PM for r in rest): return None
+        tries = [a, a + 's'] if rest[0][0] != 'l' or rest[0].startswith('lh') else [a.translate(str.maketrans('áêéíô', 'aeeio')) + 'r', a + 'r', a + 's', a + 'z', a.replace('á', 'a') + 'z', a.replace('ê', 'e') + 'z']
+        h = next((verb(t) for t in tries if t in V), None)
+        return h and [h[0], h[1], 'with ' + ' and '.join(f'“{r}” ({PM[r]})' for r in rest)]
+    for w in words:
+        hit = [base[w]] if w in base else pronoun(w) if '-' in w else noun(w) if noun(w) and w not in V else verb(w) or noun(w)
+        if not hit and re.search(r'd[oa]s?$', w): hit = verb(re.sub(r'd[oa]s?$', 'do', w))
+        if hit: out[w] = hit
+        else: bad.append(w)
+    return out, bad
+
 def russian(words, base):
     import pymorphy3
     M, out, bad = pymorphy3.MorphAnalyzer(), {}, []
@@ -164,7 +209,7 @@ def arabic(words, base):
 
 if __name__ == '__main__':
     lang = sys.argv[1]; base, own = read(lang); words = forms(lang)
-    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french', 'ar': 'arabic'}[lang]](words, base)
+    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french', 'pt': 'portuguese', 'ar': 'arabic'}[lang]](words, base)
     have = set(words) | {bare(w) for w in words}
     for w, g in own.items():
         if w in have: out[w] = g if g[1] else g[:1]

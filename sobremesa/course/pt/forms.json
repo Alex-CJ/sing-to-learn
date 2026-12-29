@@ -1,0 +1,1797 @@
+{
+"verbs": [
+{
+"w": "ser",
+"en": [
+"be",
+"was",
+"been"
+],
+"f": {
+"pres": [
+"sou",
+"és",
+"é",
+"somos",
+"são"
+],
+"past": [
+"fui",
+"foste",
+"foi",
+"fomos",
+"foram"
+],
+"imp": [
+"era",
+"eras",
+"era",
+"éramos",
+"eram"
+],
+"fut": [
+"vou ser",
+"vais ser",
+"vai ser",
+"vamos ser",
+"vão ser"
+],
+"subj": [
+"seja",
+"sejas",
+"seja",
+"sejamos",
+"sejam"
+],
+"if": [
+"for",
+"fores",
+"for",
+"formos",
+"forem"
+]
+}
+},
+{
+"w": "estar",
+"en": [
+"be",
+"was",
+"been"
+],
+"f": {
+"pres": [
+"estou",
+"estás",
+"está",
+"estamos",
+"estão"
+],
+"past": [
+"estive",
+"estiveste",
+"esteve",
+"estivemos",
+"estiveram"
+],
+"imp": [
+"estava",
+"estavas",
+"estava",
+"estávamos",
+"estavam"
+],
+"fut": [
+"vou estar",
+"vais estar",
+"vai estar",
+"vamos estar",
+"vão estar"
+],
+"subj": [
+"esteja",
+"estejas",
+"esteja",
+"estejamos",
+"estejam"
+],
+"if": [
+"estiver",
+"estiveres",
+"estiver",
+"estivermos",
+"estiverem"
+]
+}
+},
+{
+"w": "ter",
+"en": [
+"have",
+"had"
+],
+"f": {
+"pres": [
+"tenho",
+"tens",
+"tem",
+"temos",
+"têm"
+],
+"past": [
+"tive",
+"tiveste",
+"teve",
+"tivemos",
+"tiveram"
+],
+"imp": [
+"tinha",
+"tinhas",
+"tinha",
+"tínhamos",
+"tinham"
+],
+"fut": [
+"vou ter",
+"vais ter",
+"vai ter",
+"vamos ter",
+"vão ter"
+],
+"subj": [
+"tenha",
+"tenhas",
+"tenha",
+"tenhamos",
+"tenham"
+],
+"if": [
+"tiver",
+"tiveres",
+"tiver",
+"tivermos",
+"tiverem"
+]
+}
+},
+{
+"w": "ir",
+"en": [
+"go",
+"went",
+"gone"
+],
+"f": {
+"pres": [
+"vou",
+"vais",
+"vai",
+"vamos",
+"vão"
+],
+"past": [
+"fui",
+"foste",
+"foi",
+"fomos",
+"foram"
+],
+"imp": [
+"ia",
+"ias",
+"ia",
+"íamos",
+"iam"
+],
+"fut": [
+"irei",
+"irás",
+"irá",
+"iremos",
+"irão"
+],
+"subj": [
+"vá",
+"vás",
+"vá",
+"vamos",
+"vão"
+],
+"if": [
+"for",
+"fores",
+"for",
+"formos",
+"forem"
+]
+}
+},
+{
+"w": "fazer",
+"en": [
+"do",
+"make",
+"did",
+"made"
+],
+"f": {
+"pres": [
+"faço",
+"fazes",
+"faz",
+"fazemos",
+"fazem"
+],
+"past": [
+"fiz",
+"fizeste",
+"fez",
+"fizemos",
+"fizeram"
+],
+"imp": [
+"fazia",
+"fazias",
+"fazia",
+"fazíamos",
+"faziam"
+],
+"fut": [
+"vou fazer",
+"vais fazer",
+"vai fazer",
+"vamos fazer",
+"vão fazer"
+],
+"subj": [
+"faça",
+"faças",
+"faça",
+"façamos",
+"façam"
+],
+"if": [
+"fizer",
+"fizeres",
+"fizer",
+"fizermos",
+"fizerem"
+]
+}
+},
+{
+"w": "querer",
+"en": [
+"want"
+],
+"f": {
+"pres": [
+"quero",
+"queres",
+"quer",
+"queremos",
+"querem"
+],
+"past": [
+"quis",
+"quiseste",
+"quis",
+"quisemos",
+"quiseram"
+],
+"imp": [
+"queria",
+"querias",
+"queria",
+"queríamos",
+"queriam"
+],
+"fut": [
+"vou querer",
+"vais querer",
+"vai querer",
+"vamos querer",
+"vão querer"
+],
+"subj": [
+"queira",
+"queiras",
+"queira",
+"queiramos",
+"queiram"
+],
+"if": [
+"quiser",
+"quiseres",
+"quiser",
+"quisermos",
+"quiserem"
+]
+}
+},
+{
+"w": "poder",
+"en": [
+"be able to",
+"can",
+"could"
+],
+"f": {
+"pres": [
+"posso",
+"podes",
+"pode",
+"podemos",
+"podem"
+],
+"past": [
+"pude",
+"pudeste",
+"pôde",
+"pudemos",
+"puderam"
+],
+"imp": [
+"podia",
+"podias",
+"podia",
+"podíamos",
+"podiam"
+],
+"fut": [
+"vou poder",
+"vais poder",
+"vai poder",
+"vamos poder",
+"vão poder"
+],
+"subj": [
+"possa",
+"possas",
+"possa",
+"possamos",
+"possam"
+],
+"if": [
+"puder",
+"puderes",
+"puder",
+"pudermos",
+"puderem"
+]
+}
+},
+{
+"w": "dizer",
+"en": [
+"say",
+"said"
+],
+"f": {
+"pres": [
+"digo",
+"dizes",
+"diz",
+"dizemos",
+"dizem"
+],
+"past": [
+"disse",
+"disseste",
+"disse",
+"dissemos",
+"disseram"
+],
+"imp": [
+"dizia",
+"dizias",
+"dizia",
+"dizíamos",
+"diziam"
+],
+"fut": [
+"vou dizer",
+"vais dizer",
+"vai dizer",
+"vamos dizer",
+"vão dizer"
+],
+"subj": [
+"diga",
+"digas",
+"diga",
+"digamos",
+"digam"
+],
+"if": [
+"disser",
+"disseres",
+"disser",
+"dissermos",
+"disserem"
+]
+}
+},
+{
+"w": "ver",
+"en": [
+"see",
+"saw",
+"seen"
+],
+"f": {
+"pres": [
+"vejo",
+"vês",
+"vê",
+"vemos",
+"veem"
+],
+"past": [
+"vi",
+"viste",
+"viu",
+"vimos",
+"viram"
+],
+"imp": [
+"via",
+"vias",
+"via",
+"víamos",
+"viam"
+],
+"fut": [
+"vou ver",
+"vais ver",
+"vai ver",
+"vamos ver",
+"vão ver"
+],
+"subj": [
+"veja",
+"vejas",
+"veja",
+"vejamos",
+"vejam"
+],
+"if": [
+"vir",
+"vires",
+"vir",
+"virmos",
+"virem"
+]
+}
+},
+{
+"w": "vir",
+"en": [
+"come",
+"came"
+],
+"f": {
+"pres": [
+"venho",
+"vens",
+"vem",
+"vimos",
+"vêm"
+],
+"past": [
+"vim",
+"vieste",
+"veio",
+"viemos",
+"vieram"
+],
+"imp": [
+"vinha",
+"vinhas",
+"vinha",
+"vínhamos",
+"vinham"
+],
+"fut": [
+"vou vir",
+"vais vir",
+"vai vir",
+"vamos vir",
+"vão vir"
+],
+"subj": [
+"venha",
+"venhas",
+"venha",
+"venhamos",
+"venham"
+],
+"if": [
+"vier",
+"vieres",
+"vier",
+"viermos",
+"vierem"
+]
+}
+},
+{
+"w": "dar",
+"en": [
+"give",
+"gave",
+"given"
+],
+"f": {
+"pres": [
+"dou",
+"dás",
+"dá",
+"damos",
+"dão"
+],
+"past": [
+"dei",
+"deste",
+"deu",
+"demos",
+"deram"
+],
+"imp": [
+"dava",
+"davas",
+"dava",
+"dávamos",
+"davam"
+],
+"fut": [
+"vou dar",
+"vais dar",
+"vai dar",
+"vamos dar",
+"vão dar"
+],
+"subj": [
+"dê",
+"dês",
+"dê",
+"demos",
+"deem"
+],
+"if": [
+"der",
+"deres",
+"der",
+"dermos",
+"derem"
+]
+}
+},
+{
+"w": "saber",
+"en": [
+"know",
+"knew"
+],
+"f": {
+"pres": [
+"sei",
+"sabes",
+"sabe",
+"sabemos",
+"sabem"
+],
+"past": [
+"soube",
+"soubeste",
+"soube",
+"soubemos",
+"souberam"
+],
+"imp": [
+"sabia",
+"sabias",
+"sabia",
+"sabíamos",
+"sabiam"
+],
+"fut": [
+"vou saber",
+"vais saber",
+"vai saber",
+"vamos saber",
+"vão saber"
+],
+"subj": [
+"saiba",
+"saibas",
+"saiba",
+"saibamos",
+"saibam"
+],
+"if": [
+"souber",
+"souberes",
+"souber",
+"soubermos",
+"souberem"
+]
+}
+},
+{
+"w": "ficar",
+"en": [
+"stay",
+"become"
+],
+"f": {
+"pres": [
+"fico",
+"ficas",
+"fica",
+"ficamos",
+"ficam"
+],
+"past": [
+"fiquei",
+"ficaste",
+"ficou",
+"ficámos",
+"ficaram"
+],
+"imp": [
+"ficava",
+"ficavas",
+"ficava",
+"ficávamos",
+"ficavam"
+],
+"fut": [
+"vou ficar",
+"vais ficar",
+"vai ficar",
+"vamos ficar",
+"vão ficar"
+],
+"subj": [
+"fique",
+"fiques",
+"fique",
+"fiquemos",
+"fiquem"
+],
+"if": [
+"ficar",
+"ficares",
+"ficar",
+"ficarmos",
+"ficarem"
+]
+}
+},
+{
+"w": "falar",
+"en": [
+"speak",
+"talk",
+"spoke"
+],
+"f": {
+"pres": [
+"falo",
+"falas",
+"fala",
+"falamos",
+"falam"
+],
+"past": [
+"falei",
+"falaste",
+"falou",
+"falámos",
+"falaram"
+],
+"imp": [
+"falava",
+"falavas",
+"falava",
+"falávamos",
+"falavam"
+],
+"fut": [
+"vou falar",
+"vais falar",
+"vai falar",
+"vamos falar",
+"vão falar"
+],
+"subj": [
+"fale",
+"fales",
+"fale",
+"falemos",
+"falem"
+],
+"if": [
+"falar",
+"falares",
+"falar",
+"falarmos",
+"falarem"
+]
+}
+},
+{
+"w": "comer",
+"en": [
+"eat",
+"ate",
+"eaten"
+],
+"f": {
+"pres": [
+"como",
+"comes",
+"come",
+"comemos",
+"comem"
+],
+"past": [
+"comi",
+"comeste",
+"comeu",
+"comemos",
+"comeram"
+],
+"imp": [
+"comia",
+"comias",
+"comia",
+"comíamos",
+"comiam"
+],
+"fut": [
+"vou comer",
+"vais comer",
+"vai comer",
+"vamos comer",
+"vão comer"
+],
+"subj": [
+"coma",
+"comas",
+"coma",
+"comamos",
+"comam"
+],
+"if": [
+"comer",
+"comeres",
+"comer",
+"comermos",
+"comerem"
+]
+}
+},
+{
+"w": "gostar",
+"en": [
+"like"
+],
+"f": {
+"pres": [
+"gosto",
+"gostas",
+"gosta",
+"gostamos",
+"gostam"
+],
+"past": [
+"gostei",
+"gostaste",
+"gostou",
+"gostámos",
+"gostaram"
+],
+"imp": [
+"gostava",
+"gostavas",
+"gostava",
+"gostávamos",
+"gostavam"
+],
+"fut": [
+"vou gostar",
+"vais gostar",
+"vai gostar",
+"vamos gostar",
+"vão gostar"
+],
+"subj": [
+"goste",
+"gostes",
+"goste",
+"gostemos",
+"gostem"
+],
+"if": [
+"gostar",
+"gostares",
+"gostar",
+"gostarmos",
+"gostarem"
+]
+}
+},
+{
+"w": "morar",
+"en": [
+"live"
+],
+"f": {
+"pres": [
+"moro",
+"moras",
+"mora",
+"moramos",
+"moram"
+],
+"past": [
+"morei",
+"moraste",
+"morou",
+"morámos",
+"moraram"
+],
+"imp": [
+"morava",
+"moravas",
+"morava",
+"morávamos",
+"moravam"
+],
+"fut": [
+"vou morar",
+"vais morar",
+"vai morar",
+"vamos morar",
+"vão morar"
+],
+"subj": [
+"more",
+"mores",
+"more",
+"moremos",
+"morem"
+],
+"if": [
+"morar",
+"morares",
+"morar",
+"morarmos",
+"morarem"
+]
+}
+},
+{
+"w": "precisar",
+"en": [
+"need"
+],
+"f": {
+"pres": [
+"preciso",
+"precisas",
+"precisa",
+"precisamos",
+"precisam"
+],
+"past": [
+"precisei",
+"precisaste",
+"precisou",
+"precisámos",
+"precisaram"
+],
+"imp": [
+"precisava",
+"precisavas",
+"precisava",
+"precisávamos",
+"precisavam"
+],
+"fut": [
+"vou precisar",
+"vais precisar",
+"vai precisar",
+"vamos precisar",
+"vão precisar"
+],
+"subj": [
+"precise",
+"precises",
+"precise",
+"precisemos",
+"precisem"
+],
+"if": [
+"precisar",
+"precisares",
+"precisar",
+"precisarmos",
+"precisarem"
+]
+}
+},
+{
+"w": "achar",
+"en": [
+"think",
+"find"
+],
+"f": {
+"pres": [
+"acho",
+"achas",
+"acha",
+"achamos",
+"acham"
+],
+"past": [
+"achei",
+"achaste",
+"achou",
+"achámos",
+"acharam"
+],
+"imp": [
+"achava",
+"achavas",
+"achava",
+"achávamos",
+"achavam"
+],
+"fut": [
+"vou achar",
+"vais achar",
+"vai achar",
+"vamos achar",
+"vão achar"
+],
+"subj": [
+"ache",
+"aches",
+"ache",
+"achemos",
+"achem"
+],
+"if": [
+"achar",
+"achares",
+"achar",
+"acharmos",
+"acharem"
+]
+}
+},
+{
+"w": "pôr",
+"en": [
+"put"
+],
+"f": {
+"pres": [
+"ponho",
+"pões",
+"põe",
+"pomos",
+"põem"
+],
+"past": [
+"pus",
+"puseste",
+"pôs",
+"pusemos",
+"puseram"
+],
+"imp": [
+"punha",
+"punhas",
+"punha",
+"púnhamos",
+"punham"
+],
+"fut": [
+"vou pôr",
+"vais pôr",
+"vai pôr",
+"vamos pôr",
+"vão pôr"
+],
+"subj": [
+"ponha",
+"ponhas",
+"ponha",
+"ponhamos",
+"ponham"
+],
+"if": [
+"puser",
+"puseres",
+"puser",
+"pusermos",
+"puserem"
+]
+}
+},
+{
+"w": "trazer",
+"en": [
+"bring",
+"brought"
+],
+"f": {
+"pres": [
+"trago",
+"trazes",
+"traz",
+"trazemos",
+"trazem"
+],
+"past": [
+"trouxe",
+"trouxeste",
+"trouxe",
+"trouxemos",
+"trouxeram"
+],
+"imp": [
+"trazia",
+"trazias",
+"trazia",
+"trazíamos",
+"traziam"
+],
+"fut": [
+"vou trazer",
+"vais trazer",
+"vai trazer",
+"vamos trazer",
+"vão trazer"
+],
+"subj": [
+"traga",
+"tragas",
+"traga",
+"tragamos",
+"tragam"
+],
+"if": [
+"trouxer",
+"trouxeres",
+"trouxer",
+"trouxermos",
+"trouxerem"
+]
+}
+},
+{
+"w": "levar",
+"en": [
+"take",
+"carry",
+"took"
+],
+"f": {
+"pres": [
+"levo",
+"levas",
+"leva",
+"levamos",
+"levam"
+],
+"past": [
+"levei",
+"levaste",
+"levou",
+"levámos",
+"levaram"
+],
+"imp": [
+"levava",
+"levavas",
+"levava",
+"levávamos",
+"levavam"
+],
+"fut": [
+"vou levar",
+"vais levar",
+"vai levar",
+"vamos levar",
+"vão levar"
+],
+"subj": [
+"leve",
+"leves",
+"leve",
+"levemos",
+"levem"
+],
+"if": [
+"levar",
+"levares",
+"levar",
+"levarmos",
+"levarem"
+]
+}
+},
+{
+"w": "ouvir",
+"en": [
+"hear",
+"listen",
+"heard"
+],
+"f": {
+"pres": [
+"ouço",
+"ouves",
+"ouve",
+"ouvimos",
+"ouvem"
+],
+"past": [
+"ouvi",
+"ouviste",
+"ouviu",
+"ouvimos",
+"ouviram"
+],
+"imp": [
+"ouvia",
+"ouvias",
+"ouvia",
+"ouvíamos",
+"ouviam"
+],
+"fut": [
+"vou ouvir",
+"vais ouvir",
+"vai ouvir",
+"vamos ouvir",
+"vão ouvir"
+],
+"subj": [
+"ouça",
+"ouças",
+"ouça",
+"ouçamos",
+"ouçam"
+],
+"if": [
+"ouvir",
+"ouvires",
+"ouvir",
+"ouvirmos",
+"ouvirem"
+]
+}
+},
+{
+"w": "pedir",
+"en": [
+"ask for",
+"order"
+],
+"f": {
+"pres": [
+"peço",
+"pedes",
+"pede",
+"pedimos",
+"pedem"
+],
+"past": [
+"pedi",
+"pediste",
+"pediu",
+"pedimos",
+"pediram"
+],
+"imp": [
+"pedia",
+"pedias",
+"pedia",
+"pedíamos",
+"pediam"
+],
+"fut": [
+"vou pedir",
+"vais pedir",
+"vai pedir",
+"vamos pedir",
+"vão pedir"
+],
+"subj": [
+"peça",
+"peças",
+"peça",
+"peçamos",
+"peçam"
+],
+"if": [
+"pedir",
+"pedires",
+"pedir",
+"pedirmos",
+"pedirem"
+]
+}
+},
+{
+"w": "sair",
+"en": [
+"go out",
+"leave",
+"left"
+],
+"f": {
+"pres": [
+"saio",
+"sais",
+"sai",
+"saímos",
+"saem"
+],
+"past": [
+"saí",
+"saíste",
+"saiu",
+"saímos",
+"saíram"
+],
+"imp": [
+"saía",
+"saías",
+"saía",
+"saíamos",
+"saíam"
+],
+"fut": [
+"vou sair",
+"vais sair",
+"vai sair",
+"vamos sair",
+"vão sair"
+],
+"subj": [
+"saia",
+"saias",
+"saia",
+"saiamos",
+"saiam"
+],
+"if": [
+"sair",
+"saíres",
+"sair",
+"sairmos",
+"saírem"
+]
+}
+},
+{
+"w": "sentir",
+"en": [
+"feel",
+"felt"
+],
+"f": {
+"pres": [
+"sinto",
+"sentes",
+"sente",
+"sentimos",
+"sentem"
+],
+"past": [
+"senti",
+"sentiste",
+"sentiu",
+"sentimos",
+"sentiram"
+],
+"imp": [
+"sentia",
+"sentias",
+"sentia",
+"sentíamos",
+"sentiam"
+],
+"fut": [
+"vou sentir",
+"vais sentir",
+"vai sentir",
+"vamos sentir",
+"vão sentir"
+],
+"subj": [
+"sinta",
+"sintas",
+"sinta",
+"sintamos",
+"sintam"
+],
+"if": [
+"sentir",
+"sentires",
+"sentir",
+"sentirmos",
+"sentirem"
+]
+}
+},
+{
+"w": "dormir",
+"en": [
+"sleep",
+"slept"
+],
+"f": {
+"pres": [
+"durmo",
+"dormes",
+"dorme",
+"dormimos",
+"dormem"
+],
+"past": [
+"dormi",
+"dormiste",
+"dormiu",
+"dormimos",
+"dormiram"
+],
+"imp": [
+"dormia",
+"dormias",
+"dormia",
+"dormíamos",
+"dormiam"
+],
+"fut": [
+"vou dormir",
+"vais dormir",
+"vai dormir",
+"vamos dormir",
+"vão dormir"
+],
+"subj": [
+"durma",
+"durmas",
+"durma",
+"durmamos",
+"durmam"
+],
+"if": [
+"dormir",
+"dormires",
+"dormir",
+"dormirmos",
+"dormirem"
+]
+}
+},
+{
+"w": "ler",
+"en": [
+"read"
+],
+"f": {
+"pres": [
+"leio",
+"lês",
+"lê",
+"lemos",
+"leem"
+],
+"past": [
+"li",
+"leste",
+"leu",
+"lemos",
+"leram"
+],
+"imp": [
+"lia",
+"lias",
+"lia",
+"líamos",
+"liam"
+],
+"fut": [
+"vou ler",
+"vais ler",
+"vai ler",
+"vamos ler",
+"vão ler"
+],
+"subj": [
+"leia",
+"leias",
+"leia",
+"leiamos",
+"leiam"
+],
+"if": [
+"ler",
+"leres",
+"ler",
+"lermos",
+"lerem"
+]
+}
+},
+{
+"w": "escrever",
+"en": [
+"write",
+"wrote"
+],
+"f": {
+"pres": [
+"escrevo",
+"escreves",
+"escreve",
+"escrevemos",
+"escrevem"
+],
+"past": [
+"escrevi",
+"escreveste",
+"escreveu",
+"escrevemos",
+"escreveram"
+],
+"imp": [
+"escrevia",
+"escrevias",
+"escrevia",
+"escrevíamos",
+"escreviam"
+],
+"fut": [
+"vou escrever",
+"vais escrever",
+"vai escrever",
+"vamos escrever",
+"vão escrever"
+],
+"subj": [
+"escreva",
+"escrevas",
+"escreva",
+"escrevamos",
+"escrevam"
+],
+"if": [
+"escrever",
+"escreveres",
+"escrever",
+"escrevermos",
+"escreverem"
+]
+}
+},
+{
+"w": "abrir",
+"en": [
+"open"
+],
+"f": {
+"pres": [
+"abro",
+"abres",
+"abre",
+"abrimos",
+"abrem"
+],
+"past": [
+"abri",
+"abriste",
+"abriu",
+"abrimos",
+"abriram"
+],
+"imp": [
+"abria",
+"abrias",
+"abria",
+"abríamos",
+"abriam"
+],
+"fut": [
+"vou abrir",
+"vais abrir",
+"vai abrir",
+"vamos abrir",
+"vão abrir"
+],
+"subj": [
+"abra",
+"abras",
+"abra",
+"abramos",
+"abram"
+],
+"if": [
+"abrir",
+"abrires",
+"abrir",
+"abrirmos",
+"abrirem"
+]
+}
+},
+{
+"w": "chegar",
+"en": [
+"arrive"
+],
+"f": {
+"pres": [
+"chego",
+"chegas",
+"chega",
+"chegamos",
+"chegam"
+],
+"past": [
+"cheguei",
+"chegaste",
+"chegou",
+"chegámos",
+"chegaram"
+],
+"imp": [
+"chegava",
+"chegavas",
+"chegava",
+"chegávamos",
+"chegavam"
+],
+"fut": [
+"vou chegar",
+"vais chegar",
+"vai chegar",
+"vamos chegar",
+"vão chegar"
+],
+"subj": [
+"chegue",
+"chegues",
+"chegue",
+"cheguemos",
+"cheguem"
+],
+"if": [
+"chegar",
+"chegares",
+"chegar",
+"chegarmos",
+"chegarem"
+]
+}
+},
+{
+"w": "perder",
+"en": [
+"lose",
+"lost",
+"miss"
+],
+"f": {
+"pres": [
+"perco",
+"perdes",
+"perde",
+"perdemos",
+"perdem"
+],
+"past": [
+"perdi",
+"perdeste",
+"perdeu",
+"perdemos",
+"perderam"
+],
+"imp": [
+"perdia",
+"perdias",
+"perdia",
+"perdíamos",
+"perdiam"
+],
+"fut": [
+"vou perder",
+"vais perder",
+"vai perder",
+"vamos perder",
+"vão perder"
+],
+"subj": [
+"perca",
+"percas",
+"perca",
+"percamos",
+"percam"
+],
+"if": [
+"perder",
+"perderes",
+"perder",
+"perdermos",
+"perderem"
+]
+}
+},
+{
+"w": "conhecer",
+"en": [
+"know",
+"meet",
+"met"
+],
+"f": {
+"pres": [
+"conheço",
+"conheces",
+"conhece",
+"conhecemos",
+"conhecem"
+],
+"past": [
+"conheci",
+"conheceste",
+"conheceu",
+"conhecemos",
+"conheceram"
+],
+"imp": [
+"conhecia",
+"conhecias",
+"conhecia",
+"conhecíamos",
+"conheciam"
+],
+"fut": [
+"vou conhecer",
+"vais conhecer",
+"vai conhecer",
+"vamos conhecer",
+"vão conhecer"
+],
+"subj": [
+"conheça",
+"conheças",
+"conheça",
+"conheçamos",
+"conheçam"
+],
+"if": [
+"conhecer",
+"conheceres",
+"conhecer",
+"conhecermos",
+"conhecerem"
+]
+}
+},
+{
+"w": "partir",
+"en": [
+"leave",
+"break",
+"broke"
+],
+"f": {
+"pres": [
+"parto",
+"partes",
+"parte",
+"partimos",
+"partem"
+],
+"past": [
+"parti",
+"partiste",
+"partiu",
+"partimos",
+"partiram"
+],
+"imp": [
+"partia",
+"partias",
+"partia",
+"partíamos",
+"partiam"
+],
+"fut": [
+"vou partir",
+"vais partir",
+"vai partir",
+"vamos partir",
+"vão partir"
+],
+"subj": [
+"parta",
+"partas",
+"parta",
+"partamos",
+"partam"
+],
+"if": [
+"partir",
+"partires",
+"partir",
+"partirmos",
+"partirem"
+]
+}
+},
+{
+"w": "pagar",
+"en": [
+"pay",
+"paid"
+],
+"f": {
+"pres": [
+"pago",
+"pagas",
+"paga",
+"pagamos",
+"pagam"
+],
+"past": [
+"paguei",
+"pagaste",
+"pagou",
+"pagámos",
+"pagaram"
+],
+"imp": [
+"pagava",
+"pagavas",
+"pagava",
+"pagávamos",
+"pagavam"
+],
+"fut": [
+"vou pagar",
+"vais pagar",
+"vai pagar",
+"vamos pagar",
+"vão pagar"
+],
+"subj": [
+"pague",
+"pagues",
+"pague",
+"paguemos",
+"paguem"
+],
+"if": [
+"pagar",
+"pagares",
+"pagar",
+"pagarmos",
+"pagarem"
+]
+}
+}
+]
+}
