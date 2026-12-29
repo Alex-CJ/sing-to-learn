@@ -21,7 +21,7 @@ for l in langs:
         index[l][k] = [f'pack-{n:02}', len(pack), len(files[k])]; pack += files[k]
     close(); print(l, len(files), 'recordings in', n - 1, 'packs')
 for f in top.glob('*'):
-    if f.suffix in ('.js', '.css'): shutil.copy(f, out)
+    if f.suffix in ('.js', '.css', '.woff2'): shutil.copy(f, out)
 (out / 'packs.js').write_text('window.PACKS = ' + json.dumps(index, separators=(',', ':')) + ';\n')
 (out / 'index.html').write_text((top / 'index.html').read_text().replace('<script src="langs.js">', '<script src="packs.js"></script>\n<script src="langs.js">'))
 print(sum(1 for f in out.rglob('*') if f.is_file()), 'files')

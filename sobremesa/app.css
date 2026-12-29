@@ -8,11 +8,15 @@
   --napkin:light-dark(#fffdf8,#241829);--hero:#db1d72;--sund:#a80f55;--sel:light-dark(#ffe8f2,#4a1631);--display:"Shrikhand","Vollkorn","Cooper Black",Georgia,serif}
 :root[data-lang=ru]{--pink:light-dark(#2447c6,#4467de);--pinkd:light-dark(#17309a,#2a49b4);--pinkt:light-dark(#1d3a9e,#a9bdff);--hero:#2142b8;--sund:#132a7d;--sel:light-dark(#e6ecff,#1f2c5e)}
 :root[data-lang=fr]{--pink:light-dark(#b81d30,#d43a4c);--pinkd:light-dark(#8f0f20,#a81e2d);--pinkt:light-dark(#a31528,#ffa3a8);--hero:#b81d30;--sund:#7f0d1c;--sel:light-dark(#ffe9ea,#4a1620)}
+:root[data-lang=zh]{--pink:light-dark(#1f6b52,#3a9476);--pinkd:light-dark(#124a37,#23705a);--pinkt:light-dark(#165a44,#8fdcc0);--hero:#1f6b52;--sund:#124a37;--sel:light-dark(#e2f5ed,#17402f)}
 :root[data-lang=pt]{--pink:light-dark(#174a96,#3d72c4);--pinkd:light-dark(#0f3570,#2656a0);--pinkt:light-dark(#174284,#a5c6f7);--hero:#174a96;--sund:#0f3570;--sel:light-dark(#e6effc,#1c2f55)}
 :root[data-lang=ar]{--pink:light-dark(#5a3591,#8059bf);--pinkd:light-dark(#3f2170,#5f3d9a);--pinkt:light-dark(#4a2a7a,#cdb2f7);--hero:#4a2a7a;--sund:#301755;--sel:light-dark(#f0e8fb,#352255)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 [lang=ru]{--display:"Vollkorn",Georgia,serif}
 [lang=fr],[lang=pt]{--display:"Shrikhand",Georgia,serif}
+/* Chinese is stored with spaces between its words, so that they can be tapped and shuffled. This font draws a space with no width. */
+@font-face{font-family:"Nospace";src:url(nospace.woff2) format("woff2");unicode-range:U+20}
+[lang=zh]{--display:"Nospace","Noto Serif SC","Songti SC","SimSun",serif;font-family:"Nospace","Figtree","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.6;letter-spacing:.01em;font-style:normal}
 /* Arabic runs from right to left inside pages that run from left to right, needs taller lines for its vowel marks and larger letters for the same reading size. */
 [lang=ar]{--display:"Aref Ruqaa","Noto Naskh Arabic",serif;direction:rtl;unicode-bidi:isolate;font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",serif;line-height:1.85;letter-spacing:0}
 :is(p,li,button,div,td)[lang=ar]{text-align:right}

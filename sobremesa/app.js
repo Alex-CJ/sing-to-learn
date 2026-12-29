@@ -6,8 +6,9 @@ let LANG = 'es', X = LANGS.es;
 const HOSTED = !window.claude?.use && !/claude/i.test(location.hostname);
 const $ = s => document.querySelector(s);
 /* Russian text carries stress marks. mk() takes them out when the learner has switched them off. */
-const bare = s => String(s).replace(STRESS, '');
-const mk = s => X.marks && G.stress === false ? bare(s) : String(s);
+/* Chinese is stored with a space between words, which a font without a space hides. Outside the page, in speech and in prompts, the spaces go. */
+const bare = s => { s = String(s).replace(STRESS, ''); return LANG === 'zh' ? s.replace(/(?<=[^\x00-\x7f]) +(?=[^\x00-\x7f])/g, '') : s; };
+const mk = s => X.marks?.[0] && G.stress === false ? bare(s) : String(s);
 /* Keeps full stops on the left of Arabic sentences, and Arabic words in the right order inside English ones, with invisible direction marks. */
 const bidi = s => LANG !== 'ar' ? s : /[a-z]/i.test(s) ? s.replace(/([\u0621-\u0670][!.؟…]*["”)])/g, '$1\u200e') : s.replace(/([\u0621-\u0670]["”)»]?[!.:…»]+)/g, '$1\u200f');
 const esc = s => bidi(mk(s)).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -195,19 +196,23 @@ function toast(t) { document.querySelectorAll('.toast').forEach(e => e.remove())
 
 /* ---------- Comparing answers ---------- */
 /* Arabic is written without its short vowels outside of schoolbooks, and hamza, ة and ى are left loose by nearly everyone who types. */
-const flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670]/g, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
-const letters = s => bare(s).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
+const flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670]/g, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\p{Script=Han}/gu, ' $& ').replace(/\s+/g, ' ').trim();
+const letters = s => LANG === 'zh' ? flat(s) : bare(s).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
 function like(a, b) {
   if (a === b) return 1; if (!a || !b) return 0;
   let p = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = q; }
   return 1 - p[b.length] / Math.max(a.length, b.length);
 }
+/* Chinese may also be typed in pinyin, with or without tones. */
+let PIN = {}; const HAN = /\p{Script=Han}/u, plainPin = t => flat(t).replace(/[ \d]/g, '').replace(/v/g, 'u');
+const units = t => LANG === 'zh' ? [...bare(t)] : t.split(/\s+/), glue = () => LANG === 'zh' ? '' : ' ';
 /* Compares word by word. 'same' and 'typo' pass; 'near' means the right words with a wrong ending, a missing word or a stray "not". */
-const NOT = /^(no|sin|nunca|не|ни|нет|без|никогда|ne|pas|jamais|sans|rien|لا|لم|لن|ليس|ليست|لست|غير|بلا|بدون|não|nunca|nem|sem|nada)$/;
+const NOT = /^(no|sin|nunca|не|ни|нет|без|никогда|ne|pas|jamais|sans|rien|لا|لم|لن|ليس|ليست|لست|غير|بلا|بدون|não|nunca|nem|sem|nada|不|没|别|未)$/;
 /* Spanish spellings that sound the same: vaca and baca, cabeza and cabesa. */
-const ear = w => LANG === 'fr' ? w.replace(/œ/g, 'oe') : LANG === 'es' ? w.replace(/z|c(?=[ei])/g, 's').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/(^|[^c])h/g, '$1') : w.replace(/ё/g, 'е');
+const ear = w => LANG === 'fr' ? w.replace(/œ/g, 'oe')  : LANG === 'zh' ? X.sound(w) : LANG === 'es' ? w.replace(/z|c(?=[ei])/g, 's').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/(^|[^c])h/g, '$1') : w.replace(/ё/g, 'е');
 function weigh(said, want) {
+  if (LANG === 'zh' && HAN.test(want) && !HAN.test(said)) { const x = plainPin(said), y = plainPin(X.lat(want)), k = like(x, y); return { how: x === y ? 'same' : k > .9 ? 'typo' : 'near', off: new Set() }; }
   const a = flat(said).split(' ').filter(Boolean), b = flat(want).split(' ').filter(Boolean), off = new Set();
   if (a.join('') === b.join('')) return { how: a.length === b.length ? 'same' : 'typo', off };
   const said1 = t => t.filter(w => !X.drop.test(w)).join(' '); if (said1(a) === said1(b)) return { how: 'same', off };  /* spoken French leaves out "ne" */
@@ -226,7 +231,7 @@ function weigh(said, want) {
   return { how: !bad && typos <= 1 + b.length / 5 ? 'typo' : 'near', off };
 }
 /* The model answer with the words that differ picked out. */
-const marked = (text, off) => { let j = -1; return text.split(/\s+/).map(w => /[\p{L}\p{N}]/u.test(w) ? (j++, off.has(j) ? `<mark>${esc(w)}</mark>` : esc(w)) : esc(w)).join(' '); };
+const marked = (text, off) => { let j = -1; return units(text).map(w => /[\p{L}\p{N}]/u.test(w) ? (j++, off.has(j) ? `<mark>${esc(w)}</mark>` : esc(w)) : esc(w)).join(glue()); };
 const best = (said, list) => list.map(x => ({ x, r: like(flat(said), flat(x)) })).sort((a, b) => b.r - a.r)[0];
 
 /* ---------- Language, colours, addresses ---------- */
@@ -244,7 +249,7 @@ async function setLang(l) {
   hush(); LANG = l; X = LANGS[l]; KITCHEN = l; G.lang = l; keep(); paint();
   S = { ...blank(), ...store(KEY()) }; levels = {}; files = {}; outline = [];
   $('#table').innerHTML = heroTable(); $('#top').style.cssText = wear('hero');
-  try { const o = await getJSON(`data/${l}/outline.json`); if (l !== LANG) return false; outline = o; }
+  try { const [o, py] = await Promise.all([getJSON(`data/${l}/outline.json`), l === 'zh' && getJSON('data/zh/pinyin.json')]); if (py) { PIN = py; X.learn(py); } if (l !== LANG) return false; outline = o; }
   catch { $('#course').innerHTML = '<p class="loading">The course didn’t load. Check your connection and reload the page.</p>'; return false; }
   push(); return true;
 }
@@ -283,7 +288,7 @@ function home() {
     : '<p>You’ve passed the last checkpoint. The table is yours.</p>' + (ready || mixLink)) + week() + (S.days.length ? `<span class="hint"><a href="#${LANG}/progress">See how far you’ve come</a></span>` : '');
   $('#levels').innerHTML = outline.map(v => { const f = v.lessons.filter(l => isDone({ ...l, lv: v.id })).length, w = S.cp[v.id] >= PASS ? 100 : f / v.lessons.length * 100; return `<a href="#${LANG}/${v.id}" data-lv="${v.id}" class="${dark(v.id) ? 'dark' : ''}" style="background:${cloth(v.id).c}" aria-label="${v.code}, ${esc(v.name)}, ${Math.round(w)} percent done">${v.code}<i style="width:${w}%"></i></a>`; }).join('');
   const cast = done < 3 ? `<section class="cast"><div class="wrap"><h2>Who you’ll be talking to</h2><ul>${X.cast.map(([w, name, line]) => `<li>${face(w, name)}<b lang="${LANG}">${esc(name)}</b><span>${esc(line)}</span></li>`).join('')}</ul></div></section>` : '';
-  const abc = X.abc && S.abc.length < (X.abc.n || 7) ? `<a class="slate" href="#${LANG}/abc"><span class="glyphs" lang="${LANG}" aria-hidden="true">${X.abc.glyph}</span><span><b>${S.abc.length ? 'Finish the alphabet' : X.abc.title}</b><span>${S.abc.length ? `${S.abc.length} of ${X.abc.n || 7} sittings done` : `${X.abc.n ? 'Eight' : 'Seven'} short sittings, and every lesson after gets easier`}</span></span></a>` : '';
+  const abc = X.abc && S.abc.length < (X.abc.n || 7) ? `<a class="slate" href="#${LANG}/abc"><span class="glyphs" lang="${LANG}" aria-hidden="true">${X.abc.glyph}</span><span><b>${S.abc.length ? X.abc.finish || 'Finish the alphabet' : X.abc.title}</b><span>${S.abc.length ? `${S.abc.length} of ${X.abc.n || 7} sittings done` : `${X.abc.n ? 'Eight' : 'Seven'} short sittings, and every lesson after gets easier`}</span></span></a>` : '';
   $('#course').innerHTML = cast + outline.map(v => {
     const cp = v.lessons.find(l => l.cp), sc = S.cp[v.id];
     return `<section class="cloth${dark(v.id) ? ' dark' : ''}" id="${v.id}" style="--c:${cloth(v.id).c};${wearAttr(v.id)}"><div class="wrap">
@@ -322,7 +327,7 @@ function settings() {
     ${seg('slow', 'Voices', [['', 'Normal speed'], ['1', 'Slower']], G.slow ? 1 : '')}
     ${seg('en', 'English under each line', [['auto', 'A1 and A2 only'], ['1', 'Always'], ['', 'Never']], G.en == null ? 'auto' : G.en ? 1 : '')}
     ${seg('plan', 'When you do your lesson', [['', 'No plan'], ...Object.entries(PLANS)], G.plan || '')}
-    ${X.marks ? seg('stress', X.marks[0], [['1', 'Show'], ['', 'Hide']], G.stress === false ? '' : 1) + seg('lat', X.marks[1], [['auto', 'A1 only'], ['1', 'Always'], ['', 'Never']], G.lat == null ? 'auto' : G.lat ? 1 : '') : ''}
+    ${X.marks ? (X.marks[0] ? seg('stress', X.marks[0], [['1', 'Show'], ['', 'Hide']], G.stress === false ? '' : 1) : '') + seg('lat', X.marks[1], [['auto', X.latLong ? 'A1 and A2 only' : 'A1 only'], ['1', 'Always'], ['', 'Never']], G.lat == null ? 'auto' : G.lat ? 1 : '') : ''}
     <button class="plain" id="reset">Clear my ${X.name} progress</button>`, 'Settings');
   d.addEventListener('change', e => { const { name, value } = e.target; if (value === 'auto') delete G[name]; else G[name] = name === 'theme' || name === 'plan' ? value : !!value; keep(); paint(); if (view) route(); else home(); });
   d.querySelector('#reset').onclick = e => {
@@ -470,7 +475,7 @@ const soundBtn = (label = 'Play') => `<button class="sound" aria-label="${label}
 const againNote = s => s.again ? '<p class="lead">One more time.</p>' : s.warm ? `<p class="lead">Warm-up, from “<span lang="${LANG}">${esc(s.l.title)}</span>”</p>` : '';
 
 /* The rough English spelling under a Russian line. Shown for A1 unless the learner chooses otherwise. */
-const latOn = () => !!X.lat && (G.lat ?? L?.id?.startsWith('a1') ?? false);
+const latOn = () => !!X.lat && (G.lat ?? (L?.id?.startsWith('a1') || X.latLong && /^a2/.test(L?.id)) ?? false);
 const sounds = t => X.lat ? `<i class="lat">${esc(X.lat(t))}</i>` : '';
 const latMark = () => P.classList.toggle('lat-on', !!latOn());
 function bubble(d, l, hidden) {
@@ -513,7 +518,7 @@ function clue(said, want) {
   const { how, off } = weigh(said, want), n = flat(want).split(' ').length;
   if (how !== 'near' || off.size > Math.max(1, n / 3)) return null;
   if (!off.size) return 'You have a word too many. Take one out.';
-  let j = -1; return `Close. Look at the words cut short: <span lang="${LANG}">${want.split(/\s+/).map(w => { const m = w.match(/^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}]*)$/u); if (!m[2]) return esc(w); j++; return off.has(j) ? `${esc(m[1])}<mark>${m[2].length > 2 ? esc(m[2][0]) : ''}…</mark>${esc(m[3])}` : esc(w); }).join(' ')}</span>`;
+  let j = -1; return `Close. Look at the words cut short: <span lang="${LANG}">${units(want).map(w => { const m = w.match(/^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}]*)$/u); if (!m[2]) return esc(w); j++; return off.has(j) ? `${esc(m[1])}<mark>${m[2].length > 2 ? esc(m[2][0]) : ''}…</mark>${esc(m[3])}` : esc(w); }).join(glue())}</span>`;
 }
 /* Gives the clue once and hands the answer back to be fixed. Returns true when it did. */
 function hint(said, list, s, w) {
@@ -546,7 +551,7 @@ const STEP = {
     host.innerHTML = `<h2>${hidden ? 'Listen' : 'Listen in'}</h2><p class="lead">${hidden ? 'No text this time. Tap a bubble to hear it again.' : 'Tap any line to hear it again and see what it means. Tap a word for that word.'}</p><div class="chat"></div>`;
     const chat = host.querySelector('.chat'); let i = 0, going = false, tok = 0;
     if ((G.en ?? (lv === 'a')) && !hidden) chat.classList.add('en');
-    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>${X.lat ? `<button class="chip" data-t="lat" aria-pressed="${latOn()}">Sounds</button>` : ''}`}<button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
+    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>${X.lat ? `<button class="chip" data-t="lat" aria-pressed="${latOn()}">${X.latLong ? 'Pinyin' : 'Sounds'}</button>` : ''}`}<button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
     const bar = (label, fn) => {
       primary(label, fn, chips);
       act().querySelectorAll('.chip').forEach(c => c.onclick = () => { const k = c.dataset.t; if (k === 'en') G.en = chat.classList.toggle('en'); else if (k === 'lat') { G.lat = !latOn(); latMark(); } else { G.slow = !G.slow; player.playbackRate = G.slow ? .75 : 1; } c.setAttribute('aria-pressed', !!G[k]); keep(); });
@@ -660,7 +665,7 @@ const STEP = {
     const words = s.p.es.split(/\s+/);
     host.innerHTML = `<h2>Say it back</h2><p class="lead">Listen, then press the microphone and say it the same way.</p><p class="gap echo" lang="${LANG}">${words.map(w => `<span>${esc(w)}</span>`).join(' ')}</p>${sounds(s.p.es)}<p class="lead">${esc(s.p.en)}</p><div class="duo"><button class="sound big" aria-label="Play it again">${I.play}</button><button class="mic big" aria-label="Speak your answer">${I.mic}</button></div><p class="turn" id="heard" role="status"></p>`;
     const play = () => clip(l, s.p.a, s.p.es); host.querySelector('.sound').onclick = play; play();
-    const light = v => { const got = flat(v).split(' '); let n = 0; host.querySelectorAll('.echo span').forEach((e, i) => { const w = flat(words[i]), ok = !w || got.some(g => like(g, w) > .7); e.classList.toggle('ok', ok); n += ok; }); return n / words.length; };
+    const light = v => { const got = flat(v).split(' '); let n = 0; host.querySelectorAll('.echo span').forEach((e, i) => { const w = flat(words[i]), ok = !w || (LANG === 'zh' ? w.split(' ').every(c => got.includes(c)) : got.some(g => like(g, w) > .7)); e.classList.toggle('ok', ok); n += ok; }); return n / words.length; };
     wireMic(host.querySelector('.mic'), light, v => { if (!live() || !v) return; const r = light(v); $('#heard').textContent = r >= .8 ? yes() : r >= .4 ? 'Most of it came through. Try again, or carry on.' : 'That didn’t come through clearly. Try again, or carry on.'; if (r >= .8) { clink(true); primary('Continue', next, '', 'yes'); } });
     primary('Skip speaking', next).classList.add('quiet');
   },
@@ -732,7 +737,7 @@ function judge(said, ans, host, s, play, prompt) {
   if (hint(said, ans, s, () => host.querySelector('#w'))) return;
   host.querySelectorAll('textarea,.write button,.keys button').forEach(e => e.disabled = true);
   const all = ans.map(x => ({ x, ...weigh(said, x) })), hit = all.find(x => x.how === 'same') || all.find(x => x.how === 'typo');
-  if (hit) { verdict(true, s.hinted ? 'You fixed it.' : yes(), hit.how === 'typo' ? `Check the spelling: ${hit.x}` : letters(said) === letters(hit.x) || X.board ? '' : `With its accents: ${hit.x}`, s); play(); return; }
+  if (hit) { verdict(true, s.hinted ? 'You fixed it.' : yes(), hit.how === 'typo' ? `Check the spelling: ${hit.x}` : letters(said) === letters(hit.x) || X.board ? '' : `${X.script || 'With its accents'}: ${hit.x}`, s); play(); return; }
   const b = best(said, ans), near = b.r >= .75, off = near ? all.find(x => x.x === b.x).off : null; ans = [b.x, ...ans.filter(x => x !== b.x)];
   play(); host.append(h(`<div class="models"><b>Ways to say it</b><ul lang="${LANG}">${ans.slice(0, 3).map((a, i) => `<li>${near && !i ? marked(a, off) : esc(a)}</li>`).join('')}</ul><p id="cl"></p></div>`)); down();
   const f = foot(`<div class="verdict"><b>${near ? 'So close. Look at the marked words.' : 'Compare yours with these.'}</b><span>${near ? 'A small change there can change who, when or whether.' : 'There’s more than one good way to say it.'}</span></div>${sample ? '<button class="chip" id="ck">Ask Claude about mine</button>' : ''}<button class="btn${near ? '' : ' quiet'}" id="nk">Practise it again</button><button class="btn${near ? ' quiet' : ''} go">Mine works too</button>`, near ? 'near' : '');
@@ -1206,11 +1211,11 @@ const abcData = async () => ABC[LANG] ??= await getJSON(`data/${LANG}/abc.json`)
 async function alphabet() {
   const at = run; page('abc', '<p class="loading">Sharpening the pencils…</p>');
   let a; try { a = await abcData(); } catch { return offline(); } if (at !== run || view !== 'abc') return;
-  const n = a.groups.findIndex((g, i) => !S.abc.includes(i)), p = page('abc', `<h1>The alphabet</h1><p class="lead">${esc(a.blurb)}</p><ol class="sittings">${a.groups.map((g, i) => `<li><a href="#${LANG}/abc-${i + 1}" class="${S.abc.includes(i) ? 'done' : ''}${i === n ? ' next' : ''}"><span class="glyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</span><b>${esc(g.title)}</b><span>${S.abc.includes(i) ? 'Done. Open it again any time.' : esc(g.blurb)}</span></a></li>`).join('')}</ol>`);
+  const n = a.groups.findIndex((g, i) => !S.abc.includes(i)), p = page('abc', `<h1>${X.abc.h1 || 'The alphabet'}</h1><p class="lead">${esc(a.blurb)}</p><ol class="sittings">${a.groups.map((g, i) => `<li><a href="#${LANG}/abc-${i + 1}" class="${S.abc.includes(i) ? 'done' : ''}${i === n ? ' next' : ''}"><span class="glyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</span><b>${esc(g.title)}</b><span>${S.abc.includes(i) ? 'Done. Open it again any time.' : esc(g.blurb)}</span></a></li>`).join('')}</ol>`);
 }
 async function sitting(k) {
   const me = ++run; let a; try { a = await abcData(); } catch { toast('The alphabet didn’t load. Check your connection.'); return; }
-  if (me !== run) return; view = null; L = { id: 'abc', clips: a.clips }; sound(L); const g = a.groups[k]; frame('a1', 'Alphabet'); from = 'abc'; let i = 0, good = 0; const host = sheet(), l = L, reads = shuffle(g.read);
+  if (me !== run) return; view = null; L = { id: 'abc', clips: a.clips }; sound(L); const g = a.groups[k]; frame('a1', X.abc.link); from = 'abc'; let i = 0, good = 0; const host = sheet(), l = L, reads = shuffle(g.read);
   const bar = v => P.querySelector('.track i').style.width = v * 100 + '%';
   host.innerHTML = `<h2>${esc(g.title)}</h2><p class="lead">${esc(g.blurb)} Tap each letter to hear it in a word.</p><ul class="letters">${g.letters.map((x, j) => `<li><button data-j="${j}"><b lang="${LANG}">${x.l.join('')}</b><span>${esc(x.s)}</span><em lang="${LANG}">${esc(x.w)}</em><small>${esc(x.en)}</small></button></li>`).join('')}</ul>`;
   host.querySelectorAll('[data-j]').forEach(b => b.onclick = async () => { const x = g.letters[b.dataset.j]; b.classList.add('on', 'seen'); await clip(l, x.a, x.w); b.classList.remove('on'); });
@@ -1218,7 +1223,7 @@ async function sitting(k) {
     bar((i + 1) / (reads.length + 2)); P.querySelector('.stage').scrollTop = 0;
     if (i >= reads.length) {
       if (!S.abc.includes(k)) S.abc.push(k); mark('abc'); save(); clink(true); petalsFall(); bar(1); const last = S.abc.length >= a.groups.length;
-      host.innerHTML = `<div class="end"><p class="bigglyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</p><h2>${last ? `You can read ${X.name}` : 'You can read these now'}</h2><p class="lead">${good} of ${reads.length} words right. ${last ? 'Slowly at first, and that’s fine.' : ''}</p></div>`;
+      host.innerHTML = `<div class="end"><p class="bigglyphs" lang="${LANG}">${g.letters.map(x => x.l[0]).join(' ')}</p><h2>${last ? X.abc.done || `You can read ${X.name}` : 'You can read these now'}</h2><p class="lead">${good} of ${reads.length} words right. ${last ? 'Slowly at first, and that’s fine.' : ''}</p></div>`;
       primary(last || k + 1 >= a.groups.length ? 'Start the first lesson' : 'Next letters', () => go(last || k + 1 >= a.groups.length ? nextUp()?.id || 'a1' : `abc-${k + 2}`), '<span class="left"><button class="chip" id="bk">All the letters</button></span>'); $('#bk').onclick = () => go('abc'); return;
     }
     const r = reads[i]; host.innerHTML = `<h2>Read it aloud, then choose</h2><p class="bigword" lang="${LANG}">${esc(r.w)}</p>`; foot('');
@@ -1275,7 +1280,8 @@ async function numberRound(kind) {
 const glossary = () => levels.words ??= getJSON(`data/${LANG}/words.json`).catch(e => { delete levels.words; throw e; });
 const WORD = /[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu;
 /* The same line with every word in its own span. */
-const spell = t => { let out = '', i = 0; const s = mk(t); for (const m of s.matchAll(WORD)) { out += esc(s.slice(i, m.index)) + `<span class="w">${esc(m[0])}</span>`; i = m.index + m[0].length; } return out + esc(s.slice(i)); };
+const words1 = s => LANG !== 'zh' ? s : s.replace(/\p{Script=Han}{2,}/gu, w => { if (PIN[w]) return w; const o = []; for (let i = 0; i < w.length;) { let n = Math.min(5, w.length - i); while (n > 1 && !PIN[w.slice(i, i + n)]) n--; o.push(w.slice(i, i + n)); i += n; } return o.join(' '); });
+const spell = t => { let out = '', i = 0; const s = words1(mk(t)); for (const m of s.matchAll(WORD)) { out += esc(s.slice(i, m.index)) + `<span class="w">${esc(m[0])}</span>`; i = m.index + m[0].length; } return out + esc(s.slice(i)); };
 /* Arabic vowel marks can change the word, so the marked spelling is tried first. */
 const entry = (g, w) => g[w.toLowerCase()] ?? g[bare(w).toLowerCase()], look = async w => entry(await glossary(), w);
 const meant = (w, [en, base, note]) => `<b lang="${LANG}">${esc(w)}</b> <span>${esc(en)}</span>${base || note ? `<small>${base ? `from <i lang="${LANG}">${esc(base)}</i>` : ''}${base && note ? ': ' : ''}${esc(note || '')}</small>` : ''}`;
@@ -1291,7 +1297,7 @@ async function gloss(el, where, key) {
 /* Every word of a line in a list, for the keyboard and for anyone who wants the lot. */
 async function wordByWord(btn, text, stay) {
   let g; try { g = await glossary(); } catch { return toast('The word list didn’t load. Check your connection.'); }
-  btn.replaceWith(h(`<ul class="wbw">${[...new Map([...mk(text).matchAll(WORD)].map(m => [bare(m[0]).toLowerCase(), m[0]])).values()].map(w => { const x = entry(g, w); return x ? `<li>${meant(w, x)}</li>` : ''; }).join('')}</ul>`)); if (!stay) down();
+  btn.replaceWith(h(`<ul class="wbw">${[...new Map([...words1(mk(text)).matchAll(WORD)].map(m => [bare(m[0]).toLowerCase(), m[0]])).values()].map(w => { const x = entry(g, w); return x ? `<li>${meant(w, x)}</li>` : ''; }).join('')}</ul>`)); if (!stay) down();
 }
 
 /* ---------- Typing one missing word: used by Words, Endings and the words kept from a scene ---------- */
@@ -1308,10 +1314,11 @@ function fillIn(host, x, l, { title = 'Fill the gap', note = '', strict = false,
     answerBox(host.querySelector('#w'), v => {
       const full = letters(x.pre + want + x.post), a = letters(v) === full ? letters(want) : letters(v), b = letters(want), yo = t => LANG === 'ru' ? t.replace(/ё/g, 'е') : LANG === 'ar' ? flat(t) : t;
       if (yo(a) === yo(b)) return done(true, s.hinted ? 'You fixed it.' : yes());
+      if (LANG === 'zh' && !HAN.test(v) && [want, x.pre + want + x.post].some(t => weigh(v, t).how === 'same')) return done(true, s.hinted ? 'You fixed it.' : yes(), `In characters: ${esc(bare(want))}`);
       const bent = flat(a) === flat(b); if (bent && !strict) return done(true, 'Right word.', `With its accent: ${esc(want)}`);
       if (s.hinted) return done(false, `It’s “<span lang="${LANG}">${esc(want)}</span>”.`);
       let k = 0; while (k < a.length && flat(a[k]) === flat(b[k] || '')) k++;
-      again(v, bent ? 'Right letters. Now check the accent.' : strict && k >= Math.min(2, b.length - 1) ? 'The right word, but look at how it ends.' : like(flat(a), flat(b)) > .7 ? 'Nearly. Check the spelling.' : `It starts with “<span lang="${LANG}">${esc(b.slice(0, b.length > 5 ? 2 : 1))}</span>” and has ${b.replace(/ /g, '').length} letters.`);
+      again(v, bent ? 'Right letters. Now check the accent.' : strict && k >= Math.min(2, b.length - 1) ? 'The right word, but look at how it ends.' : like(flat(a), flat(b)) > .7 ? 'Nearly. Check the spelling.' : `It starts with “<span lang="${LANG}">${esc(b.slice(0, b.length > 5 ? 2 : 1))}</span>” and has ${b.replace(/ /g, '').length} ${LANG === 'zh' ? b.replace(/ /g, '').length === 1 ? 'character' : 'characters' : 'letters'}.`);
     }, 'Check', true, v0);
     const left = h(`<span class="left">${extra}<button class="chip" data-k="skip">Show me</button></span>`); act().firstElementChild.prepend(left);
     left.querySelector('[data-k=skip]').onclick = () => done(false, `It’s “<span lang="${LANG}">${esc(want)}</span>”.`);
