@@ -1,0 +1,282 @@
+% present | I, you, she | Habits and right now | A1
+~ The ending says who’s talking, but in speech most of the endings are silent, so “je” and “tu” always stay. Take off -er, -ir or -re and add the new ending.
+| | parler | finir | attendre
+| je | parle | finis | attends
+| tu | parles | finis | attends
+| il, elle, on | parle | finit | attend
+| nous | parlons | finissons | attendons
+| vous | parlez | finissez | attendez
+| ils, elles | parlent | finissent | attendent
+parler | Je ne {parle} pas allemand. = I don’t speak German. | The “je” form of -er verbs ends in -e.
+habiter | Tu {habites} où ? = Where do you live? | For “tu”, -er verbs take -es. You write the s but don’t say it.
+travailler | Ma sœur {travaille} dans une banque. = My sister works in a bank. | One other person, an -er verb: -e.
+manger | Nous {mangeons} à midi. = We have lunch at noon. | “Nous” takes -ons. The extra e keeps the g soft.
+étudier | Ils {étudient} le soir. = They study in the evening. | “Ils” takes -ent, and it’s silent.
+attendre | Qu’est-ce que tu {attends} ? = What are you waiting for? (to a friend) | -re verbs take -s for “tu”. The present also covers what’s happening now.
+vendre | Vous {vendez} des livres, c’est ça ? = You sell books, is that right? | “Vous” takes -ez, to one stranger or to several friends.
+fermer | La boutique {ferme} à sept heures. = The shop closes at seven. | One thing, an -er verb: -e.
+finir | On {finit} à cinq heures. = We finish at five. | “On” means “we” in everyday French, but takes the same form as “il”.
+choisir | Les clients {choisissent} toujours le gâteau. = Customers always choose the cake. | -ir verbs like finir add -iss- in the plural: -issent.
+
+% odd | Verbs that go their own way | Je vais, tu veux, on peut | A1
+~ The busiest verbs don’t follow the pattern. In several, the “nous” and “vous” forms keep the old vowel while the others change it. Learn these by heart, you’ll need them every day.
+| | avoir | aller | vouloir | faire
+| je | ai | vais | veux | fais
+| tu | as | vas | veux | fais
+| il, elle, on | a | va | veut | fait
+| nous | avons | allons | voulons | faisons
+| vous | avez | allez | voulez | faites
+| ils, elles | ont | vont | veulent | font
+avoir | J’{ai} faim. = I’m hungry. | In French you have hunger. “Je” loses its e before a vowel.
+aller | Je {vais} au marché. = I’m going to the market. | Aller looks like an -er verb and behaves like nothing else.
+vouloir | Tu {veux} un café ? = Do you want a coffee? | The ou becomes eu, and “tu” takes x here.
+pouvoir | On {peut} entrer ? = Can we come in? | Pouvoir works like vouloir: il peut, on peut.
+faire | Qu’est-ce que vous {faites} ? = What are you doing? | “Vous faites”, one of only three verbs without -ez.
+avoir | Ils {ont} deux chats. = They have two cats. | “Ils ont” with a z sound. “Ils sont”, with an s, means “they are”.
+venir | Elle {vient} de Marseille. = She comes from Marseille. | Venir: je viens, il vient.
+prendre | Nous {prenons} le bus. = We take the bus. | Prendre drops its d in the plural: nous prenons.
+savoir | Je ne {sais} pas. = I don’t know. | Said fast it’s “chais pas”.
+aller | Mes parents {vont} à la mer. = My parents are going to the seaside. | “Ils vont” belongs to aller, “ils ont” to avoir, “ils font” to faire.
+
+% be | C’est or il est | Two ways to say “it is” | A1
+~ Before a noun with a little word in front (un, la, mon), use “c’est” and “ce sont”. Before an adjective about a known person or thing, use “il est” or “elle est”. For a comment on the whole situation, “c’est” again.
+| | example | use
+| c’est | C’est un livre. | what or who
+| ce sont | Ce sont mes voisins. | several
+| il est | Il est grand. | what it’s like
+| c’est | C’est loin ! | a comment
+c’est, elle est | Voilà Nour. {C’est} une amie. = Here’s Nour. She’s a friend. | “Une” in front of the noun, so “c’est”.
+c’est, il est | J’aime ton manteau. {Il est} très beau. = I like your coat. It’s very nice. | An adjective about a known thing: “il”, because “manteau” is masculine.
+c’est, elle est | La porte ? {Elle est} fermée. = The door? It’s closed. | “Porte” is feminine, and so is “fermée”.
+c’est, ce sont | {Ce sont} mes parents. = They’re my parents. | Several people and “mes”: “ce sont”.
+c’est, il est | Qui est là ? {C’est} moi ! = Who’s there? It’s me! | Before moi, toi, lui and names, always “c’est”.
+c’est, elle est | Ma sœur ? {Elle est} médecin. = My sister? She’s a doctor. | A job with no “un” or “une” works like an adjective.
+c’est, il est | Une heure de marche ? {C’est} loin ! = An hour’s walk? That’s far! | A comment on the whole idea.
+être | Vous {êtes} fatigué ? = Are you tired? (politely) | Être: vous êtes, the second verb without -ez.
+être | Nous {sommes} en retard. = We’re late. | Être: nous sommes.
+être | Les magasins {sont} fermés. = The shops are closed. | Être: ils sont, with an s sound.
+
+% like | Ça me plaît and friends | When the thing does the pleasing | A2
+~ With plaire, manquer and aller (to suit), the thing is the subject and the person is the one it happens to: “ça me plaît” is “it pleases me”. “Tu me manques” means “I miss you”: you are missing to me.
+| person | word | example
+| to me, to you | me, te | Ça me plaît. Ça te va bien.
+| to him, to her | lui | Ça lui plaît.
+| to us, to you | nous, vous | Ça nous plaît.
+| to them | leur | Ça leur plaît.
+plaire | Ce quartier me {plaît} beaucoup. = I like this neighbourhood a lot. | The neighbourhood is the subject, so “il” form: plaît.
+plaire | Ces chaussures me {plaisent}. = I like these shoes. | Several shoes do the pleasing: plaisent.
+manquer | Mes amis me {manquent}. = I miss my friends. | The friends are the subject: -ent.
+manquer | Tu me {manques}. = I miss you. (to a friend) | “You” are the subject, so the “tu” ending.
+me, te, lui | J’ai offert un livre à Colette. Il {lui} a plu. = I gave Colette a book. She liked it. | “To her” and “to him” are both “lui”.
+lui, leur | J’ai montré la photo à mes parents. Elle {leur} a plu. = I showed my parents the photo. They liked it. | “To them” is “leur”.
+aller | Ce chapeau vous {va} très bien. = That hat suits you very well. | Clothes “go well” to someone.
+rester | Il me {reste} dix euros. = I’ve got ten euros left. | “Il” is empty here, so the verb never changes.
+falloir | Il me {faut} un parapluie. = I need an umbrella. | “Il faut” plus “me”: I need. Only exists with “il”.
+faire | Ça me {fait} plaisir. = I’m glad. | “It makes me pleasure”: what you say when a gift is right.
+
+% past | What happened | The past for finished events | A2
+~ Everyday French has one past for events: avoir plus a form of the verb. -er gives é, -ir gives i, -re gives u. The word for “not” wraps around avoir: je n’ai pas mangé.
+| | parler | finir | attendre
+| j’ai | parlé | fini | attendu
+| tu as | parlé | fini | attendu
+| il, elle, on a | parlé | fini | attendu
+| nous avons | parlé | fini | attendu
+| vous avez | parlé | fini | attendu
+| ils, elles ont | parlé | fini | attendu
+manger | Hier, j’ai {mangé} une crêpe. = Yesterday I ate a crêpe. | -er becomes -é.
+finir | Tu as {fini} ton livre ? = Have you finished your book? | -ir becomes -i.
+attendre | On a {attendu} une heure. = We waited an hour. | -re becomes -u.
+avoir | Elle {a} téléphoné ce matin. = She phoned this morning. | The avoir part says who: elle a.
+avoir | Nous {avons} dansé toute la nuit. = We danced all night. | Nous avons, then the past form.
+perdre | J’ai {perdu} mes clés. = I’ve lost my keys. | -re becomes -u. One French past covers “I lost” and “I’ve lost”.
+choisir | Vous avez {choisi} ? = Have you chosen? | What the waiter says when they come back.
+avoir | Ils n’{ont} pas répondu. = They didn’t answer. | “Ne” and “pas” hug the avoir part.
+vendre | Il a {vendu} sa voiture. = He’s sold his car. | -re becomes -u.
+oublier | J’ai {oublié} son nom. = I’ve forgotten his name. | -er becomes -é.
+
+% oddpast | Je suis allé, j’ai fait | The past of the busiest verbs | A2
+~ About fifteen verbs of coming, going and changing take être instead of avoir, and so do all the “se” verbs. With être, the past form agrees: elle est allée, ils sont allés. Many common verbs have a short past form to learn.
+| | past form | | past form
+| aller | allé (être) | faire | fait
+| venir | venu (être) | prendre | pris
+| partir | parti (être) | voir | vu
+| arriver | arrivé (être) | avoir | eu
+| entrer | entré (être) | être | été
+| sortir | sorti (être) | mettre | mis
+| rester | resté (être) | dire | dit
+| naître | né (être) | pouvoir | pu
+faire | Qu’est-ce que tu as {fait} hier ? = What did you do yesterday? | Faire: fait.
+être | Il {est} parti à huit heures. = He left at eight. | Partir takes être.
+aller | Ma mère est {allée} à Nantes. = My mother went to Nantes. | With être, a woman gets an extra -e.
+voir | On a {vu} un très bon film. = We saw a very good film. | Voir: vu.
+prendre | J’ai {pris} le mauvais bus. = I took the wrong bus. | Prendre: pris.
+arriver | Mes amis sont {arrivés} en retard. = My friends arrived late. | With être, several people get an -s.
+être | Je me {suis} trompé de porte. = I got the wrong door. | “Se” verbs take être, always.
+mettre | Où est-ce que vous avez {mis} mon sac ? = Where did you put my bag? | Mettre: mis.
+avoir | Elle a {eu} une idée. = She had an idea. | Avoir: eu, said like the u in “tu”.
+naître | Elle est {née} à Marseille. = She was born in Marseille. | Naître: né, and née for a woman.
+
+% usedto | How things were | The past for scenes and habits | A2
+~ For what used to happen, or what was going on in the background, take the “nous” form of the present, drop -ons and add these endings. Only être starts differently: ét-.
+| je | parlais | faisais | étais
+| tu | parlais | faisais | étais
+| il, elle, on | parlait | faisait | était
+| nous | parlions | faisions | étions
+| vous | parliez | faisiez | étiez
+| ils, elles | parlaient | faisaient | étaient
+habiter | Avant, j’{habitais} à la campagne. = I used to live in the country. | “I used to”: -ais.
+être | Quand j’étais petit, mon père {était} boulanger. = When I was little, my father was a baker. | Être starts with ét-.
+faire | Il {faisait} très froid ce jour-là. = It was very cold that day. | Weather as background: -ait.
+aller | Tous les étés, nous {allions} à la mer. = Every summer we went to the seaside. | A habit with “nous”: -ions.
+avoir | Tu {avais} les cheveux longs. = You had long hair. | A description with “tu”: -ais.
+manger | Le dimanche, on {mangeait} chez ma grand-mère. = On Sundays we used to eat at my grandmother’s. | The e stays so the g stays soft.
+jouer | Les enfants {jouaient} dans la rue. = The children used to play in the street. | “They”: -aient, which sounds just like -ait.
+vouloir | Je {voulais} vous demander quelque chose. = I wanted to ask you something. | This past also makes a request softer.
+savoir | Vous {saviez} déjà lire à cinq ans ? = Could you already read at five? | “Vous”: -iez.
+falloir | Il {fallait} se lever à cinq heures. = You had to get up at five. | Il faut becomes il fallait.
+
+% story | Telling a story | Which past, and when | B1
+~ Use the -ais past for the scene: what was going on, how things were. Use avoir or être plus the past form for what happened next. A story needs both: “je dormais quand le téléphone a sonné”.
+| for | ending | example
+| the scene | -ais, -ait, -aient | Il pleuvait. J’étais fatigué.
+| the event | a sonné, est arrivé | Tout à coup, le téléphone a sonné.
+| even earlier | avait, était + past form | Elle était déjà partie.
+dormir | Je {dormais} quand le téléphone a sonné. = I was asleep when the phone rang. | What was going on: the scene.
+sonner | On mangeait, et tout à coup le téléphone a {sonné}. = We were eating, and suddenly the phone rang. | “Tout à coup” announces an event.
+pleuvoir | Il {pleuvait}, alors j’ai pris un taxi. = It was raining, so I took a taxi. | The weather is the scene.
+avoir | J’étais dans le bus quand il y a {eu} un grand bruit. = I was on the bus when there was a loud noise. | It happened once, suddenly: il y a eu.
+connaître | Avant ce voyage, je ne {connaissais} personne ici. = Before that trip I didn’t know anyone here. | A state that lasted: the scene.
+partir | Quand je suis arrivé, elle était déjà {partie}. = When I arrived, she’d already left. | Earlier than the past: était plus the past form.
+oublier | J’{avais} oublié mes clés, alors j’ai sonné chez le voisin. = I’d forgotten my keys, so I rang the neighbour’s bell. | The forgetting came first: avais oublié.
+lire | Pendant que tu dormais, je {lisais}. = While you were sleeping, I was reading. | Two things going on side by side: both are scene.
+rencontrer | C’est là que j’ai {rencontré} ma femme. = That’s where I met my wife. | One moment that changed things: the event.
+être | Elle portait un manteau rouge et elle {était} très pressée. = She was wearing a red coat and was in a great hurry. | A description belongs to the scene.
+
+% ahead | Will and would | Plans, guesses and politeness | B1
+~ Both are built on the whole verb. For “will” add -ai, -as, -a, -ons, -ez, -ont. For “would” add -ais, -ais, -ait, -ions, -iez, -aient. A few change their start: ser- (être), aur- (avoir), ir- (aller), fer- (faire), viendr- (venir), pourr- (pouvoir), voudr- (vouloir).
+| | will | would
+| je | parlerai | parlerais
+| tu | parleras | parlerais
+| il, elle, on | parlera | parlerait
+| nous | parlerons | parlerions
+| vous | parlerez | parleriez
+| ils, elles | parleront | parleraient
+téléphoner | Je te {téléphonerai} demain, c’est promis. = I’ll call you tomorrow, I promise. | A promise: the whole verb plus -ai.
+vouloir | Je {voudrais} deux croissants, s’il vous plaît. = I’d like two croissants, please. | The most useful “would” in French: voudr- plus -ais.
+être | Tu verras, tout {sera} prêt lundi. = You’ll see, everything will be ready on Monday. | Être starts with ser-.
+pouvoir | Vous {pourriez} m’aider, s’il vous plaît ? = Could you help me, please? | “Would” makes a request polite: pourr- plus -iez.
+venir | Quand il fera beau, nous {viendrons} vous voir. = When the weather’s good, we’ll come and see you. | After “quand”, French uses “will” in both halves.
+aimer | Elle {aimerait} vivre au bord de la mer. = She’d like to live by the sea. | A wish: aimer plus -ait.
+avoir | Dépêche-toi, demain tu n’{auras} pas le temps. = Hurry, tomorrow you won’t have time. | Avoir starts with aur-.
+faire | À ta place, je ne {ferais} pas ça. = In your place I wouldn’t do that. | Advice: fer- plus -ais.
+aller | L’année prochaine, ils {iront} au Japon. = Next year they’ll go to Japan. | Aller starts with ir-.
+devoir | Tu {devrais} dormir un peu. = You should sleep a little. | “Should” is the “would” form of devoir.
+
+% orders | Telling people what to do | Viens, asseyez-vous, ne pars pas | B1
+~ Take the “tu” or “vous” form and drop the pronoun. -er verbs also lose the -s of “tu”. In a yes, little words go after with a hyphen (donne-le-moi). In a no, they go in front (ne me le donne pas).
+| | tu | vous | nous
+| parler | parle | parlez | parlons
+| venir | viens | venez | venons
+| être | sois | soyez | soyons
+| avoir | aie | ayez | ayons
+regarder | {Regarde} ! Il neige ! = Look! It’s snowing! (to a friend) | -er verbs drop the -s of “tu”.
+venir | {Viens} avec nous, il y a de la place. = Come with us, there’s room. (to a friend) | The “tu” form, without “tu”.
+entrer | {Entrez}, madame, je vous en prie. = Come in, please, madam. | The “vous” form, without “vous”.
+s’asseoir | {Asseyez}-vous, monsieur. = Sit down, sir. | In a yes, “vous” goes after with a hyphen.
+partir | Ne {pars} pas, j’ai fait du café. = Don’t go, I’ve made coffee. (to a friend) | A no: ne… pas around the same form.
+être | {Sois} gentil avec ton frère. = Be nice to your brother. (to a child) | Être has its own form: sois.
+avoir | N’{ayez} pas peur, madame, il ne mord pas. = Don’t be afraid, madam, he doesn’t bite. | Avoir has its own form: ayez.
+s’inquiéter | Ne t’{inquiète} pas, tout va bien. = Don’t worry, everything’s fine. (to a friend) | In a no, “t’” goes in front.
+aller | {Allons} au marché, tous les deux. = Let’s go to the market, the two of us. | “Let’s” is the “nous” form, without “nous”.
+dire | {Dites}-moi, vous êtes d’ici ? = Tell me, are you from here? (politely) | Dire: vous dites, the third verb without -ez.
+
+% wish | Wanting other people to do things | Je veux que tu viennes | B1
+~ After “je veux que”, “il faut que” and feelings about someone else, French uses a special form. Take the “ils” form of the present, drop -ent, and add -e, -es, -e, -ions, -iez, -ent. If both halves are about the same person, use the plain verb: je veux partir.
+| | parler | être | avoir | faire
+| je | parle | sois | aie | fasse
+| tu | parles | sois | aies | fasses
+| il, elle, on | parle | soit | ait | fasse
+| nous | parlions | soyons | ayons | fassions
+| vous | parliez | soyez | ayez | fassiez
+| ils, elles | parlent | soient | aient | fassent
+venir | Je veux que tu {viennes} avec moi. = I want you to come with me. | Ils viennent gives que tu viennes.
+partir | Il faut que je {parte}. = I have to go. | Ils partent gives que je parte.
+être | Je suis content que vous {soyez} là. = I’m glad you’re here. | A feeling about someone else. Être: soyez.
+faire | Il faut que tu {fasses} attention. = You have to be careful. | Faire: fass-.
+aller | Tu veux que j’{aille} acheter du pain ? = Do you want me to go and buy bread? | Aller: aille.
+partir | Je veux {partir} tôt demain. = I want to leave early tomorrow. | The same person in both halves, so the plain verb.
+avoir | J’ai peur qu’il n’{ait} pas assez d’argent. = I’m afraid he hasn’t got enough money. | Avoir: ait.
+pouvoir | Je parle lentement pour que vous {puissiez} suivre. = I speak slowly so that you can follow. | After “pour que”. Pouvoir: puiss-.
+savoir | Il faut que tu {saches} la vérité. = You have to know the truth. | Savoir: sach-.
+prendre | J’aimerais que nous {prenions} le temps d’en parler. = I’d like us to take the time to talk about it. | “Nous” takes -ions.
+
+% if | If I were you | Si j’avais le temps, je viendrais | B2
+~ For imagined things, “si” takes the -ais past and the other half takes “would”. Never “would” straight after “si”. For regrets, go one step further back: “si j’avais su, je serais venu”.
+| kind | pattern | example
+| real | si + present | S’il pleut, je reste.
+| imagined | si + -ais | S’il pleuvait, je resterais.
+| too late | si + avais, étais | S’il avait plu, je serais resté.
+avoir | Si j’{avais} le temps, je viendrais avec toi. = If I had time, I’d come with you. | After an imagined “si”: the -ais past.
+venir | Si tu m’invitais, je {viendrais} tout de suite. = If you invited me, I’d come at once. | The other half takes “would”: viendr- plus -ais.
+être | Si j’{étais} toi, je dirais oui. = If I were you, I’d say yes. | “Si j’étais”, never “si je serais”.
+pleuvoir | S’il {pleut} demain, on ira au cinéma. = If it rains tomorrow, we’ll go to the cinema. | A real possibility: the plain present after “si”.
+savoir | Si j’avais {su}, je serais resté au lit. = If I’d known, I’d have stayed in bed. | Too late: avais plus the past form. Savoir: su.
+dire | Tu m’aurais {dit} oui si je t’avais demandé ? = Would you have said yes if I’d asked you? | “Would have”: aurais plus the past form.
+faire | Qu’est-ce que vous {feriez} à ma place ? = What would you do in my place? | “Would” with faire: fer- plus -iez.
+gagner | Si nous {gagnions} au loto, nous achèterions l’immeuble. = If we won the lottery, we’d buy the building. | “Nous” in the -ais past: -ions.
+aller | Et si on {allait} au cinéma ? = How about going to the cinema? | “Et si” plus the -ais past makes a suggestion.
+partir | Si elle n’avait pas raté son train, elle {serait} partie sans nous. = If she hadn’t missed her train, she’d have left without us. | Partir takes être, so “serait partie”.
+
+% it | It, him, to her | Je le vois, je lui parle, j’y vais | B1
+~ These little words stand in front of the verb. “Le, la, les” replace a person or thing. “Lui, leur” mean “to him or her, to them”. “Y” replaces a place or “à” plus a thing. “En” replaces “de” plus something, or an amount.
+| word | place | example
+| me, te, nous, vous | first | Il me le donne.
+| le, la, les | second | Je le lui donne.
+| lui, leur | third | Je les leur donne.
+| y, en | last | Je lui en donne.
+le, la, les | Ce film ? Je {l’}ai déjà vu. = That film? I’ve already seen it. | “Le” and “la” lose their vowel before another vowel.
+le, la, les | Mes clés ! Je ne {les} trouve pas. = My keys! I can’t find them. | “Clés” is plural: les.
+lui, leur | Tu as parlé à Colette ? Oui, je {lui} ai parlé hier. = Did you talk to Colette? Yes, I spoke to her yesterday. | You talk “à” someone, so “to her”: lui.
+lui, leur | J’écris à mes parents. Je {leur} écris chaque semaine. = I write to my parents. I write to them every week. | “To them”: leur.
+y, en | La gare ? J’{y} vais tout de suite. = The station? I’m going there right now. | A place you go to: y.
+y, en | Des pommes ? J’{en} voudrais trois. = Apples? I’d like three of them. | With an amount: en.
+y, en | Tu penses à tes vacances ? J’{y} pense tout le temps. = Are you thinking about your holidays? I think about them all the time. | Penser “à” a thing: y.
+y, en | Il a besoin d’aide. Il {en} a vraiment besoin. = He needs help. He really needs it. | Avoir besoin “de”: en.
+le, la, les | Donne-moi cette lettre. Donne-{la}-moi ! = Give me that letter. Give it to me! | In an order, after the verb, the thing comes first.
+le, lui | Ton frère a téléphoné. Je {le} rappelle ce soir. = Your brother phoned. I’ll call him back this evening. | You call someone directly, with no “à”: le.
+
+% for | Pour, pendant, depuis | Three words for “for” | B1
+~ English “for” with time splits in three. “Depuis”: it started earlier and still goes on, with the present tense. “Pendant”: it lasted and it’s over, or will be. “Pour”: a time you’re planning. For people and purposes it’s always “pour”.
+| word | example | meaning
+| depuis | J’habite ici depuis deux ans. | still true
+| pendant | J’ai habité là pendant deux ans. | over
+| pour | Je pars pour deux ans. | planned
+| il y a | Je suis arrivé il y a deux ans. | ago
+depuis, pendant | J’habite à Lyon {depuis} trois ans, et j’y suis toujours. = I’ve lived in Lyon for three years, and I’m still here. | Still going on: depuis, with the present.
+depuis, pendant | Hier, il a plu {pendant} cinq heures. = Yesterday it rained for five hours. | It lasted and it’s over: pendant.
+pour, depuis | Ce cadeau est {pour} toi. = This present is for you. | For a person: pour.
+pour, il y a | Le train est parti {il y a} dix minutes. = The train left ten minutes ago. | “Ago” is “il y a”, and it goes before the time.
+habiter | J’{habite} ici depuis mon enfance. = I’ve lived here since I was a child. | With “depuis”, French uses the plain present.
+pour, depuis | J’économise {pour} acheter un vélo. = I’m saving to buy a bike. | A purpose: pour plus the plain verb.
+par, pour | On est passés {par} Dijon. = We came through Dijon. | Through a place: par.
+par, pour | Il va chez le dentiste deux fois {par} an. = He goes to the dentist twice a year. | “Twice a year”: par.
+depuis, dans | Attends-moi, j’arrive {dans} cinq minutes. = Wait for me, I’ll be there in five minutes. | From now until then: dans.
+dans, en | C’est facile, je l’ai lu {en} une heure. = It’s easy, I read it in an hour. | How long it took: en.
+
+% known | Known, or not yet | Je pense qu’il est, je doute qu’il soit | C1
+~ When you present something as a fact, use the plain form. When it’s doubted, wished for or not yet found, use the special one. “Bien que” and “avant que” always take the special form, “après que” and “parce que” never do.
+| | starts with | example
+| a fact | je sais que, il est certain que | Il est là.
+| a doubt | je doute que, il est possible que | Il soit là.
+| found | J’ai une amie qui sait coudre. | she exists
+| not found yet | Je cherche quelqu’un qui sache coudre. | I hope so
+être | Je sais qu’il {est} chez lui. = I know he’s at home. | A fact: the plain form.
+être | Je doute qu’il {soit} chez lui. = I doubt he’s at home. | A doubt: the special form.
+savoir | Je cherche quelqu’un qui {sache} réparer un piano. = I’m looking for someone who can repair a piano. | You haven’t found them yet: the special form.
+savoir | J’ai un voisin qui {sait} réparer les pianos. = I’ve got a neighbour who can repair pianos. | He exists: the plain form.
+faire | Bien qu’il {fasse} froid, ils mangent dehors. = Although it’s cold, they’re eating outside. | “Bien que” always takes the special form, fact or not.
+partir | Dis-le-lui avant qu’elle {parte}. = Tell her before she leaves. | “Avant que” always takes the special form.
+avoir | C’est le plus beau cadeau que j’{aie} jamais reçu. = It’s the nicest present I’ve ever had. | After “the most… that ever”: aie.
+venir | Il est possible qu’elle {vienne} demain. = She may come tomorrow. | Possible isn’t certain: vienne.
+pouvoir | Quoi que tu {puisses} en penser, il a raison. = Whatever you may think of it, he’s right. | “Quoi que”, whatever: puisses.
+finir | Il était parti avant même que nous {ayons} fini. = He’d gone before we’d even finished. | “Avant que” about something completed: ayons fini.

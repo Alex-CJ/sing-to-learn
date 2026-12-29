@@ -7,7 +7,7 @@ const HOSTED = !window.claude?.use && !/claude/i.test(location.hostname);
 const $ = s => document.querySelector(s);
 /* Russian text carries stress marks. mk() takes them out when the learner has switched them off. */
 const bare = s => String(s).replace(STRESS, '');
-const mk = s => LANG === 'ru' && G.stress === false ? bare(s) : String(s);
+const mk = s => X.marks && G.stress === false ? bare(s) : String(s);
 const esc = s => mk(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const h = html => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -192,12 +192,13 @@ function like(a, b) {
   return 1 - p[b.length] / Math.max(a.length, b.length);
 }
 /* Compares word by word. 'same' and 'typo' pass; 'near' means the right words with a wrong ending, a missing word or a stray "not". */
-const NOT = /^(no|sin|nunca|не|ни|нет|без|никогда)$/;
+const NOT = /^(no|sin|nunca|не|ни|нет|без|никогда|ne|pas|jamais|sans|rien)$/;
 /* Spanish spellings that sound the same: vaca and baca, cabeza and cabesa. */
-const ear = w => LANG === 'es' ? w.replace(/z|c(?=[ei])/g, 's').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/(^|[^c])h/g, '$1') : w.replace(/ё/g, 'е');
+const ear = w => LANG === 'fr' ? w.replace(/œ/g, 'oe') : LANG === 'es' ? w.replace(/z|c(?=[ei])/g, 's').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/(^|[^c])h/g, '$1') : w.replace(/ё/g, 'е');
 function weigh(said, want) {
   const a = flat(said).split(' ').filter(Boolean), b = flat(want).split(' ').filter(Boolean), off = new Set();
   if (a.join('') === b.join('')) return { how: a.length === b.length ? 'same' : 'typo', off };
+  const said1 = t => t.filter(w => !X.drop.test(w)).join(' '); if (said1(a) === said1(b)) return { how: 'same', off };  /* spoken French leaves out "ne" */
   const cost = (x, y) => x === y ? 0 : 1.2 - like(x, y);
   const d = Array.from({ length: a.length + 1 }, (_, i) => Array.from({ length: b.length + 1 }, (_, j) => i && j ? 0 : (i || j) * .7));
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + .7, d[i][j - 1] + .7, d[i - 1][j - 1] + cost(a[i - 1], b[j - 1]));
@@ -240,7 +241,7 @@ async function setLang(l) {
 const isDone = l => l.cp ? S.cp[l.lv] >= PASS : !!S.done[l.id];
 function navBar() {
   const d = due().length, on = { talk: ['choices', 'own', 'rescue'], listen: ['stories', 'cases', 'rooms', 'letters-page', 'numbers', 'ears'], study: ['words', 'endings', 'forms', 'phrases', 'grammar'], course: ['progress', 'how'] }, now = Object.keys(on).find(k => on[k].includes(view)) || view || 'course';
-  const links = [['course', 'Lessons'], ...(LANG === 'ru' ? [['abc', 'Alphabet']] : []), ['talk', 'Talk'], ['listen', 'Listen'], ['study', 'Study'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
+  const links = [['course', 'Lessons'], ...(X.abc ? [['abc', X.abc.link]] : []), ['talk', 'Talk'], ['listen', 'Listen'], ['study', 'Study'], ['leftovers', `Leftovers${d ? ` <i>${d}</i>` : ''}`]];
   $('#links').innerHTML = links.map(([k, t]) => `<a href="#${LANG}/${k === 'course' ? '' : k}"${now === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   const cur = $('#links [aria-current]'); if (cur) $('#links').scrollLeft = cur.offsetLeft - 90;
   $('#lang').textContent = X.own; $('#lang').lang = LANG;
@@ -266,11 +267,11 @@ function home() {
   const d = due().length, ready = d ? `<span class="hint"><a href="#${LANG}/leftovers">${d === 1 ? 'One phrase is' : `${d} phrases are`} ready to come back</a>. Best done before a new lesson.</span>` : '';
   const mixLink = Object.keys(S.done).length ? `<span class="hint">Only five minutes? <a href="#${LANG}/mix">Take a quick mix</a></span>` : '';
   $('#resume').innerHTML = (back ? todayPlan(n) : n
-    ? `<a class="btn sun" href="#${LANG}/${n.id}">Start the first lesson</a><span class="hint">${X.guess} <a href="#${LANG}/level">Find your level</a></span>${LANG === 'ru' ? '<span class="hint">Can’t read Cyrillic yet? <a href="#ru/abc">Start with the alphabet</a></span>' : ''}`
+    ? `<a class="btn sun" href="#${LANG}/${n.id}">Start the first lesson</a><span class="hint">${X.guess} <a href="#${LANG}/level">Find your level</a></span>${X.abc ? `<span class="hint">${X.abc.hint} <a href="#${LANG}/abc">${X.abc.go}</a></span>` : ''}`
     : '<p>You’ve passed the last checkpoint. The table is yours.</p>' + (ready || mixLink)) + week() + (S.days.length ? `<span class="hint"><a href="#${LANG}/progress">See how far you’ve come</a></span>` : '');
   $('#levels').innerHTML = outline.map(v => { const f = v.lessons.filter(l => isDone({ ...l, lv: v.id })).length, w = S.cp[v.id] >= PASS ? 100 : f / v.lessons.length * 100; return `<a href="#${LANG}/${v.id}" data-lv="${v.id}" class="${dark(v.id) ? 'dark' : ''}" style="background:${cloth(v.id).c}" aria-label="${v.code}, ${esc(v.name)}, ${Math.round(w)} percent done">${v.code}<i style="width:${w}%"></i></a>`; }).join('');
   const cast = done < 3 ? `<section class="cast"><div class="wrap"><h2>Who you’ll be talking to</h2><ul>${X.cast.map(([w, name, line]) => `<li>${face(w, name)}<b lang="${LANG}">${esc(name)}</b><span>${esc(line)}</span></li>`).join('')}</ul></div></section>` : '';
-  const abc = LANG === 'ru' && S.abc.length < 7 ? `<a class="slate" href="#ru/abc"><span class="glyphs" lang="ru" aria-hidden="true">Яж</span><span><b>${S.abc.length ? 'Finish the alphabet' : 'New to Cyrillic? Read it first'}</b><span>${S.abc.length ? `${S.abc.length} of 7 sittings done` : 'Seven short sittings, and every lesson after gets easier'}</span></span></a>` : '';
+  const abc = X.abc && S.abc.length < 7 ? `<a class="slate" href="#${LANG}/abc"><span class="glyphs" lang="${LANG}" aria-hidden="true">${X.abc.glyph}</span><span><b>${S.abc.length ? 'Finish the alphabet' : X.abc.title}</b><span>${S.abc.length ? `${S.abc.length} of 7 sittings done` : 'Seven short sittings, and every lesson after gets easier'}</span></span></a>` : '';
   $('#course').innerHTML = cast + outline.map(v => {
     const cp = v.lessons.find(l => l.cp), sc = S.cp[v.id];
     return `<section class="cloth${dark(v.id) ? ' dark' : ''}" id="${v.id}" style="--c:${cloth(v.id).c};${wearAttr(v.id)}"><div class="wrap">
@@ -309,7 +310,7 @@ function settings() {
     ${seg('slow', 'Voices', [['', 'Normal speed'], ['1', 'Slower']], G.slow ? 1 : '')}
     ${seg('en', 'English under each line', [['auto', 'A1 and A2 only'], ['1', 'Always'], ['', 'Never']], G.en == null ? 'auto' : G.en ? 1 : '')}
     ${seg('plan', 'When you do your lesson', [['', 'No plan'], ...Object.entries(PLANS)], G.plan || '')}
-    ${LANG === 'ru' ? seg('stress', 'Stress marks (до́ма)', [['1', 'Show'], ['', 'Hide']], G.stress === false ? '' : 1) + seg('lat', 'English spelling of the sounds (dóma)', [['auto', 'A1 only'], ['1', 'Always'], ['', 'Never']], G.lat == null ? 'auto' : G.lat ? 1 : '') : ''}
+    ${X.marks ? seg('stress', X.marks[0], [['1', 'Show'], ['', 'Hide']], G.stress === false ? '' : 1) + seg('lat', X.marks[1], [['auto', 'A1 only'], ['1', 'Always'], ['', 'Never']], G.lat == null ? 'auto' : G.lat ? 1 : '') : ''}
     <button class="plain" id="reset">Clear my ${X.name} progress</button>`, 'Settings');
   d.addEventListener('change', e => { const { name, value } = e.target; if (value === 'auto') delete G[name]; else G[name] = name === 'theme' || name === 'plan' ? value : !!value; keep(); paint(); if (view) route(); else home(); });
   d.querySelector('#reset').onclick = e => {
@@ -344,7 +345,7 @@ async function phrases() {
     const list = [...own, ...full.sort((a, b) => a.en.indexOf(` ${eng} `) - b.en.indexOf(` ${eng} `) || a.en.length - b.en.length)].slice(0, 6); return list.length ? `<ul class="defs">${list.map(d => `<li>${meant(d.w, d.e)}</li>`).join('')}</ul>` : '';
   };
   const out = p.querySelector('#out'), draw = () => {
-    const typed = p.querySelector('#q').value, plain = flat(typed), cyr = LANG === 'ru' ? flat(toCyrillic(typed)) : plain, has = (r, q) => q.split(' ').every(w => r.hay.includes(' ' + w)), q = plain, mine = p.querySelector('#mine').checked, hit = rows.filter(r => (q ? has(r, q) || cyr !== q && has(r, cyr) : r.n >= 0) && (!mine || S.done[r.l.id]));
+    const typed = p.querySelector('#q').value, plain = flat(typed), cyr = X.board ? flat(X.board.from(typed)) : plain, has = (r, q) => q.split(' ').every(w => r.hay.includes(' ' + w)), q = plain, mine = p.querySelector('#mine').checked, hit = rows.filter(r => (q ? has(r, q) || cyr !== q && has(r, cyr) : r.n >= 0) && (!mine || S.done[r.l.id]));
     const words = q ? defs(q, cyr) : '';
     out.innerHTML = words + (hit.length ? outline.map(v => { const rs = hit.filter(r => r.lv === v); return rs.length ? `<details${q || mine || v.id === (nextUp()?.lv || 'a1') ? ' open' : ''}><summary style="--c:${cloth(v.id).c}" class="${dark(v.id) ? 'dark' : ''}"><b>${v.code}</b> ${esc(v.name)} <span>${rs.length} ${q ? (rs.length === 1 ? 'match' : 'matches') : 'phrases'}</span></summary><ul class="moves">${rs.map(r => `<li data-i="${rows.indexOf(r)}"><button class="sound" aria-label="Play: ${esc(r.ph.es)}">${I.play}</button><div><b lang="${LANG}">${esc(r.ph.es)}</b><span>${esc(r.ph.en)}</span><p>${esc(r.ph.note)}</p></div>${r.n < 0 ? '' : `<button class="chip add" aria-pressed="${!!S.cards[`${r.l.id}:${r.n}`]}">${S.cards[`${r.l.id}:${r.n}`] ? 'In Leftovers' : 'Add'}</button>`}</li>`).join('')}</ul></details>` : ''; }).join('')
       : `<p class="lead">${mine && !q ? 'You haven’t finished a lesson yet. Your phrases will collect here as you do.' : words ? 'No phrase or scene uses exactly that word.' : 'Nothing matches that. Try a shorter word.'}</p>`);
@@ -375,7 +376,7 @@ async function grammar() {
 function languages() {
   view = 'languages'; if (!P.hidden) close(); view = 'languages';
   const was = KITCHEN, half = k => { KITCHEN = k; const c = CLOTH[k].hero, v = LANGS[k], s = store('sobremesa-' + k), n = Object.keys(s?.done || {}).length; return `<button data-l="${k}" style="--c:${c.c};background-color:${c.c};background-image:${c.p.replace(/"/g, '&quot;')};background-size:${c.s}px"><span class="tbl">${heroTable()}</span><span class="lab"><b lang="${k}">${v.own}</b><strong>${v.name}</strong><span>${esc(v.pick)}</span><em>${n ? `${n} of 72 lessons done` : 'Start here'}</em></span></button>`; };
-  const e = h(`<div id="pick2"><h1>Pull up a chair. Which language?</h1><div>${half('es')}${half('ru')}</div></div>`); KITCHEN = was;
+  const e = h(`<div id="pick2"><h1>Pull up a chair. Which language?</h1><div>${Object.keys(LANGS).map(half).join('')}</div></div>`); KITCHEN = was;
   document.querySelector('#pick2')?.remove(); document.body.append(e); document.body.classList.add('busy');
   e.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { location.hash = b.dataset.l + '/'; }); e.querySelector('button').focus({ preventScroll: true });
 }
@@ -457,8 +458,8 @@ const soundBtn = (label = 'Play') => `<button class="sound" aria-label="${label}
 const againNote = s => s.again ? '<p class="lead">One more time.</p>' : s.warm ? `<p class="lead">Warm-up, from “<span lang="${LANG}">${esc(s.l.title)}</span>”</p>` : '';
 
 /* The rough English spelling under a Russian line. Shown for A1 unless the learner chooses otherwise. */
-const latOn = () => LANG === 'ru' && (G.lat ?? L?.id?.startsWith('a1') ?? false);
-const sounds = t => LANG === 'ru' ? `<i class="lat">${esc(soundsLike(t))}</i>` : '';
+const latOn = () => !!X.lat && (G.lat ?? L?.id?.startsWith('a1') ?? false);
+const sounds = t => X.lat ? `<i class="lat">${esc(X.lat(t))}</i>` : '';
 const latMark = () => P.classList.toggle('lat-on', !!latOn());
 function bubble(d, l, hidden) {
   const me = d.w === 'T';
@@ -533,7 +534,7 @@ const STEP = {
     host.innerHTML = `<h2>${hidden ? 'Listen' : 'Listen in'}</h2><p class="lead">${hidden ? 'No text this time. Tap a bubble to hear it again.' : 'Tap any line to hear it again and see what it means. Tap a word for that word.'}</p><div class="chat"></div>`;
     const chat = host.querySelector('.chat'); let i = 0, going = false, tok = 0;
     if ((G.en ?? (lv === 'a')) && !hidden) chat.classList.add('en');
-    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>${LANG === 'ru' ? `<button class="chip" data-t="lat" aria-pressed="${latOn()}">Sounds</button>` : ''}`}<button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
+    const chips = `<span class="left">${hidden ? '' : `<button class="chip" data-t="en" aria-pressed="${chat.classList.contains('en')}">English</button>${X.lat ? `<button class="chip" data-t="lat" aria-pressed="${latOn()}">Sounds</button>` : ''}`}<button class="chip" data-t="slow" aria-pressed="${!!G.slow}">Slower</button></span>`;
     const bar = (label, fn) => {
       primary(label, fn, chips);
       act().querySelectorAll('.chip').forEach(c => c.onclick = () => { const k = c.dataset.t; if (k === 'en') G.en = chat.classList.toggle('en'); else if (k === 'lat') { G.lat = !latOn(); latMark(); } else { G.slow = !G.slow; player.playbackRate = G.slow ? .75 : 1; } c.setAttribute('aria-pressed', !!G[k]); keep(); });
@@ -591,7 +592,7 @@ const STEP = {
     host.innerHTML = `<h2>Say it in ${X.name}</h2>${againNote(s)}<p class="gap">${esc(s.d.en)}</p><div class="build" aria-label="Your sentence" aria-live="polite"></div><div class="bank"></div>`;
     const out = host.querySelector('.build'), bank = host.querySelector('.bank'), mine = [];
     const go = primary('Check', () => {
-      const got = mine.map(m => m.t), ok = got.join(' ') === want.join(' '), moved = !ok && [...got].sort().join() === [...want].sort().join(), fine = moved && LANG === 'ru' && size === 1 && loose(got, want);
+      const got = mine.map(m => m.t), ok = got.join(' ') === want.join(' '), moved = !ok && [...got].sort().join() === [...want].sort().join(), fine = moved && X.loose && size === 1 && loose(got, want);
       host.querySelectorAll('.tile').forEach(t => t.disabled = true);
       verdict(ok || fine, ok ? yes() : fine ? 'That works too.' : moved ? 'Right words, another order:' : `${s.d.n} said it like this:`, ok ? '' : fine ? `${s.d.n} said: ${s.d.es}` : s.d.es, s); clip(l, s.d.a, s.d.es);
     }, '', '', true);
@@ -684,11 +685,11 @@ const STEP = {
 
 /* A text box with a microphone beside it when there is one, and the letters an English keyboard lacks. */
 function answerBox(host, onGo, label = 'Check', talk = true, v0 = '') {
-  const mic = talk && canMic(), ru = LANG === 'ru', open = ru ? G.keys !== false : true;
+  const mic = talk && canMic(), ru = X.board, open = ru ? G.keys !== false : true;
   host.innerHTML = `<div class="write"><textarea id="answer" rows="1" lang="${LANG}" placeholder="In ${X.name}…" aria-label="Your answer in ${X.name}" autocapitalize="sentences" autocomplete="off" spellcheck="false"></textarea>${mic ? `<button class="mic" aria-label="Speak your answer">${I.mic}</button>` : ''}</div>
-    ${ru ? `<div class="kbar"><button class="chip" id="kb" aria-pressed="${open}">Russian keyboard</button><span>Or type with Latin letters: privet becomes привет.</span></div>` : ''}<div class="keys ${LANG}"${open ? '' : ' hidden'}>${X.keys.map((r, i) => `<div>${[...r].map(c => `<button type="button" tabindex="-1" data-c="${c}">${c}</button>`).join('')}${ru && i === 2 ? '<button type="button" tabindex="-1" data-c="back" class="wide" aria-label="Delete">⌫</button>' : ''}</div>`).join('')}${ru ? '<div><button type="button" tabindex="-1" data-c="up" class="wide" aria-label="Capital letter">⇧</button><button type="button" tabindex="-1" data-c="," >,</button><button type="button" tabindex="-1" data-c=" " class="space" aria-label="Space">пробел</button><button type="button" tabindex="-1" data-c=".">.</button><button type="button" tabindex="-1" data-c="?">?</button></div>' : ''}</div>`;
+    ${ru ? `<div class="kbar"><button class="chip" id="kb" aria-pressed="${open}">${ru.name}</button><span>${ru.tip}</span></div>` : ''}<div class="keys ${LANG}"${open ? '' : ' hidden'}>${X.keys.map((r, i) => `<div>${[...r].map(c => `<button type="button" tabindex="-1" data-c="${c}">${c}</button>`).join('')}${ru && i === X.keys.length - 1 ? '<button type="button" tabindex="-1" data-c="back" class="wide" aria-label="Delete">⌫</button>' : ''}</div>`).join('')}${ru ? `<div>${ru.caps ? '<button type="button" tabindex="-1" data-c="up" class="wide" aria-label="Capital letter">⇧</button>' : ''}<button type="button" tabindex="-1" data-c="${ru.marks[0]}">${ru.marks[0]}</button><button type="button" tabindex="-1" data-c=" " class="space" aria-label="Space">${ru.space}</button>${ru.marks.slice(1).map(c => `<button type="button" tabindex="-1" data-c="${c}">${c}</button>`).join('')}</div>` : ''}</div>`;
   const t = host.querySelector('textarea'), keys = host.querySelector('.keys'), touch = matchMedia('(pointer:coarse)').matches; let up = false;
-  const fix = () => { if (!ru) return; const v = toCyrillic(t.value); if (v !== t.value) { const end = t.value.length - t.selectionEnd; t.value = v; t.setSelectionRange(v.length - end, v.length - end); } };
+  const fix = () => { if (!ru) return; const v = ru.from(t.value); if (v !== t.value) { const end = t.value.length - t.selectionEnd; t.value = v; t.setSelectionRange(v.length - end, v.length - end); } };
   const send = primary(label, () => { fix(); const v = t.value.trim(); if (v) { hush(); onGo(v); } }, '', '', true);
   const fit = () => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 4 + 'px'; send.disabled = !t.value.trim(); };
   t.oninput = e => { if (!e.isComposing) fix(); fit(); }; t.addEventListener('compositionend', () => { fix(); fit(); });
@@ -710,7 +711,7 @@ function answerBox(host, onGo, label = 'Check', talk = true, v0 = '') {
 /* A few petals over the table when something is finished. */
 function petalsFall() {
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  const cols = LANG === 'ru' ? ['#2447c6', '#8fb0ff', '#e03a2c', '#ffd23f', '#fffdf8'] : ['#e5257c', '#ff8f1f', '#ffd23f', '#19a79b', '#ff8dbd'];
+  const cols = X.party;
   const e = h(`<div class="petals" aria-hidden="true">${Array.from({ length: 34 }, (_, i) => `<i style="left:${Math.random() * 100}%;background:${cols[i % 5]};animation-delay:${(Math.random() * .7).toFixed(2)}s;animation-duration:${(2 + Math.random() * 1.6).toFixed(2)}s;--x:${Math.round(Math.random() * 160 - 80)}px;--r:${Math.round(Math.random() * 700)}deg"></i>`).join('')}</div>`);
   P.append(e); setTimeout(() => e.remove(), 4600);
 }
@@ -719,7 +720,7 @@ function judge(said, ans, host, s, play, prompt) {
   if (hint(said, ans, s, () => host.querySelector('#w'))) return;
   host.querySelectorAll('textarea,.write button,.keys button').forEach(e => e.disabled = true);
   const all = ans.map(x => ({ x, ...weigh(said, x) })), hit = all.find(x => x.how === 'same') || all.find(x => x.how === 'typo');
-  if (hit) { verdict(true, s.hinted ? 'You fixed it.' : yes(), hit.how === 'typo' ? `Check the spelling: ${hit.x}` : letters(said) === letters(hit.x) || LANG === 'ru' ? '' : `With its accents: ${hit.x}`, s); play(); return; }
+  if (hit) { verdict(true, s.hinted ? 'You fixed it.' : yes(), hit.how === 'typo' ? `Check the spelling: ${hit.x}` : letters(said) === letters(hit.x) || X.board ? '' : `With its accents: ${hit.x}`, s); play(); return; }
   const b = best(said, ans), near = b.r >= .75, off = near ? all.find(x => x.x === b.x).off : null; ans = [b.x, ...ans.filter(x => x !== b.x)];
   play(); host.append(h(`<div class="models"><b>Ways to say it</b><ul lang="${LANG}">${ans.slice(0, 3).map((a, i) => `<li>${near && !i ? marked(a, off) : esc(a)}</li>`).join('')}</ul><p id="cl"></p></div>`)); down();
   const f = foot(`<div class="verdict"><b>${near ? 'So close. Look at the marked words.' : 'Compare yours with these.'}</b><span>${near ? 'A small change there can change who, when or whether.' : 'There’s more than one good way to say it.'}</span></div>${sample ? '<button class="chip" id="ck">Ask Claude about mine</button>' : ''}<button class="btn${near ? '' : ' quiet'}" id="nk">Practise it again</button><button class="btn${near ? ' quiet' : ''} go">Mine works too</button>`, near ? 'near' : '');
@@ -784,7 +785,7 @@ function fixCard(better, why, clue, said) {
   if (!clue) return h(`<div class="fix">${show()}</div>`);
   const e = h(`<div class="fix"><span>${esc(clue)}</span><form><input lang="${LANG}" aria-label="Your sentence, put right" autocomplete="off" spellcheck="false"><button class="chip">Fix it</button></form><button class="why" type="button">Show me</button></div>`);
   e.querySelector('input').value = said; e.querySelector('.why').onclick = () => { e.innerHTML = show(); };
-  e.querySelector('form').onsubmit = x => { x.preventDefault(); const i = e.querySelector('input'); if (LANG === 'ru') i.value = toCyrillic(i.value); const ok = weigh(i.value, better).how !== 'near'; clink(ok); e.innerHTML = show(ok); };
+  e.querySelector('form').onsubmit = x => { x.preventDefault(); const i = e.querySelector('input'); if (X.board) i.value = X.board.from(i.value); const ok = weigh(i.value, better).how !== 'near'; clink(ok); e.innerHTML = show(ok); };
   return e;
 }
 const roleName = l => (l.talk.brief.match(/^You(?:'re| are) (?:both )?(?:the |a |an )?([^,.(]+)/)?.[1] || 'your partner').split(/ (?:who|in|at|for|with|on|by|sitting|from) /)[0].trim();
@@ -882,13 +883,13 @@ function listenHub() {
     ${tile('letters', 'Letters', 'Short texts to read, and something to write back', icon('<path d="M6 15h48v32H6zM6 16l24 18 24-18"/>'))}
     ${tile('radio', 'Radio', 'The scenes hands free, with pauses to repeat', icon('<rect x="7" y="20" width="46" height="31" rx="6"/><circle cx="22" cy="36" r="8"/><path d="M38 30h8M38 37h8M38 44h8M16 20L42 7"/>'))}
     ${tile('numbers', 'Numbers by ear', 'Prices, times and phone numbers', glyph('19:30'))}
-    ${tile('sounds', 'Sound pairs', LANG === 'ru' ? 'был or бил? Sixteen words, several voices' : 'pero or perro? Sixteen words, several voices', icon('<path d="M20 46c0-8-7-10-7-21a17 17 0 0 1 34 0c0 12-11 13-12 21-1 6-8 9-12 5"/><path d="M22 25a8 8 0 0 1 16 0c0 6-7 6-7 12"/>'))}</ul>`);
+    ${tile('sounds', 'Sound pairs', `${X.eg.pairs} Sixteen words, several voices`, icon('<path d="M20 46c0-8-7-10-7-21a17 17 0 0 1 34 0c0 12-11 13-12 21-1 6-8 9-12 5"/><path d="M22 25a8 8 0 0 1 16 0c0 6-7 6-7 12"/>'))}</ul>`);
 }
 function studyHub() {
   const any = allLessons().some(l => !l.cp && S.done[l.id]);
   page('study', `<h1>Study</h1><p class="lead">The words and the grammar, when you want to look closely.</p><ul class="tiles">
     ${tile('words', 'Words', 'Nearly four hundred, each in a sentence, five at a time', icon('<path d="M17 8h26v8H17zM20 16c0 6-7 7-7 15v17a5 5 0 0 0 5 5h24a5 5 0 0 0 5-5V31c0-8-7-9-7-15M22 41h16M22 33h10"/>'))}
-    ${tile('endings', 'Endings', LANG === 'ru' ? 'Кни́га, кни́гу, кни́ги: tables and sentences' : 'Hablo, hablé, hablaba: tables and sentences', glyph(LANG === 'ru' ? '‑а ‑у' : '‑o ‑as'))}
+    ${tile('endings', 'Endings', `${X.eg.endings}: tables and sentences`, glyph(X.eg.glyph))}
     ${tile('phrases', 'Phrases', 'Every line in the course, and what any word means', icon('<circle cx="25" cy="25" r="16"/><path d="M37 37l15 15"/>'))}
     ${tile('grammar', 'Grammar', 'One idea from each lesson, all on one page', icon('<path d="M14 7h32v46H14zM22 18h16M22 27h16M22 36h10"/>'))}
     ${tile('leftovers', 'Leftovers', due().length ? `${due().length} ${due().length === 1 ? 'phrase is' : 'phrases are'} ready to come back` : 'Your phrases, just before you’d forget them', icon('<path d="M9 27h42l-4 24H13zM6 18h48v9H6zM24 18v-6h12v6"/>'))}
@@ -1356,7 +1357,7 @@ const tableOf = v => `<div class="scroll" tabindex="0" role="region" aria-label=
 async function endings() {
   const at = run; page('endings', '<p class="loading">Laying out the tables…</p>'); let d; try { d = await side('endings'); } catch { return offline(); } if (at !== run || view !== 'endings') return;
   const tried = d.filter(v => S.drills?.[v.id]).length;
-  page('endings', `<h1>Endings</h1><p class="lead">${LANG === 'ru' ? 'In Russian the ends of words do the work that word order and little words do in English.' : 'In Spanish the end of the verb says who, when, and whether it’s real.'} Each topic has one table and ten sentences to finish. Need one form in a hurry? <a href="#${LANG}/forms">Look it up</a></p>
+  page('endings', `<h1>Endings</h1><p class="lead">${X.eg.lead} Each topic has one table and ten sentences to finish. Need one form in a hurry? <a href="#${LANG}/forms">Look it up</a></p>
     <p class="cta"><a class="btn${tried > 1 ? '' : ' quiet'}" href="#${LANG}/endings-mix">${tried > 1 ? 'Mix what you’ve done' : 'Take a mix of the first four'}</a></p>
     <ol class="shelf">${d.map(v => `<li><a href="#${LANG}/endings-${v.id}"><b style="--c:${cloth(v.lv.toLowerCase()).c}" class="${dark(v.lv.toLowerCase()) ? 'dark' : ''}">${v.lv}</b><span><strong>${esc(v.title)}</strong><span>${esc(v.sub)}</span></span><em>${S.drills?.[v.id] ? `Best ${S.drills[v.id]}%` : 'Not tried yet'}</em></a></li>`).join('')}</ol>`);
 }
@@ -1648,7 +1649,7 @@ async function roomPlay(id) {
   function say() {
     const spots = shuffle(r.zones), placed = Object.fromEntries(shuffle(r.items).map((x, i) => [x.id, spots[i].id])), list = shuffle(r.items).slice(0, 6); let n = 0, right = 0;
     const ask = v0 => {
-      const it = list[n], z = zone(placed[it.id]), many = /^l[oa]s /.test(it.t), be = LANG === 'es' ? many ? 'están' : 'está' : '', he = LANG === 'ru' ? ['он', 'она', 'оно', 'они'] : [], full = `${it.t[0].toUpperCase() + it.t.slice(1)}${be ? ' ' + be : ''} ${z.at}.`, short = be ? `${be[0].toUpperCase() + be.slice(1)} ${z.at}.` : z.at, ok = [short, z.at, full, ...he.map(p => `${p} ${z.at}`), ...he.map(p => `${p} стоит ${z.at}`), ...he.map(p => `${p} лежит ${z.at}`), `стоит ${z.at}`, `лежит ${z.at}`];
+      const it = list[n], z = zone(placed[it.id]), [full, ...ways] = X.at(it.t, z.at), ok = [full, z.at, ...ways];
       const old = v0 != null; track.style.width = n / list.length * 100 + '%'; pic.innerHTML = drawRoom(id, placed, null, it.id);
       box.innerHTML = `<div class="tape"><button class="sound" aria-label="Play the question">${I.play}</button><div><p lang="${LANG}">${esc(it.ask)}</p><small>Where ${/^(shoes|glasses|keys)$/.test(it.en) ? 'are' : 'is'} the ${esc(it.en)}?</small></div></div><div id="w"></div>`; const hear = () => clip(r, it.qa, it.ask); box.querySelector('.sound').onclick = hear; if (!old) hear();
       const close = good => { if (good && !old) right++; clink(good); box.querySelectorAll('textarea,.write button,.keys button').forEach(x => x.disabled = true); clip(r, z.a, z.at); primary('Continue', () => { if (++n < list.length) ask(); else finish('say', right, list.length); }, `<div class="verdict" role="status"><b>${good ? yes() : 'One way to say it:'}</b><span lang="${LANG}">${esc(full)}</span></div>`, good ? 'yes' : 'no').focus({ preventScroll: true }); };
@@ -1739,11 +1740,11 @@ async function around() {
 
 /* ---------- Every form of the commonest words ---------- */
 async function formsPage() {
-  const d = await listPage('forms', 'Laying out the tables…', 'forms'); if (!d) return; const es = LANG === 'es', list = es ? d.verbs : [...d.nouns, ...d.verbs];
-  const T = es ? [['pres', 'now'], ['pret', 'happened'], ['imp', 'used to'], ['perf', 'has'], ['fut', 'will'], ['cond', 'would'], ['subj', 'que…']] : [['pres', 'now'], ['past', 'before'], ['fut', 'later']], W = es ? ['yo', 'tú', 'él, ella, usted', 'nosotros', 'ellos, ustedes'] : ['я', 'ты', 'он', 'она́', 'мы', 'вы', 'они́'], C = [['Э́то…', 'who, what'], ['Нет…', 'of, none'], ['К…', 'to'], ['Ви́жу…', 'seeing, wanting'], ['С…', 'with'], ['О…', 'about, in, on']];
+  const d = await listPage('forms', 'Laying out the tables…', 'forms'); if (!d) return; const list = [...(d.nouns || []), ...d.verbs];
+  const { T, W } = X.forms, C = [['Э́то…', 'who, what'], ['Нет…', 'of, none'], ['К…', 'to'], ['Ви́жу…', 'seeing, wanting'], ['С…', 'with'], ['О…', 'about, in, on']];
   const table = x => tableOf({ title: bare(x.w), table: x.f.sing ? [['', 'one', 'several'], ...C.map((c, i) => [`${c[0]} ${c[1]}`, x.f.sing[i], x.f.plur[i]])] : [['', ...T.filter(t => x.f[t[0]]).map(t => t[1])], ...W.map((w, i) => [w, ...T.filter(t => x.f[t[0]]).map(t => x.f[t[0]][i])])] });
-  const p = page('forms', `<p><a class="up" href="#${LANG}/endings">Endings</a></p><h1>Look up a word’s forms</h1><p class="lead">${es ? 'The 35 verbs you’ll use most, in the tenses people speak in.' : 'The nouns and verbs you’ll use most, in every ending.'}</p><div class="find"><input type="search" id="q" placeholder="Any form, or English" aria-label="Search the words"></div><div id="out"></div>`);
-  const draw = () => { const typed = p.querySelector('#q').value, q = flat(typed), cyr = es ? q : flat(toCyrillic(typed)), hit = list.filter(x => !q || x.en.some(e => flat(e).includes(q)) || Object.values(x.f).flat().concat(x.w).some(f => flat(f).startsWith(q) || flat(f).startsWith(cyr))); p.querySelector('#out').innerHTML = hit.map(x => `<details class="peek"${q && hit.length < 4 ? ' open' : ''}><summary><b lang="${LANG}">${esc(x.w)}</b><span>${esc(x.f.sing ? x.en[0] : 'to ' + x.en[0])}</span></summary>${table(x)}</details>`).join('') || '<p class="lead">That one isn’t here yet.</p>'; };
+  const p = page('forms', `<p><a class="up" href="#${LANG}/endings">Endings</a></p><h1>Look up a word’s forms</h1><p class="lead">${X.forms.lead}</p><div class="find"><input type="search" id="q" placeholder="Any form, or English" aria-label="Search the words"></div><div id="out"></div>`);
+  const draw = () => { const typed = p.querySelector('#q').value, q = flat(typed), cyr = X.board ? flat(X.board.from(typed)) : q, hit = list.filter(x => !q || x.en.some(e => flat(e).includes(q)) || Object.values(x.f).flat().concat(x.w).some(f => flat(f).startsWith(q) || flat(f).startsWith(cyr))); p.querySelector('#out').innerHTML = hit.map(x => `<details class="peek"${q && hit.length < 4 ? ' open' : ''}><summary><b lang="${LANG}">${esc(x.w)}</b><span>${esc(x.f.sing ? x.en[0] : 'to ' + x.en[0])}</span></summary>${table(x)}</details>`).join('') || '<p class="lead">That one isn’t here yet.</p>'; };
   p.querySelector('#q').oninput = draw; draw();
 }
 
@@ -1788,12 +1789,12 @@ async function route() {
   let k = decodeURIComponent(location.hash.slice(1)); document.querySelectorAll('dialog').forEach(d => d.close());
   if (k === 'languages') { languages(); return; }
   document.querySelector('#pick2')?.remove(); document.body.classList.toggle('busy', !P.hidden);
-  const m = k.match(/^(es|ru)(?:\/(.*))?$/); if (m) { k = m[2] || ''; if (!await setLang(m[1])) return; } else if (!outline.length && !await setLang(LANG)) return;
+  const m = k.match(new RegExp(`^(${Object.keys(LANGS).join('|')})(?:\\/(.*))?$`)); if (m) { k = m[2] || ''; if (!await setLang(m[1])) return; } else if (!outline.length && !await setLang(LANG)) return;
   view = null; let x;
   if (/^[abc][12]-(\d\d|cp)$/.test(k)) return open(k);
   if (x = k.match(/^role-([abc][12]-\d\d)$/)) return open(x[1], 'role');
   if (x = k.match(/^listen-([abc][12]-\d\d)$/)) return radio(x[1]);
-  if (x = LANG === 'ru' && k.match(/^abc-([1-7])$/)) return sitting(x[1] - 1);
+  if (x = X.abc && k.match(/^abc-([1-7])$/)) return sitting(x[1] - 1);
   if (k === 'radio') return radio();
   if (k === 'level') return findLevel();
   if (x = k.match(/^numbers-(prices|times|phones|mix)$/)) return numberRound(x[1]);
@@ -1835,7 +1836,7 @@ async function route() {
   if (k === 'own') return ownList();
   if (k === 'rescue') return rescue();
   if (k === 'forms') return formsPage();
-  if (k === 'abc' && LANG === 'ru') return alphabet();
+  if (k === 'abc' && X.abc) return alphabet();
   home(); const el = k && document.getElementById(k); if (el) el.scrollIntoView(); else if (!was) scrollTo(0, 0);
 }
 addEventListener('hashchange', route);

@@ -1,0 +1,29 @@
+% catch | You didn’t catch it | Ask again without stopping the conversation
+Pardon ? = Sorry? | The shortest polite way to ask for a repeat. “Quoi ?” is fine with friends and blunt with everyone else. | Someone says something and you miss all of it. Give the shortest polite answer.
+Vous pouvez répéter, s’il vous plaît ? = Could you say that again, please? | With a friend: Tu peux répéter ? | You need the whole thing again, and you’re speaking to a stranger.
+Plus lentement, s’il vous plaît. = More slowly, please. | Asks for speed only, so they won’t switch to English. | You know the words. They just go by too fast.
+Comment ça, demain ? = What do you mean, tomorrow? | Swap in the bit that surprised you: Comment ça, fermé ? | Someone says “demain” and that can’t be right.
+
+% word | You don’t know the word | Keep talking anyway
+Comment on dit « scarf » en français ? = How do you say “scarf” in French? | The word in the middle can be in any language. | You want the French for “scarf”, so you simply ask.
+C’est un truc pour… = It’s a thing for… | “Truc” means any thing at all. Then say what it does: …pour ouvrir les bouteilles. | You’ve forgotten the word, but you know what the thing is for. How do you begin?
+C’est comme une tasse, mais en plus grand. = It’s like a cup, but bigger. | Start from something close and say what’s different. | You can’t find the word for a mug. Compare it with a cup.
+Je l’ai sur le bout de la langue. = It’s on the tip of my tongue. | Buys you time, and usually somebody helps. | You knew the word this morning. Now it’s nearly there, but not quite.
+
+% check | Check you’ve understood | Say it back before you act on it
+Donc, c’est à gauche, c’est ça ? = So it’s on the left, is that right? | “C’est ça ?” at the end turns anything into a question. | Someone gave you directions. Say back what you heard: on the left.
+Si j’ai bien compris, on se voit à huit heures. = If I’ve understood correctly, we’re meeting at eight. | The first four words work in front of anything. | You think the plan is eight o’clock. Say so and let them correct you.
+Qu’est-ce que ça veut dire ? = What does that mean? | Point at a sign or repeat the word first. | There’s a word on the menu you’ve never seen.
+Vous pouvez me l’écrire ? = Could you write it down for me? | Best thing for addresses, names and prices. | The street name is long and you’ll never remember it.
+
+% time | You need a moment | Stay in the conversation while you think
+Attendez, je réfléchis. = Hold on, I’m thinking. | With a friend: Attends, je réfléchis. | Someone polite asks a hard question. Ask them to wait, you’re thinking.
+Comment dire… = How shall I put it… | Said slowly, with the voice hanging. It sounds very French. | You know what you mean and not yet how to say it. Fill the gap.
+Bonne question. = Good question. | Two words, two seconds gained. | You have no idea, but you’d like to look thoughtful.
+Ben, ça dépend. = Well, it depends. | “Ben” is “well” in relaxed French. Then say what it depends on. | The answer isn’t yes and it isn’t no.
+
+% back | You said it wrong | Mend it and carry on
+Non, je veux dire… = No, I mean… | Then just say the right word. Nobody needs an apology. | You said Monday and meant Tuesday. Begin again.
+Je me suis mal exprimé. = I didn’t put that well. (a man speaking) | A woman writes “exprimée”. It sounds the same. | They look hurt, and that’s not what you meant.
+On dit « le » ou « la » ? = Is it “le” or “la”? | French people argue about some of these themselves. | You’re not sure whether a word is masculine or feminine. Ask.
+Corrigez-moi si je me trompe. = Correct me if I’m wrong. | People here like to correct, so give them permission. | You want this person to tell you about your mistakes.

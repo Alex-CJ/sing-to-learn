@@ -21,6 +21,7 @@ PACE = dict(a1=.9, a2=.95, b1=1.0, b2=1.03, c1=1.05, c2=1.05)
 
 def spoken(t, name, lang):
     """Spelling that makes the voice sound Mexican: s for c/z, Oaxaca and México with a j sound."""
+    if lang == 'fr': t = re.sub(r"\b(M|Mme)(?:\.|\b) (?=[A-ZÉ])", lambda m: {'M': 'Monsieur ', 'Mme': 'Madame '}[m[1]], t.replace('____', '...').replace("’", "'"))
     if lang != 'es': return re.sub(r'\s+([,.])', r'\1', re.sub(r'["“”«»]', '', t).replace('…', '...').replace('—', ',')).strip(' ,')
     for a, b in {'Moreau': 'Moró', 'M, O, R, E, A, U': 'eme, o, erre, e, a, u', 'Oaxaca': 'Oajaca', 'México': 'Méjico', 'mexican': 'mejican',
                  'Lic.': 'Licenciada', '____': '...', '…': '...', '1940': 'mil novecientos cuarenta', 'Sam ': 'Sam '}.items(): t = t.replace(a, b)
@@ -31,7 +32,7 @@ def spoken(t, name, lang):
 
 def norm(t, lang):
     if lang == 'ru': return re.sub(r'[^а-яa-z0-9]', '', t.lower().replace('ё', 'е').replace('\u0301', ''))
-    t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
+    t = t.replace('œ', 'oe').replace('Œ', 'oe'); t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
     return re.sub(r'[^a-z0-9]', '', t).replace('z', 's').replace('ce', 'se').replace('ci', 'si').replace('h', '').replace('v', 'b').replace('ll', 'y')
 
 def ff(args, data): return subprocess.run(['ffmpeg', '-v', 'error', *args], input=data, capture_output=True, check=True).stdout

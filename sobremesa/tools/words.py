@@ -104,6 +104,41 @@ def spanish(words, base):
         else: bad.append(w)
     return out, bad
 
+F_TENSES = [('indicatif', 'présent', 'present'), ('imperatif', 'imperatif-présent', 'command'), ('participe', 'participe-passé', 'past form'), ('indicatif', 'imparfait', 'past, ongoing or usual'), ('indicatif', 'futur-simple', 'future'), ('conditionnel', 'présent', 'would'),
+            ('subjonctif', 'présent', 'after “que”'), ('participe', 'participe-présent', '-ing form'), ('indicatif', 'passé-simple', 'past, in books'), ('subjonctif', 'imparfait', 'after “que”, in old books')]
+F_WHO = {'je': 'I', "j'": 'I', 'tu': 'you', 'il': 'he, she, it, we', 'nous': 'we', 'vous': 'you (polite or several)', 'ils': 'they'}
+def french(words, base):
+    from verbecc import CompleteConjugator
+    cg, V, out, bad = CompleteConjugator('fr'), {}, {}, []
+    for v in base:
+        if not re.search(r'(er|ir|re|ïr)$', v) or not base[v].startswith(('to ', 'must')): continue
+        V.setdefault(v, {}).setdefault(v, {})
+        moods = json.loads(cg.conjugate(v).to_json())['moods']
+        for mood, tense, name in F_TENSES:
+            for r in moods.get(mood, {}).get(tense, []):
+                pr = r.get('pr')
+                if pr and pr not in F_WHO: continue
+                for c in r['c']:
+                    f = re.split(r"[ ']", c)[-1]; who = V.setdefault(f, {}).setdefault(v, {}).setdefault(name, [])
+                    if pr and F_WHO[pr] not in who: who.append(F_WHO[pr])
+    BEND = [(r'[sx]$', ''), (r'e$', ''), (r'es$', ''), (r'aux$', 'al'), (r'aux$', 'ail'), (r'elles?$', 'eau'), (r'(.)\1es?$', r'\1'), (r'euses?$', 'eur'), (r'euses?$', 'eux'), (r'ives?$', 'if'), (r'èr?es?$', 'er'), (r'ères?$', 'er'), (r'ètes?$', 'et'), (r'trices?$', 'teur'), (r'ches?$', 'c'), (r'ouces?$', 'oux'), (r'gues?$', 'g'), (r'ales?$', 'al')]
+    def noun(w):
+        for a, b in BEND:
+            s = re.sub(a, b, w)
+            if s != w and s in base and not base[s].startswith('to '): return [base[s], s]
+    def verb(w):
+        if w not in V: return None
+        v = min(V[w], key=lambda v: [n for *_, n in F_TENSES].index(next(iter(V[w][v]), 'command'))); name, who = next(iter(V[w][v].items()), ('', []))
+        return [base[v], v, ', '.join([*who, name]) if name != 'command' else 'command']
+    for w in words:
+        hit = [base[w]] if w in base else noun(w) if noun(w) and w not in V else verb(w) or noun(w)
+        if not hit and '-' in w:  # donne-moi, est-ce, vas-y: the first part carries the meaning, the rest are little words
+            a, *rest = w.split('-'); h = [base[a]] if a in base else verb(a) or noun(a)
+            if h and all(r in base for r in rest): hit = [h[0], h[1] if len(h) > 1 else a, 'with ' + ' and '.join(f'“{r}”' for r in rest)]
+        if hit: out[w] = hit
+        else: bad.append(w)
+    return out, bad
+
 def russian(words, base):
     import pymorphy3
     M, out, bad = pymorphy3.MorphAnalyzer(), {}, []
@@ -125,7 +160,7 @@ def russian(words, base):
 
 if __name__ == '__main__':
     lang = sys.argv[1]; base, own = read(lang); words = forms(lang)
-    out, bad = (spanish if lang == 'es' else russian)(words, base)
+    out, bad = globals()[{'es': 'spanish', 'ru': 'russian', 'fr': 'french'}[lang]](words, base)
     have = set(words) | {bare(w) for w in words}
     for w, g in own.items():
         if w in have: out[w] = g if g[1] else g[:1]

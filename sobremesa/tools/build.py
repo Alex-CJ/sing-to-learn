@@ -230,7 +230,7 @@ def curly(x):
     x = re.sub(r'(^|[\s(¿¡—:/])"', r'\1“', x); x = x.replace('"', '”')
     x = re.sub(r"(^|[\s(])'(?=\w)", r'\1‘', x); return x.replace("'", '’')
 
-SPEAK = re.compile(r'[A-Za-zÁÉÍÓÚÑáéíóúñüА-Яа-яЁё]')
+SPEAK = re.compile(r'[^\W\d_]')
 def clips(l):
     """Every sound a lesson needs, in order. Sets item['a'] to its clip number."""
     out, seen = [], {}
@@ -269,7 +269,7 @@ if __name__ == '__main__':
         for l in lv['lessons']:
             mine = [r for r in l['role'] if 'o' in r and 'en' not in r['o'][0]]
             if len(mine) != len(said.get(l['id'], [])): sys.exit(f"role-en.txt: {l['id']} has {len(said.get(l['id'], []))} lines, the lesson has {len(mine)}")
-            for r, en in zip(mine, said[l['id']]): r['o'][0]['en'] = en
+            for r, en in zip(mine, said.get(l['id'], [])): r['o'][0]['en'] = en
             stressed(l, S); total += len(clips(l))
             idx = ROOT / 'audio' / lang / (l['id'] + '.json')
             l['clips'] = [x[:2] for x in json.loads(idx.read_text())] if idx.exists() else []

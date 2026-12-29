@@ -1,0 +1,47 @@
+% prices | Prices | What people say at the counter
+28 = Vingt-huit euros.
+45 = Ça fait quarante-cinq euros.
+67 = Soixante-sept euros.
+76 = Soixante-seize euros. | From 70 on, French adds to sixty: 76 is sixty-sixteen.
+99 = Quatre-vingt-dix-neuf euros. | Four twenties, ten and nine.
+14 = Quatorze euros.
+40 = Ça fait quarante euros. | Quarante is 40, quatorze is 14.
+120 = Ça fait cent vingt euros.
+82 = Quatre-vingt-deux. | 80 is four twenties, and then you add two.
+92 = Quatre-vingt-douze euros. | Four twenties and twelve.
+215 = Deux cent quinze euros.
+350 = Ça fait trois cent cinquante.
+580 = Cinq cent quatre-vingts euros.
+715 = Sept cent quinze euros.
+940 = Ça fait neuf cent quarante euros.
+1200 = Mille deux cents euros. | Mille needs no “un” before it.
+1500 = Mille cinq cents.
+71 = Soixante et onze euros. | Sixty and eleven.
+13000 = Treize mille euros par an.
+8.50 = Huit euros cinquante. | The word euros goes in the middle, and nobody says centimes.
+% times | Times | When to turn up
+1:00 = Il est une heure.
+3:30 = À trois heures et demie.
+7:45 = À huit heures moins le quart. | Eight minus a quarter.
+6:15 = Il est six heures et quart.
+8:50 = Il est neuf heures moins dix. | Nine minus ten: count back from the next hour.
+11:20 = À onze heures vingt.
+2:05 = Il est deux heures cinq.
+17:00 = À dix-sept heures. | Timetables, shops and doctors use the 24-hour clock.
+20:30 = À vingt heures trente. | With the 24-hour clock you say trente, not et demie.
+3:40 = À quatre heures moins vingt. | Four minus twenty.
+12:00 = On se voit à midi. | Midi is noon, minuit is midnight.
+10:00 = À dix heures du matin.
+12:45 = À une heure moins le quart. | One minus a quarter.
+18:55 = Le train part à dix-huit heures cinquante-cinq.
+9:10 = À neuf heures dix.
+7:25 = Il est sept heures vingt-cinq.
+% phones | Phone numbers | The French say them in pairs
+06 12 34 81 = Zéro six, douze, trente-quatre, quatre-vingt-un. | Mobile numbers begin with 06 or 07.
+22 40 16 73 = Vingt-deux, quarante, seize, soixante-treize. | When you hear soixante, wait: treize may still follow.
+33 60 70 15 = Trente-trois, soixante, soixante-dix, quinze.
+81 29 05 44 = Quatre-vingt-un, vingt-neuf, zéro cinq, quarante-quatre.
+56 18 92 27 = Cinquante-six, dix-huit, quatre-vingt-douze, vingt-sept.
+99 13 30 62 = Quatre-vingt-dix-neuf, treize, trente, soixante-deux.
+77 41 58 10 = Soixante-dix-sept, quarante et un, cinquante-huit, dix.
+24 67 76 03 = Vingt-quatre, soixante-sept, soixante-seize, zéro trois.

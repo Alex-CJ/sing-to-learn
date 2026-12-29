@@ -1,5 +1,6 @@
 'use strict';
 /* Everything that differs between the courses, apart from the lessons (data/) and the pictures (art*.js). */
+const up = t => t[0].toUpperCase() + t.slice(1);
 const LANGS = {
   es: {
     name: 'Spanish', own: 'Español', locale: 'es-MX', persona: 'Mexican Spanish',
@@ -15,6 +16,10 @@ const LANGS = {
     light: ['a1', 'a2'], keys: ['áéíóúüñ¿¡'], best: 'concha',
     fine: 'The Spanish here is Mexican, with notes on where Spain, Colombia and Argentina differ. Voices are synthetic. The characters and their building are invented.',
     guess: 'Know some Spanish already?',
+    party: ['#e5257c', '#ff8f1f', '#ffd23f', '#19a79b', '#ff8dbd'], drop: /^$/,
+    eg: { pairs: 'pero or perro?', endings: 'Hablo, hablé, hablaba', glyph: '‑o ‑as', lead: 'In Spanish the end of the verb says who, when, and whether it’s real.' },
+    forms: { lead: 'The 35 verbs you’ll use most, in the tenses people speak in.', T: [['pres', 'now'], ['pret', 'happened'], ['imp', 'used to'], ['perf', 'has'], ['fut', 'will'], ['cond', 'would'], ['subj', 'que…']], W: ['yo', 'tú', 'él, ella, usted', 'nosotros', 'ellos, ustedes'] },
+    at: (t, z) => { const be = /^l[oa]s /.test(t) ? 'están' : 'está'; return [`${up(t)} ${be} ${z}.`, `${up(be)} ${z}.`]; },
   },
   ru: {
     name: 'Russian', own: 'Русский', locale: 'ru-RU', persona: 'standard modern Russian',
@@ -30,6 +35,31 @@ const LANGS = {
     light: ['a1'], keys: ['йцукенгшщзхъ', 'фывапролджэ', 'ячсмитьбюё'], best: 'bliny',
     fine: 'The Russian here is the standard spoken language, with notes on what people say at home and at the office. Voices are synthetic. The characters and their flat are invented.',
     guess: 'Know some Russian already?',
+    party: ['#2447c6', '#8fb0ff', '#e03a2c', '#ffd23f', '#fffdf8'], drop: /^$/, loose: true, marks: ['Stress marks (до́ма)', 'English spelling of the sounds (dóma)'], lat: t => soundsLike(t),
+    abc: { link: 'Alphabet', hint: 'Can’t read Cyrillic yet?', go: 'Start with the alphabet', glyph: 'Яж', title: 'New to Cyrillic? Read it first' },
+    board: { name: 'Russian keyboard', tip: 'Or type with Latin letters: privet becomes привет.', space: 'пробел', marks: [',', '.', '?'], caps: true, from: t => toCyrillic(t) },
+    eg: { pairs: 'был or бил?', endings: 'Кни́га, кни́гу, кни́ги', glyph: '‑а ‑у', lead: 'In Russian the ends of words do the work that word order and little words do in English.' },
+    forms: { lead: 'The nouns and verbs you’ll use most, in every ending.', T: [['pres', 'now'], ['past', 'before'], ['fut', 'later']], W: ['я', 'ты', 'он', 'она́', 'мы', 'вы', 'они́'] },
+    at: (t, z) => { const he = ['он', 'она', 'оно', 'они', '']; return [`${up(t)} ${z}.`, z, ...he.flatMap(p => ['', 'стоит', 'лежит'].map(v => `${p} ${v} ${z}`.replace(/\s+/g, ' ').trim()))]; },
+  },
+  fr: {
+    name: 'French', own: 'Français', locale: 'fr-FR', persona: 'everyday French from France',
+    head: 'Learn French one conversation at a time',
+    pitch: 'You rent a room above a bookshop on the hill of the silk weavers in Lyon. Seventy-two lessons later you’re giving the toast.',
+    pick: 'A room above Colette’s bookshop in Lyon',
+    yes: ['C’est ça.', 'Très bien.', 'Parfait.', 'Exactement.', 'Bravo !'],
+    names: /^(Colette|Malik|Nour|Armand|Juliette|Simone|Mathieu|Blanchet|Rey|Bernard|Ferrand|Daumier|Castellane|Keller|Morel|Ayumi|Zélie|Lyon|Croix-Rousse|Marseille|Paris|Prague|Bruxelles|Navette)$/, alex: 'Alex',
+    talk: 'Speak natural everyday French from France. Use « vous » or « tu » as the relationship asks for.',
+    rules: { A2: 'Use simple everyday sentences, the passé composé and "aller" future. Two short sentences at most.' },
+    who: { Colette: 'C', Malik: 'M', Nour: 'V', Armand: 'R', Juliette: 'I' },
+    cast: [['C', 'Colette', 'your landlady, who runs the bookshop'], ['M', 'Malik', 'the baker next door, with bees on his roof'], ['V', 'Nour', 'a night nurse from Marseille'], ['R', 'Monsieur Armand', 'a retired silk weaver on the second floor'], ['I', 'Juliette', 'makes puppets, wolves mostly']],
+    light: ['a1', 'b1'], keys: ['éèêëàâùû', 'îïôçœ«»’'], best: 'croissant',
+    fine: 'The French here is the everyday language of France, with notes on “tu” and “vous” and on what people really say. Voices are synthetic. The characters and their building are invented.',
+    guess: 'Know some French already?',
+    party: ['#c21f32', '#fffdf8', '#2f6fb3', '#ffc531', '#8fc4e8'], drop: /^(ne|n)$/,
+    eg: { pairs: 'vous or vu?', endings: 'Je parle, j’ai parlé, je parlais', glyph: '‑e ‑ons', lead: 'In French the end of the verb says when and whether it’s real. Half the endings are silent, so your eyes learn them before your ears do.' },
+    forms: { lead: 'The 35 verbs you’ll use most, in the tenses people speak in.', T: [['pres', 'now'], ['perf', 'happened'], ['imp', 'used to'], ['fut', 'will'], ['cond', 'would'], ['subj', 'que…']], W: ['je', 'tu', 'il, elle, on', 'nous', 'vous', 'ils, elles'] },
+    at: (t, z) => { const many = /^les /.test(t), be = many ? 'sont' : 'est'; return [`${up(t)} ${be} ${z}.`, `${many ? 'Ils sont' : 'Il est'} ${z}.`, `${many ? 'Elles sont' : 'Elle est'} ${z}.`]; },
   },
 };
 

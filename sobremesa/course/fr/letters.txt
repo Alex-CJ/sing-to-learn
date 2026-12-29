@@ -1,0 +1,159 @@
+% a1 | Le mot sur la porte | Colette leaves a note on the shop door | note | C
+Bonjour Alex, = Good morning, Alex,
+Je ne suis pas là ce matin. Je vais au marché et après chez mon amie Simone. = I’m not here this morning. I’m going to the market and then to my friend Simone’s.
+Il y a du café dans la cuisine et des croissants sur la table. Le lait est dans le frigo. = There’s coffee in the kitchen and croissants on the table. The milk’s in the fridge.
+S’il vous plaît, fermez bien la porte. Elle est vieille et elle s’ouvre toute seule ! = Please close the door properly. It’s old and it opens by itself!
+Je rentre à midi. Vous mangez avec nous ? Aujourd’hui, il y a de la soupe. = I’m back at noon. Will you eat with us? There’s soup today.
+Colette = Colette
+? Where is Colette going first? | To the market | To Simone’s | To work
+? What does she ask Alex to do? | Close the door properly | Buy milk | Make soup
+? When is lunch? | Around noon | In the evening | At ten
+! Leave Colette a note. Thank her for the coffee, say whether you’ll be there for lunch, and ask one question.
+= Bonjour Colette, merci pour le café et les croissants. Oui, je mange avec vous à midi. J’achète du pain ? Alex
++ Greet her by name | Say thank you for something | Answer about lunch | Ask one question
+
+% a1b | Chambre à louer | An advert in the bakery window | paper | N
+CHAMBRE À LOUER = ROOM TO RENT
+Chambre avec salle de bains, près du métro. Il y a un lit, une table et une grande fenêtre. = Room with bathroom, near the metro. There’s a bed, a table and a big window.
+Le loyer est de quatre cents euros par mois, avec l’eau et l’électricité. Internet n’est pas compris. = The rent is four hundred euros a month, with water and electricity. Internet isn’t included.
+La maison est calme. Nous sommes trois personnes et deux chats. Nous ne fumons pas. = It’s a quiet house. We’re three people and two cats. We don’t smoke.
+Vous pouvez voir la chambre le samedi, de dix heures à une heure. Demandez madame Roux. = You can see the room on Saturdays, from ten to one. Ask for Madame Roux.
+? What costs extra? | The internet | The water | The electricity
+? Who lives in the house? | Three people and two cats | Two people and three cats | One woman on her own
+? When can you see the room? | On Saturday morning | On Sunday morning | Any day at one
+! Write a message to Madame Roux. Say who you are, that you’re interested in the room, and ask two questions about it.
+= Bonjour madame. Je m’appelle Alex et je suis du Canada. La chambre m’intéresse. Est-ce qu’elle est libre en mai ? Est-ce que je peux la voir samedi à onze heures ?
++ Say your name | Say you’re interested in the room | Ask two questions | Suggest a time
+
+% a2 | Le colis perdu | A message from a neighbour downstairs | message | V
+Salut, c’est Nour, du premier étage. Hier, un colis est arrivé pour toi et je l’ai pris. = Hi, it’s Nour, from the first floor. A parcel came for you yesterday and I took it.
+Le facteur a sonné trois fois chez toi, mais tu n’as pas ouvert. Je crois que tu étais au travail. = The postman rang your bell three times but you didn’t open. I think you were at work.
+C’est un gros carton et il pèse très lourd. Qu’est-ce que tu as acheté ? Des pierres ? = It’s a big box and it’s very heavy. What did you buy? Rocks?
+Aujourd’hui, je suis à la maison jusqu’à sept heures. Après, je vais dîner avec des amis. = I’m at home until seven today. After that I’m going to dinner with some friends.
+Si tu ne peux pas venir aujourd’hui, pas de problème. Demain, je ne travaille pas, je suis là toute la journée. = If you can’t come today, no problem. I’m not working tomorrow, I’m here all day.
+Ah, et autre chose : mon chat a dormi sur le carton. Désolée pour les poils ! = Oh, and one more thing: my cat slept on the box. Sorry about the hair!
+? Why does Nour have the box? | Alex wasn’t home when it came | It was addressed to her | Alex asked her to keep it
+? When will she be at home tomorrow? | All day | Only until seven | Only in the evening
+? What does she apologise for? | Cat hair on the box | Opening the box | Breaking something
+! Answer Nour. Thank her, say what’s in the box, and agree when you’ll pick it up.
+= Salut Nour ! Merci beaucoup d’avoir pris le colis. Ce sont des livres, c’est pour ça que c’est si lourd. Aujourd’hui, je rentre tard, mais je peux passer demain à six heures. Ça te va ? Et ne t’inquiète pas pour les poils, j’aime bien les chats.
++ Thank her | Say what’s in the box | Give a day and a time | Say something about the cat
+
+% a2b | Un week-end en Bretagne | A postcard that turned into an email | message | M
+Salut Alex ! Je t’écris de Saint-Malo. On est arrivés vendredi soir, après sept heures de train. = Hi, Alex! I’m writing from Saint-Malo. We got here on Friday night, after seven hours on the train.
+Samedi, on s’est promenés sur les remparts et on a mangé au marché. J’ai goûté des bulots, des sortes d’escargots de mer. Au début, ça m’a fait peur, mais j’ai aimé. = On Saturday we walked on the city walls and ate at the market. I tried whelks, a kind of sea snail. I was scared at first, but I liked them.
+L’après-midi, il s’est mis à pleuvoir et on est entrés dans un musée. On n’avait pas de parapluie, évidemment. = In the afternoon it started to rain and we went into a museum. We didn’t have an umbrella, of course.
+Hier, on a visité un village où on fait du beurre. Une dame m’a expliqué comment elle le mélange avec le sel. J’en ai acheté pour la boulangerie. = Yesterday we visited a village where they make butter. A woman explained to me how she mixes it with the salt. I bought some for the bakery.
+Je rentre demain. Je te rapporte des caramels, mais pas de bulots : je les ai tous mangés. = I’m coming back tomorrow. I’m bringing you caramels, but no whelks: I’ve eaten them all.
+? How did they get to Saint-Malo? | By train | By plane | By car
+? What did they do when it rained? | They went into a museum | They bought umbrellas | They went back to the hotel
+? What is the butter for? | The bakery | Alex | A woman in the village
+! Write about a weekend of yours, real or invented. Say where you went, two things you did, and one thing that went wrong.
+= Le week-end dernier, je suis allé à la mer avec ma sœur. Samedi, on a nagé et on a mangé du poisson. Le soir, on est sortis danser. Dimanche, j’ai perdu mon téléphone dans le sable, mais un petit garçon l’a trouvé. Je lui ai acheté une glace.
++ Say where you went and when | Name two things you did | Say what went wrong | Say how it ended
+
+% b1 | Une plainte affectueuse | A sign in the stairwell, and the answers under it | paper | R
+À LA PERSONNE QUI JOUE DE LA TROMPETTE = TO THE PERSON WHO PLAYS THE TRUMPET
+J’habite au deuxième depuis cinquante ans et je ne me suis jamais plaint de rien. Enfin, presque jamais. = I’ve lived on the second floor for fifty years and I’ve never complained about anything. Well, almost never.
+Je suis content que quelqu’un dans cet immeuble ait une passion. Ce que je ne comprends pas, c’est pourquoi cette passion commence à onze heures du soir. = I’m glad someone in this building has a passion. What I don’t understand is why that passion starts at eleven at night.
+Je ne vous demande pas d’arrêter. Je vous demande de jouer avant neuf heures, ou d’apprendre un autre morceau. Cela fait trois semaines que nous avons le même. = I’m not asking you to stop. I’m asking you to play before nine, or to learn another piece. We’ve had the same one for three weeks.
+Cordialement, un voisin qui se lève à six heures. = Yours sincerely, a neighbour who gets up at six.
+(Dessous, au crayon :) Pardon, monsieur. C’est moi, au troisième. J’ai dix ans et j’ai un concert vendredi. Vous voulez venir ? = (Underneath, in pencil:) Sorry, sir. It’s me, on the third floor. I’m ten and I’ve got a concert on Friday. Would you like to come?
+? What does the neighbour actually want? | For the music to stop earlier in the evening | For the trumpet to be sold | For the player to move out
+? Why is he tired of the piece? | It’s been the same one for three weeks | It’s too modern | It’s badly played
+? Who turns out to be playing? | A ten-year-old child | A professional musician | A student who works nights
+! Write the neighbour’s answer to the child. Accept or refuse the invitation, and find a solution for the evenings.
+= Cher voisin du troisième, je ne savais pas que tu avais dix ans. Je viendrai vendredi avec plaisir. En attendant, si tu veux, tu peux répéter chez moi à six heures : mes murs sont épais. Et après le concert, j’aimerais beaucoup que tu apprennes un autre morceau.
++ Answer the invitation | Suggest when or where to practise | Be kind about the mistake | Use “j’aimerais que” or “si tu veux”
+
+% b1b | L’annonce de l’appartement parfait | An advert that hides things, and a friend who reads between the lines | paper | V
+CHARMANT DEUX-PIÈCES AU CŒUR DU QUARTIER = CHARMING ONE-BEDROOM FLAT IN THE HEART OF THE NEIGHBOURHOOD
+Appartement plein de caractère, idéal pour personne dynamique. Cuisine compacte, lumière douce toute la journée. = Flat full of character, ideal for an active person. Compact kitchen, soft light all day long.
+Ambiance animée à deux pas des bars. Quelques travaux à prévoir selon vos envies. Sérieux s’abstenir de tarder. = Lively atmosphere a stone’s throw from the bars. A few jobs to be done as you wish. If you’re serious, don’t delay.
+Alex, je te traduis. « Dynamique », ça veut dire cinquième étage sans ascenseur. « Compacte », ça veut dire que tu cuisineras debout sur une jambe. = Alex, let me translate. “Active” means fifth floor with no lift. “Compact” means you’ll cook standing on one leg.
+« Lumière douce », c’est une seule fenêtre, et elle donne sur un mur. Quant à l’ambiance animée, j’y ai habité : on n’y dort pas avant trois heures. = “Soft light” is one window, and it looks out on a wall. As for the lively atmosphere, I’ve lived there: nobody sleeps before three.
+Va le voir quand même, mais vas-y un samedi soir, et ouvre tous les robinets. Nour = Go and see it all the same, but go on a Saturday night, and turn on all the taps. Nour
+? What does “ideal for an active person” really mean? | There are five floors of stairs | There’s a gym in the building | You have to do sport
+? Why does Nour know about the noise? | She used to live there | She works in one of the bars | A friend told her
+? What is her advice? | To visit on a Saturday night | Not to visit at all | To sign quickly
+! Write an honest advert for a place you’ve lived in. Name two faults and one thing that makes up for them.
+= Petit studio au quatrième étage, sans ascenseur. En hiver, il fait froid, et la douche est dans la cuisine. Mais le matin, on voit toute la ville, et la voisine du dessous fait des gâteaux le dimanche. Si vous aimez les escaliers et les gens, ce studio est pour vous.
++ Say what kind of place it is | Name two faults | Name one good thing | Say who it would suit
+
+% b2 | La réponse de la mairie | An official letter that says no very politely | paper | N
+Madame, Monsieur, = Dear Sir or Madam,
+Nous avons bien reçu votre courrier du 4 mars, par lequel vous demandez l’installation d’un banc dans la montée de la Navette. Nous vous remercions de l’intérêt que vous portez à votre quartier. = We have received your letter of 4 March, in which you request that a bench be installed in the montée de la Navette. We thank you for the interest you take in your neighbourhood.
+Après examen de votre demande, nous avons le regret de vous informer qu’il ne nous est pas possible d’y donner une suite favorable. La largeur du trottoir est en effet inférieure au minimum réglementaire. = Having examined your request, we regret to inform you that we are unable to give it a favourable response. The width of the pavement is in fact below the legal minimum.
+Toutefois, rien ne s’oppose à ce que les commerçants placent une chaise devant leur vitrine, à condition qu’elle soit rentrée le soir. = However, nothing prevents shopkeepers from placing a chair in front of their window, provided it is taken in at night.
+Nous vous prions d’agréer, Madame, Monsieur, l’expression de nos salutations distinguées. = Yours faithfully.
+? What was asked for? | A bench in the street | A wider pavement | A new shop window
+? What is the official reason for refusing? | The pavement is too narrow | There’s no money | The letter came too late
+? What does the letter quietly allow? | A chair in front of a shop | A bench at night | A second request next year
+! Write back to the town hall. Thank them, accept their answer, and announce what the street is going to do instead.
+= Madame, Monsieur, je vous remercie de votre réponse. Je comprends tout à fait que le trottoir soit trop étroit pour un banc. Nous avons donc suivi votre conseil : à partir de lundi, onze commerçants sortiront chacun une chaise. Elles seront bien entendu rentrées le soir. Je vous prie d’agréer mes salutations distinguées.
++ Begin and end formally | Thank them for the reply | Show you accept the reason | Say what will happen instead
+
+% b2b | Le courrier des lecteurs | A letter to the local paper about self-service tills | paper | R
+La caisse numéro quatre = Till number four
+On vient d’installer dans mon supermarché six caisses automatiques. On me dit qu’elles font gagner du temps. J’ai chronométré : deux minutes de moins, en effet, à condition de ne pas acheter de tomates. = Six self-service tills have just been installed in my supermarket. I’m told they save time. I timed it: two minutes less, indeed, as long as you don’t buy tomatoes.
+Je ne suis pas contre le progrès. J’ai travaillé toute ma vie sur des machines, et je les ai aimées. Mais une machine à tisser ne prétendait pas me dire bonjour. = I’m not against progress. I worked on machines all my life, and I loved them. But a loom never claimed to be saying hello to me.
+À la caisse numéro quatre, il y avait Sandrine. Elle savait que je vivais seul, et quand je n’étais pas venu depuis trois jours, elle demandait de mes nouvelles à la boulangère. Quelle machine en fera autant ? = At till number four there was Sandrine. She knew I lived alone, and when I hadn’t been in for three days, she’d ask the baker how I was. What machine will do as much?
+On me répondra que le temps, c’est de l’argent. Soit. Alors je propose à la direction de me rendre mes deux minutes : je saurai à qui les donner. = I’ll be told that time is money. Very well. Then I suggest the management give me back my two minutes: I’ll know who to give them to.
+? What does the writer admit about the new tills? | They really are a little faster | They never break down | They’re better with vegetables
+? Why does he mention the loom? | To show he has nothing against machines | To sell it | To explain how it worked
+? What did Sandrine do that a machine can’t? | She noticed when he was missing | She counted faster | She gave him discounts
+! Answer the letter in the paper. Say where you agree, and give one good argument for the other side.
+= Monsieur, votre lettre m’a touchée, et je regrette aussi Sandrine. Cependant, tout le monde n’a pas envie de parler après dix heures de travail. Pour certaines personnes timides, ces caisses sont un soulagement. Pourquoi ne pas garder les deux ? Que l’on puisse choisir entre deux minutes et un bonjour, voilà ce que serait le vrai progrès.
++ Say what you agree with | Use “cependant” or “pourtant” | Give one argument for the machines | Finish with a proposal
+
+% c1 | Lettre de démission | A resignation that is really a thank-you | paper | N
+Chère Madame, = Dear Madam,
+Je vous informe par la présente que je quitterai mes fonctions le 30 juin. Voilà pour la phrase obligatoire. Permettez-moi maintenant d’en écrire quelques autres, qui ne le sont pas. = I hereby inform you that I shall be leaving my post on 30 June. That takes care of the compulsory sentence. Allow me now to write a few others, which aren’t.
+Quand vous m’avez embauchée, j’ignorais tout de ce métier, et je m’étais bien gardée de vous le dire. Vous l’aviez compris avant même que je m’assoie, ce que vous ne m’avez avoué que des années plus tard. = When you hired me I knew nothing of this trade, and I’d taken good care not to tell you. You’d understood before I even sat down, which you only confessed to me years later.
+Je ne pars pas faute de me plaire ici, mais parce que je m’y plais trop. À force de connaître chaque réponse, j’ai fini par ne plus me poser de questions. = I’m not leaving because I don’t like it here, but because I like it too much. By dint of knowing every answer, I’ve ended up no longer asking myself questions.
+Je forme celle qui me remplacera. Elle prétend tout savoir. Je n’ai rien dit, bien entendu. = I’m training the woman who’ll replace me. She claims to know everything. I’ve said nothing, of course.
+? Why is the writer leaving? | She has stopped being challenged | She dislikes her boss | She has been asked to go
+? What did the boss know from the start? | That she had no experience | That she would stay for years | That she’d lied about her name
+? What does the last paragraph suggest? | She sees her younger self in the newcomer | The newcomer will be sacked | She regrets leaving
+! Write a formal goodbye that says something true. Keep the official sentence, then add what you’d really want them to know.
+= Monsieur, je vous informe que mon contrat prendra fin le 15 mars, comme convenu. J’ajoute, sans que rien ne m’y oblige, que je dois à cette équipe d’avoir appris à demander de l’aide. Non que l’on m’y ait forcé : on m’en a simplement proposé, chaque matin, avec le café. Je ne suis pas certain de retrouver cela ailleurs, mais je sais désormais que cela existe.
++ Include one official sentence | Say what you learnt | Use a structure like “non que” or “à force de” | Finish without a cliché
+
+% c1b | Critique d’un spectacle de marionnettes | A review that can’t quite make up its mind | paper | N
+Le loup, encore = The wolf, again
+On pouvait craindre le pire : un castelet de fortune, un loup râpé, une artiste revenue de Prague avec, paraît-il, « une vision ». Au bout de dix minutes, j’avais envie de partir. Au bout de vingt, je n’aurais laissé ma place à personne. = One could have feared the worst: a makeshift booth, a threadbare wolf, an artist back from Prague with, it’s said, “a vision”. After ten minutes I wanted to leave. After twenty I wouldn’t have given up my seat to anyone.
+Non que tout soit réussi. La musique appuie là où le silence suffirait, et l’on se serait volontiers passé d’un narrateur qui explique ce que l’on vient de voir. = Not that everything works. The music presses where silence would do, and one would gladly have done without a narrator explaining what we’ve just seen.
+Mais il y a cette scène où le loup, seul, essaie d’apprendre à dire pardon. Il s’y reprend à sept reprises. La salle, enfants compris, a cessé de respirer. = But there’s the scene where the wolf, alone, tries to learn to say sorry. He has seven goes at it. The audience, children included, stopped breathing.
+On ressort en se disant que le spectacle est inégal. Puis, dans l’escalier, on se surprend à répéter un mot à voix basse. = You come out telling yourself the show is uneven. Then, on the stairs, you catch yourself repeating a word under your breath.
+? How did the critic’s feelings change? | From boredom to total attention | From delight to disappointment | They didn’t change
+? What are the weak points? | The music and the narrator | The wolf and the booth | The length and the price
+? What does the ending imply? | The show has stayed with the critic | The stairs were dangerous | The critic will write a play
+! Review something you’ve seen or read. Praise one thing, criticise one thing, and end on an image instead of a verdict.
+= Le film dure trois heures, et l’on en sent passer deux. Les dialogues, trop écrits, donnent à chacun la même voix. Reste cette femme qui, chaque soir, éteint la lumière d’une chambre où plus personne ne dort. Rien n’est expliqué, et c’est heureux. En rentrant, j’ai laissé une lampe allumée, sans trop savoir pour qui.
++ Say what one might have feared or hoped | Criticise something specific | Describe one scene | End on an image
+
+% c2 | Lettre à celui qui habitera ici | Left in a drawer for the next tenant | paper | R
+À vous qui ouvrirez ce tiroir, = To you who will open this drawer,
+J’ignore votre nom, et vous avez sur moi l’avantage de savoir comment cette histoire se termine. Permettez donc à un vieux monsieur de vous parler comme si vous étiez déjà assis. = I don’t know your name, and you have the advantage over me of knowing how this story ends. So allow an old gentleman to talk to you as if you’d already sat down.
+La troisième latte, près de la fenêtre, grince. N’en faites rien. Ma femme prétendait que c’était la seule de la maison à avoir de la conversation, et, depuis qu’elle n’est plus là, je lui donne raison. = The third floorboard, by the window, creaks. Do nothing about it. My wife claimed it was the only one in the house with any conversation, and since she’s been gone, I agree with her.
+On vous dira que l’appartement est sombre. C’est que l’on vient le visiter à midi. Il faut y avoir été malheureux un matin de février, vers huit heures, pour savoir ce que la lumière y vient faire. = You’ll be told the flat is dark. That’s because people come to view it at noon. You have to have been unhappy here one February morning, around eight, to know what the light comes in to do.
+Je ne vous laisse rien, sinon une chaise. Elle est bancale ; on s’y fait. Et si d’aventure quelqu’un frappe, ouvrez. Dans cet escalier, c’est toujours pour quelque chose. = I’m leaving you nothing but a chair. It wobbles; one gets used to it. And if by any chance someone knocks, open the door. On these stairs, it’s always for something.
+? Why shouldn’t the floorboard be repaired? | It’s bound up with the memory of his wife | It would be too expensive | It holds up the floor
+? What does he say about the light? | It shows itself to those who’ve lived there | There isn’t any | It’s best at noon
+? What is his last piece of advice, underneath the words? | To let the neighbours in | To change the lock | To throw out the chair
+! Write to whoever will live in your home after you. Give one practical tip, one memory, and let something remain unsaid.
+= À vous, donc. Le robinet de gauche donne l’eau froide, contre toute logique ; vous finirez par l’aimer pour cela. Dans le couloir, vous verrez des traits au crayon, à côté du chambranle. J’ai repeint tout le reste. Il y en a onze ; le dernier est un peu plus haut que moi. Si vous devez les effacer, je ne vous en voudrai pas. Commencez seulement par le bas.
++ One practical tip | One memory hidden in an object | A formal but warm tone | Something left unsaid
+
+% c2b | Éloge du mot juste | A short essay about a word that can’t be translated | paper | C
+De « dépaysement » = On “dépaysement”
+On me demande parfois comment se dit dépaysement dans telle ou telle langue. Je réponds qu’il ne se dit pas, et que c’est précisément l’effet qu’il décrit. = I’m sometimes asked how to say dépaysement in this or that language. I answer that it can’t be said, and that this is precisely the effect it describes.
+Les dictionnaires s’en tirent comme ils peuvent : « changement de décor », « sentiment d’être ailleurs ». Autant décrire le sel en disant que c’est blanc. = Dictionaries manage as best they can: “change of scenery”, “feeling of being elsewhere”. You might as well describe salt by saying it’s white.
+Ce que le mot sait, et que ses traductions ignorent, c’est qu’on y perd un pays sans en avoir encore gagné un autre. L’agrément et la peine y sont si bien mêlés qu’on serait en peine de dire lequel des deux on est venu chercher. = What the word knows, and its translations don’t, is that you lose a country in it without yet having gained another. The pleasure and the ache are so well mixed that you’d be hard put to say which of the two you came looking for.
+J’en étais là de mes réflexions quand mon locataire, qui n’est pas d’ici, m’a dit en regardant les toits : « Tiens, je suis rentré. » Il existe donc aussi un mot pour la fin du dépaysement. Il est très ordinaire. On le dit en posant ses clés. = That’s as far as I’d got when my lodger, who isn’t from here, said, looking at the roofs: “Look, I’m home.” So there is also a word for the end of dépaysement. It’s very ordinary. You say it when you put down your keys.
+? What does she hold against the dictionaries? | They describe the outside and miss the essence | They contain spelling mistakes | They leave the word out
+? What does the word contain, in her view? | Pleasure and loss at the same time | Only homesickness | The joy of returning
+? What is the “very ordinary” word at the end? | The one for coming home | The one for a key | The one for a roof
+! Choose a word from your own language that French doesn’t have. Explain it with a scene, not a definition.
+= L’anglais possède « cosy », que l’on traduit par confortable, faute de mieux. Or une chaise d’aéroport peut être confortable. Imaginez plutôt qu’il pleut, que vous devriez être ailleurs, et que quelqu’un vient de poser une couverture sur vos genoux sans vous demander si vous aviez froid. Le mot est là, dans ce qu’on ne vous a pas demandé. Le reste n’est que du chauffage.
++ Name the word | Reject a poor translation | Explain it through a scene | Finish with a line that surprises

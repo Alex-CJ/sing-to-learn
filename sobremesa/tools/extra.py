@@ -65,11 +65,12 @@ plain = lambda t: t.replace('{', '').replace('}', '')
 
 ALOUD = {'es': [('19:00 horas', 'diecinueve horas'), ('19:25', 'siete y veinticinco')],
          'ru': [('19:00', 'девятна́дцать часо́в'), ('19:25', 'девятна́дцать два́дцать пять'), ('14 ме', 'четы́рнадцать ме'), ('«', ''), ('»', '')]}
+ALOUD |= {'fr': [('4 mars', 'quatre mars'), ('30 juin', 'trente juin')], 'pt': [], 'ar': [], 'zh': []}
 def aloud(t, lang):
     """How a line is read out: no stage directions, digits as words, no shouting."""
     t = re.sub(r'\([^)]*:\)\s*', '', t)
     for a, b in ALOUD[lang]: t = t.replace(a, b)
-    return re.sub(r'[A-ZÁÉÍÓÚÑА-ЯЁ\u0301]{2,}', lambda m: m.group().lower(), t)
+    return re.sub(r'[A-ZÀ-ÖØ-ÞŒА-ЯЁ\u0301]{2,}', lambda m: m.group().lower(), t)
 
 def load_talk(lang):
     out = []
@@ -129,6 +130,9 @@ def load_cases(lang):
         for p in c['who']: assert [l['k'] for l in p['lines']] == list('--?>?>'), (c['id'], p['name'])
     return out
 
+PUT = dict(es='Pon {} {}.', ru='{} {}.', fr='Mets {} {}.', pt='Põe {} {}.', ar='ضَعْ {} {}.', zh='把{}放{}。')
+WHERE = dict(es=lambda t: f"¿Dónde {'están' if t.startswith('los ') else 'está'} {t}?", ru=lambda t: f'Где {t}?', fr=lambda t: f"Où {'sont' if t.startswith('les ') else 'est'} {t} ?",
+             pt=lambda t: f"Onde {'estão' if re.match('[oa]s ', t) else 'está'} {t}?", ar=lambda t: f'أَيْنَ {t}؟', zh=lambda t: f'{t}在哪儿？')
 def load_rooms(lang):
     import random
     out = []
@@ -136,14 +140,14 @@ def load_rooms(lang):
         if s[0] == '%': continue
         p = bar(s[1:])
         if s[0] == '#': t, en = two(p[2]); out.append(dict(id=p[0], lv=p[1], title=t, en=en, intro=p[3], file='room-' + p[0], items=[], zones=[], tasks=[], more=[]))
-        elif s[:2] == 'o ': out[-1]['items'].append(dict(id=p[0], t=p[1], put=p[2] if lang == 'ru' else 'Pon ' + p[2], en=p[3], ask=f"Где {p[1]}?" if lang == 'ru' else f"¿Dónde {'están' if p[1].startswith('los ') else 'está'} {p[1]}?"))
-        elif s[:2] == 'z ': at, en = two(p[-1]); out[-1]['zones'].append(dict(id=p[0], to=p[1] if lang == 'ru' else at, at=at, en=en))
+        elif s[:2] == 'o ': out[-1]['items'].append(dict(id=p[0], t=p[1], put=p[2], en=p[3], ask=WHERE[lang](p[1])))
+        elif s[:2] == 'z ': at, en = two(p[-1]); out[-1]['zones'].append(dict(id=p[0], to=p[1] if len(p) > 2 else at, at=at, en=en))
         elif s[0] == '-': i, z = p[0].split(); t, en = two(p[1]); out[-1]['tasks'].append(dict(i=i, z=z, t=t, en=en))
     for r in out:
         rnd = random.Random(r['id'])
         for x in r['items']:
             done = next(t['z'] for t in r['tasks'] if t['i'] == x['id'])
-            for z in rnd.sample([z for z in r['zones'] if z['id'] != done], 5): r['more'].append(dict(i=x['id'], z=z['id'], t=f"{x['put']} {z['to']}.", en=f"Put the {x['en']} {z['en']}."))
+            for z in rnd.sample([z for z in r['zones'] if z['id'] != done], 5): r['more'].append(dict(i=x['id'], z=z['id'], t=PUT[lang].format(x['put'], z['to']), en=f"Put the {x['en']} {z['en']}."))
             del x['put']
         assert sorted(t['i'] for t in r['tasks']) == sorted(x['id'] for x in r['items']) and sorted(t['z'] for t in r['tasks']) == sorted(z['id'] for z in r['zones']), r['id']
     return out
