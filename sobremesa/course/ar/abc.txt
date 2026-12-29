@@ -1,0 +1,88 @@
+% The alphabet | الأَبْجَدِيَّة | Twenty-eight letters in eight small steps. Arabic runs from right to left, and the letters hold hands: most of them change shape a little depending on their neighbours. The small marks above and below are the short vowels.
+
+# 1 | The vowel marks and the first five | A dash above is a, a dash below is i, a small curl above is u. A little circle means no vowel. The letters themselves are mostly consonants.
+ا | a long a, as in father | باب = door
+ب | b as in book: one dot below | بَيْت = house
+ت | t as in table: two dots above | تَحْتَ = under
+ن | n as in no: one dot above | نار = fire
+م | m as in map | مَنْ = who
+r باب = door / bat / dad
+r نار = fire / neat / tan
+r ماما = mum / name / moon
+
+# 2 | Long vowels | Two letters do double duty. و is w or a long oo, ي is y or a long ee. A letter with a mark on it is a consonant, a bare one makes the vowel long.
+و | w as in water, or a long oo as in moon | نور = light
+ي | y as in yes, or a long ee as in meet | تين = figs
+ر | a lightly rolled r | رَبيع = spring
+ز | z as in zoo: like ر with a dot | موز = bananas
+ى | only at the end of a word: a long a | مَتى = when
+r بَيْت = house / boat / but
+r نور = light / near / door
+r تين = figs / tone / ten
+r موز = bananas / mouse / zoo
+
+# 3 | Letters that never let go forwards | ا د ذ ر ز و join only to the letter before them. After each one there’s a tiny gap in the middle of the word.
+د | d as in day | وَلَد = boy
+ذ | th as in this | هٰذا = this
+س | s as in sun: three little teeth | سوق = market
+ش | sh as in shop: three teeth and three dots | شاي = tea
+ل | l as in lamp | لَيْل = night
+r شاي = tea / sigh / shoe
+r دار = house / dirt / road
+r سَلام = peace / salami / slam
+r لَيْمون = lemon / melon / layman
+
+# 4 | The same bowl, three times | ج ح خ share one shape. Only the dot tells them apart.
+ج | j as in jam (g in Egypt) | جَميل = beautiful
+ح | a strong, breathy h from the throat | حَليب = milk
+خ | the ch in Scottish loch | خُبْز = bread
+ك | k as in key | كِتاب = book
+ه | h as in hat | هُنا = here
+r كِتاب = book / cup / goat
+r خُبْز = bread / job / hobbies
+r جَمَل = camel / mall / hammer
+r حَليب = milk / club / jelly
+
+# 5 | The dark ones | ص ض ط ظ are s, d, t and th with the tongue low and the mouth hollow. They darken the vowel next to them.
+ص | a dark s | صَباح = morning
+ض | a dark d, so typical that Arabic is called “the language of ḍād” | بَيْض = eggs
+ط | a dark t | طَويل = long, tall
+ظ | a dark th, as in this | ظُهْر = noon
+ة | only at the end: a short -a, and a t when something follows | قَهْوَة = coffee
+r صَباح = morning / sofa / subject
+r مَطَر = rain / matter / dark
+r بَطاطا = potato / tomato / butter
+
+# 6 | Deep in the throat | Three sounds English doesn’t have. Don’t worry, people will understand you long before you get them right.
+ع | squeeze your throat and let your voice through | عَرَبِيّ = Arabic
+غ | a gargled r, as in French | غُرْفَة = room
+ق | a k from as far back as you can | قَلْب = heart
+ف | f as in film: one dot | فيلْم = film
+ث | th as in three: three dots | ثَلاثَة = three
+r قَهْوَة = coffee / hello / heart
+r غيتار = guitar / water / gutter
+r فِلْفِل = pepper / falafel / full
+r ثَلاثَة = three / salad / thirty
+
+# 7 | The catch in the throat | Hamza is the sound between the two halves of “uh-oh”. It sits on other letters or stands alone. The little w-shaped mark ّ doubles a letter.
+أ | a catch, then a or u | أُمّ = mother
+إ | a catch, then i | إِلى = to
+آ | a catch, then a long a | آسِف = sorry
+ء | the catch on its own | ماء = water
+لا | ل and ا together look like this | لا = no
+r أَب = father / bee / up
+r ماء = water / me / mother
+r سُكَّر = sugar / screw / soccer
+r لا = no / yes / a
+
+# 8 | Read the street | Real signs, without vowel marks. That’s how you’ll see them outside, and how you’ll read them soon.
+r مطعم = Restaurant / Metro / Museum
+r صيدلية = Pharmacy / Saturday / Bakery
+r مخرج = Exit / Entrance / Closed
+r مدخل = Entrance / Exit / Toilet
+r مفتوح = Open / Closed / Key
+r مغلق = Closed / Open / Restaurant
+r مطار = Airport / Rain / Station
+r فندق = Hotel / Bank / Garden
+r متحف = Museum / Theatre / Mosque
+r شارع الزيتون = Olive Street / Tea house / Zaytun Hotel

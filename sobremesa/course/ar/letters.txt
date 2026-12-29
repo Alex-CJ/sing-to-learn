@@ -1,0 +1,159 @@
+% a1 | وَرَقَةٌ عَلى الباب | Salma leaves a note on the kitchen door | note | C
+صَباحَ الخَيْر يا أَلِيكْس، = Good morning, Alex,
+أَنا لَسْتُ في البَيْتِ الآن. أَنا في السّوق، ثُمَّ أَذْهَبُ إِلى بَيْتِ صَديقَتي هُدى. = I’m not at home now. I’m at the market, and then I’m going to my friend Huda’s house.
+القَهْوَةُ في المَطْبَخِ وَالخُبْزُ عَلى الطّاوِلَة. الحَليبُ في الثَّلّاجَة. = The coffee’s in the kitchen and the bread’s on the table. The milk’s in the fridge.
+مِنْ فَضْلِك، أَغْلِقِ البابَ جَيِّداً. هُوَ قَديم، وَيَفْتَحُ وَحْدَه! = Please close the door properly. It’s old, and it opens by itself!
+أَعودُ في الواحِدَة. هَلْ تَأْكُلُ مَعَنا؟ اليَوْمَ عِنْدَنا حَساءُ العَدَس. = I’m back at one. Will you eat with us? We have lentil soup today.
+سَلْمى = Salma
+? Where is Salma now? | At the market | At Huda’s house | At work
+? What does she ask Alex to do? | Close the door properly | Buy milk | Make soup
+? When will she be back? | At one | In the evening | At ten
+! Leave Salma a note. Thank her for the coffee, say whether you’ll be there for lunch, and ask one question.
+= صَباحَ الخَيْر يا سَلْمى! شُكْراً عَلى القَهْوَةِ وَالخُبْز. نَعَم، آكُلُ مَعَكُمُ اليَوْم. هَلْ أَشْتَري بُرْتُقالاً؟ أَلِيكْس
++ Greet her by name | Say thank you for something | Answer about lunch | Ask one question
+
+% a1b | غُرْفَةٌ لِلْإيجار | An advert in the restaurant window | paper | N
+غُرْفَةٌ لِلْإيجار = ROOM TO RENT
+غُرْفَةٌ مَعَ حَمّام، قُرْبَ الحَديقَة. فيها سَريرٌ وَطاوِلَةٌ وَنافِذَةٌ كَبيرَة. = Room with bathroom, near the park. It has a bed, a table and a big window.
+الإيجارُ مِئَةٌ وَخَمْسونَ ديناراً في الشَّهْر، مَعَ الماءِ وَالكَهْرَباء، وَبِدونِ الإِنْتَرْنِت. = The rent is a hundred and fifty dinars a month, with water and electricity, and without internet.
+البَيْتُ هادِئ. نَحْنُ ثَلاثَةُ أَشْخاصٍ وَقِطَّتان. لا نُدَخِّن. = It’s a quiet house. We’re three people and two cats. We don’t smoke.
+يُمْكِنُكُمْ أَنْ تَرَوُا الغُرْفَةَ يَوْمَ السَّبْت، مِنَ العاشِرَةِ إِلى الواحِدَة. اِسْأَلوا عَنِ السَّيِّدَةِ رُبى. = You can see the room on Saturdays, from ten to one. Ask for Mrs Ruba.
+? What isn’t in the price? | The internet | The water | The electricity
+? Who lives in the house? | Three people and two cats | Two people and three cats | One woman on her own
+? When can you see the room? | On Saturday morning | On Friday morning | Any day at one
+! Write a message to Mrs Ruba. Say who you are, that you want the room, and ask two questions about it.
+= مَرْحَباً يا سَيِّدَةُ رُبى. اِسْمي أَلِيكْس وَأَنا مِنْ كَنَدا. أُريدُ الغُرْفَة. هَلْ هِيَ فارِغَةٌ في أَيّار؟ هَلْ يُمْكِنُني أَنْ أَراها يَوْمَ السَّبْتِ في الحادِيَةَ عَشْرَة؟
++ Say your name | Say you want the room | Ask two questions | Suggest a time
+
+% a2 | الطَّرْدُ الضّائِع | A message from a neighbour downstairs | message | V
+مَرْحَباً، أَنا لَيْلى مِنَ الطّابِقِ الأَوَّل. أَمْسِ وَصَلَ طَرْدٌ لَكَ وَأَخَذْتُه. = Hi, it’s Layla from the first floor. A parcel came for you yesterday and I took it.
+طَرَقَ ساعي البَريدِ بابَكَ ثَلاثَ مَرّات، لٰكِنَّكَ لَمْ تَفْتَح. أَظُنُّ أَنَّكَ كُنْتَ في العَمَل. = The postman knocked on your door three times but you didn’t open. I think you were at work.
+إِنَّهُ صُنْدوقٌ كَبيرٌ وَثَقيلٌ جِدّاً. ماذا اشْتَرَيْت؟ حِجارَة؟ = It’s a big box and very heavy. What did you buy? Rocks?
+اليَوْمَ أَنا في البَيْتِ حَتّى السّابِعَة، ثُمَّ أَتَعَشّى مَعَ أَصْدِقاء. = I’m at home until seven today, then I’m having dinner with friends.
+إِذا لَمْ تَسْتَطِعْ أَنْ تَأْتِيَ اليَوْم، فَلا مُشْكِلَة. غَداً لا أَعْمَل، وَسَأَكونُ هُنا طَوالَ النَّهار. = If you can’t come today, no problem. I’m not working tomorrow, I’ll be here all day.
+وَشَيْءٌ آخَر: قِطَّتي نامَتْ عَلى الصُّنْدوق. آسِفَةٌ عَلى الشَّعْر! = And one more thing: my cat slept on the box. Sorry about the hair!
+? Why does Layla have the box? | Alex didn’t open the door | It was addressed to her | Alex asked her to keep it
+? When will she be at home tomorrow? | All day | Only until seven | Only in the evening
+? What does she apologise for? | Cat hair on the box | Opening the box | Breaking something
+! Answer Layla. Thank her, say what’s in the box, and agree when you’ll pick it up.
+= مَرْحَباً يا لَيْلى! شُكْراً جَزيلاً لِأَنَّكِ أَخَذْتِ الطَّرْد. فيهِ كُتُب، وَلِذٰلِكَ هُوَ ثَقيل. اليَوْمَ سَأَعودُ مُتَأَخِّراً، لٰكِنْ يُمْكِنُني أَنْ أَمُرَّ غَداً في السّادِسَة. هَلْ هٰذا مُناسِب؟ وَلا تَقْلَقي بِشَأْنِ الشَّعْر، فَأَنا أُحِبُّ القِطَط.
++ Thank her | Say what’s in the box | Give a day and a time | Say something about the cat
+
+% a2b | نِهايَةُ أُسْبوعٍ في العَقَبَة | A postcard that turned into an email | message | M
+مَرْحَباً يا أَلِيكْس! أَكْتُبُ لَكَ مِنَ العَقَبَة. وَصَلْنا مَساءَ الخَميسِ بَعْدَ أَرْبَعِ ساعاتٍ في الحافِلَة. = Hi, Alex! I’m writing to you from Aqaba. We arrived on Thursday evening after four hours on the bus.
+في يَوْمِ الجُمُعَةِ مَشَيْنا عَلى الشّاطِئِ وَأَكَلْنا السَّمَكَ في السّوق. جَرَّبْتُ الأُخْطُبوطَ لِأَوَّلِ مَرَّة. في البِدايَةِ خِفْت، ثُمَّ أَحْبَبْتُه. = On Friday we walked on the beach and ate fish at the market. I tried octopus for the first time. At first I was afraid, then I loved it.
+بَعْدَ الظُّهْرِ كانَ الحَرُّ شَديداً، فَدَخَلْنا مُتْحَفاً. لَمْ يَكُنْ مَعَنا ماء، طَبْعاً. = In the afternoon the heat was intense, so we went into a museum. We didn’t have any water with us, of course.
+أَمْسِ زُرْنا صَيّاداً عَجوزاً. شَرَحَ لي كَيْفَ يَطْبُخُ السَّمَكَ مَعَ الأَرُزِّ وَالبَصَل، وَأَخَذْتُ الوَصْفَةَ لِلْمَطْعَم. = Yesterday we visited an old fisherman. He explained to me how he cooks fish with rice and onions, and I took the recipe for the restaurant.
+سَأَعودُ غَداً. أُحْضِرُ لَكَ حَلْوى، لٰكِنْ بِلا أُخْطُبوط، فَقَدْ أَكَلْتُهُ كُلَّه. = I’m coming back tomorrow. I’m bringing you sweets, but no octopus, because I ate it all.
+? How did they get to Aqaba? | By bus | By plane | By car
+? Why did they go into a museum? | Because of the heat | Because of the rain | Because of the octopus
+? What is the recipe for? | The restaurant | Alex | The museum
+! Write about a weekend of yours, real or invented. Say where you went, two things you did, and one thing that went wrong.
+= في الأُسْبوعِ الماضي ذَهَبْتُ إِلى البَحْرِ مَعَ أُخْتي. في يَوْمِ الجُمُعَةِ سَبَحْنا وَأَكَلْنا السَّمَك، وَفي المَساءِ اسْتَمَعْنا إِلى الموسيقى. في يَوْمِ السَّبْتِ أَضَعْتُ هاتِفي في الرَّمْل، لٰكِنَّ وَلَداً صَغيراً وَجَدَه. كانَتْ رِحْلَةً جَميلَة.
++ Say where you went and when | Name two things you did | Say what went wrong | Say how it ended
+
+% b1 | شَكْوى لَطيفَة | A sign in the stairwell, and the answers under it | paper | R
+إِلى مَنْ يَعْزِفُ العودَ لَيْلاً = TO WHOEVER PLAYS THE OUD AT NIGHT
+أَسْكُنُ في الطّابِقِ الثّاني مُنْذُ ثَلاثينَ سَنَة، وَلَمْ أَشْتَكِ مِنْ شَيْءٍ قَطّ. تَقْريباً. = I’ve lived on the second floor for thirty years, and I’ve never complained about anything. Almost.
+يُسْعِدُني أَنَّ في هٰذِهِ البِنايَةِ مَنْ يُحِبُّ الموسيقى. لٰكِنَّني لا أَفْهَمُ لِماذا يَبْدَأُ هٰذا الحُبُّ في الحادِيَةَ عَشْرَةَ لَيْلاً. = I’m glad there’s someone in this building who loves music. But I don’t understand why this love begins at eleven at night.
+لا أَطْلُبُ مِنْكَ أَنْ تَتَوَقَّف. أَطْلُبُ أَنْ تَعْزِفَ قَبْلَ التّاسِعَة، أَوْ أَنْ تَتَعَلَّمَ مَقْطوعَةً أُخْرى. نَسْمَعُ المَقْطوعَةَ نَفْسَها مُنْذُ ثَلاثَةِ أَسابيع. = I’m not asking you to stop. I’m asking you to play before nine, or to learn another piece. We’ve been hearing the same piece for three weeks.
+مَعَ الاِحْتِرام، جارٌ يَسْتَيْقِظُ في الخامِسَة. = With respect, a neighbour who gets up at five.
+(تَحْتَها، بِقَلَمِ الرَّصاص:) آسِفٌ يا عَمّي. أَنا مِنَ الطّابِقِ الثّالِث. عُمْري عَشْرُ سَنَواتٍ وَعِنْدي حَفْلَةٌ يَوْمَ الخَميس. هَلْ تُريدُ أَنْ تَأْتي؟ = (Underneath, in pencil:) Sorry, uncle. I’m from the third floor. I’m ten years old and I have a concert on Thursday. Do you want to come?
+? What does the neighbour actually want? | For the music to stop earlier in the evening | For the oud to be sold | For the player to move out
+? Why is he tired of the piece? | It’s been the same one for three weeks | It’s too modern | It’s badly played
+? Who turns out to be playing? | A ten-year-old child | A professional musician | A student who works nights
+! Write the neighbour’s answer to the child. Accept or refuse the invitation, and find a solution for the evenings.
+= جاري العَزيزُ في الطّابِقِ الثّالِث، لَمْ أَكُنْ أَعْرِفُ أَنَّ عُمْرَكَ عَشْرُ سَنَوات. سَآتي يَوْمَ الخَميسِ بِكُلِّ سُرور. وَحَتّى ذٰلِكَ الوَقْت، يُمْكِنُكَ أَنْ تَتَدَرَّبَ عِنْدي في السّادِسَةِ مَساءً، فَجُدْرانُ بَيْتي سَميكَة. وَبَعْدَ الحَفْلَةِ أُريدُ أَنْ أَسْمَعَ مَقْطوعَةً جَديدَة.
++ Answer the invitation | Suggest when or where to practise | Be kind about the mistake | Use “يُمْكِنُكَ أَنْ” or “أُريدُ أَنْ”
+
+% b1b | إِعْلانٌ عَنِ الشَّقَّةِ المِثالِيَّة | An advert that hides things, and a friend who reads between the lines | paper | V
+شَقَّةٌ ساحِرَةٌ في قَلْبِ الحَيّ = CHARMING FLAT IN THE HEART OF THE NEIGHBOURHOOD
+شَقَّةٌ لَها شَخْصِيَّة، مُناسِبَةٌ لِمَنْ يُحِبُّ الحَرَكَة. مَطْبَخٌ عَمَلِيّ، وَضَوْءٌ هادِئٌ طَوالَ النَّهار. = A flat with personality, suitable for those who love movement. Practical kitchen, and soft light all day long.
+حَيٌّ حَيَوِيٌّ قُرْبَ المَقاهي. تَحْتاجُ الشَّقَّةُ إِلى لَمَساتٍ بَسيطَةٍ حَسَبَ ذَوْقِكُم. الفُرْصَةُ لا تَتَكَرَّر! = Lively neighbourhood near the cafés. The flat needs a few simple touches according to your taste. The chance won’t come again!
+أَلِيكْس، سَأُتَرْجِمُ لَك. «مَنْ يُحِبُّ الحَرَكَة» تَعْني الطّابِقَ الخامِسَ بِلا مِصْعَد. وَ«عَمَلِيّ» تَعْني أَنَّكَ سَتَطْبُخُ واقِفاً عَلى رِجْلٍ واحِدَة. = Alex, I’ll translate for you. “Those who love movement” means the fifth floor with no lift. And “practical” means you’ll cook standing on one leg.
+«الضَّوْءُ الهادِئ» نافِذَةٌ واحِدَةٌ تُطِلُّ عَلى جِدار. أَمّا الحَيُّ الحَيَوِيّ، فَقَدْ سَكَنْتُ فيه: لا يَنامُ أَحَدٌ هُناكَ قَبْلَ الثّالِثَة. = “Soft light” is one window that looks out on a wall. As for the lively neighbourhood, I’ve lived there: nobody sleeps before three.
+مَعَ ذٰلِك، اِذْهَبْ وَانْظُرْ إِلَيْها، لٰكِنِ اذْهَبْ مَساءَ الخَميس، وَافْتَحْ كُلَّ الحَنَفِيّات. لَيْلى = Go and look at it all the same, but go on a Thursday evening, and turn on all the taps. Layla
+? What does “those who love movement” really mean? | There are five floors of stairs | There’s a gym in the building | You have to do sport
+? Why does Layla know about the noise? | She used to live there | She works in one of the cafés | A friend told her
+? What is her advice? | To visit on a Thursday evening | Not to visit at all | To sign quickly
+! Write an honest advert for a place you’ve lived in. Name two faults and one thing that makes up for them.
+= غُرْفَةٌ صَغيرَةٌ في الطّابِقِ الرّابِعِ بِلا مِصْعَد. في الشِّتاءِ تَكونُ بارِدَةً جِدّاً، وَالدُّشُّ في المَطْبَخ. لٰكِنَّكَ في الصَّباحِ تَرى المَدينَةَ كُلَّها، وَالجارَةُ الَّتي تَحْتَكَ تَخْبِزُ الكَعْكَ يَوْمَ الجُمُعَة. إِذا كُنْتَ تُحِبُّ الدَّرَجَ وَالنّاس، فَهٰذِهِ الغُرْفَةُ لَك.
++ Say what kind of place it is | Name two faults | Name one good thing | Say who it would suit
+
+% b2 | رَدُّ البَلَدِيَّة | An official letter that says no very politely | paper | N
+السّادَةُ سُكّانُ شارِعِ الياسَمينِ المُحْتَرَمون، = Dear residents of Jasmine Street,
+تَحِيَّةً طَيِّبَةً وَبَعْد، فَقَدْ تَلَقَّيْنا رِسالَتَكُمُ المُؤَرَّخَةَ في الرّابِعِ مِنْ آذار، وَالَّتي تَطْلُبونَ فيها وَضْعَ مَقْعَدٍ في الشّارِع. نَشْكُرُ لَكُمُ اهْتِمامَكُمْ بِحَيِّكُم. = With kind regards: we have received your letter dated 4 March, in which you request that a bench be placed in the street. We thank you for your interest in your neighbourhood.
+وَبَعْدَ دِراسَةِ طَلَبِكُم، يُؤْسِفُنا أَنْ نُبْلِغَكُمْ بِأَنَّهُ تَتَعَذَّرُ المُوافَقَةُ عَلَيْه، وَذٰلِكَ لِأَنَّ عَرْضَ الرَّصيفِ أَقَلُّ مِنَ الحَدِّ الأَدْنى المَطْلوب. = Having studied your request, we regret to inform you that it cannot be approved, because the width of the pavement is less than the minimum required.
+غَيْرَ أَنَّهُ لا مانِعَ مِنْ أَنْ يَضَعَ أَصْحابُ المَحَلّاتِ كُرْسِيّاً أَمامَ مَحَلّاتِهِم، شَرْطَ إِدْخالِهِ لَيْلاً. = However, there is no objection to shop owners placing a chair in front of their shops, provided it is taken in at night.
+وَتَفَضَّلوا بِقَبولِ فائِقِ الاِحْتِرام. = Please accept our highest respect.
+? What was asked for? | A bench in the street | A wider pavement | A new shop window
+? What is the official reason for refusing? | The pavement is too narrow | There’s no money | The letter came too late
+? What does the letter quietly allow? | A chair in front of a shop | A bench at night | A second request next year
+! Write back to the town hall. Thank them, accept their answer, and announce what the street is going to do instead.
+= السّادَةُ في البَلَدِيَّةِ المُحْتَرَمون، نَشْكُرُكُمْ عَلى رَدِّكُم. نَتَفَهَّمُ أَنَّ الرَّصيفَ أَضْيَقُ مِنْ أَنْ يَتَّسِعَ لِمَقْعَد. لِذٰلِكَ أَخَذْنا بِنَصيحَتِكُم: اِبْتِداءً مِنْ يَوْمِ الأَحَد، سَيَضَعُ أَحَدَ عَشَرَ مَحَلّاً كُرْسِيّاً أَمامَ الباب، وَسَتُدْخَلُ الكَراسي لَيْلاً بِالطَّبْع. وَتَفَضَّلوا بِقَبولِ فائِقِ الاِحْتِرام.
++ Begin and end formally | Thank them for the reply | Show you accept the reason | Say what will happen instead
+
+% b2b | بَريدُ القُرّاء | A letter to the paper about self-service tills | paper | R
+الصُّنْدوقُ رَقْمُ أَرْبَعَة = Till number four
+وُضِعَتْ في المَتْجَرِ القَريبِ مِنّي سِتَّةُ صَناديقَ آلِيَّة. يُقالُ إِنَّها تُوَفِّرُ الوَقْت. وَقَدْ حَسَبْتُه: دَقيقَتانِ أَقَلّ، بِالفِعْل، بِشَرْطِ أَلّا تَشْتَرِيَ الطَّماطِم. = Six automatic tills have been installed in the shop near me. It’s said they save time. I’ve worked it out: two minutes less, indeed, on condition that you don’t buy tomatoes.
+لَسْتُ ضِدَّ التَّقَدُّم. عَمِلْتُ سَنَواتٍ مَعَ آلاتِ الطِّباعَة، وَأَحْبَبْتُها. لٰكِنَّ آلَةَ الطِّباعَةِ لَمْ تَدَّعِ يَوْماً أَنَّها تَقولُ لي «صَباحَ الخَيْر». = I’m not against progress. I worked for years with printing presses, and I loved them. But a printing press never claimed to be saying “good morning” to me.
+كانَتْ أُمُّ خالِدٍ تَعْمَلُ عَلى الصُّنْدوقِ رَقْمِ أَرْبَعَة. كانَتْ تَعْرِفُ أَنَّني أَعيشُ وَحْدي، وَإِذا غِبْتُ ثَلاثَةَ أَيّام، سَأَلَتْ عَنّي الخَبّاز. أَيُّ آلَةٍ تَفْعَلُ ذٰلِك؟ = Umm Khaled used to work at till number four. She knew I live alone, and if I was away for three days, she’d ask the baker about me. What machine does that?
+سَيُقالُ لي إِنَّ الوَقْتَ مِنْ ذَهَب. لِيَكُن. إِذَنْ أَقْتَرِحُ عَلى الإِدارَةِ أَنْ تُعيدَ إِلَيَّ دَقيقَتَيَّ، فَأَنا أَعْرِفُ لِمَنْ أُعْطيهِما. = I’ll be told that time is made of gold. So be it. Then I suggest the management give me back my two minutes, for I know who to give them to.
+? What does the writer admit about the new tills? | They really are a little faster | They never break down | They’re better with vegetables
+? Why does he mention printing presses? | To show he has nothing against machines | To sell one | To explain how they work
+? What did Umm Khaled do that a machine can’t? | She noticed when he was missing | She counted faster | She gave him discounts
+! Answer the letter in the paper. Say where you agree, and give one good argument for the other side.
+= سَيِّدي الكَريم، أَثَّرَتْ فِيَّ رِسالَتُك، وَأَنا أَيْضاً أَشْتاقُ إِلى أُمِّ خالِد. وَمَعَ ذٰلِك، لَيْسَ كُلُّ إِنْسانٍ راغِباً في الكَلامِ بَعْدَ عَشْرِ ساعاتٍ مِنَ العَمَل. وَهٰذِهِ الصَّناديقُ راحَةٌ لِلْخَجولين. فَلِمَ لا نَحْتَفِظُ بِالاِثْنَيْن؟ التَّقَدُّمُ الحَقيقِيُّ أَنْ نَخْتارَ بَيْنَ دَقيقَتَيْنِ وَتَحِيَّة.
++ Say what you agree with | Use “وَمَعَ ذٰلِك” or “غَيْرَ أَنَّ” | Give one argument for the machines | Finish with a proposal
+
+% c1 | رِسالَةُ اسْتِقالَة | A resignation that is really a thank-you | paper | V
+السَّيِّدَةُ المُديرَةُ المُحْتَرَمَة، = Dear Madam,
+أُعْلِمُكِ بِمُوجَبِ هٰذِهِ الرِّسالَةِ بِأَنَّني سَأَتْرُكُ عَمَلي في الثَّلاثينَ مِنْ حَزيران. هٰذِهِ هِيَ الجُمْلَةُ الإِلْزامِيَّة. وَاسْمَحي لي الآنَ بِأَنْ أَكْتُبَ جُمَلاً أُخْرى لا يُلْزِمُني بِها أَحَد. = I hereby inform you that I shall be leaving my job on 30 June. That is the compulsory sentence. And now allow me to write some others that nobody compels me to.
+عِنْدَما وَظَّفْتِني، لَمْ أَكُنْ أَعْرِفُ شَيْئاً عَنْ هٰذِهِ المِهْنَة، وَحَرَصْتُ عَلى أَلّا أُخْبِرَكِ بِذٰلِك. وَقَدْ أَدْرَكْتِهِ قَبْلَ أَنْ أَجْلِس، وَلَمْ تَعْتَرِفي لي بِهِ إِلّا بَعْدَ سَنَوات. = When you hired me I knew nothing about this trade, and I took care not to tell you so. You’d realised it before I sat down, and you only admitted it to me years later.
+لا أَرْحَلُ لِأَنَّ المَكانَ لا يُعْجِبُني، بَلْ لِأَنَّهُ يُعْجِبُني أَكْثَرَ مِمّا يَنْبَغي. فَمِنْ كَثْرَةِ ما عَرَفْتُ الأَجْوِبَة، لَمْ أَعُدْ أَطْرَحُ عَلى نَفْسي أَيَّ سُؤال. = I’m not leaving because I don’t like the place, but because I like it more than I should. From knowing the answers so well, I no longer ask myself any questions.
+أُدَرِّبُ الآنَ مَنْ سَتَحُلُّ مَحَلّي. تَقولُ إِنَّها تَعْرِفُ كُلَّ شَيْء. وَبِالطَّبْعِ لَمْ أَقُلْ شَيْئاً. = I’m now training the woman who’ll take my place. She says she knows everything. And of course I’ve said nothing.
+? Why is the writer leaving? | She has stopped being challenged | She dislikes her boss | She has been asked to go
+? What did the boss know from the start? | That she had no experience | That she would stay for years | That she’d lied about her name
+? What does the last paragraph suggest? | She sees her younger self in the newcomer | The newcomer will be sacked | She regrets leaving
+! Write a formal goodbye that says something true. Keep the official sentence, then add what you’d really want them to know.
+= السَّيِّدُ المُديرُ المُحْتَرَم، أُعْلِمُكَ بِأَنَّ عَقْدي يَنْتَهي في الخامِسَ عَشَرَ مِنْ آذار، كَما اتَّفَقْنا. وَأُضيف، دونَ أَنْ يُلْزِمَني أَحَد، أَنَّني مَدينٌ لِهٰذا الفَريقِ بِأَنَّني تَعَلَّمْتُ كَيْفَ أَطْلُبُ المُساعَدَة. لَمْ يُجْبِرْني أَحَدٌ عَلى ذٰلِك، بَلْ عُرِضَتْ عَلَيَّ كُلَّ صَباحٍ مَعَ القَهْوَة. لا أَدْري إِنْ كُنْتُ سَأَجِدُ مِثْلَ هٰذا في مَكانٍ آخَر، لٰكِنَّني صِرْتُ أَعْرِفُ أَنَّهُ مَوْجود.
++ Include one official sentence | Say what you learnt | Use “لا… بَلْ” or “دونَ أَنْ” | Finish without a cliché
+
+% c1b | نَقْدُ عَرْضٍ لِلدُّمى | A review that can’t quite make up its mind | paper | N
+الذِّئْبُ مَرَّةً أُخْرى = The wolf, again
+كانَ يُمْكِنُ أَنْ يُخْشى الأَسْوَأ: مَسْرَحٌ مِنْ وَرَقٍ مُقَوّى، وَذِئْبٌ قَديم، وَفَنّانَةٌ عادَتْ مِنْ بَراغَ وَمَعَها، كَما يُقال، «رُؤْيَة». بَعْدَ عَشْرِ دَقائِقَ أَرَدْتُ أَنْ أُغادِر. وَبَعْدَ عِشْرينَ ما كُنْتُ لِأَتَخَلّى عَنْ مَقْعَدي لِأَحَد. = One could have feared the worst: a cardboard theatre, an old wolf, and an artist back from Prague with, so it’s said, “a vision”. After ten minutes I wanted to leave. After twenty I wouldn’t have given up my seat to anyone.
+لَيْسَ كُلُّ شَيْءٍ ناجِحاً. فَالموسيقى تُلِحُّ حَيْثُ يَكْفي الصَّمْت، وَكانَ بِالإِمْكانِ الاِسْتِغْناءُ عَنْ راوٍ يَشْرَحُ لَنا ما رَأَيْناهُ لِلتَّوّ. = Not everything works. The music insists where silence would do, and one could have done without a narrator explaining to us what we’ve just seen.
+لٰكِنْ هُناكَ ذٰلِكَ المَشْهَدُ الَّذي يُحاوِلُ فيهِ الذِّئْب، وَحيداً، أَنْ يَتَعَلَّمَ كَيْفَ يَعْتَذِر. يُحاوِلُ سَبْعَ مَرّات. وَحَبَسَتِ القاعَةُ أَنْفاسَها، بِمَنْ فيها مِنَ الأَطْفال. = But there’s that scene in which the wolf, alone, tries to learn how to apologise. He tries seven times. And the hall held its breath, children included.
+تَخْرُجُ وَأَنْتَ تَقولُ إِنَّ العَرْضَ مُتَفاوِت. ثُمَّ تَجِدُ نَفْسَكَ عَلى الدَّرَجِ تُرَدِّدُ كَلِمَةً بِصَوْتٍ خافِت. = You come out saying that the show is uneven. Then you find yourself on the stairs repeating a word under your breath.
+? How did the critic’s feelings change? | From boredom to total attention | From delight to disappointment | They didn’t change
+? What are the weak points? | The music and the narrator | The wolf and the theatre | The length and the price
+? What does the ending imply? | The show has stayed with the critic | The stairs were dangerous | The critic will write a play
+! Review something you’ve seen or read. Praise one thing, criticise one thing, and end on an image instead of a verdict.
+= يَدومُ الفيلْمُ ثَلاثَ ساعات، تَشْعُرُ بِاثْنَتَيْنِ مِنْها. الحِوارُ مُنَمَّقٌ أَكْثَرَ مِمّا يَنْبَغي، حَتّى إِنَّ الجَميعَ يَتَكَلَّمونَ بِصَوْتٍ واحِد. تَبْقى تِلْكَ المَرْأَةُ الَّتي تُطْفِئُ كُلَّ مَساءٍ ضَوْءَ غُرْفَةٍ لَمْ يَعُدْ يَنامُ فيها أَحَد. لا يُشْرَحُ لَنا شَيْء، وَهٰذا أَفْضَل. وَعِنْدَما عُدْتُ إِلى البَيْت، تَرَكْتُ مِصْباحاً مُضاءً، دونَ أَنْ أَدْرِيَ لِمَنْ.
++ Say what one might have feared or hoped | Criticise something specific | Describe one scene | End on an image
+
+% c2 | إِلى مَنْ سَيَسْكُنُ هُنا | Left in a drawer for the next tenant | paper | R
+إِلَيْكَ يا مَنْ سَتَفْتَحُ هٰذا الدُّرْج، = To you who will open this drawer,
+أَجْهَلُ اسْمَك، وَأَنْتَ تَفْضُلُني بِأَنَّكَ تَعْرِفُ كَيْفَ تَنْتَهي هٰذِهِ القِصَّة. فَاسْمَحْ لِرَجُلٍ عَجوزٍ أَنْ يُحَدِّثَكَ كَأَنَّكَ جَلَسْتَ أَمامَه. = I don’t know your name, and you have the advantage over me of knowing how this story ends. So allow an old man to talk to you as if you’d sat down in front of him.
+البَلاطَةُ الثّالِثَةُ قُرْبَ النّافِذَةِ تُصْدِرُ صَوْتاً. لا تُصْلِحْها. كانَتْ أُخْتي تَزْعُمُ أَنَّها الوَحيدَةُ في البَيْتِ الَّتي تُحْسِنُ الحَديث، وَمُنْذُ أَنْ رَحَلَتْ وَأَنا أُوافِقُها الرَّأْي. = The third tile, by the window, makes a sound. Don’t repair it. My sister used to claim it was the only one in the house that was good at conversation, and ever since she went I’ve agreed with her.
+سَيُقالُ لَكَ إِنَّ الشَّقَّةَ مُظْلِمَة. ذٰلِكَ أَنَّهُمْ يَزورونَها ظُهْراً. وَلا بُدَّ أَنْ تَكونَ قَدْ حَزِنْتَ فيها ذاتَ صَباحٍ مِنْ شُباطَ لِتَعْرِفَ ما الَّذي يَأْتي الضَّوْءُ لِيَفْعَلَه. = You’ll be told that the flat is dark. That’s because they visit it at noon. You must have been sad in it one February morning to know what it is the light comes to do.
+لا أَتْرُكُ لَكَ شَيْئاً سِوى كُرْسِيّ. إِنَّهُ أَعْرَج، وَالمَرْءُ يَتَعَوَّد. وَإِنْ طَرَقَ أَحَدٌ البابَ فَافْتَح. في هٰذا الدَّرَجِ لا يَصْعَدُ أَحَدٌ عَبَثاً. = I’m leaving you nothing but a chair. It’s lame, and one gets used to it. And if someone knocks on the door, open it. On these stairs nobody comes up for nothing.
+? Why shouldn’t the tile be repaired? | It’s bound up with the memory of his sister | It would be too expensive | It holds up the floor
+? What does he say about the light? | It shows itself to those who’ve lived there | There isn’t any | It’s best at noon
+? What is his last piece of advice, underneath the words? | To let the neighbours in | To change the lock | To throw out the chair
+! Write to whoever will live in your home after you. Give one practical tip, one memory, and let something remain unsaid.
+= إِلَيْكَ إِذَن. الحَنَفِيَّةُ اليُسْرى تُعْطي الماءَ البارِد، خِلافاً لِكُلِّ مَنْطِق، وَسَتُحِبُّها لِهٰذا السَّبَب. في المَمَرِّ سَتَرى خُطوطاً بِقَلَمِ الرَّصاصِ بِجانِبِ الباب. لَقَدْ طَلَيْتُ كُلَّ ما عَداها. عَدَدُها أَحَدَ عَشَر، وَآخِرُها أَعْلى مِنّي قَليلاً. إِنِ اضْطُرِرْتَ إِلى مَحْوِها فَلَنْ أَلومَك. لٰكِنِ ابْدَأْ مِنَ الأَسْفَل.
++ One practical tip | One memory hidden in an object | A formal but warm tone | Something left unsaid
+
+% c2b | في مَديحِ كَلِمَةٍ واحِدَة | A short essay about a word that can’t be translated | paper | C
+عَنِ «السَّمَر» = On “samar”
+يَسْأَلُني بَعْضُهُمْ كَيْفَ يُقالُ «السَّمَر» في لُغَتِهِم. فَأُجيبُ بِأَنَّهُ لا يُقال، وَإِنَّما يُسْهَرُ عَلَيْه. = Some people ask me how to say “samar” in their language. I answer that it isn’t said, it’s stayed up for.
+تَحْتالُ عَلَيْهِ المَعاجِمُ ما اسْتَطاعَت: «حَديثُ اللَّيْل»، «السَّهَرُ مَعَ الأَصْحاب». وَكَأَنَّكَ تَصِفُ المِلْحَ بِأَنَّهُ أَبْيَض. = The dictionaries get round it as best they can: “night talk”, “staying up with friends”. As though you were describing salt by saying it’s white.
+ما تَعْرِفُهُ الكَلِمَة، وَتَجْهَلُهُ تَرْجَماتُها، أَنَّ الحَديثَ لا يَحْلو إِلّا لِأَنَّ اللَّيْلَ يَنْقُص. فَالمُتْعَةُ وَالفِراقُ فيها مُمْتَزِجانِ امْتِزاجاً لا تَدْري مَعَهُ لِأَيِّهِما سَهِرْت. = What the word knows, and its translations don’t, is that the talk is only sweet because the night is growing shorter. Pleasure and parting are so mixed in it that you can’t tell which of the two you stayed up for.
+كُنْتُ قَدْ بَلَغْتُ هٰذا الحَدَّ مِنَ التَّفْكيرِ حينَ نَظَرَ ساكِنُ السَّطْح، وَهُوَ لَيْسَ مِنْ هُنا، إِلى الأَضْواءِ وَقال: «تَأَخَّرَ الوَقْت»، وَلَمْ يَقُم. فَثَمَّةَ إِذَنْ جُمْلَةٌ تَعْني السَّمَر. إِنَّها عادِيَّةٌ جِدّاً، وَنَقولُها وَنَحْنُ نَصُبُّ كوباً آخَر. = That’s as far as I’d got in my thoughts when the lodger on the roof, who isn’t from here, looked at the lights and said: “It’s late”, and didn’t get up. So there is a sentence that means samar. It’s very ordinary, and we say it while pouring another glass.
+? What does she hold against the dictionaries? | They describe the outside and miss the essence | They contain spelling mistakes | They leave the word out
+? What does the word contain, in her view? | Pleasure and parting at the same time | Only sadness | The joy of returning
+? Which sentence means samar, according to the ending? | “It’s late”, said by someone who stays seated | “Good night”, said at the door | “Welcome”, said on the stairs
+! Choose a word from your own language that Arabic doesn’t have. Explain it with a scene, not a definition.
+= في الإِنْجْليزِيَّةِ كَلِمَةُ «كوزي»، وَتُتَرْجَمُ إِلى «مُريح» لِعَدَمِ وُجودِ ما هُوَ أَفْضَل. غَيْرَ أَنَّ كُرْسِيَّ المَطارِ قَدْ يَكونُ مُريحاً. تَخَيَّلْ بَدَلاً مِنْ ذٰلِكَ أَنَّ المَطَرَ يَنْزِل، وَأَنَّ أَحَداً وَضَعَ لِلتَّوِّ بَطّانِيَّةً عَلى رُكْبَتَيْكَ دونَ أَنْ يَسْأَلَكَ إِنْ كُنْتَ تَشْعُرُ بِالبَرْد. الكَلِمَةُ هُناك، في السُّؤالِ الَّذي لَمْ يُطْرَح. وَما عَداها تَدْفِئَةٌ لا غَيْر.
++ Name the word | Reject a poor translation | Explain it through a scene | Finish with a line that surprises

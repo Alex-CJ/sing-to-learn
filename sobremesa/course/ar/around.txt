@@ -1,0 +1,14 @@
+A1 | المِظَلَّة = umbrella | هِيَ لِلْمَطَر. نَفْتَحُها وَنَمْشي تَحْتَها. = It’s for the rain. We open it and walk under it.
+A1 | المِفْتاح = key | هُوَ صَغيرٌ وَنَفْتَحُ بِهِ الباب. = It’s small and we open the door with it.
+A1 | الفَطور = breakfast | هُوَ أَوَّلُ طَعامٍ في اليَوْم، في الصَّباح. = It’s the first food of the day, in the morning.
+A2 | الوِشاح = scarf | هُوَ شَيْءٌ طَويلٌ نَلْبَسُهُ حَوْلَ الرَّقَبَةِ عِنْدَما يَكونُ الجَوُّ بارِداً. = It’s something long we wear round the neck when it’s cold.
+A2 | الثَّلّاجَة = fridge | هِيَ في المَطْبَخ، وَداخِلُها بارِدٌ جِدّاً. نَضَعُ فيها الحَليب. = It’s in the kitchen, and it’s very cold inside. We put the milk in it.
+A2 | الحَماة = mother-in-law | هِيَ أُمُّ زَوْجِكِ أَوْ أُمُّ زَوْجَتِك. = She’s the mother of your husband or your wife.
+A2 | الصَّرّاف الآلِيّ = cash machine | هُوَ آلَةٌ في الشّارِعِ أَوْ في البَنْك. تَضَعُ فيها البِطاقَةَ فَتُعْطيكَ المال. = It’s a machine in the street or at the bank. You put your card in it and it gives you money.
+B1 | الاِنْتِقال = moving house | هُوَ عِنْدَما تَتْرُكُ بَيْتَكَ إِلى بَيْتٍ آخَر، وَتَحْمِلُ مَعَكَ كُلَّ أَشْيائِك. = It’s when you leave your house for another house and take all your things with you.
+B1 | الإيصال = receipt | هُوَ الوَرَقَةُ الَّتي تَأْخُذُها بَعْدَ أَنْ تَدْفَع. فيها ما اشْتَرَيْتَهُ وَكَمْ كانَ الثَّمَن. = It’s the paper you get after you pay. It says what you bought and how much the price was.
+B1 | المُخالَفَة = fine | هِيَ مالٌ يَجِبُ أَنْ تَدْفَعَهُ لِأَنَّكَ فَعَلْتَ شَيْئاً مَمْنوعاً، مِثْلَ الوُقوفِ في مَكانٍ خَطَأ. = It’s money you have to pay because you did something forbidden, like parking in the wrong place.
+B2 | الغَيْرَة = envy, jealousy | هِيَ ما تَشْعُرُ بِهِ عِنْدَما يَكونُ عِنْدَ شَخْصٍ آخَرَ ما تَتَمَنّاهُ لِنَفْسِك. = It’s what you feel when someone else has what you wish for yourself.
+B2 | المُهْلَة = time allowed, deadline | هِيَ الوَقْتُ الَّذي يُعْطى لَكَ لِتُنْهِيَ شَيْئاً. إِذا انْتَهى قَبْلَ أَنْ تُنْهِيَه، فَعِنْدَكَ مُشْكِلَة. = It’s the time you’re given to finish something. If it ends before you’ve finished, you’ve got a problem.
+B2 | النَّميمَة = gossip | هِيَ كَلامٌ عَنْ شَخْصٍ لَيْسَ حاضِراً، وَلَيْسَ صَحيحاً دائِماً. = It’s talk about someone who isn’t there, and it isn’t always true.
+C1 | الحِقْد = grudge | هُوَ أَنْ تَبْقى غاضِباً مِنْ شَخْصٍ زَمَناً طَويلاً بَعْدَ ما فَعَلَه، حَتّى بَعْدَ أَنْ يَنْساهُ الجَميع. = It’s staying angry with someone for a long time after what they did, even after everyone has forgotten it.

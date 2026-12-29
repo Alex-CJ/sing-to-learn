@@ -1,0 +1,407 @@
+% a1 | لِمَنْ هٰذا الطّائِر؟ | There's a parrot on the stairs | You're on your way up to the roof when something says good morning to you. It's a green parrot. It's sitting on the handrail. Mr Hamdan is coming down with his newspaper.
+@ start
+R: صَباحَ الخَيْر يا أَلِيكْس. هَلْ هٰذا طائِرُك؟ = Good morning, Alex. Is this your bird?
+> لا، هٰذا لَيْسَ طائِري. هَلْ هُوَ لَك؟ = No, this isn't my bird. Is it yours? ~ "Laka" says something is yours. And it's his turn now. -> his
+> هُوَ جَميلٌ جِدّاً! ما اسْمُه؟ = It's very beautiful! What's its name? ~ You skipped the question and went straight to the parrot. He likes that. -> name
+> لا أَعْرِف. هَلْ يَتَكَلَّمُ العَرَبِيَّة؟ = I don't know. Does it speak Arabic? ~ A very good question. Better than you do, as it turns out. -> name
+@ his
+R: لا، أَنا عِنْدي سَمَكَة. سَمَكَةٌ واحِدَةٌ فَقَط. = No, I have a fish. Only one fish.
+R: اُنْظُر، عِنْدَهُ وَرَقَةٌ صَغيرَة. = Look, it has a little piece of paper.
+> ماذا في الوَرَقَة؟ = What's on the paper? ~ "Mādhā" asks what. You'll use it every day. -> note
+> أَوَّلاً، بَعْضُ الخُبْزِ لَه! = First, some bread for it! ~ "Awwalan" puts things in order. Hunger first. -> bread
+@ name
+R: هُناكَ اسْمٌ هُنا: «سُكَّر». = There's a name here: "Sugar".
+> أَهْلاً يا سُكَّر! هَلْ أَنْتَ جائِع؟ = Hello, Sugar! Are you hungry? ~ "Yā" goes before anyone you call, feathers or not. -> bread
+> سُكَّر؟ هٰذا اسْمٌ جَميل! وَهَلْ هُناكَ رَقْم؟ = Sugar? That's a nice name! And is there a number? ~ "Hal hunāka" asks if something exists. The practical way. -> note
+@ bread
+R: هُوَ يَأْكُلُ جَيِّداً. هُوَ يُحِبُّكَ كَثيراً. = It's eating well. It likes you a lot.
+> وَأَنا أُحِبُّهُ أَيْضاً. هَلْ يَنامُ في غُرْفَتي؟ = I like it too. Can it sleep in my room? ~ "Ayḍan" means "too". You've decided something. -> stay
+> نَعَم، لٰكِنَّهُ لَيْسَ لي. ماذا نَفْعَل؟ = Yes, but it isn't mine. What do we do? ~ "Lī" is "mine" in two letters. -> note
+@ note
+R: «أَنا أَسْكُنُ مَعَ زَيْنَة، في الطّابِقِ الأَوَّل». = "I live with Zayna, on the first floor."
+> في الطّابِقِ الأَوَّل؟ هٰذا قَريب! هَيّا! = On the first floor? That's near! Let's go! ~ "Hayyā": come on, let's go. One word and everyone moves. -> door
+> ثَلاثَةُ طَوابِق! أَحْسَنْتَ يا سُكَّر! = Three floors! Well done, Sugar! ~ "Aḥsanta" is what teachers say. The parrot has heard it before. -> door
+@ door
+Y(زَيْنَة): سُكَّر! أَيْنَ كان؟ = Sugar! Where was he?
+> كانَ عَلى الدَّرَج. هُوَ بِخَيْر. = He was on the stairs. He's fine. ~ Where, and how he is. Everything a five-year-old needs to know. -> !home
+> كانَ مَعَ الأُسْتاذِ حَمْدان. هُما صَديقان. = He was with Mr Hamdan. They're friends. ~ Arabic has a special form for exactly two. You used it twice. -> !visit
+@ stay
+R: سَلْمى تَقول: لا حَيَواناتِ في البَيْت… = Salma says: no animals in the house…
+> لَيْلَةٌ واحِدَةٌ فَقَط، مِنْ فَضْلِك! = Just one night, please! ~ "Wāḥida faqaṭ" makes the favour small. -> !night
+> حَسَناً. الآنَ نَقْرَأُ الوَرَقَة. = All right. Now let's read the paper. ~ "Ḥasanan" shows you've listened and changed your mind. -> note
+! home | Home before lunch | Zayna gives you a drawing: you, the stairs and a green dot. It's on your wall now.
+! visit | A friend on the second floor | From now on Sugar visits Mr Hamdan every Friday. He has learned to say "take your time".
+! night | One night only | In the morning a voice from the kitchen says "coffee, coffee". Salma thinks it's you.
+
+% a1b | هٰذِهِ لَيْسَتْ قَهْوَتي | The waiter brings the wrong thing | Friday morning outside a café. You ordered a coffee. The waiter puts down a gigantic plate of kunafa with three little flags in it and smiles.
+@ start
+X(النّادِل): تَفَضَّل! كُنافَة! صِحَّة! = Here you are! Kunafa! Enjoy!
+> عَفْواً، أُريدُ قَهْوَة، مِنْ فَضْلِك. = Excuse me, I'd like a coffee, please. ~ Politely get his attention, then say what you want. -> coffee
+> كُنافَة؟ ماذا فيها؟ = Kunafa? What's in it? ~ "Mādhā fīhā": what's in it. Curiosity wins. -> inside
+> شُكْراً! لِمَنْ هٰذِهِ؟ = Thank you! Who's this for? ~ "Li-man" helps him find his own mistake. -> whose
+@ coffee
+X(النّادِل): آه، آسِف! قَهْوَة. وَالكُنافَة؟ = Oh, sorry! A coffee. And the kunafa?
+> لا أَعْرِف. هَلْ هِيَ لِلسَّيِّدَةِ هُناك؟ = I don't know. Is it for the lady over there? ~ "Hunāk": over there. You looked around for him. -> lady
+> لا مُشْكِلَة. أُريدُ الاِثْنَيْن! = No problem. I want both! ~ "Al-ithnayn": the two of them. A courageous sentence at ten in the morning. -> both
+@ inside
+X(النّادِل): جُبْنٌ وَسُكَّرٌ وَ… ماءُ الوَرْد. = Cheese, sugar and… rose water.
+> جُبْنٌ وَسُكَّر؟ أُريدُ أَنْ أُجَرِّب! = Cheese and sugar? I want to try! ~ "Urīdu an" plus a verb opens every kitchen. -> taste
+> لا، شُكْراً. قَهْوَةٌ فَقَط، مِنْ فَضْلِك. = No, thank you. Just a coffee, please. ~ "Faqaṭ" keeps a no small and friendly. -> coffee
+@ whose
+Y(سَيِّدَة): عَفْواً! هٰذِهِ كُنافَتي! = Excuse me! That's my kunafa!
+> آسِفٌ يا سَيِّدَتي! تَفَضَّلي. = Sorry, madam! Here you are. ~ To a woman it's "tafaḍḍalī". The one ending that makes everyone smile. -> lady
+> هِيَ جَميلَةٌ جِدّاً. هَلْ هِيَ لَذيذَة؟ = It's very beautiful. Is it delicious? ~ A compliment to a dessert. She's delighted. -> lady
+@ lady
+Y(سَيِّدَة): هَلْ أَنْتَ وَحْدَك؟ هُنا كُرْسِيّ. = Are you on your own? There's a chair here.
+> شُكْراً جَزيلاً! اِسْمي أَلِيكْس. = Thank you very much! My name's Alex. ~ Thank her, say your name, sit down. That's all there is to it. -> !table
+> شُكْراً، لٰكِنْ عِنْدي كِتاب. نَهارُكِ سَعيد! = Thank you, but I have a book. Have a nice day! ~ Thanks, "lākin", and a wish. A perfect little no. -> !wave
+@ both
+X(النّادِل): الاِثْنَيْن؟ لٰكِنَّها كَبيرَةٌ جِدّاً! = Both? But it's very big!
+> نَعَم، أَنا جائِعٌ جِدّاً! = Yes, I'm very hungry! ~ Short, true, final. He goes to fetch a bigger fork. -> !full
+> لا مُشْكِلَة. اليَوْمَ الجُمُعَة! = No problem. It's Friday! ~ Here that's a complete argument. -> taste
+@ taste
+X(النّادِل): كَيْفَ هِيَ؟ لَذيذَة؟ = How is it? Delicious?
+> لَذيذَةٌ جِدّاً! وَغَريبَةٌ قَليلاً. = Very delicious! And a little strange. ~ An honest answer in four words. He laughs. -> !chef
+> كَأْسُ ماء، مِنْ فَضْلِك! = A glass of water, please! ~ Short, clear, urgent. -> !full
+! table | A place at the table | Her name is Suad and she comes every Friday. Now you do too.
+! wave | Until next Friday | She waves a fork at you when you leave. The waiter says the coffee is on her.
+! full | All three flags | You finish it. You climb the hill very, very slowly.
+! chef | The secret of the kunafa | The waiter fetches the cook. You understand three words: "butter", "my mother" and "never".
+
+% a2 | طَرْدُ الجيران | A parcel that hums | The bell rings. A courier with a motorbike helmet and eleven more parcels is holding a box. The box is humming.
+@ start
+X(ساعي البَريد): مَرْحَباً. أَلِيكْس؟ وَقِّعْ هُنا، مِنْ فَضْلِك. = Hello. Alex? Sign here, please.
+> نَعَم، أَنا أَلِيكْس، لٰكِنَّني لَمْ أَطْلُبْ شَيْئاً. = Yes, I'm Alex, but I didn't order anything. ~ Yes to one thing, no to the other. "Lam" pushes the verb into the past. -> nothing
+> لَحْظَة. لِماذا يَخْرُجُ مِنْهُ صَوْت؟ = One moment. Why is a sound coming out of it? ~ You don't sign for a box that hums. Sensible. -> noise
+> حَسَناً. أَيْنَ أُوَقِّع؟ = All right. Where do I sign? ~ Quick and friendly. And now it's your box. -> signed
+@ nothing
+X(ساعي البَريد): مَكْتوبٌ هُنا: «أَلِيكْس، الطّابِقُ الرّابِع». وَأَنا مُتَأَخِّرٌ جِدّاً. = It says here: "Alex, fourth floor". And I'm very late.
+> هَلْ يُمْكِنُني أَنْ أَرى العُنْوان، مِنْ فَضْلِك؟ = Can I see the address, please? ~ A polite "hal yumkinunī" slows everyone down. -> label
+> أَفْهَمُك، لٰكِنَّني لا أَسْتَطيعُ أَنْ آخُذَه. = I understand you, but I can't take it. ~ "Afhamuka, lākinnanī" keeps a no soft. -> stuck
+@ noise
+X(ساعي البَريد): آه، هٰذا. إِنَّهُ يُغَنّي مُنْذُ الصَّباح. أَظُنُّ أَنَّ فيهِ نَحْلاً. = Ah, that. It's been singing since this morning. I think there are bees in it.
+> نَحْل؟! يَجِبُ أَنْ نَقْرَأَ العُنْوان. = Bees?! We must read the address. ~ "Yajibu an" plus a verb: calm in three syllables. -> label
+> المَطْعَمُ عِنْدَهُ نَحْلٌ عَلى السَّطْح! = The restaurant has bees on its roof! ~ You remembered. That solves half of it. -> yusuf
+@ label
+X(ساعي البَريد): لِنَرَ… «يوسُف، رَقْمُ أَرْبَعَة». رَقْمُ أَرْبَعَة! لا الطّابِقُ الرّابِع! = Let's see… "Yusuf, number four". Number four! Not the fourth floor!
+> هٰذا هُوَ البابُ المُجاوِر. سَأَنْزِلُ مَعَك. = That's the door next to ours. I'll come down with you. ~ "Sa-" and a verb: the future in one syllable. -> yusuf
+> لا بَأْس، هٰذا يَحْدُثُ لِلْجَميع. = Never mind, it happens to everyone. ~ Worth more to him than a tip. -> !coffee
+@ stuck
+X(ساعي البَريد): إِذا أَعَدْتُه، فَسَيَموتُ النَّحْلُ مِنَ البَرْد. = If I take it back, the bees will die of cold.
+> إِذَنْ سَنَجِدُ صاحِبَه. هَلْ أَرى العُنْوان؟ = Then we'll find its owner. May I see the address? ~ From "I can't" to "we". Well turned. -> label
+> أَعْطِني إِيّاه. سَأَسْأَلُ الجيران. = Give it to me. I'll ask the neighbours. ~ Generous. You're now responsible for four thousand bees. -> signed
+@ signed
+C: أَلِيكْس… لِماذا يُغَنّي صُنْدوقٌ في مَطْبَخي؟ = Alex… why is a box singing in my kitchen?
+> كانَ لِشَخْصٍ آخَر. هَلْ تُساعِدينَني؟ = It was for someone else. Will you help me? ~ Nobody's to blame, and you're asking for help. -> yusuf
+> هٰذِهِ قِصَّةٌ طَويلَة. هَلْ بَقِيَتْ قَهْوَة؟ = It's a long story. Is there any coffee left? ~ Salma always has coffee for long stories. -> !radio
+@ yusuf
+M: نَحْلي! أَنْتَظِرُهُ مُنْذُ عَشَرَةِ أَيّام! = My bees! I've been waiting for them for ten days!
+> صَعِدَ إِلى الطّابِقِ الرّابِع. كانَتْ رِحْلَةً جَيِّدَة. = They went up to the fourth floor. It was a good trip. ~ "Al-naḥl" counts as one, however many there are. -> !honey
+> هَلْ تَحْتاجُ إِلى مُساعَدَة؟ = Do you need help? ~ Four words that cost you the whole afternoon. -> !suit
+! coffee | Two sugars | He puts down the box, breathes out for the first time today and asks if there's any coffee. His motorbike gets a parking ticket. He says it was worth it.
+! radio | Live from the kitchen | Salma puts a microphone next to the box. Six listeners call to ask who the choir is.
+! honey | First jar | In August there's a jar outside your door. The label says: "Thyme, fourth floor".
+! suit | In a white suit | You look like an astronaut. You get stung once, on the nose. Yusuf takes a photo. It's hanging in the restaurant.
+
+% a2b | المَحَطَّةُ الأَخيرَة | You fell asleep on the bus | You wake up. The bus is empty, it's getting dark, and outside there are sheep. The driver is looking at you in the mirror.
+@ start
+X(السّائِق): وَصَلْنا إِلى المَحَطَّةِ الأَخيرَة. إِلى أَيْنَ كُنْتَ ذاهِباً؟ = We've reached the last stop. Where were you going?
+> لَقَدْ نِمْت! كُنْتُ ذاهِباً إِلى جَبَلِ اللُّوَيْبِدَة. = I fell asleep! I was going to Jabal al-Lweibdeh. ~ "Nimtu" is the accident, "kuntu dhāhiban" the plan that failed. -> asleep
+> أَيْنَ نَحْنُ الآن؟ لا أَعْرِفُ هٰذا المَكان. = Where are we now? I don't know this place. ~ Calm and clear. -> where
+> إِلى المَحَطَّةِ الأَخيرَة. = To the last stop. ~ A small lie to save your pride. He knows. -> lie
+@ asleep
+X(السّائِق): يا إِلٰهي. هٰذا بَعيد، أَرْبَعونَ دَقيقَةً في الاِتِّجاهِ الآخَر. = Oh dear. That's far, forty minutes in the other direction.
+> أَرْبَعونَ دَقيقَة! هَلْ هُناكَ حافِلَةٌ أُخْرى؟ = Forty minutes! Is there another bus? ~ Repeat the shocking bit, then ask the useful thing. -> back
+> آه! لِماذا لَمْ توقِظْني؟ = Oh! Why didn't you wake me? ~ Honest. He's a little hurt, and he has an answer. -> wake
+@ where
+X(السّائِق): في قَرْيَةٍ صَغيرَة. فيها مَسْجِدٌ وَمَخْبَزٌ وَخِرافٌ كَثيرَة. = In a small village. It has a mosque, a bakery and a lot of sheep.
+> ما أَجْمَلَها! سَأَمْشي قَليلاً. = How pretty it is! I'll walk a little. ~ "Mā ajmala" is how you admire things. You've turned a mistake into an outing. -> walk
+> وَكَيْفَ أَعودُ إِلى عَمّان؟ = And how do I get back to Amman? ~ "Kayfa aʿūdu ilā" is the sentence that gets you home. -> back
+@ lie
+X(السّائِق): حَقّاً؟ وَمَنْ سَتَزور؟ الخِراف؟ = Really? And who are you going to visit? The sheep?
+> نَعَم. عِنْدي مَوْعِدٌ مَعَ الخَروفِ الأَسْوَد. = Yes. I have an appointment with the black sheep. ~ He laughs so hard he has to stop the engine. -> walk
+> في الحَقيقَة، نِمْت. كُنْتُ ذاهِباً إِلى اللُّوَيْبِدَة. = Actually, I fell asleep. I was going to Lweibdeh. ~ "Fī al-ḥaqīqa" and all is forgiven. -> asleep
+@ wake
+X(السّائِق): كُنْتَ نائِماً مِثْلَ طِفْل. لَمْ أُرِدْ أَنْ أوقِظَك. = You were sleeping like a child. I didn't want to wake you.
+> هٰذا لُطْفٌ مِنْك. عَمِلْتُ كَثيراً هٰذا الأُسْبوع. = That's kind of you. I've worked a lot this week. ~ You explained without arguing. You're friends now. -> back
+> مَعَكَ حَقّ. نِمْتُ جَيِّداً جِدّاً! = You're right. I slept very well! ~ "Maʿaka ḥaqq": you have right with you. Nobody can be angry after that. -> back
+@ back
+X(السّائِق): سَأَعودُ بَعْدَ خَمْسٍ وَعِشْرينَ دَقيقَة. اِنْتَظِرْ مَعي. = I go back in twenty-five minutes. Wait with me.
+> بِكُلِّ سُرور. هَلْ تُريدُ قَهْوَة؟ = With pleasure. Do you want a coffee? ~ "Bi-kulli surūr": with every pleasure. And you give something back. -> !front
+> شُكْراً! سَأَرى القَرْيَةَ ثُمَّ أَعود. = Thank you! I'll see the village and then come back. ~ A thank you and a plan. -> walk
+@ walk
+Y(الخَبّازَة): هَلْ أَنْتَ ضائِعٌ أَمْ جائِع؟ = Are you lost or hungry?
+> الاِثْنان! ماذا عِنْدَكِ اليَوْم؟ = Both! What do you have today? ~ An honest answer and a question she's been waiting for all day. -> !bread
+> ضائِعٌ قَليلاً. هَلْ تَسْكُنينَ هُنا مُنْذُ زَمَن؟ = A little lost. Have you lived here long? ~ "Mundhu zaman" starts a story. It's a long one. -> !story
+! front | The seat behind the driver | He drives, you talk. He tells you the name of every village until Amman begins. This time you don't sleep for a second.
+! bread | Eleven loaves | You taste eleven kinds. You buy three. On the bus everyone wants to sit next to you.
+! story | Since 1971 | She tells you about the winter with two metres of snow and the postman who came on a donkey. She married him. You miss two more buses.
+
+% b1 | حَفْلَتانِ في لَيْلَةٍ واحِدَة | You've said yes to two people for the same evening | You promised Layla you'd come to her birthday on Thursday. An hour ago you also told Yusuf you'd help him with his first big order. Layla is calling.
+@ start
+V: مَرْحَباً! حَجَزْتُ لَكَ الكُرْسِيَّ بِجانِبي يَوْمَ الخَميس. مَتى سَتَصِل؟ = Hi! I've saved you the chair next to me on Thursday. When will you arrive?
+> لَيْلى، يَجِبُ أَنْ أَقولَ لَكِ شَيْئاً. أَنا خَجْلانُ مِنْ نَفْسي. = Layla, I have to tell you something. I'm ashamed of myself. ~ The worst is behind you. She already knows it's something. -> honest
+> مَتى تَبْدَأُ الحَفْلَة؟ لَقَدْ نَسيت. = When does the party start? I've forgotten. ~ You bought ten seconds. -> stall
+> في الثّامِنَة. لٰكِنَّني قَدْ أُغادِرُ مُبَكِّراً. = At eight. But I may leave early. ~ "Qad" before a present verb means "may". It's hiding a lot here. -> early
+@ honest
+V: يا إِلٰهي. ماذا فَعَلْت؟ = Oh dear. What have you done?
+> وَعَدْتُ يوسُفَ بِأَنْ أُساعِدَهُ في اللَّيْلَةِ نَفْسِها. نَسيتُ تَماماً. = I promised Yusuf I'd help him the same evening. I completely forgot. ~ The fact first, no story around it. -> hurt
+> قُلْتُ نَعَم لِيوسُفَ أَيْضاً. لا أَعْرِفُ كَيْفَ أَقولُ لا، هٰذا مَرَض. = I said yes to Yusuf too. I don't know how to say no, it's an illness. ~ Funny and true. The fact comes first, so the joke isn't hiding anything. -> joke
+@ stall
+V: في الثّامِنَة. لِماذا صَوْتُكَ غَريب؟ = At eight. Why does your voice sound strange?
+> لِأَنَّني وَعَدْتُ يوسُفَ في المَساءِ نَفْسِه. أَنا آسِف. = Because I promised Yusuf the same evening. I'm sorry. ~ Ten seconds late, but it's out. -> hurt
+> صَوْتي؟ لا شَيْء، أَنا مُتْعَبٌ قَليلاً. = My voice? It's nothing, I'm a little tired. ~ It would have worked with anyone but a doctor. -> caught
+@ early
+V: مُبَكِّراً؟ إِنَّهُ عيدُ ميلادي! ماذا عِنْدَكَ بَعْدَ ذٰلِك؟ = Early? It's my birthday! What have you got afterwards?
+> وَعَدْتُ يوسُفَ بِالمُساعَدَة. كانَ يَجِبُ أَنْ أَقولَ لَكِ فَوْراً. = I promised Yusuf help. I should have told you at once. ~ "Kāna yajibu an": I should have. The grown-up sentence. -> hurt
+> لا شَيْءَ مُهِمّاً. مُجَرَّدُ عَمَلٍ صَغير. = Nothing important. Just a small job. ~ Three hundred stuffed vine leaves are not a small job. -> caught
+@ caught
+V: كَتَبَ لي يوسُفُ الآنَ أَنَّكَ سَتَلُفُّ مَعَهُ ثَلاثَمِئَةِ وَرَقَةِ عِنَب. = Yusuf has just written to me that you'll be rolling three hundred vine leaves with him.
+> كَذَبْتُ عَلَيْك، وَكانَ ذٰلِكَ غَباءً. أَنا آسِف. = I lied to you, and it was stupid. I'm sorry. ~ No "but" behind it. That's why it works. -> hurt
+> كُنْتُ خائِفاً أَنْ تَحْزَني. = I was afraid you'd be sad. ~ An explanation, not an excuse. She hears the difference. -> choose
+@ joke
+V: هاها! مَرَضٌ خَطير. لٰكِنَّني كُنْتُ أُفَضِّلُ أَنْ أَعْرِفَ مِنْ قَبْل. = Ha! A serious one. But I'd have preferred to know before.
+> مَعَكِ حَقّ. هَلْ أَتَّصِلُ بِيوسُفَ وَأَعْتَذِرُ لَه؟ = You're right. Shall I call Yusuf and apologise to him? ~ You offer something, and you leave the choice to her. -> choose
+> وَإِذا جِئْتُ إِلَيْكِ بَعْدَ أَنْ نَنْتَهي؟ = And if I come to you after we finish? ~ "Wa-idhā" and a verb: the gentlest way to suggest. -> plan
+@ hurt
+V: بِصَراحَة، هٰذا يُحْزِنُني قَليلاً. = Honestly, this makes me a little sad.
+> أَفْهَم. لَوْ كُنْتُ مَكانَكِ لَشَعَرْتُ بِالشَّيْءِ نَفْسِه. = I understand. If I were in your place, I'd feel the same thing. ~ "Law kuntu makānaki": the sentence that puts you on her side. -> choose
+> أُريدُ أَنْ أُصْلِحَ ذٰلِك. ما رَأْيُكِ في فَطورٍ يَوْمَ الجُمُعَة؟ = I want to put it right. What do you think of breakfast on Friday? ~ Sorry with a day and a meal attached. -> !breakfast
+@ choose
+V: لا أُريدُ أَنْ تَتْرُكَ يوسُف. هٰذا أَوَّلُ طَلَبٍ كَبيرٍ لَه. = I don't want you to leave Yusuf in the lurch. It's his first big order.
+> إِذَنْ سَأَجيءُ بَعْدَ مُنْتَصَفِ اللَّيْل، وَمَعي وَرَقُ العِنَب. = Then I'll come after midnight, with vine leaves. ~ A late guest with a pot is never too late. -> !midnight
+> أَنْتِ أَكْرَمُ مِنّي. سَأُعِدُّ لَكِ الفَطورَ يَوْمَ الجُمُعَة. = You're more generous than I am. I'll make you breakfast on Friday. ~ "Akramu minnī": more generous than me. Praise and a promise. -> !breakfast
+@ plan
+V: لَحْظَة. يوسُفُ يَحْتاجُ إِلى أَيْدٍ، أَلَيْسَ كَذٰلِك؟ وَأَنا عِنْدي خَمْسَةَ عَشَرَ ضَيْفاً. = Wait. Yusuf needs hands, doesn't he? And I have fifteen guests.
+> هَلْ تَقْصِدينَ أَنْ نَحْتَفِلَ في المَطْعَم؟ = Do you mean we celebrate in the restaurant? ~ You said the idea out loud, and now it's a plan. -> !both
+> هٰذا كَثير. الأَفْضَلُ أَنْ أَجيءَ إِلَيْكِ بَعْدَ العَمَل. = That's too much. It's better if I come to you after work. ~ Modest, clear, and she gets her guests to herself. -> !midnight
+! breakfast | Friday, ten o'clock | Eggs, thyme, two pots of tea and no phones. She says it was better than the party and that you missed a dreadful karaoke.
+! midnight | Ten past twelve | You arrive with a pot in your arms. She's wearing a paper crown. You eat on the steps outside her door.
+! both | Fifteen pairs of hands | The order is finished by eleven. Half the vine leaves are crooked, and the customer writes that they've never seen any so cheerful.
+
+% b1b | سِرُّ يوسُف | You heard something you weren't meant to hear | You came down at night for a glass of water. There's light in the restaurant and Yusuf is on the phone: "No, I haven't told my mother yet. I'll tell her this week." He turns round and sees you.
+@ start
+M: أَلِيكْس… مُنْذُ مَتى وَأَنْتَ هُنا؟ = Alex… how long have you been here?
+> مُنْذُ «لَمْ أُخْبِرْ أُمّي بَعْد». آسِف، لَمْ أَقْصِدْ أَنْ أَسْمَع. = Since "I haven't told my mother yet". Sorry, I didn't mean to hear. ~ You say what you heard. Now he can decide. -> heard
+> وَصَلْتُ الآن. هَلْ كُلُّ شَيْءٍ بِخَيْر؟ = I've just arrived. Is everything all right? ~ A small door, left open. -> open
+> لَمْ أَسْمَعْ شَيْئاً، أُقْسِم! = I didn't hear anything, I swear! ~ Nobody who heard nothing says that. -> swear
+@ heard
+M: عَرَضوا عَلَيَّ عَمَلاً عَلى سَفينَة. طَبّاخٌ لِسِتَّةِ أَشْهُر. أُسافِرُ في كانونَ الثّاني. = I've been offered a job on a ship. Cook for six months. I leave in January.
+> عَلى سَفينَة! وَبِماذا تَشْعُر؟ = On a ship! And how do you feel? ~ You didn't ask when or how much. You asked about him. -> feel
+> وَلِماذا لَمْ تُخْبِرْها؟ = And why haven't you told her? ~ Straight to the sore spot, without a judgement. -> fear
+@ open
+M: تَقْريباً. هَلْ أَقولُ لَكَ شَيْئاً؟ لٰكِنْ لا تُخْبِرْ أَحَداً. = Almost. Shall I tell you something? But don't tell anyone.
+> بِالتَّأْكيد. يَبْقى بَيْنَنا. = Of course. It stays between us. ~ "Yabqā baynanā": two words that hold a door shut. -> heard
+> إِلّا إِذا كُنْتَ في خَطَر. تَكَلَّم. = Unless you're in danger. Go on. ~ An honest promise, with its edge showing. He respects that. -> heard
+@ swear
+M: أَلِيكْس. وَجْهُكَ أَحْمَرُ مِثْلُ الطَّماطِم. = Alex. Your face is as red as a tomato.
+> حَسَناً. سَمِعْتُ شَيْئاً عَنْ أُمِّك. = All right. I heard something about your mother. ~ Caught, and quick to say so. -> heard
+> إِنَّهُ الفُلْفُل. أَكَلْتُ مِنْ قِدْرِك. = It's the pepper. I ate from your pot. ~ He laughs. Then he sits down, and it comes by itself. -> open
+@ feel
+M: سَعيد. وَفي الوَقْتِ نَفْسِهِ أَشْعُرُ كَأَنَّني أَتْرُكُ الجَميع. = Happy. And at the same time I feel as if I'm leaving everyone.
+> يُمْكِنُ أَنْ يَكونَ الاِثْنانِ صَحيحَيْن. = Both can be true. ~ You didn't talk him out of anything. -> fear
+> السَّفينَةُ تَعود. هٰذا أَفْضَلُ ما في السُّفُن. = The ship comes back. That's the best thing about ships. ~ A sentence he'll repeat to himself in January. -> mother
+@ fear
+M: أَخافُ أَنْ تَقولَ «مَبْروكٌ يا بُنَيّ»، ثُمَّ أَسْمَعَها تَبْكي. = I'm afraid she'll say "congratulations, son", and then I'll hear her crying.
+> رُبَّما تَبْكي. وَهٰذا لا يَعْني أَنَّكَ مُخْطِئ. = She may cry. And that doesn't mean you're wrong. ~ The bravest sentence tonight, and it was yours. -> mother
+> قُلْها لَها في المَطْبَخ، وَأَيْديكُما مَشْغولَة. = Tell her in the kitchen, while your hands are busy. ~ Hard things are easier over onions. -> !bread
+@ mother
+M: وَلِمَ لا تُخْبِرُها أَنْت؟ أَنْتَ تَجِدُ الكَلِماتِ دائِماً. = Why don't you tell her? You always find the words.
+> لا، يَجِبُ أَنْ تَسْمَعَها مِنْك. لٰكِنَّني سَأَكونُ مَعَك. = No, she must hear it from you. But I'll be with you. ~ No to the task, yes to him. -> !together
+> الكَلِماتُ عِنْدَك. قُلْتَها لي قَبْلَ قَليل. = You have the words. You said them to me just now. ~ He had. He only needed to be told. -> !morning
+! morning | Six in the morning | He tells her before the first customers, alone, by the stove. When you come down there are two cups on the counter and nobody's talking. It's a good silence.
+! together | The three of you | You don't say a word. You only hold the tray. Later she says you were a great help, and she means it.
+! bread | Her own recipe | He cooks his grandmother's lentil soup without a word. She tastes it and asks: "When do you leave?"
+
+% b2 | عودُ الطّابِقِ الثّالِث | The boy downstairs is learning the oud. At night | Eleven at night. The same eight bars for the ninth time. You get up at six. You go down in your socks and knock. His father opens.
+@ start
+X(الأَب): نَعَم؟ إِذا كانَ الأَمْرُ عَنِ الماء، فَقَدْ جاءَ السَّبّاك. = Yes? If it's about the water, the plumber has been.
+> مَساءَ الخَيْر. لا، بَلْ عَنِ العود. أَنا أَسْكُنُ فَوْقَكُم. = Good evening. No, it's about the oud. I live above you. ~ Greeting, subject, who you are. Three facts, no temperature. -> music
+> اِبْنُكَ يَعْزِفُ جَيِّداً. وَلِهٰذا السَّبَبِ لا أَسْتَطيعُ أَنْ أَنام. = Your son plays well. And that's the very reason I can't sleep. ~ A compliment with a sting so small he almost misses it. -> praise
+> هَلْ تَعْرِفُ كَمِ السّاعَة؟ = Do you know what time it is? ~ It isn't really a question. He notices. -> clash
+@ music
+X(الأَب): هَلْ يُزْعِجُكَ ذٰلِك؟ لَمْ يَشْتَكِ أَحَدٌ مِنْ قَبْل. = Does it bother you? Nobody has complained before.
+> بَعْدَ العاشِرَة، نَعَم. قَبْلَها أَسْتَمْتِعُ بِه. = After ten, yes. Before that I enjoy it. ~ A line drawn exactly where you need it, and nowhere else. -> deal
+> رُبَّما لَمْ يَجْرُؤْ أَحَدٌ عَلى أَنْ يَقولَ لَكَ ذٰلِك. = Perhaps nobody dared to tell you. ~ True, and he has to swallow it. -> exam
+@ praise
+X(الأَب): شُكْراً. عِنْدَهُ امْتِحانٌ يَوْمَ الخَميس، وَأَنا أَعودُ مُتَأَخِّراً. = Thank you. He has an exam on Thursday, and I come home late.
+> آه، لَمْ أَكُنْ أَعْرِف. ماذا يَعْزِفُ في الاِمْتِحان؟ = Oh, I didn't know. What's he playing for the exam? ~ You came to complain and you're asking about music. -> exam
+> إِذَنْ نَبْحَثُ عَنْ حَلٍّ حَتّى يَوْمِ الخَميس. = Then let's look for a solution until Thursday. ~ A problem with an end date is half the size. -> deal
+@ clash
+X(الأَب): اِسْمَع، أَنا في بَيْتي وَأَفْعَلُ ما أَشاء. = Look, I'm in my own home and I do as I like.
+> أَنْتَ مُحِقّ، بَدَأْتُ بِدايَةً سَيِّئَة. أَنا فَقَطْ مُتْعَب. = You're right, I started badly. I'm just tired. ~ Stepping back one step costs nothing and saves the evening. -> music
+> وَأَنا في بَيْتي أَيْضاً، وَأُريدُ أَنْ أَنام. = I'm in my own home too, and I want to sleep. ~ Fair. And now you're both right, which is the worst case. -> rules
+@ rules
+X(الأَب): هَلْ تُهَدِّدُني بِقَوانينِ البِنايَة؟ = Are you threatening me with the rules of the building?
+> القَوانينُ واضِحَة: بَعْدَ العاشِرَةِ هُدوء. = The rules are clear: quiet after ten. ~ Correct, and as warm as a doorbell. -> !cold
+> لا. لَوْ أَرَدْتُ ذٰلِكَ لَما جِئْتُ بِجَوارِبي. = No. If I'd wanted that, I wouldn't have come in my socks. ~ He looks down. You look down. Something gives. -> deal
+@ exam
+X(الأَب): يَتَدَرَّبُ عَلى هٰذِهِ المَقْطوعَةِ مُنْذُ سَنَة، وَيُخْطِئُ دائِماً في المَكانِ نَفْسِه. = He's been practising this piece for a year, and he always goes wrong at the same place.
+> في الجُمْلَةِ السّادِسَة. أَعْرِفُها عَنْ ظَهْرِ قَلْبٍ الآن. = In the sixth phrase. I know it by heart now. ~ You've been listening more than you wanted to. -> friend
+> رُبَّما يَحْتاجُ إِلى مَكانٍ آخَرَ لِيَتَدَرَّب. = Perhaps he needs another place to practise. ~ You've moved the problem out of the building. -> deal
+@ deal
+X(الأَب): وَماذا تَقْتَرِح؟ لا يُمْكِنُهُ أَنْ يَتَوَقَّفَ قَبْلَ الاِمْتِحانِ بِثَلاثَةِ أَيّام. = And what do you suggest? He can't stop three days before the exam.
+> حَتّى العاشِرَة، وَبَعْدَها يَضَعُ قِطْعَةَ قُماشٍ تَحْتَ الأَوْتار. = Until ten, and after that he puts a piece of cloth under the strings. ~ Specific beats fair. Both is best. -> !mute
+> سَأَسْأَلُ سَلْمى إِنْ كانَ يُمْكِنُهُ أَنْ يَعْزِفَ في الإِذاعَةِ مَساءً. = I'll ask Salma if he can play at the radio station in the evening. ~ You offered something that isn't even yours. She'll say yes. -> !radio
+@ friend
+X(الأَب): هَلْ تَسْتَمِعُ إِلَيْهِ مَرَّةً واحِدَة؟ إِنَّهُ يَخافُ أَمامَ النّاس. = Would you listen to him once? He gets scared in front of people.
+> بِكُلِّ سُرور. وَإِذا أَخْطَأَ، فَسَأُصَفِّقُ مَعَ ذٰلِك. = With pleasure. And if he goes wrong, I'll clap anyway. ~ That's all he needed: one listener who doesn't mind. -> !bravo
+> مَرَّةً واحِدَة، ثُمَّ نَنامُ جَميعاً. = Once, and then we all sleep. ~ Kind, with a full stop. -> !bravo
+! cold | The rules win | It's never loud after ten again. Nobody says good morning on the stairs again either.
+! mute | With a cloth | He plays until ten, and then so softly that you have to hold your breath to hear it. On Thursday night the whole building hears him, and nobody knocks.
+! radio | Live after closing time | By Wednesday four hundred people are listening. Salma has found a chair that doesn't creak.
+! bravo | The sixth phrase | He gets through it. You clap in your socks. On Thursday there's someone in the front row who knows exactly when to hold their breath.
+
+% b2b | نَجْمَةٌ واحِدَة | Somebody has written something nasty about the restaurant | One star. "Food fine. The cook talks too much. Falafel smaller than in 2019." Yusuf has read it fourteen times and wants to answer. Now.
+@ start
+M: اُكْتُب: «يا سَيِّدي، لَيْسَ عِنْدَكَ ذَوْق». مَعَ ثَلاثِ عَلاماتِ تَعَجُّب. = Write: "Sir, you have no taste." With three exclamation marks.
+> ما رَأْيُكَ أَنْ نَكْتُبَهُ الآنَ وَنُرْسِلَهُ غَداً؟ = What do you think about writing it now and sending it tomorrow? ~ You didn't say no. You said tomorrow. -> tomorrow
+> قَبْلَ ذٰلِك، هَلْ في كَلامِهِ شَيْءٌ صَحيح؟ = First, is there anything true in what he says? ~ A dangerous question, asked by a friend. -> truth
+> ثَلاث؟ ضَعْ خَمْساً! = Three? Make it five! ~ You're no help at all, and he loves you for it. -> war
+@ tomorrow
+M: غَداً لَنْ أَكونَ غاضِباً. = Tomorrow I won't be angry any more.
+> هٰذا بِالضَّبْطِ ما أَقْصِدُه. = That's exactly what I mean. ~ He opens his mouth and closes it again. -> truth
+> إِذَنِ اكْتُبْ غَضَبَكَ الآن، وَنَحْتَفِظُ بِهِ لَنا. = Then write your anger down now, and we'll keep it for ourselves. ~ The best letters are the ones nobody gets. -> draft
+@ truth
+M: حَسَناً، نَعَم، أَتَكَلَّمُ كَثيراً. لٰكِنَّ الفَلافِلَ لَمْ تَصْغُر! = All right, yes, I talk a lot. But the falafel hasn't got smaller!
+> لِنَزِنْها. إِذا كانَ مُخْطِئاً، كانَ عِنْدَنا رَقْم. = Let's weigh it. If he's wrong, we'll have a number. ~ Facts are the coldest and best dish. -> !grams
+> رُبَّما لا يَتَحَدَّثُ عَنِ الفَلافِل. رُبَّما كانَ وَحيداً ذٰلِكَ اليَوْم. = Perhaps he isn't talking about falafel. Perhaps he was lonely that day. ~ You read the line under the line. -> invite
+@ war
+M: خَمْس! وَاكْتُبْ أَنَّ أُمَّهُ سَتَخْجَلُ مِنْه! = Five! And write that his mother would be ashamed of him!
+> اِنْتَظِر. أُمُّهُ قَدْ تَكونُ زَبونَةً عِنْدَنا. = Wait. His mother may be a customer of ours. ~ In this neighbourhood that's almost certain. -> draft
+> أَرْسَلْتُه! = I've sent it! ~ There's a silence. Then the phone starts to buzz. -> !famous
+@ draft
+M: اِقْرَأْهُ لي كَأَنَّكَ أَنْتَ هُو. = Read it to me as if you were him.
+> لَوْ كُنْتُ هُو، لَما عُدْتُ أَبَداً. = If I were him, I'd never come back. ~ It took one sentence to turn the letter round. -> invite
+> يَبْدو كَأَنَّهُ كَتَبَ شَيْئاً صَحيحاً. = It sounds as if he'd written something true. ~ Ouch. But he asked. -> truth
+@ invite
+M: وَإِذا جاءَ وَأَعْطاني نَجْمَةً واحِدَةً مَرَّةً أُخْرى؟ = And if he comes and gives me one star again?
+> عِنْدَئِذٍ تَكونُ قَدْ عَرَفْتَهُ عَلى الأَقَلّ. = Then at least you'll have met him. ~ He thinks about that for a whole tray of falafel. -> !ruler
+> اُكْتُبْ لَه: «الشّايُ عَلَيْنا، وَسَأَتَكَلَّمُ أَقَلّ». = Write to him: "The tea's on us, and I'll talk less." ~ Half of it is a lie, and everyone knows which half. -> !ruler
+! famous | Five exclamation marks | By midnight three thousand people have shared it. On Friday there's a queue round the corner, and everyone wants to be told off about their mother.
+! grams | Twenty-two grams since 1987 | He changes it to three stars and adds: "I weighed it. He's right." Yusuf has framed the scales.
+! ruler | The man with the ruler | He comes on a Tuesday with a ruler. He's a retired engineer and hasn't talked to anyone since Sunday. He stays two hours and drinks five teas.
+
+% c1 | فِكْرَةٌ مُسْتَعارَة | In a meeting, someone presents your idea as their own | You told Dina from the cultural centre about it over coffee on Tuesday: a night exhibition, lit only by the neighbours' own lamps. On Thursday, in front of the director, Dina clears her throat.
+@ start
+Y(دينا): خَطَرَتْ لي فِكْرَة: مَعْرِضٌ لَيْلِيٌّ تُضيئُهُ مَصابيحُ الجيران. = An idea occurred to me: a night exhibition, lit by the neighbours' lamps.
+> يُسْعِدُني أَنَّ حَديثَنا يَوْمَ الثُّلاثاءِ لَمْ يَذْهَبْ سُدىً. = I'm glad our conversation on Tuesday didn't go to waste. ~ You put the date on the table with a smile. Everyone can count. -> named
+> فِكْرَةٌ رائِعَة. وَكَيْفَ تَتَصَوَّرينَ التَّفاصيل؟ = A wonderful idea. And how do you picture the details? ~ Polite, interested, and a rope long enough for anyone. -> rope
+> عَفْواً، هٰذِهِ فِكْرَتي أَنا. = Excuse me, this is my idea. ~ Five words. The room gets very quiet. -> blunt
+@ named
+Y(دينا): آه… نَعَم، تَحَدَّثْنا في ذٰلِك. كانَتْ لَدى أَلِيكْس فِكْرَةٌ مُشابِهَة. = Ah… yes, we talked about it. Alex had a similar idea.
+> مُشابِهَةٌ إِلى دَرَجَةِ أَنَّ عَدَدَ المَصابيحِ واحِد. = So similar that the number of lamps is the same. ~ Dry as chalk. The director writes something down. -> director
+> المُهِمُّ أَنْ تَتَحَقَّق. فَلْنَعْمَلْ عَلَيْها مَعاً. = What matters is that it happens. Let's work on it together. ~ Generous, and "together" is now in the minutes. -> director
+@ rope
+Y(دينا): في الواقِع… لَمْ أُفَكِّرْ في التَّفاصيلِ بَعْد. خَطَرَتْ لي لِلتَّوّ. = Actually… I haven't thought about the details yet. It occurred to me just now.
+> لَدَيَّ مُسَوَّدَةٌ إِذا كانَتْ تُفيد. مُؤَرَّخَةٌ بِيَوْمِ الثُّلاثاء. = I have a draft if it helps. Dated Tuesday. ~ You haven't accused anyone. The paper has. -> director
+> رُبَّما أَسْتَطيعُ أَنْ أُكْمِلَ مِنْ حَيْثُ تَوَقَّفْنا. = Perhaps I can carry on from where we stopped. ~ "We" is doing a lot of work here. -> named
+@ blunt
+Y(المُديرَة): لَحْظَةً مِنْ فَضْلِكُما. لِمَنْ هٰذِهِ الفِكْرَةُ بِالضَّبْط؟ = One moment, both of you. Whose idea is this, exactly?
+> تَحَدَّثْتُ عَنْها مَعَ دينا، وَأَظُنُّ أَنَّ كِلَيْنا نَسِيَ مَنْ بَدَأ. = I talked about it with Dina, and I think both of us forgot who began. ~ A golden bridge. Dina crosses it at a run. -> after
+> فِكْرَتي. وَيُمْكِنُني أَنْ أُثْبِتَ ذٰلِك. = Mine. And I can prove it. ~ True, and cold. You'll have to live with both. -> !proof
+@ director
+Y(المُديرَة): لا يَهُمُّني مَنْ فَكَّرَ فيها. يَهُمُّني مَنْ يَسْتَطيعُ أَنْ يُنَفِّذَها. = I don't mind who thought of it. I mind who can carry it out.
+> كِلانا، بِشَرْطِ أَنْ يُذْكَرَ اسْمانا مَعاً. = Both of us, on condition that our two names appear together. ~ "Bi-sharṭi an": a condition, politely placed before the yes. -> !lamps
+> أَنا. وَيُسْعِدُني أَنْ تُساعِدَني دينا إِنْ أَرادَت. = Me. And I'd be happy for Dina to help me if she wants. ~ You took the wheel and held the door open. -> after
+@ after
+Y(دينا): أَلِيكْس، اِسْمَع… لَمْ أَتَصَرَّفْ قَبْلَ قَليلٍ كَما يَنْبَغي. = Alex, listen… I didn't behave as I should have earlier.
+> لا، لَمْ تَفْعَلي. لٰكِنَّكِ قُلْتِها الآن، وَهٰذا يَكْفيني. = No, you didn't. But you've said it now, and that's enough for me. ~ You didn't say "it's nothing". It wasn't nothing. -> !lamps
+> في المَرَّةِ القادِمَةِ نَكْتُبُها قَبْلَ أَنْ تَبْرُدَ القَهْوَة. = Next time we write it down before the coffee gets cold. ~ A joke with a clause in it. -> !contract
+! proof | Dated and signed | The project is yours. You work on it alone, and at the opening Dina greets you with two fingers. You were right, and it was a little lonely.
+! lamps | Forty-three lamps | At dusk the neighbours carry their own lamps down the hill. On the wall there are two names in the same size.
+! contract | In writing | She sends you a contract as a joke: one clause, two signatures. You frame it. You go on to do three more exhibitions together.
+
+% c1b | الميكروفون | At a wedding, they hand you the microphone by mistake | Yusuf's cousin's wedding. A hundred and eighty guests. The host says "and now, a dear friend of the groom" and looks at you. You met the groom twenty minutes ago, in the car park.
+@ start
+X(مُقَدِّمُ الحَفْل): صَفِّقوا لَه! تَفَضَّل، الكَلِمَةُ لَك! = Give him a hand! Please, the floor is yours!
+> سَأَكونُ صَريحاً مَعَكُم: تَعَرَّفْتُ عَلى العَريسِ قَبْلَ عِشْرينَ دَقيقَة. = I'll be frank with you: I met the groom twenty minutes ago. ~ The truth, said into a microphone, is nearly always funny. -> honest
+> ماذا أَقولُ عَنْ صَديقي العَزيز؟ ما الَّذي لَمْ يُقَلْ بَعْد؟ = What shall I say about my dear friend? What hasn't been said yet? ~ Two questions and no information. A classic opening. -> bluff
+> قَبْلَ أَنْ أَتَكَلَّم، أَوَدُّ أَنْ أُعْطِيَ الكَلِمَةَ لِمَنْ يَعْرِفُهُ أَكْثَر. = Before I speak, I'd like to give the floor to someone who knows him better. ~ Elegant. A hundred and eighty heads turn towards the first table. -> cede
+@ honest
+X(العَريس): هٰذا هُوَ الشَّخْصُ الَّذي قابَلْتُهُ في المَوْقِف! = This is the person I met in the car park!
+> وَفي عِشْرينَ دَقيقَةٍ ذَكَرَ اسْمَها تِسْعَ مَرّات. عَدَدْتُها. = And in twenty minutes he said her name nine times. I counted. ~ You had one true detail. You only needed one. -> detail
+> إِذا كانَ لَطيفاً هٰكَذا مَعَ الغُرَباء، فَهَنيئاً لِأَهْلِه. = If he's this kind to strangers, his family are lucky. ~ "Hanīʾan li-": happy those who have him. An old and lovely wish. -> !laugh
+@ bluff
+X(العَريس): حَقّاً؟ إِذَنِ احْكِ لَهُمْ كَيْفَ تَعارَفْنا! = Really? Then tell them how we met!
+> كانَ ذٰلِكَ في زَمَنٍ بَعيد… قَبْلَ عِشْرينَ دَقيقَة. = It was long, long ago… twenty minutes. ~ You jumped off the lie just in time. -> honest
+> هٰذِهِ قِصَّةٌ أَتْرُكُها لِجَدَّتِك. = That's a story I'll leave to your grandmother. ~ She doesn't know you. She stands up anyway. -> cede
+@ cede
+Y(الجَدَّة): لا تَنْظُرْ إِلَيَّ هٰكَذا يا بُنَيّ. لَقَدْ بَكَيْتُ وَانْتَهَيْت. = Don't look at me like that, dear. I've cried and I'm done.
+> إِذَنْ سُؤالٌ واحِدٌ فَقَط: كَمْ سَنَةً عِشْتُما مَعاً؟ = Then just one question: how many years did the two of you live together? ~ The right question does the whole speech for you. -> grandma
+> أَعْطِني نَصيحَةً واحِدَة، وَسَأَقولُها بِصَوْتٍ عالٍ. = Give me one piece of advice, and I'll say it out loud. ~ You offer yourself as her loudspeaker. -> grandma
+@ grandma
+Y(الجَدَّة): اِثْنَتانِ وَخَمْسونَ سَنَة. لَمْ نَنَمْ غاضِبَيْنِ قَطّ. وَفي بَعْضِ اللَّيالي لَمْ نَنَم. = Fifty-two years. We never slept angry. And some nights we didn't sleep.
+> لَيْسَ لَدَيَّ ما أُضيفُهُ إِلى ذٰلِك. = I have nothing to add to that. ~ The best speakers know when they've been beaten. -> !grandma
+> سَمِعْتُم؟ اُكْتُبوها قَبْلَ أَنْ تَنْسَوْا! = Did you hear? Write it down before you forget! ~ Forty people really do reach for their phones. -> !grandma
+@ detail
+X(العَريس): وَماذا قُلْتُ عَنْها؟ = And what did I say about her?
+> قُلْتَ إِنَّها أَوَّلُ شَخْصٍ لا تَحْتاجُ مَعَهُ إِلى أَنْ تَكونَ ظَريفاً. = You said she was the first person you don't need to be funny with. ~ The room goes quiet in the good way. -> !groom
+> هٰذا تَقولُهُ لَها أَنْت. خُذِ الميكروفون. = That's for you to tell her. Take the microphone. ~ You gave the evening back to its owner. -> !groom
+! grandma | The only toast anyone remembers | Forty people write it down. She's asked for it at the next three weddings and charges a slice of cake.
+! laugh | Before the end of the joke | You're in eleven of the wedding photos. In the album, under your name, it says "a friend for ever".
+! groom | He'd written nothing down | He takes the microphone and can't speak. Then he can. You go back to your seat and nobody notices, which is how it should be.
+
+% c2 | زِيارَةُ الأُخْت | Salma's elder sister says nothing directly. Neither can you | Aunt Samiha is visiting from Irbid. She looks at your plate, your shoes and the green staircase. Everything she says is polite. Nothing she says is.
+@ start
+Y(الخالَةُ سَميحَة): آه، هٰذا هُوَ أَلِيكْس الشَّهير. كُنْتُ أَتَخَيَّلُكَ أَطْوَل. = Ah, so this is the famous Alex. I imagined you taller.
+> وَأَنا كُنْتُ أَتَخَيَّلُكِ أَقْسى. يَبْدو أَنَّ كِلَيْنا أَخْطَأ. = And I imagined you harsher. It seems we were both wrong. ~ A small bow and a small blade. She sits up straighter. -> duel
+> مُنْذُ أَنْ سَكَنْتُ عِنْدَ أُخْتِكِ وَأَنا أَنْمو عَرْضاً. = Since I've lived at your sister's I've been growing sideways. ~ You laughed at yourself first, so she can't. -> laugh
+> حَدَّثَتْني سَلْمى عَنْكِ كَثيراً. = Salma has told me a lot about you. ~ Perfectly polite. It could mean anything, and she knows it. -> sister
+@ sister
+Y(الخالَةُ سَميحَة): سَلْمى كانَتْ دائِماً… كَريمَة. مَعَ الجَميع. حَتّى مَعَ المِلْح. = Salma has always been… generous. With everyone. Even with the salt.
+> لَعَلَّها تَنْتَظِرُ أَنْ تُذَكِّرَها أُخْتُها بِالمِقْدارِ الصَّحيح. = Perhaps she's waiting for her sister to remind her of the right amount. ~ "Laʿalla": perhaps, with hope in it. You moved the salt out of the way. -> soft
+> أَمّا أَنا فَلَمْ أَتْرُكْ في صَحْنِها حَبَّةَ أَرُزٍّ قَطّ. = As for me, I've never left a grain of rice on her plate. ~ Loyal, and impossible to argue with. -> duel
+@ laugh
+Y(الخالَةُ سَميحَة): جَوابُهُ حاضِر. وَالدَّرَجُ الأَخْضَر، هَلْ هُوَ… مَقْصود؟ = Quick with an answer. And the green staircase, is it… deliberate?
+> كَالكَثيرِ مِنَ الأَشْياءِ في هٰذا البَيْت: بَدَأَ خَطَأً وَصارَ عادَة. = Like many things in this house: it began as a mistake and became a habit. ~ You include yourself. She nearly smiles. -> soft
+> تَقولُ سَلْمى إِنَّهُ لَوْنُ بابِ بَيْتِكُمُ القَديم. = Salma says it's the colour of the door of your old house. ~ She puts her cup down very slowly. -> soft
+@ duel
+Y(الخالَةُ سَميحَة): أَنا قاسِيَة؟ أَنا مِثْلُ أُخْتي تَماماً، لٰكِنَّ شايي أَفْضَل. = Harsh, me? I'm exactly like my sister, only my tea is better.
+> إِذَنْ لا بُدَّ مِنْ مُسابَقَة، وَأَنا الحَكَمُ المِسْكين. = Then there must be a contest, and I'm the poor judge. ~ You've volunteered for the most dangerous job in the country. -> !duel
+> وَهَلْ قُلْتِ لَها يَوْماً إِنَّكُما مُتَشابِهَتان؟ = And have you ever told her that you two are alike? ~ The question goes in under her guard. -> soft
+@ soft
+Y(الخالَةُ سَميحَة): مُنْذُ تِسْعِ سَنَواتٍ لَمْ تَسْأَلْني عَنْ وَصْفَةِ أُمِّنا. كَأَنَّني سَأَبيعُها لَها. = For nine years she hasn't asked me for our mother's recipe. As if I'd sell it to her.
+> رُبَّما تَظُنُّ أَنَّكِ تَنْتَظِرينَ مِنْها شَيْئاً آخَر. = Perhaps she thinks you're waiting for something else from her. ~ You said it without saying what. She knows what. -> bridge
+> إِنَّها في المَطْبَخِ الآن. وَهِيَ تَضَعُ مِلْحاً كَثيراً. = She's in the kitchen now. And she's putting in a lot of salt. ~ An invitation disguised as an emergency. -> kitchen
+@ kitchen
+C: ماذا تُدَبِّرانِ أَنْتُما الاِثْنان؟ = What are you two plotting?
+> أُخْتُكِ كانَتْ تَحْكي لي عَنْ وَصْفَةٍ عُمْرُها تِسْعُ سَنَوات. = Your sister was telling me about a recipe that's nine years old. ~ You put the number on the table and stepped back. -> !nine
+> لا شَيْء. تَذَكَّرْتُ أَنَّني نَسيتُ شَيْئاً عَلى السَّطْح. = Nothing. I've remembered that I forgot something on the roof. ~ The most useful thing you can do now is leave. -> !nine
+@ bridge
+Y(الخالَةُ سَميحَة): هٰكَذا إِذَن. وَهَلْ تَتَدَخَّلُ دائِماً فيما لا يَعْنيك؟ = I see. And do you always meddle in what doesn't concern you?
+> فَقَطْ عِنْدَما أُحِبُّ الطَّرَفَيْن. = Only when I'm fond of both sides. ~ She has no answer. That hasn't happened since 1998. -> !recipe
+> أَعْتَذِر. لَقَدْ سَكَنْتُ هُنا أَكْثَرَ مِمّا يَنْبَغي. = I apologise. I've lived here longer than I should have. ~ An apology that is also a declaration of love. -> !recipe
+! duel | Two pots | Two sisters, two pots of tea, one stove. Nobody wins. You drink both and are asked eleven times which is better. You say "it's hard to say", and it's the best sentence of your career.
+! nine | Nine years | Salma looks at the floor, then at her sister. "Pass me the cardamom", she says. It's the longest apology you've ever heard.
+! recipe | On the back of a receipt | Before she leaves, Samiha writes something on the back of a receipt and slides it under your plate. It's the recipe. At the bottom it says: "for both of you. Less salt."
+
+% c2b | ما لا تَقولُهُ الرِّسالَة | A letter to translate, and the reader won't like it | Mr Hamdan has had a letter from the cousin he hasn't spoken to in twenty years. It's in English: the cousin left for Toronto and writes in the language of his children. "Read it to me," says Mr Hamdan. One sentence says: "I used to wait for your call. I got used to not waiting."
+@ start
+R: اِقْرَأ. بِلا زَخْرَفَة. الزَّخْرَفَةُ مِهْنَتي أَنا. = Read. No ornament. Ornament is my trade.
+> «كُنْتُ أَنْتَظِرُ اتِّصالَك. ثُمَّ تَعَوَّدْتُ أَلّا أَنْتَظِر». = "I used to wait for your call. Then I got used to not waiting." ~ Word for word. He asked for it, and you trusted him with it. -> exact
+> يَقولُ إِنَّهُ انْتَظَرَ اتِّصالَك. = He says he waited for your call. ~ True, and only half. He's a calligrapher: he sees the gap. -> half
+> قَبْلَ أَنْ أَقْرَأ: ماذا تَتَمَنّى أَنْ يَكونَ فيها؟ = Before I read: what do you wish were in it? ~ You gave him one more minute before the letter. -> wish
+@ exact
+R: «تَعَوَّدْت». لا يَكْتُبُها المَرْءُ وَهُوَ غاضِب. يَكْتُبُها بِبُطْء. = "I got used to it." One doesn't write that in anger. One writes it slowly.
+> لٰكِنَّهُ كَتَبَها إِلَيْك. مَنْ تَعَوَّدَ حَقّاً لا يَكْتُب. = But he wrote it to you. Someone who's really got used to it doesn't write. ~ You read the envelope as well as the letter. -> reply
+> وَأَنْت؟ هَلْ تَعَوَّدْت؟ = And you? Did you get used to it? ~ Three words. He looks at his hands. -> why
+@ half
+R: وَبَعْدَ ذٰلِك؟ هُناكَ جُمْلَةٌ أُخْرى خَلْفَ هٰذِهِ النُّقْطَة، أَراها مِنْ هُنا. = And after that? There's another sentence behind that full stop, I can see it from here.
+> مَعَكَ حَقّ. «ثُمَّ تَعَوَّدْتُ أَلّا أَنْتَظِر». أَرَدْتُ أَنْ أُجَنِّبَكَ إِيّاها. = You're right. "Then I got used to not waiting." I wanted to spare you that. ~ Mended in one breath, and you said why. -> exact
+> هُناكَ جُمْلَةٌ أُخْرى. وَهِيَ أَصْعَبُ مِنَ الأولى. = There's another sentence. And it's harder than the first. ~ You warned him, and now it's his to ask for. -> exact
+@ wish
+R: أَنْ يَصْرُخ. الصُّراخُ يُمْكِنُ أَنْ يُجاب. = That he'd shout. A shout can be answered.
+> لا يَصْرُخ. يَقول: «تَعَوَّدْتُ أَلّا أَنْتَظِر». = He doesn't shout. He says: "I got used to not waiting." ~ You said it as quietly as it was written. -> exact
+> وَلِماذا لَمْ تَتَّصِلْ بِهِ أَنْت؟ = And why didn't you call him yourself? ~ Only a friend may ask that. You are one. -> why
+@ why
+R: عِشْرونَ سَنَة، لِأَنَّني لَمْ أَعْرِفْ كَيْفَ أَقول: «أَخْطَأْت». كَلِمَةٌ واحِدَة. كَتَبْتُ آلافَ الكَلِماتِ سِواها. = Twenty years, because I didn't know how to say "I was wrong". One word. I've written thousands of others.
+> اُكْتُبْها الآن، وَلا تَكْتُبْ سِواها. = Write it now, and write nothing else. ~ The shortest letter of his life, and the longest in the making. -> reply
+> رَقْمُهُ في أَسْفَلِ الصَّفْحَة. = His number is at the bottom of the page. ~ You said nothing about what to do with it. -> !call
+@ reply
+R: وَإِنْ كانَ قَدْ فاتَ الأَوان؟ يَتَعَوَّدُ المَرْءُ أَيْضاً عَلى الرَّسائِلِ المُتَأَخِّرَة. = And if it's too late? One gets used to late letters as well.
+> إِذَنْ فَلْتَكُنِ الكَلِمَةُ بِلُغَتِه. سَأُساعِدُك. = Then let the word be in his language. I'll help you. ~ You offered your English and kept your opinion to yourself. -> !english
+> اُكْتُبْ بِالعَرَبِيَّة. سَيَعْرِفُ خَطَّكَ قَبْلَ أَنْ يَقْرَأ. = Write in Arabic. He'll recognise your hand before he reads. ~ That's what a hand is for. -> !arabic
+! english | Three syllables | "I was wrong", he writes, in Latin letters that lean like Arabic ones. You find one mistake further down. You leave it in.
+! arabic | Seven strokes of the pen | The answer comes in Arabic, eleven days later, in the spelling of someone who hasn't written it for twenty years. Mr Hamdan corrects nothing. He frames it.
+! call | It rings four times | You go out onto the stairs and close the door. For a long time you hear nothing. Then you hear him laugh, and you go and buy bread, because it's going to be a long call.
