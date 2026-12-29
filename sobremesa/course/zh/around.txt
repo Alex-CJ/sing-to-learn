@@ -1,0 +1,14 @@
+A1 | 雨伞 = umbrella | 下雨 的 时候 用。 打开 它，你 就 不 会 湿。 = You use it when it rains. You open it and you don’t get wet.
+A1 | 钥匙 = key | 很 小，是 用 来 开 门 的。 = It’s small and it’s for opening doors.
+A1 | 早饭 = breakfast | 一 天 的 第一 顿 饭，早上 吃。 = It’s the first meal of the day, in the morning.
+A2 | 围巾 = scarf | 很 长，天 冷 的 时候 放 在 脖子 上。 = It’s long, and you put it round your neck when it’s cold.
+A2 | 冰箱 = fridge | 在 厨房 里，里面 很 冷。 我们 把 牛奶 放 在 里面。 = It’s in the kitchen and it’s very cold inside. We put the milk in it.
+A2 | 婆婆 = mother-in-law (husband’s mother) | 是 你 丈夫 的 妈妈。 = She’s your husband’s mother.
+A2 | 充电宝 = power bank | 是 一 个 小 盒子，里面 有 电。 手机 没 电 的 时候 用。 = It’s a little box with electricity in it. You use it when your phone’s run out.
+B1 | 搬家 = moving house | 就 是 换 一 个 地方 住，得 把 所有 的 东西 都 带走。 = It’s when you change homes and have to take all your things with you.
+B1 | 小票 = receipt | 付 完 钱 给 你 的 那 张 纸，上面 写 着 你 买 了 什么、多少 钱。 = It’s the paper they give you when you’ve paid. It says what you bought and how much it cost.
+B1 | 罚款 = fine | 你 做 了 不 可以 做 的 事，比如 乱 停车，就 要 交 这 种 钱。 = It’s money you have to pay because you did something forbidden, such as parking badly.
+B2 | 嫉妒 = envy | 别人 有 的 东西 你 也 想 有，心里 不 舒服，就 是 这 种 感觉。 = It’s the bad feeling you get when somebody else has what you’d like to have.
+B2 | 截止日期 = deadline | 做 完 一 件 事 的 最后 一 天。 过 了 这 一 天 还 没 交，就 麻烦 了。 = It’s the last day for finishing something. If it goes by and you haven’t handed anything in, you’re in trouble.
+B2 | 八卦 = gossip | 说 别人 的 私事，那个 人 又 不 在。 而且 不 一定 是 真 的。 = It’s talking about someone’s private business when they aren’t there. And it isn’t always true.
+C1 | 记仇 = holding a grudge | 别人 对不起 你，事情 早 就 过去 了，谁 都 忘 了，你 还 在 生气。 = Someone did you wrong, it’s long over, everyone’s forgotten it, and you’re still angry.

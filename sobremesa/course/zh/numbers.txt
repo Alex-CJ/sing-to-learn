@@ -1,0 +1,47 @@
+% prices | Prices | What people say at the counter
+28 = 二十八 块。 | 块 is what people say. Price tags say 元.
+45 = 四十五 块。
+67 = 六十七 块。
+76 = 七十六 块 钱。 | 块 or 块钱, no difference.
+99 = 九十九 块。
+14 = 十四 块。 | Ten-four: 十四 shísì. Four-ten: 四十 sìshí. Listen for which comes first.
+40 = 四十 块。
+44 = 四十四 块。
+2 = 两 块。 | Before a counting word, two is 两, not 二.
+120 = 一百 二十 块。
+105 = 一百 零 五 块。 | A gap in the middle is said: 零.
+150 = 一百 五。 | Short for 一百五十: the last 十 falls off.
+215 = 两百 一十五 块。
+350 = 三百 五十 块。
+580 = 五百 八。
+940 = 九百 四十 块。
+1200 = 一千 二。
+1500 = 一千 五百 块。
+13000 = 一万 三千 块。 | Chinese counts in ten-thousands: 万. 13,000 is one 万 and three thousand.
+8.50 = 八 块 五。 | Eight kuai five: 8.50.
+% times | Times | When to turn up
+1:00 = 一 点。
+2:00 = 两 点。 | Two o’clock is 两点.
+3:30 = 三 点 半。
+7:45 = 七 点 三 刻。 | 刻 is a quarter. Three of them: quarter to eight.
+6:15 = 六 点 一 刻。
+8:50 = 差 十 分 九 点。 | “Ten minutes short of nine.”
+11:20 = 十一 点 二十。
+2:05 = 两 点 零 五 分。
+17:00 = 十七 点。 | Trains, planes and hospitals use the 24-hour clock.
+20:30 = 二十 点 三十 分。
+12:00 = 中午 十二 点。
+10:00 = 早上 十 点。
+12:45 = 十二 点 三 刻。
+18:55 = 火车 十八 点 五十五 分 开。
+9:10 = 九 点 十 分。
+7:25 = 七 点 二十五。
+% phones | Phone numbers | On the phone, 1 is read yāo
+135 8001 2669 = 幺 三 五，八 零 零 幺，二 六 六 九。 | 幺 yāo, because yī sounds too much like qī (seven).
+139 0571 8846 = 幺 三 九，零 五 七 幺，八 八 四 六。 | Mobile numbers have eleven digits and are read three, four, four.
+186 2204 7391 = 幺 八 六，二 二 零 四，七 三 九 幺。
+158 6643 0027 = 幺 五 八，六 六 四 三，零 零 二 七。
+177 9058 3412 = 幺 七 七，九 零 五 八，三 四 幺 二。
+133 4419 7605 = 幺 三 三，四 四 幺 九，七 六 零 五。 | 4 (sì, falling) sounds like death, so numbers with many fours are cheap.
+188 6886 1688 = 幺 八 八，六 八 八 六，幺 六 八 八。 | 8 sounds a little like getting rich. A number like this costs a fortune.
+0571 8820 3947 = 零 五 七 幺，八 八 二 零，三 九 四 七。 | 0571 is Hangzhou.
