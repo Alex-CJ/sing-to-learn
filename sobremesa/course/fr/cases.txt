@@ -1,0 +1,321 @@
+% Format. "# id | level | title = English". "col" is one column of the notebook, options split by " / ".
+% "@ id Name | role = English | voice speed | face | answers (option numbers, one per column)". "-" is something they say at once,
+% "?" a question you can ask and ">" the answer. {x} names a line for "proof" (pairs that show the lie) and "near". [word] is a gap in the review.
+
+# cake | A1 | Qui a mangé le gâteau ? = Who ate the cake?
+where: Grandma Hélène’s house, Dijon
+crime: Grandma Hélène made a strawberry cake for Sunday lunch. Now there’s only an empty plate, and next to it a cup of black coffee with no sugar.
+ask: Somebody in the family ate it. Who?
+col drink | Qu'est-ce qu'ils boivent ? = What do they say they drink? | du jus d'orange = orange juice / du café au lait = coffee with milk / du café noir = black coffee / du thé = tea
+col like | Est-ce qu'ils mangent des fraises ? = Do they eat strawberries? | oui = yes / non = no
+@ lucia Lucie | la petite-fille = the granddaughter | F3 .9 | girl | 1 1
+- Bonjour. Je m'appelle Lucie et j'ai neuf ans. = Hi. My name is Lucie and I’m nine years old.
+- Moi, je bois du [jus] d'orange. = I drink orange juice.
+? Tu aimes les fraises ? = Do you like strawberries?
+> Oui ! J'adore les fraises ! = Yes! I love strawberries!
+? Qu'est-ce qu'il boit, ton oncle Bruno ? = What does your uncle Bruno drink?
+>{lucia} Mon oncle Bruno boit du café noir, sans [sucre]. Tous les jours. = My uncle Bruno drinks black coffee, no sugar. Every day.
+@ pablo Paul | le père de Lucie = Lucie’s dad | M1 .9 | dad | 2 1
+- Bonjour. Je suis Paul, le père de Lucie. = Good afternoon. I’m Paul, Lucie’s dad.
+- Je bois du café, mais toujours avec du [lait]. = I drink coffee, but always with milk.
+? Vous aimez les fraises ? = Do you like strawberries?
+> Oui, beaucoup. = Yes, I like them a lot.
+? Où est votre femme ? = Where’s your wife?
+> Rose est dans le jardin, avec ses plantes. = Rose is in the garden, with her plants.
+@ rosa Rose | la mère de Lucie = Lucie’s mum | F1 .9 | mum | 3 2
+- Bonjour, je suis Rose. Je suis médecin. = Hi, I’m Rose. I’m a doctor.
+- Je bois du café noir, sans sucre. = I drink black coffee, no sugar.
+? Vous mangez des fraises ? = Do you eat strawberries?
+>{rosa} Non, je ne mange pas de fraises. Je suis [allergique]. = No, I don’t eat strawberries. I’m allergic.
+? Où sont les assiettes ? = Where are the plates?
+> Les assiettes sont dans la cuisine, à droite. = The plates are in the kitchen, on the right.
+@ beto Bruno | l'oncle = the uncle | M4 .9 | uncle | 4 1
+- Salut, ça va ? Moi, c'est Bruno, le frère de Paul. = Hi, how’s it going? I’m Bruno, Paul’s brother.
+-{beto} Moi, je ne bois pas de café. Je bois seulement du [thé]. = I don’t drink coffee. I only drink tea.
+? Vous aimez les fraises ? = Do you like strawberries?
+> Les fraises ? Oui, bien sûr. Pourquoi ? = Strawberries? Yes, of course. Why?
+? Où est le gâteau ? = Where’s the cake?
+> Le gâteau ? Je ne sais pas. Je ne sais rien. = The cake? I don’t know. I don’t know anything.
+culprit: beto
+proof: beto+lucia
+near: beto+rosa | Rose drinks black coffee too, but that doesn’t catch anyone lying. And she can’t eat strawberries.
+why: Bruno says he only drinks tea. Lucie sees him every day, and he drinks black coffee without sugar, just like the cup beside the plate. Rose drinks it that way too, but strawberries make her ill.
+end: Bon, d'accord. C'est moi. Mais il était délicieux ! = All right, all right. It was me. But it was delicious!
+
+# suitcase | A1 | La valise rouge = The red suitcase
+where: Hôtel de la Plage, Biarritz
+crime: It’s Monday, eight in the morning. Madame Vega puts her red suitcase down by the lift and goes to look for her glasses. A minute later the suitcase is gone.
+ask: One of these four took it. Whose story is impossible?
+col up | À quelle heure est-ce qu'ils se lèvent ? = What time do they get up? | 5 h 30 = half past five / 6 h 15 = quarter past six / 7 h = seven / 7 h 45 = quarter to eight
+col at | Où sont-ils à huit heures ? = Where are they at eight? | à la maison = at home / à la réception = at the front desk / au café = at the café / à la piscine = at the pool
+@ julian Julien | le réceptionniste = the receptionist | M2 .9 | clerk | 1 2
+- Bonjour. Je suis Julien, le réceptionniste. = Good morning. I’m Julien, the receptionist.
+- Je me lève très tôt, à cinq heures et [demie]. = I get up very early, at half past five.
+? Où êtes-vous à huit heures ? = Where are you at eight?
+> À huit heures, je suis ici, à la réception. Je suis au téléphone. = At eight I’m here, at the front desk. I’m on the phone.
+? À qui est la valise rouge ? = Whose is the red suitcase?
+> Elle est à madame Vega, de la chambre vingt-deux. = It’s Madame Vega’s, from room twenty-two.
+@ marta Marta | une touriste = a tourist | F4 .9 | tourist | 3 4
+- Bonjour ! Je suis Marta, de Belgique. Je suis en vacances. = Hi! I’m Marta, from Belgium. I’m on holiday.
+- Ici, je me [lève] à sept heures. = Here I get up at seven.
+? Où êtes-vous à huit heures ? = Where are you at eight?
+> Je suis à la piscine. L'eau est très [froide]. = I’m at the pool. The water is very cold.
+? Quel jour sommes-nous ? = What day is it today?
+> Aujourd'hui, c'est lundi. Mon premier jour à la plage ! = Today is Monday. My first day at the beach!
+@ ivan Yvan | un musicien = a musician | M4 .9 | musician | 4 3
+- Bonjour. Je m'appelle Yvan. Je suis musicien. = Hello. My name is Yvan. I’m a musician.
+- Je me lève tard, à huit heures moins le quart. = I get up late, at quarter to eight.
+? Où êtes-vous à huit heures ? = Where are you at eight?
+>{ivan} Je suis au café d'à côté. Je prends un café et je lis le journal. = I’m in the café next door. I have a coffee and read the paper.
+? De quelle couleur est votre valise ? = What colour is your suitcase?
+> Ma valise est noire. Enfin, noire et très [petite]. = My suitcase is black. Well, black and very small.
+@ ortiz Madame Ortiz | la patronne du café = the owner of the café | F1 .9 | owner | 2 1
+- Bonjour. Je suis madame Ortiz. Le café d'à côté, c'est mon café. = Good morning. I’m Madame Ortiz. The café next door is my café.
+- Je me lève à six heures et quart. = I get up at quarter past six.
+? Où êtes-vous aujourd'hui, à huit heures ? = Where are you at eight today?
+> Aujourd'hui, je suis à la maison, avec mes enfants. = Today I’m at home, with my children.
+? À quelle heure ouvre le café ? = What time does the café open?
+>{ortiz} Du mardi au dimanche, à sept heures. Le lundi, il est [fermé]. = Tuesday to Sunday, at seven. On Mondays it’s closed.
+culprit: ivan
+proof: ivan+ortiz
+why: Yvan says he’s in the café next door at eight. But today is Monday, and on Mondays the café is closed.
+end: Pardon. Ma valise est vieille et cassée, et la rouge est très jolie. = Sorry. My suitcase is old and broken, and the red one is very pretty.
+
+# rain | A2 | La coupe en argent = The silver cup
+where: Chess club, Nantes
+crime: On Tuesday at four somebody broke a window at the chess club and took the silver cup. At five the members arrived for their meeting and found the glass on the floor.
+ask: Only someone who knew the club could do it. Who’s inventing their afternoon?
+col at | Où étaient-ils à quatre heures ? = Where were they at four? | au cinéma = at the cinema / à la maison = at home / chez le dentiste = at the dentist / au parc = in the park
+col by | Comment sont-ils venus au club ? = How did they get to the club? | à pied = on foot / à vélo = by bike / en tram = by tram / en taxi = by taxi
+@ ines Agnès | la présidente = the president | F2 .95 | president | 3 4
+- Je suis Agnès, la présidente du club. À quatre heures, j'étais chez le dentiste. J'ai encore [mal] à la bouche. = I’m Agnès, the president of the club. At four I was at the dentist. My mouth still hurts.
+- Je suis venue en taxi, parce que je n'avais pas de parapluie. = I came by taxi, because I didn’t have an umbrella.
+? Quel temps faisait-il mardi ? = What was the weather like on Tuesday?
+>{ines} Horrible. Il a [plu] sans arrêt de deux heures à six heures. = Horrible. It rained non-stop from two until six.
+? Qui a gagné la coupe l'année dernière ? = Who won the cup last year?
+> L'année dernière, c'est Nadia qui a gagné. Ça n'a pas plu du tout à Gabriel. = Last year Nadia won. Gabriel didn’t like it at all.
+@ tomas Thomas | un professeur à la retraite = a retired teacher | M2 .93 | teacher | 1 3
+- Je m'appelle Thomas. À quatre heures, j'étais au cinéma avec ma petite-fille. = My name is Thomas. At four I was at the cinema with my granddaughter.
+- Ensuite, je suis venu ici en tram. Il y avait un monde fou. = Then I came here by tram. It was really crowded.
+? Quel film avez-vous vu ? = What film did you see?
+> Un film de dinosaures. Je me suis [endormi] au milieu. = One about dinosaurs. I fell asleep halfway through.
+? Qui est arrivé le premier au club ? = Who got to the club first?
+> Je crois que c'est Gabriel. Il était déjà devant la porte quand je suis arrivé. = I think Gabriel did. He was already at the door when I came.
+@ nadia Nadia | la championne = the champion | F3 .97 | student | 2 2
+- Je suis Nadia. Je suis restée chez moi tout l'après-midi et j'ai révisé pour un examen de chimie. = I’m Nadia. I stayed at home all afternoon and studied for a chemistry exam.
+- Je suis venue à vélo, comme toujours. = I came by bike, as always.
+? Vous ne vous êtes pas mouillée, à vélo ? = Didn’t you get wet on the bike?
+>{nadia} Bien sûr que si. Je suis arrivée trempée. Regardez mes [chaussures]. = Of course I did. I arrived soaked. Look at my shoes.
+? Où était la coupe ? = Where was the cup?
+> Dans la vitrine, à côté de la fenêtre. Je l'ai nettoyée lundi. = In the glass case, next to the window. I cleaned it on Monday.
+@ gabriel Gabriel | l'ancien champion = the former champion | M3 .95 | champion | 4 1
+-{gabriel} Je suis Gabriel. À quatre heures, j'étais au parc. Je me suis assis dans l'herbe et j'ai lu le journal pendant une heure. = I’m Gabriel. At four I was in the park. I sat on the grass and read the paper for an hour.
+- Ensuite, je suis venu à pied. Le parc est tout près. = Then I came on foot. The park is very close.
+? Vous aimez la coupe ? = Do you like the cup?
+> Je l'ai gagnée trois fois. Elle est presque à moi, non ? = I won it three times. It’s nearly mine, isn’t it?
+? Vous avez vu quelqu'un au parc ? = Did you see anyone in the park?
+> Non, personne. C'était un après-midi très [calme]. = No, nobody. It was a very quiet afternoon.
+culprit: gabriel
+proof: gabriel+ines, gabriel+nadia
+why: Gabriel says he sat on the grass and read a newspaper for an hour. But it rained without a break from two to six, and Nadia arrived soaked. Nobody reads a paper on wet grass in the rain.
+end: Trois ans de suite, j'ai gagné cette coupe. Je voulais seulement la revoir chez moi. = I won that cup three years in a row. I just wanted to see it at home again.
+
+# violin | A2 | Le violon de minuit = The midnight violin
+where: Night coach from Paris to Toulouse
+crime: A young musician got on the night bus with his grandfather’s violin. At about two in the morning, while he slept, the violin disappeared. The bus was still moving when he woke up.
+ask: Four people were awake near him, or say they weren’t. Who’s lying?
+col seat | Quelle est leur place ? = Which is their seat? | celle du conducteur = the driver’s / la quatre = four / la onze = eleven / la dix-sept = seventeen
+col at | Que faisaient-ils à deux heures ? = What were they doing at two? | il ou elle dormait = sleeping / il conduisait = driving / elle regardait une série = watching a series / il achetait de l'eau = buying water
+@ ramiro Raymond | le conducteur = the driver | M2 .95 | driver | 1 2
+- Je suis Raymond. Je conduis ce car depuis douze ans. = I’m Raymond. I’ve been driving this bus for twelve years.
+- À deux heures, je conduisais, bien sûr. La route était très [sombre]. = At two I was driving, of course. The road was very dark.
+? Le car s'est arrêté à Limoges ? = Did the bus stop in Limoges?
+>{ramiro} Normalement, on [s'arrête] là-bas dix minutes, mais pas hier soir. On était en retard et j'ai continué tout droit. = Normally we stop there for ten minutes, but not last night. We were late and I drove straight on.
+? Combien de personnes voyageaient ? = How many people were travelling?
+> Pas beaucoup. C'était un mercredi et il faisait très froid. = Not many. It was Wednesday and it was very cold.
+@ paula Paula | une étudiante = a student | F3 .97 | student2 | 3 3
+- Je m'appelle Paula. J'étais à la place onze, près de la fenêtre. = My name is Paula. I was in seat eleven, by the window.
+- Je n'arrivais pas à dormir. À deux heures, je [regardais] une série sur mon téléphone. = I couldn’t sleep. At two I was watching a series on my phone.
+? Vous avez vu quelque chose de bizarre ? = Did you see anything strange?
+>{paula} Oui, un homme marchait dans le couloir. Il faisait noir et je n'ai pas vu son visage. = Yes, a man was walking down the aisle. It was dark and I didn’t see his face.
+? Il portait quelque chose ? = Was he carrying anything?
+> Je crois, oui, quelque chose de long. J'ai pensé que c'était un parapluie. = I think so, something long. I thought it was an umbrella.
+@ silvia Sylvie | une cuisinière = a cook | F1 .95 | cook | 2 1
+- Je suis Sylvie. J'étais à la place quatre, près de la porte. = I’m Sylvie. I was in seat four, near the door.
+- Moi, je dormais. J'ai pris un [comprimé], parce que je suis toujours malade en voiture. = I was asleep. I took a pill, because I always get travel sick.
+? Où était le violon ? = Where was the violin?
+> Au-dessus de ma place, dans une boîte noire. Quand je me suis réveillée, il n'était plus là. = Above my seat, in a black case. When I woke up, it wasn’t there any more.
+? Vous avez parlé avec le musicien ? = Did you talk to the musician?
+> Oui, il était très gentil. Il m'a donné une mandarine. = Yes, he was very kind. He gave me a tangerine.
+@ ernesto Ernest | un vendeur = a salesman | M5 .97 | salesman | 4 4
+- Ernest, enchanté. Je vends des chaussures. J'avais la place dix-sept. = Ernest, pleased to meet you. I sell shoes. I had seat seventeen.
+-{ernesto} À deux heures, je suis descendu à Limoges et j'ai acheté une bouteille d'[eau]. = At two I got off in Limoges and bought a bottle of water.
+? Vous avez parlé avec le musicien ? = Did you talk to the musician?
+> Un peu. C'était le violon de son grand-père. Ça coûte cher, ces choses-là, non ? = A little. The violin was his grandfather’s. Those things cost a lot of money, don’t they?
+? Qu'est-ce que vous avez dans ce sac ? = What have you got in that bag?
+> Dans celui-ci ? Des chaussures. Beaucoup de chaussures. = In this one? Shoes. Lots of shoes.
+culprit: ernesto
+proof: ernesto+ramiro
+near: ernesto+paula | Paula saw a man with something long, but she didn’t see his face. Look for something that makes Ernest’s own story impossible.
+why: Ernest says he got off in Limoges at two to buy water. But last night the bus was late and didn’t stop there. He was the man in the aisle, and what he carried wasn’t an umbrella.
+end: Il est sous les chaussures. Il n'a rien, je vous le jure. = It’s under the shoes. Nothing happened to it, I swear.
+
+# recipe | B1 | La recette secrète = The secret recipe
+where: A restaurant in Castelnaudary
+crime: Madame Arnaud’s cassoulet is famous, and nobody else has the recipe. Today it was stolen from her office. You’ve told the others only one thing: “a document” is missing.
+ask: Who knows more than you’ve told them?
+col office | Quand sont-ils entrés dans le bureau pour la dernière fois ? = When were they last in the office? | ce matin = this morning / hier = yesterday / lundi = on Monday / il y a un mois = a month ago
+col wish | Qu'est-ce qu'ils aimeraient faire ? = What would they like to do? | prendre sa retraite = retire / voyager = travel / gagner plus = earn more / ouvrir un restaurant = open a restaurant
+@ amparo Madame Arnaud | la patronne = the owner | F1 .97 | amparo | 1 1
+-{amparo} Ce matin, j'ai acheté un dossier bleu et j'y ai rangé la recette. À une heure, le tiroir était [vide]. = This morning I bought a blue folder and put the recipe in it. At one, the drawer was empty.
+- L'année prochaine, je prends ma retraite, et je laisserai la recette à ma fille. = Next year I’m retiring, and I’m going to leave the recipe to my daughter.
+? Qui savait, pour le dossier ? = Who knew about the folder?
+>{nadie} Personne. Je ne l'ai [dit] à personne, même pas à mon mari. = Nobody. I haven’t told anyone, not even my husband.
+? Vous soupçonnez quelqu'un ? = Do you suspect anyone?
+> Je ne veux accuser personne, mais dans ce métier, tout le monde veut mon cassoulet. = I don’t want to accuse anyone, but in this business everybody wants my cassoulet.
+@ rodrigo Rodrigue | le second de cuisine = the sous-chef | M1 1 | chef | 2 2
+- Je suis dans cette cuisine depuis huit ans et je n'ai jamais touché à ce qui n'était pas à moi. = I’ve been in this kitchen for eight years and I’ve never touched anything that wasn’t mine.
+- La dernière fois que je suis entré dans le bureau, c'était hier, pour demander des congés. = The last time I went into the office was yesterday, to ask for time off.
+? Vous savez faire le cassoulet ? = Do you know how to make the cassoulet?
+> Presque. Il me [manque] toujours quelque chose, et elle rit quand je lui demande ce que c'est. = Almost. I’m always missing something, and she laughs when I ask her what it is.
+? Qu'est-ce que vous feriez avec plus de temps libre ? = What would you do with more free time?
+> Si je pouvais, je voyagerais toute une année en Asie. = If I could, I’d travel around Asia for a whole year.
+@ nico Nicolas | le serveur = the waiter | M4 1 | waiter | 3 3
+- Je suis entré dans le bureau lundi, quand on m'a payé. Depuis, non. = I went into the office on Monday, when I got paid. Since then, no.
+- Écoutez, tout ce que je veux, c'est qu'on [augmente] mon salaire. = Look, the only thing I want is for them to raise my pay.
+? Vous avez vu quelqu'un près du bureau ? = Did you see anyone near the office?
+>{nico} J'ai vu Delphine dans le couloir à midi. Elle m'a dit qu'elle cherchait les toilettes. = I saw Delphine in the corridor at midday. She told me she was looking for the toilet.
+? Vous vous entendez bien avec madame Arnaud ? = Do you get on well with Madame Arnaud?
+> Oui, même si elle crie beaucoup. Elle crie, et ensuite elle vous donne à manger. = Yes, although she shouts a lot. She shouts, and then she feeds you.
+@ delia Delphine | la fournisseuse de légumes = the vegetable supplier | F2 1 | supplier | 4 4
+-{delia1} Je viens tous les jeudis avec les légumes, mais ça fait un mois que je ne suis pas entrée dans ce bureau. = I come every Thursday with the vegetables, but I haven’t been in that office for a month.
+- Cette année, si tout va bien, je vais ouvrir mon propre restaurant. = This year, if everything goes well, I’m going to open my own restaurant.
+? Qu'est-ce que vous savez du document qui a disparu ? = What do you know about the missing document?
+>{delia} Rien. Qu'est-ce que je ferais d'un [dossier] bleu ? Moi, je vends des tomates. = Nothing. What would I want a blue folder for? I sell tomatoes.
+? Et votre restaurant, ça avance ? = How’s your restaurant going?
+> J'ai déjà le local et les tables. Il ne me manque qu'un plat dont les gens se souviennent. = I’ve already got the premises and the tables. All I need is a dish people will remember.
+culprit: delia
+proof: delia+nadie, delia+amparo
+near: delia1+nico | Good eye, but a corridor isn’t an office. Delphine could explain that away. Look for something she couldn’t possibly know.
+why: You only spoke of “a document”. Delphine talks about a blue folder. Madame Arnaud bought it that same morning and told nobody, so the only way to know its colour is to have held it.
+end: J'ai mis tout ce que disait la recette, et même comme ça, il n'était pas aussi bon que le sien. = I put in everything the recipe said, and even so it didn’t come out like hers.
+
+# blackout | B1 | La panne de courant = The power cut
+where: An old building in Marseille
+crime: Last night the lights went out in the whole building. When they came back, a brand-new bicycle had disappeared from the courtyard. The front door was locked the whole time.
+ask: It was one of the neighbours. Whose evening can’t have happened?
+col floor | À quel étage habitent-ils ? = Which floor do they live on? | au rez-de-chaussée = ground floor / au deuxième = second / au quatrième = fourth / au cinquième = fifth
+col at | Que faisaient-ils à neuf heures et demie ? = What were they doing at half past nine? | elle cherchait des bougies = looking for candles / il regardait le match = watching the match / elle était dans l'ascenseur = in the lift / il était dans l'escalier = on the stairs
+@ lupita Lulu | la gardienne = the caretaker | F1 1 | caretaker | 1 1
+-{lupita} J'habite au rez-de-chaussée. Le courant a sauté à neuf heures pile et n'est [revenu] qu'à dix heures. = I live on the ground floor. The power went at nine on the dot and didn’t come back until ten.
+- À neuf heures et demie, je cherchais encore des bougies. Elles ne sont jamais là où je les ai laissées. = At half past nine I was still looking for candles. They’re never where I leave them.
+? Qui a une clé de la cour ? = Who has a key to the courtyard?
+> Tous les voisins. C'est pour ça que je vous dis que c'est quelqu'un de la maison. = All the neighbours. That’s why I’m telling you it was someone from the building.
+? Le courant a sauté dans tout l'immeuble ? = Did the power go in the whole building?
+>{lupita2} Dans tout l'immeuble et dans toute la rue. On n'y voyait rien. = In the whole building and the whole street. You couldn’t see a thing.
+@ irene Irène | la voisine du deuxième = the neighbour from the second floor | F4 1 | neighbour | 2 3
+-{irene} J'habite au deuxième, mais hier soir, je ne suis pas arrivée chez moi. Je suis restée [coincée] dans l'ascenseur avec mes courses. = I live on the second floor, but last night I didn’t make it home. I got stuck in the lift with my shopping.
+- Je me suis mise à chanter pour ne pas paniquer. = I started singing so I wouldn’t get nervous.
+? Vous étiez seule tout le temps ? = Were you alone the whole time?
+> À l'intérieur, oui, mais Samuel me parlait depuis l'escalier. Il a été adorable avec moi. = Inside, yes, but Samuel was talking to me from the stairs. He was very good to me.
+? À quelle heure êtes-vous sortie ? = What time did you get out?
+> À dix heures, dès que le courant est revenu. La glace, c'était déjà de la soupe. = At ten, as soon as the power came back. The ice cream was already soup.
+@ samuel Samuel | le voisin du cinquième = the neighbour from the fifth floor | M2 1 | oldman | 4 4
+- J'habite au cinquième et je montais à pied. J'ai entendu Irène dans l'ascenseur et je me suis assis dans l'escalier pour lui tenir [compagnie]. = I live on the fifth floor and I was walking up. I heard Irène in the lift and sat down on the stairs to keep her company.
+- On a parlé de tout. Ça faisait des années que je n'avais pas autant parlé avec une voisine. = We talked about everything. I hadn’t talked to a neighbour that much in years.
+? Quelqu'un est passé dans l'escalier ? = Did anyone come past on the stairs?
+> Oui, quelqu'un est descendu à toute vitesse. Sans même dire bonsoir. = Yes, someone went down in a great hurry. They didn’t even say good evening.
+? Vous avez reconnu la voix ? = Did you recognise the voice?
+> Il n'a rien dit. Mais ça sentait le pop-corn, j'en suis [sûr]. = They didn’t speak. But they smelled of popcorn, I’m sure of that.
+@ oscar Oscar | le voisin du quatrième = the neighbour from the fourth floor | M4 1.02 | fan | 3 2
+- J'habite au quatrième. Hier soir, je n'ai pas bougé de chez moi. = I live on the fourth floor. I didn’t leave my flat at all last night.
+-{oscar} À neuf heures et demie, je regardais le match à la télé, avec du pop-corn. Quel but ! = At half past nine I was watching the match on TV, with some popcorn. What a goal!
+? Vous aviez déjà vu ce vélo ? = Had you seen the bicycle before?
+> Bien sûr. Il est magnifique. Si j'avais de l'argent à [dépenser], je m'achèterais le même. = Of course. It’s beautiful. If I had money to spare, I’d buy one just like it.
+? Vous avez entendu quelque chose de bizarre ? = Did you hear anything strange?
+> Une femme qui chantait. J'ai cru que c'était la radio. = A woman singing. I thought it was the radio.
+culprit: oscar
+proof: oscar+lupita, oscar+lupita2
+near: oscar+irene | The lift stopped because the power was out, so you’re close. Find the person who says exactly when it went.
+why: Oscar says he was watching the match on TV at half past nine. From nine to ten there was no electricity in the whole building. And the person on the stairs smelled of popcorn.
+end: Le match, je l'ai écouté à la radio de la voiture, avec le vélo sur le siège arrière. = I heard the match on the car radio, with the bike on the back seat.
+
+# letter | B2 | La lettre de 1987 = The letter from 1987
+where: A family house in Avignon
+crime: Old Monsieur Aurèle has died, and his nephew Bruno has turned up with a letter. It begins: “14, rue de la Liberté, le 3 mai 1987. Je laisse ma maison à mon neveu Bruno.” (I leave my house to my nephew Bruno.)
+ask: Is the letter real? Find the detail that gives it away.
+col who | Qui est-ce ? = Who are they? | la fille = the daughter / le neveu = the nephew / le voisin = the neighbour / la notaire = the notary
+col want | Qu'est-ce qu'ils veulent ? = What do they want? | la maison = the house / la montre = the watch / les livres = the books / rien = nothing
+@ bruno Bruno | un monsieur très élégant = a very elegant man | M3 1.02 | nephew | 2 1
+-{bruno} Mon oncle a écrit cette lettre [devant] moi, en mai 87, du début à la fin. = My uncle wrote this letter in front of me, in May ’87, from beginning to end.
+- Ce n'est pas pour l'argent, croyez-moi. Mais une promesse est une promesse, et cette maison me revient. = It’s not about the money, believe me. But a promise is a promise, and the house is rightfully mine.
+? Pourquoi n'avez-vous pas montré la lettre avant ? = Why didn’t you show the letter before?
+> Par respect. Tant que mon oncle était en vie, il ne me semblait pas [correct] d'en parler. = Out of respect. While my uncle was alive, it didn’t seem right to bring it up.
+? Vous voyiez souvent votre oncle ? = Did you see your uncle often?
+> Moins que je ne l'aurais voulu. Vous savez ce que c'est, la vie. = Less than I’d have liked. You know how life is.
+@ teresa Thérèse | une dame en deuil = a woman in mourning | F2 1 | daughter | 1 2
+- C'était mon père. Bruno et lui se parlaient à peine, alors ça m'étonne qu'il lui ait laissé ne serait-ce qu'une cuillère. = He was my father. He and Bruno barely spoke, so I’m surprised he left him so much as a spoon.
+- La maison, ça m'est égal. La seule chose que je voudrais [garder], c'est sa montre. = I don’t care about the house. The only thing I’d like to keep is his watch.
+? Vous reconnaissez l'écriture ? = Do you recognise the handwriting?
+> Elle ressemble beaucoup à la sienne. Si c'est une copie, celui qui l'a faite avait du talent. = It looks a lot like his. If it’s a copy, whoever made it was talented.
+? Votre père vous a-t-il parlé de cette lettre ? = Did your father ever mention this letter?
+> Jamais. Et pourtant, mon père ne savait pas garder un secret. = Never. And that’s even though my father couldn’t keep a secret.
+@ fermin Monsieur Firmin | un homme de 83 ans = an 83-year-old man | M2 .97 | elder | 3 3
+- J'habite en face depuis ma naissance. Aurèle m'a promis ses livres d'échecs, et ça me suffit. = I’ve lived across the street since I was born. Aurèle promised me his chess books, and I’m happy with that.
+- Ici, tout a [changé] : les magasins, les gens et même les noms. = Everything here has changed: the shops, the people and even the names.
+? Quels noms ont changé ? = Which names have changed?
+>{fermin} Celui de la rue, par exemple. Elle s'appelle rue de la Liberté depuis 1995. Avant, c'était la rue du Marché. = The street’s, for example. It’s been called rue de la Liberté since 1995. Before that it was rue du Marché.
+? Est-ce que Bruno venait ici ? = Did Bruno use to come here?
+> Dans les années quatre-vingt, de temps en temps, pour demander de l'argent. Après, il n'est plus venu. = In the eighties, now and then, to ask for money. Then he stopped coming.
+@ robles Maître Robin | une femme avec une serviette en cuir = a woman with a briefcase | F5 1 | notary | 4 4
+- Je suis notaire. Je n'ai aucun intérêt personnel dans cette affaire. = I’m a notary. I have no personal interest in this matter.
+- Le papier a l'air ancien, mais ça ne [prouve] rien. Du vieux papier, on en achète sur n'importe quel marché. = The paper looks old, but that proves nothing. You can buy old paper at any market.
+? Existe-t-il un autre testament ? = Is there another will?
+>{robles} Oui, un testament de 2010, signé devant moi, dans lequel il laisse tout à sa fille. = Yes, one from 2010, signed in front of me, in which he leaves everything to his daughter.
+? Quelle valeur aurait cette lettre ? = What would the letter be worth?
+> Pas grand-chose. Même si elle était authentique, c'est le document le plus récent qui compte. = Little. Even if it were genuine, the most recent document is the one that counts.
+culprit: bruno
+proof: bruno+fermin
+near: bruno+robles | The 2010 will decides who gets the house. It doesn’t show that Bruno is lying about 1987. Look at the letter’s first line again.
+why: Bruno says he watched his uncle write the letter in May 1987. Its first line says “14, rue de la Liberté”, and the street has only had that name since 1995. In 1987 it was rue du Marché.
+end: Trente ans à m'entraîner à imiter son écriture, et c'est un nom de rue qui me trahit. = Thirty years practising his handwriting, and the name of a street gives me away.
+
+# leak | C1 | La fuite = The leak
+where: Metro headquarters, Toulouse
+crime: This morning a newspaper printed what nobody was meant to know: the new metro line will be “eleven weeks” late. Only four people were in the meeting where the report was handed out, on paper, one copy each.
+ask: Someone passed it on. Listen to how they say things, not only to what they say.
+col copy | Quel retard indiquait leur copie ? = What delay did their copy give? | douze semaines = twelve weeks / dix semaines = ten weeks / deux mois = two months / trois mois = three months
+col seat | Où étaient-ils assis ? = Where did they sit? | en bout de table = at the head of the table / près de la porte = by the door / dos à l'horloge = with their back to the clock / au milieu = in the middle
+@ valdes Madame Valdès | la directrice = the director | F1 1.03 | director | 1 1
+- C'est moi qui présidais la réunion, en bout de table. Le vrai chiffre, celui qui figure sur ma copie, c'est douze semaines. = I was chairing the meeting, from the head of the table. The real figure, the one in my copy, is twelve weeks.
+- Je soupçonnais quelqu'un depuis un certain temps, si bien que j'ai pris mes [précautions]. = I’d suspected someone for a while, so I took precautions.
+? Quelles précautions avez-vous prises ? = What precautions did you take?
+>{valdes} Sur chaque copie, j'ai mis un chiffre différent. Celle qui disait onze semaines, je l'ai remise à la personne assise près de la fenêtre. = I put a different figure in each copy. I gave the one with eleven weeks to whoever was by the window.
+? Pourquoi ne pas le dire ouvertement ? = Why don’t you say it openly?
+> Parce que le [savoir] est une chose, et pouvoir le prouver en est une tout autre. = Because knowing it is one thing, and being able to prove it is quite another.
+@ maite Maïté | la responsable de la presse = the head of press | F4 1.05 | press | 3 3
+- Mon travail m'amène à parler tous les jours à des journalistes, je comprends donc que tous les regards se tournent vers moi. = Because of my job I talk to journalists every day, so I understand that all eyes are on me.
+- Sur la mienne, il était question de deux mois. J'étais dos à l'horloge, et ça m'a paru interminable. = Mine talked about two months. I had my back to the clock, and it felt endless.
+? Qui était assis en face de vous ? = Who was opposite you?
+>{maite} Ignace, qui, comme d'habitude, s'était [emparé] de la place près de la fenêtre. = Ignace, who, as usual, had taken over the seat by the window.
+? Vous croyez que c'était une étourderie ? = Do you think it was a slip?
+> Une étourderie, c'est oublier son parapluie. Ça, quelqu'un l'a fait en toute conscience. = A slip is leaving your umbrella behind. Someone did this on purpose.
+@ ruben Ruben | l'ingénieur en chef = the chief engineer | M1 1.03 | engineer | 4 2
+-{ruben} Je suis arrivé en retard, pour changer, et j'ai eu la seule chaise libre, celle qui est près de la porte. = I arrived late, for a change, and got the only free chair, the one by the door.
+- Trois mois, disait ma copie. Si seulement ! À ce rythme, même un an n'y suffira pas. = Three months, my copy said. I wish: at this rate, not even in a year.
+? À qui cette nouvelle fait-elle du tort ? = Who does the news hurt?
+> À mon équipe, qui [travaille] de nuit depuis des mois pour se faire ensuite traiter d'incapable. = My team, who’ve been working nights for months only to be called useless.
+? Vous avez parlé à quelqu'un en sortant ? = Did you talk to anyone on the way out?
+> À Ignace, un instant. Il était étrangement pressé de passer un coup de fil. = With Ignace, for a moment. He was in a suspicious hurry to make a phone call.
+@ ignacio Ignace | le directeur financier = the finance director | M5 1.03 | finance | 2 4
+-{copy} Sur mon exemplaire, si ma mémoire est bonne, il y avait dix semaines. Remarquez, je ne l'ai pas lu à la loupe. = In my copy, if I remember rightly, it said ten weeks. Not that I read it with a magnifying glass.
+-{seat} Je me suis assis où j'ai pu, au milieu, je crois. Je n'y ai pas [prêté] grande attention. = I sat where I could, in the middle, I think. I didn’t pay much attention to it.
+? Avez-vous parlé à la presse ? = Have you spoken to the press?
+> Sauf votre respect, j'ai mieux à faire. Cela dit, les gens avaient le droit de savoir. = With all due respect, I have better things to do. That said, people had a right to know.
+? Qui avez-vous appelé en sortant ? = Who did you call on the way out?
+> Ma femme, pour lui dire que je rentrerais tard. J'imagine que ce n'est pas un [délit]. = My wife, to tell her I’d be late. I don’t suppose that’s a crime.
+culprit: ignacio
+proof: seat+maite, copy+valdes
+near: seat+valdes | You’re holding half of it. The director says what the person by the window was given. Now find who puts Ignace there.
+why: The figure in the paper, eleven weeks, was only in the copy given to the person by the window. Maïté sat opposite Ignace and places him exactly there. He says he sat in the middle and read “ten weeks”.
+end: Disons que cela m'a semblé être une question de justice. Ce que je n'attendais pas, c'est un piège aussi élégant. = Let’s say it seemed only fair. What I wasn’t expecting was such an elegant trap.

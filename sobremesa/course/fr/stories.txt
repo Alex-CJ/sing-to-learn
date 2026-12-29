@@ -1,0 +1,589 @@
+% # id | level | voice speed | title = English | blurb
+% each line after "=== n" is a sentence: chunk = meaning / chunk = meaning, then "> natural English"
+% ? question = English | right answer | wrong | wrong
+# moon | A1 | M4 .84 | La lune dans le phare = The moon in the lighthouse | A lighthouse loses its light, and the moon comes down to help.
+=== 1
+Thomas = Thomas / vit dans un phare. = lives in a lighthouse
+> Thomas lives in a lighthouse.
+Le phare = the lighthouse / est haut et blanc. = is tall and white
+> The lighthouse is tall and white.
+Chaque nuit, = every night / Thomas allume = Thomas lights / une grande lumière. = a big light
+> Every night, Thomas lights a big light.
+Les bateaux = the boats / voient la lumière = see the light / et rentrent chez eux. = and go back home
+> The boats see the light and go home.
+=== 2
+Mais ce soir, = but tonight / la lumière = the light / ne marche pas. = doesn't work
+> But tonight the light doesn't work.
+Tout = everything / est noir. = is dark
+> Everything is dark.
+Il y a un petit bateau = there's a small boat / sur la mer, = on the sea / et il a peur. = and it's scared
+> There's a small boat on the sea, and it's scared.
+Thomas = Thomas / regarde la lune. = looks at the moon
+> Thomas looks at the moon.
+« Lune, = moon / tu m'aides ? » = will you help me?
+> “Moon, will you help me?”
+=== 3
+La lune = the moon / est très vieille = is very old / et très gentille. = and very kind
+> The moon is very old and very kind.
+Elle descend = she comes down / du ciel, = from the sky / tout doucement. = slowly, slowly
+> She comes down from the sky, slowly, slowly.
+Elle entre = she goes in / par la fenêtre = through the window / et s'assoit = and sits down / sur la chaise de Thomas. = on Thomas's chair
+> She comes in through the window and sits on Thomas's chair.
+« Quelle jolie maison ! » = what a nice house! / dit-elle. = she says
+> “What a nice house!” she says.
+=== 4
+Maintenant, = now / le phare = the lighthouse / a la plus grande lumière = has the biggest light / du monde. = in the world
+> Now the lighthouse has the biggest light in the world.
+Le petit bateau = the small boat / voit la lumière = sees the light / et rentre chez lui. = and goes back home
+> The small boat sees the light and goes home.
+Sur le bateau, = on the boat / il y a une petite fille. = there's a girl
+> There's a girl on the boat.
+« Papa, regarde ! = Dad, look! / La lune = the moon / est dans le phare ! » = is in the lighthouse
+> “Dad, look! The moon is in the lighthouse!”
+=== 5
+Le matin, = in the morning / la lune = the moon / a sommeil = is sleepy / et elle a faim. = and is hungry
+> In the morning, the moon is sleepy and hungry.
+Thomas = Thomas / fait une soupe. = makes a soup
+> Thomas makes a soup.
+La lune = the moon / mange trois bols = eats three bowls / et dort = and sleeps / toute la journée. = all day
+> The moon eats three bowls and sleeps all day.
+Thomas = Thomas / répare la lumière = fixes the light / en silence. = in silence
+> Thomas fixes the light quietly.
+=== 6
+Le soir, = at night / la lune = the moon / remonte = goes up again / dans le ciel. = to the sky
+> At night, the moon goes back up to the sky.
+« Merci = thank you / pour la soupe », = for the soup / dit-elle. = she says
+> “Thank you for the soup,” she says.
+Maintenant, = now / il y a deux chaises = there are two chairs / dans le phare. = in the lighthouse
+> Now there are two chairs in the lighthouse.
+Une chaise = one chair / est pour Thomas. = is for Thomas
+> One chair is for Thomas.
+L'autre = the other one / est près de la fenêtre. = is near the window
+> The other one is near the window.
+? Où vit Thomas ? = Where does Thomas live? | Dans un phare. | Sur un bateau. | Dans une école.
+? Quel est le problème ce soir ? = What's the problem tonight? | La lumière ne marche pas. | Il n'y a pas de soupe. | La fenêtre est ouverte.
+? Qui voit la lune dans le phare ? = Who sees the moon in the lighthouse? | Une petite fille. | Un chien. | La mère de Thomas.
+? Pour qui est l'autre chaise ? = Who is the other chair for? | Pour la lune. | Pour la petite fille. | Pour le bateau.
+# hat | A1 | F1 .88 | Le chapeau rouge = The red hat | The wind steals a hat. The hat finds a better job.
+=== 1
+Madame Rose = Madame Rose / a un chapeau rouge. = has a red hat
+> Madame Rose has a red hat.
+Il est vieux, = it's old / mais = but / c'est son préféré. = it's her favourite
+> It's old, but it's her favourite.
+Aujourd'hui, = today / il y a du soleil = it's sunny / et beaucoup de vent. = and it's very windy
+> Today it's sunny and very windy.
+Rose marche = Rose walks / dans la campagne = through the countryside / et elle chante. = and sings
+> Rose walks through the fields and sings.
+=== 2
+Tout à coup, = suddenly / le vent = the wind / emporte le chapeau. = carries off the hat
+> Suddenly, the wind carries off the hat.
+« Hé ! = hey! / Ce chapeau = that hat / est à moi ! » = is mine
+> “Hey! That hat is mine!”
+Mais = but / le vent = the wind / n'écoute pas. = doesn't listen
+> But the wind doesn't listen.
+Le chapeau = the hat / vole = flies / au-dessus des arbres. = over the trees
+> The hat flies over the trees.
+=== 3
+Rose court. = Rose runs / Elle demande = she asks / à une vache : = a cow
+> Rose runs. She asks a cow:
+« Tu as vu = have you seen / mon chapeau ? » = my hat?
+> “Have you seen my hat?”
+La vache = the cow / ne répond pas. = doesn't answer / Elle mange. = it's eating
+> The cow doesn't answer. It's eating.
+Le chapeau = the hat / est sur sa tête, = is on its head / entre ses oreilles. = between its ears
+> The hat is on its head, between its ears.
+Mais Rose = but Rose / est déjà loin. = is already far away
+> But Rose is already far away.
+=== 4
+Le vent = the wind / veut encore jouer. = wants to play more
+> The wind wants to play some more.
+Le chapeau = the hat / traverse la rivière = crosses the river / et monte sur la montagne. = and goes up the mountain
+> The hat crosses the river and goes up the mountain.
+À la fin, = in the end / il tombe = it falls / dans un arbre très haut. = in a very tall tree
+> In the end, it falls into a very tall tree.
+Là = there / habite = lives / un oiseau bleu. = a blue bird
+> A blue bird lives there.
+L'oiseau = the bird / cherche une maison. = is looking for a home
+> The bird is looking for a home.
+=== 5
+Rose cherche = Rose looks / une semaine, = for a week / deux semaines, = two weeks / trois semaines. = three weeks
+> Rose looks for one week, two weeks, three weeks.
+Un jour, = one day / elle lève les yeux. = she looks up
+> One day, she looks up.
+Voilà = there is / son chapeau ! = her hat
+> There's her hat!
+Et dans le chapeau, = and in the hat / il y a trois petits oiseaux = there are three little birds / avec le bec ouvert. = with their beaks open
+> And in the hat there are three little birds with their beaks open.
+=== 6
+Rose réfléchit = Rose thinks / un moment. = for a moment
+> Rose thinks for a moment.
+« D'accord. = all right / Aujourd'hui, = today / je n'ai pas besoin de chapeau », = I don't need a hat / dit-elle. = she says
+> “All right. I don't need a hat today,” she says.
+Maintenant, = now / Rose a = Rose has / un chapeau vert. = a green hat
+> Now Rose has a green hat.
+Chaque jour, = every day / elle marche jusqu'à l'arbre = she walks to the tree / avec un peu de pain. = with a little bread
+> Every day she walks to the tree with a little bread.
+Et quand il y a du vent, = and when it's windy / elle tient son chapeau = she carries the hat / à la main. = in her hand
+> And when it's windy, she carries the hat in her hand.
+? Qui emporte le chapeau ? = Who takes the hat? | Le vent. | La vache. | L'oiseau.
+? Pourquoi la vache ne répond pas ? = Why doesn't the cow answer? | Parce qu'elle mange. | Parce qu'elle dort. | Parce qu'il n'y a pas de vache.
+? Qu'est-ce qu'il y a dans le chapeau à la fin ? = What's in the hat at the end? | Trois petits oiseaux. | Un peu de pain. | De l'argent.
+? Que fait Rose quand il y a du vent ? = What does Rose do when it's windy? | Elle tient son chapeau à la main. | Elle reste à la maison. | Elle achète un chapeau rouge.
+# bear | A2 | F5 .9 | Douze lettres pour un ours = Twelve letters for a bear | A bear sleeps all winter while his mailbox fills up.
+=== 1
+Chaque année, = every year / en novembre, = in November / l'ours = the bear / allait dormir. = went to sleep
+> Every year, in November, the bear went to sleep.
+Il fermait la porte, = he closed the door / soufflait la bougie = put out the candle / et dormait = and slept / jusqu'au printemps. = until spring
+> He closed the door, put out the candle and slept until spring.
+Il avait un ami, = he had a friend / le renard, = the fox / qui ne dormait pas en hiver. = who didn't sleep in winter
+> He had a friend, the fox, who didn't sleep in winter.
+« Quel dommage, = what a shame / disait le renard. = said the fox / Tu rates = you miss / le meilleur. » = the best part
+> “What a shame,” said the fox. “You miss the best part.”
+=== 2
+Un matin de décembre, = one December morning / la factrice = the mail carrier / est arrivée dans la forêt = arrived in the forest / avec une lettre. = with a letter
+> One December morning, the mail carrier came to the forest with a letter.
+Sur l'enveloppe, = on the envelope / il y avait écrit : = it said / « À l'ours, = for the bear / grand arbre, = big tree / deuxième porte. » = second door
+> The envelope said: “To the bear, big tree, second door.”
+Elle a frappé trois fois, = she knocked three times / mais = but / personne n'a ouvert. = nobody opened
+> She knocked three times, but nobody opened.
+On entendait seulement = you could only hear / un ronflement énorme. = an enormous snore
+> All you could hear was an enormous snore.
+Alors = so / elle a laissé la lettre = she left the letter / dans la boîte. = in the mailbox
+> So she left the letter in the mailbox.
+=== 3
+La semaine suivante, = the following week / elle a apporté une autre lettre, = she brought another letter / puis encore une autre. = and then another
+> The next week she brought another letter, and then another.
+Il a neigé en janvier = it snowed in January / et il a neigé encore plus en février. = and it snowed more in February
+> It snowed in January and it snowed more in February.
+La factrice = the mail carrier / marchait = walked / dans la neige = with the snow / jusqu'aux genoux. = up to her knees
+> The mail carrier walked with the snow up to her knees.
+« Cet ours = this bear / a beaucoup de chance, = is very lucky / pensait-elle. = she thought / À moi, = to me / personne n'écrit. » = nobody writes
+> “This bear is very lucky,” she thought. “Nobody writes to me.”
+=== 4
+En mars, = in March / le soleil est revenu = the sun came out / et l'ours s'est réveillé. = and the bear woke up
+> In March the sun came out and the bear woke up.
+Il a ouvert la porte = he opened the door / et il a trouvé = and found / douze lettres. = twelve letters
+> He opened the door and found twelve letters.
+Elles étaient toutes = they were all / du renard. = from the fox
+> They were all from the fox.
+« Aujourd'hui, il a neigé = today it snowed / pour la première fois. = for the first time / La rivière = the river / est silencieuse », = is quiet / disait la première. = said the first one
+> “Today it snowed for the first time. The river is quiet,” said the first one.
+« Aujourd'hui, je suis tombé = today I fell / sur la glace = on the ice / et j'ai pensé à toi », = and I thought of you / disait la cinquième. = said the fifth
+> “Today I fell on the ice and thought of you,” said the fifth.
+=== 5
+L'ours a lu les lettres = the bear read the letters / une par une, = one by one / assis au soleil. = sitting in the sun
+> The bear read the letters one by one, sitting in the sun.
+Il a ri, = he laughed / et il a aussi pleuré = and he also cried / un tout petit peu. = a tiny bit
+> He laughed, and he cried a tiny bit too.
+Son ami = his friend / avait gardé pour lui = had saved for him / tout l'hiver. = the whole winter
+> His friend had saved the whole winter for him.
+Il a pris un crayon = he took a pencil / et il a écrit : = and wrote / « Merci. = thank you / Cette année, = this year / je veux voir la neige. » = I want to see the snow
+> He took a pencil and wrote: “Thank you. This year I want to see the snow.”
+=== 6
+En novembre, = in November / l'ours avait = the bear was / terriblement sommeil, = incredibly sleepy / mais il n'est pas allé au lit. = but he didn't go to bed
+> In November the bear was incredibly sleepy, but he didn't go to bed.
+Il a attendu dehors = he waited outside / avec le renard, = with the fox / enveloppé dans une couverture. = wrapped in a blanket
+> He waited outside with the fox, wrapped in a blanket.
+Enfin, = at last / quelque chose de blanc et de froid = something white and cold / est tombé = fell / sur son nez. = on his nose
+> At last, something white and cold fell on his nose.
+« C'est plus petit = it's smaller / que je ne pensais », = than I thought / a-t-il dit, = he said / et il s'est endormi. = and he fell asleep
+> “It's smaller than I thought,” he said, and fell asleep.
+Cet hiver-là, = that winter / une lettre est arrivée aussi = a letter also came / pour la factrice. = for the mail carrier
+> That winter a letter came for the mail carrier too.
+? Pourquoi l'ours n'a pas ouvert la porte en décembre ? = Why didn't the bear open the door in December? | Parce qu'il dormait. | Parce qu'il était fâché contre le renard. | Parce qu'il était sorti.
+? Qui a écrit les douze lettres ? = Who wrote the twelve letters? | Le renard. | La factrice. | L'ours.
+? Que racontaient les lettres ? = What did the letters tell? | Comment était l'hiver. | Où il y avait à manger. | Quand la factrice reviendrait.
+? Qu'est-ce que l'ours voulait voir ? = What did the bear want to see? | La neige. | La mer. | La maison du renard.
+# bus | B1 | F2 .94 | Le dernier bus = The last bus | Nadia falls asleep on the night bus and wakes up at the wrong stop, ten years ago.
+=== 1
+Nadia travaillait = Nadia worked / jusque très tard = until very late / et prenait toujours = and always took / le dernier bus. = the last bus
+> Nadia worked until very late and always took the last bus.
+Ce soir-là, = that night / il pleuvait tellement fort = it was raining so hard / que les lumières de la ville = that the city lights / avaient l'air peintes. = looked painted
+> That night it was raining so hard that the city lights looked painted.
+Elle s'est assise au fond, = she sat at the back / a posé la tête = rested her head / contre la vitre = on the window / et a fermé les yeux. = and closed her eyes
+> She sat at the back, rested her head on the window and closed her eyes.
+Elle voulait seulement se reposer = she was only going to rest / une minute. = a minute
+> She was only going to rest for a minute.
+=== 2
+Quand elle s'est réveillée, = when she woke up / il n'y avait plus = there was no longer / aucun passager. = any passenger
+> When she woke up, there were no passengers left.
+Dehors, = outside / il n'y avait pas de rues, = there were no streets / mais des champs = but fields / et une lune énorme. = and an enormous moon
+> Outside there were no streets, only fields and an enormous moon.
+« Excusez-moi, = excuse me / où va = where is … going / ce bus ? » = this bus
+> “Excuse me, where is this bus going?”
+« Au dernier arrêt, = to the last stop / a répondu le chauffeur. = the driver answered / Il s'appelle Hier. » = it's called Yesterday
+> “To the last stop,” the driver answered. “It's called Yesterday.”
+« Vous avez = you have / une demi-heure. = half an hour / Ensuite, = afterwards / on repart. » = we go back
+> “You have half an hour. Then we head back.”
+=== 3
+Nadia est descendue = Nadia got off / sans rien comprendre. = without understanding anything
+> Nadia got off without understanding a thing.
+Au bout du chemin, = at the end of the path / il y avait une maison = there was a house / qu'elle connaissait = that she knew / par cœur. = by heart
+> At the end of the path was a house she knew by heart.
+On l'avait vendue = they had sold it / dix ans plus tôt. = ten years ago
+> It had been sold ten years before.
+Dans la cuisine, = in the kitchen / il y avait de la lumière, = there was a light / et par la fenêtre = and through the window / venait une odeur = came a smell / de cannelle. = of cinnamon
+> There was a light in the kitchen, and a smell of cinnamon was coming through the window.
+=== 4
+« Tu es en retard, = you're late / et en plus, = and besides / tu es trempée », = you're soaked / lui a dit sa grand-mère, = her grandmother said to her / comme si de rien n'était. = as if it were nothing
+> “You're late, and you're soaked besides,” said her grandmother, as if it were nothing.
+Nadia voulait lui dire = Nadia wanted to tell her / tant de choses = so many things / qu'elle n'arrivait pas à en sortir = that she couldn't get out / une seule. = a single one
+> Nadia wanted to tell her so many things that not one of them came out.
+Alors = so / elle s'est assise à table, = she sat down at the table / et sa grand-mère = and her grandmother / lui a servi un chocolat chaud. = poured her some hot chocolate
+> So she sat down at the table, and her grandmother poured her some hot chocolate.
+Elles ont parlé de la pluie, = they talked about the rain / des voisins = about the neighbours / et d'un chat = and about a cat / qui volait les crêpes. = that stole pancakes
+> They talked about the rain, the neighbours and a cat that stole pancakes.
+=== 5
+Le klaxon a retenti = the horn sounded / deux fois. = twice
+> The horn sounded twice.
+« Je peux emporter quelque chose ? » = can I take something with me? / a demandé Nadia = Nadia asked / à la porte. = at the door
+> “Can I take something with me?” Nadia asked at the door.
+« Seulement ce = only what / qui tient dans ta poche », = fits in your pocket / a dit sa grand-mère, = said her grandmother / et elle lui a donné = and gave her / un papier plié. = a folded piece of paper
+> “Only what fits in your pocket,” said her grandmother, and gave her a folded piece of paper.
+Nadia l'a serrée dans ses bras = Nadia hugged her / jusqu'à ce que = until / le chauffeur = the driver / fasse un appel = turned off and on / de phares. = the lights
+> Nadia hugged her until the driver flashed the lights.
+=== 6
+« Mademoiselle, = miss / on est arrivés », = we've arrived / a dit une voix. = said a voice
+> “Miss, we're here,” said a voice.
+Nadia a ouvert les yeux = Nadia opened her eyes / à son arrêt habituel. = at her usual stop
+> Nadia opened her eyes at her usual stop.
+Il ne pleuvait plus. = it had stopped raining
+> It had stopped raining.
+« Quel drôle de rêve », = what a strange dream / a-t-elle pensé, = she thought / et elle a mis la main = and put her hand / dans sa poche. = in her pocket
+> “What a strange dream,” she thought, and put her hand in her pocket.
+Le papier était là : = there was the paper / « Chocolat chaud pour deux. = hot chocolate for two / N'y mets pas = don't put in it / autant de sucre. » = so much sugar
+> There was the paper: “Hot chocolate for two. Don't put so much sugar in it.”
+? Pourquoi Nadia s'est-elle endormie ? = Why did Nadia fall asleep? | Parce qu'elle avait travaillé jusque tard. | Parce que le voyage a duré dix ans. | Parce qu'elle a bu trop de chocolat.
+? Qu'est-ce que la maison avait de spécial ? = What was special about the house? | Elle était à sa famille dix ans plus tôt. | Elle était au centre de la ville. | Personne n'y avait jamais vécu.
+? Que s'est-il passé quand elle a voulu parler à sa grand-mère ? = What happened when she wanted to talk to her grandmother? | Elle avait tant à dire qu'elle n'a pas su par où commencer. | Sa grand-mère ne l'a pas reconnue. | Elles se sont fâchées à cause du chat.
+? Comment sait-on que ce n'était peut-être pas un rêve ? = How do we know it may not have been a dream? | Le papier était encore dans sa poche. | Il pleuvait encore. | Le chauffeur était son grand-père.
+# whale | B2 | M3 .97 | La colline qui respirait = The hill that breathed | A village discovers that its hill goes up and down at night.
+=== 1
+Le village de Sainte-Marée = the village of Sainte-Marée / avait été bâti = had been built / sur une colline = on a hill / qui n'apparaissait = that didn't appear / sur aucune carte ancienne. = on any old map
+> The village of Sainte-Marée had been built on a hill that didn't appear on any old map.
+Personne n'y avait prêté attention, = nobody had thought anything of it / jusqu'à ce que = until / l'institutrice, = the teacher / Irène Salas, = Irène Salas / remarque une chose étrange : = noticed something odd
+> Nobody had thought anything of it until the teacher, Irène Salas, noticed something odd:
+chaque nuit, = every night / l'eau de son verre = the water in her glass / s'inclinait = tilted / un peu = a little / vers la gauche, = to the left / puis = and then / vers la droite. = to the right
+> every night, the water in her glass tilted a little to the left, and then to the right.
+=== 2
+Pendant un mois, = for a month / elle a mesuré le mouvement = she measured the movement / avec une règle = with a ruler / et une patience admirable. = and admirable patience
+> For a month she measured the movement with a ruler and admirable patience.
+Finalement, = in the end / elle a réuni les voisins = she gathered the neighbours / sur la place. = in the square
+> In the end she gathered the neighbours in the square.
+« Je ne veux pas = I don't want / que vous ayez peur, = you to be frightened / a-t-elle commencé, = she began / mais la colline = but the hill / respire. » = is breathing
+> “I don't want you to be frightened,” she began, “but the hill is breathing.”
+Il y a eu des rires, = there was laughter / jusqu'à ce que = until / quelqu'un propose = someone suggested / que tout le monde se taise. = that everyone be quiet
+> There was laughter, until someone suggested that everybody be quiet.
+Alors ils l'ont senti = then they felt it / sous la plante de leurs pieds. = in the soles of their feet
+> Then they felt it in the soles of their feet.
+=== 3
+Sous Sainte-Marée = under Sainte-Marée / dormait une baleine. = a whale was sleeping
+> A whale was sleeping under Sainte-Marée.
+Peut-être = perhaps / était-elle restée là = it had stayed there / quand la mer s'était retirée, = when the sea withdrew / des milliers d'années plus tôt, = thousands of years ago / à attendre son retour. = waiting for it to come back
+> Perhaps it had stayed there when the sea withdrew thousands of years ago, waiting for it to come back.
+Le maire a proposé = the mayor proposed / de faire payer l'entrée ; = charging admission / le curé, = the priest / de la baptiser. = baptising it
+> The mayor proposed charging admission; the priest, baptising it.
+Irène a seulement demandé = Irène only asked / qu'on ne sonne plus = that they stop ringing / les cloches. = the bells
+> Irène only asked them to stop ringing the bells.
+« Si elle se réveille, = if it wakes up / que ce ne soit pas = let it not be / à cause de nous. » = because of us
+> “If it wakes up, let it not be because of us.”
+=== 4
+À partir de ce jour, = from that day / le village a appris = the village learned / à vivre à voix basse. = to live in a low voice
+> From that day on, the village learned to live in a low voice.
+Les enfants = the children / couraient pieds nus, = ran barefoot / les portes = the doors / se fermaient doucement, = were closed carefully / et les disputes, = and arguments / comme il fallait les chuchoter, = since they had to be whispered / ne duraient pas longtemps. = didn't last long
+> The children ran barefoot, doors were closed with care, and arguments, since they had to be whispered, didn't last long.
+Ce furent, = they were / dit-on, = so they say / les années les plus heureuses = the happiest years / dont on se souvienne. = that anyone remembers
+> They were, so people say, the happiest years anyone remembers.
+=== 5
+Un printemps, = one spring / il a plu = it rained / pendant quarante jours. = for forty days
+> One spring it rained for forty days.
+La vallée = the valley / s'est remplie d'eau, = filled with water / et la colline = and the hill / a respiré plus fort que jamais. = breathed more deeply than ever
+> The valley filled with water, and the hill breathed more deeply than ever.
+Irène a compris = Irène understood / ce qui allait arriver = what was going to happen / et a envoyé = and sent / tout le monde = everyone / vers les barques. = to the boats
+> Irène understood what was going to happen and sent everyone to the boats.
+À l'aube, = at dawn / sans casser = without breaking / une seule tasse, = a single cup / la baleine = the whale / s'est glissée hors de sous les maisons = slid out from under the houses / et s'en est allée à la nage. = and swam away
+> At dawn, without breaking a single cup, the whale slid out from under the houses and swam away.
+=== 6
+Aujourd'hui, = today / Sainte-Marée est un village plat = Sainte-Marée is a flat village / au bord d'un lac. = on the shore of a lake
+> Today Sainte-Marée is a flat village on the shore of a lake.
+Les touristes = tourists / demandent = ask / pourquoi on y parle si bas, = why people talk so softly / puisqu'il n'y a plus = if there's no longer / personne à réveiller. = anyone to wake
+> Tourists ask why people talk so softly, if there's no longer anyone to wake.
+Les habitants sourient = the locals smile / et haussent les épaules. = and shrug
+> The locals smile and shrug.
+Mais = but / chaque fois que = every time / l'eau d'un verre = the water in a glass / s'incline, = tilts / tout le village = the whole village / s'arrête = stops what it's doing / et retient son souffle. = and holds its breath
+> But every time the water in a glass tilts, the whole village stops what it's doing and holds its breath.
+? Comment Irène a-t-elle découvert que la colline bougeait ? = How did Irène discover that the hill was moving? | Grâce à l'eau de son verre. | Grâce à une vieille carte. | À cause du bruit des cloches.
+? Qu'est-ce qu'Irène a demandé aux voisins ? = What did Irène ask of the neighbours? | De ne plus sonner les cloches. | De faire payer l'entrée. | De quitter le village.
+? Pourquoi les disputes duraient-elles peu ? = Why didn't arguments last long? | Parce qu'il fallait les chuchoter. | Parce qu'elles étaient interdites. | Parce que le maire décidait de tout.
+? Qu'espèrent les habitants quand l'eau s'incline ? = What do the locals hope when the water tilts? | Que la baleine soit revenue. | Que la pluie s'arrête. | Que d'autres touristes arrivent.
+# shadow | C1 | M5 1 | L'ombre qui a démissionné = The shadow that resigned | After fifty years of loyal service, a shadow hands in its notice.
+=== 1
+Le matin où = the morning on which / Ernest Vidal = Ernest Vidal / a eu cinquante ans, = turned fifty / son ombre = his shadow / lui a remis sa démission. = handed him its resignation
+> The morning Ernest Vidal turned fifty, his shadow handed him its resignation.
+Il n'y a eu = there was no / aucune scène : = scene whatsoever / elle s'est simplement levée = it simply got up / du sol, = from the floor / s'est époussetée = dusted itself off / et s'est éclairci la gorge. = and cleared its throat
+> There was no scene: it simply got up off the floor, dusted itself down and cleared its throat.
+« Ça n'a rien de personnel, = it's nothing personal / a-t-elle dit, = it said / mais ça fait un demi-siècle = but I've spent half a century / que je vais où tu vas, = going where you go / et, franchement, = and, frankly / tu ne vas = you don't go / nulle part. » = anywhere
+> “It's nothing personal,” it said, “but I've spent half a century going where you go and, frankly, you don't go anywhere.”
+=== 2
+Ernest, = Ernest / qui était comptable = who was an accountant / et donc = and therefore / homme de principes, = a man of principle / a exigé = demanded / un préavis de deux semaines. = two weeks' notice
+> Ernest, who was an accountant and therefore a man of principle, demanded two weeks' notice.
+L'ombre = the shadow / a fait valoir que = argued that / s'il avait lu le contrat, = had he read the contract / il saurait = he would know / qu'il n'y en avait jamais eu. = that there never was one
+> The shadow argued that, had he read the contract, he would know there never was one.
+Cela dit, = that said / elle a mis un chapeau = it put on a hat / que personne ne lui connaissait = that no one had ever seen it with / et elle est sortie = and went out / sous la porte. = under the door
+> That said, it put on a hat no one had ever seen on it and went out under the door.
+=== 3
+Au début, = at first / Ernest s'est persuadé = Ernest convinced himself / que cela se remarquait à peine. = that it was hardly noticeable
+> At first, Ernest convinced himself that it was hardly noticeable.
+Pourtant, = however / les chiens aboyaient après lui, = dogs barked at him / les enfants montraient le sol du doigt, = children pointed at the ground / et au bureau = and at the office / le bruit a couru = the rumour spread / qu'il était ruiné. = that he was ruined
+> However, dogs barked at him, children pointed at the ground, and at the office the rumour spread that he was ruined.
+Le pire, = the worst part / malgré tout, = all the same / c'était midi : = was midday / il sentait le soleil = he felt the sun / comme on sent = like someone feeling / un regard fixe. = a fixed stare
+> The worst part, all the same, was midday: he felt the sun the way one feels a fixed stare.
+=== 4
+Un jeudi, = one Thursday / il a vu son propre profil = he saw his own profile / sur une affiche de théâtre. = on a theatre poster
+> One Thursday he saw his own profile on a theatre poster.
+Il a pris un billet, = he bought a ticket / plus par indignation = more out of indignation / que par curiosité, = than curiosity / et elle était là, = and there it was / sur l'écran, = on the screen / en train de danser = dancing / comme si elle n'avait jamais = as if it had never / porté = carried / une serviette. = a briefcase
+> He bought a ticket, more out of indignation than curiosity, and there it was on the screen, dancing as if it had never carried a briefcase.
+Le public = the audience / retenait son souffle. = was holding its breath
+> The audience was holding its breath.
+Ernest = to Ernest / avait du mal à admettre = it was hard to recognise / que ces bras = that those arms / étaient les siens. = were his
+> Ernest found it hard to accept that those arms were his.
+=== 5
+Il l'a attendue = he waited for it / à la sortie, = at the exit / sous un réverbère, = under a street lamp / par habitude. = out of habit
+> He waited for it outside, under a street lamp, out of habit.
+« Je ne sais pas danser », = I can't dance / lui a-t-il dit, = he told it / presque en guise d'excuse. = almost by way of apology
+> “I can't dance,” he told it, almost by way of apology.
+« Bien sûr que si, = of course you can / a répliqué l'ombre. = the shadow replied / De qui crois-tu = from whom do you think / que je l'ai appris ? » = I learned it
+> “Of course you can,” the shadow replied. “Who do you think I learned it from?”
+« Tu dansais = you used to dance / dans la cuisine, = in the kitchen / quand tu croyais = when you thought / que personne ne regardait. » = nobody was watching
+> “You used to dance in the kitchen, when you thought nobody was watching.”
+=== 6
+Ils ne sont pas revenus = they didn't return / à l'arrangement d'avant ; = to the previous arrangement / ni l'un ni l'autre = neither of the two / ne l'aurait supporté. = would have tolerated it
+> They didn't return to the previous arrangement; neither of them would have tolerated it.
+Désormais, = now / ils se relaient : = they take turns / les jours pairs, = on even days / c'est lui qui mène, = he leads / et les jours impairs, = and on odd days / c'est elle. = it does
+> Now they take turns: on even days he leads, and on odd days, it does.
+Au bureau, = at the office / on ne s'explique toujours pas = they still can't explain / pourquoi le comptable = why the accountant / arrive certains matins = arrives some mornings / en tournoyant dans le couloir, = spinning down the corridor / ni pourquoi, = nor why / sur sa silhouette, = in his silhouette / si l'on regarde bien, = if you look closely / il y a un chapeau = there's a hat / qu'il ne porte pas. = that he isn't wearing
+> At the office they still can't explain why some mornings the accountant comes spinning down the corridor, or why in his silhouette, if you look closely, there's a hat he isn't wearing.
+? Que reproche l'ombre à Ernest ? = What does the shadow reproach Ernest for? | De mener une vie sans but ni nouveauté. | De l'avoir traitée avec cruauté. | De lui devoir de l'argent.
+? Que pensait-on d'Ernest au bureau ? = What did people at the office think about Ernest? | Qu'il avait perdu son argent. | Qu'il faisait du théâtre. | Qu'il était amoureux.
+? Pourquoi est-il entré au théâtre ? = Why did he go into the theatre? | Surtout parce qu'il était indigné. | Parce qu'il adorait la danse. | Parce que son ombre l'avait invité.
+? À quel arrangement arrivent-ils à la fin ? = What arrangement do they reach in the end? | Chacun mène un jour sur deux. | L'ombre obéit comme avant. | Ils se séparent pour toujours.
+# cat | A1 | F1 .86 | Le chat de huit heures = The eight o'clock cat | A cat comes to a café every morning, and pays.
+=== 1
+Marthe a = Marthe has / un petit café. = a small café
+> Marthe has a small café.
+Chaque matin, = every morning / à huit heures, = at eight o'clock / un chat gris entre. = a grey cat comes in
+> Every morning, at eight, a grey cat comes in.
+Il s'assoit toujours = he always sits / à la table trois. = at table three
+> He always sits at table three.
+« Bonjour, monsieur », = good morning, sir / dit Marthe. = says Marthe
+> “Good morning, sir,” says Marthe.
+=== 2
+Le chat = the cat / boit un verre de lait. = drinks a glass of milk
+> The cat drinks a glass of milk.
+Après, = afterwards / il laisse quelque chose sur la table : = he leaves something on the table / un bouton. = a button
+> Then he leaves something on the table: a button.
+Aujourd'hui, le bouton est rouge. = today the button is red / Hier, il était bleu. = yesterday it was blue
+> Today the button is red. Yesterday it was blue.
+Marthe garde les boutons = Marthe keeps the buttons / dans une tasse. = in a cup
+> Marthe keeps the buttons in a cup.
+=== 3
+Mais aujourd'hui, = but today / il est neuf heures, = it's nine o'clock / et le chat n'est pas là. = and the cat isn't here
+> But today it's nine o'clock and the cat isn't here.
+Il est dix heures. = it's ten o'clock / Il est onze heures. = it's eleven o'clock
+> It's ten o'clock. It's eleven o'clock.
+La table trois = table three / est vide. = is empty
+> Table three is empty.
+Marthe ferme le café = Marthe closes the café / et sort dans la rue. = and goes out into the street
+> Marthe closes the café and goes out into the street.
+=== 4
+Marthe cherche = Marthe looks / au parc = in the park / et au marché. = and in the market
+> Marthe looks in the park and in the market.
+À la fin, = in the end / elle voit le chat = she sees the cat / à une fenêtre. = in a window
+> In the end, she sees the cat in a window.
+C'est une vieille maison = it's an old house / avec une porte verte. = with a green door
+> It's an old house with a green door.
+Marthe frappe à la porte. = Marthe knocks on the door
+> Marthe knocks on the door.
+=== 5
+Dans la maison = in the house / habite un vieux monsieur. = lives an elderly man
+> An elderly man lives in the house.
+Il s'appelle monsieur Louis = his name is Monsieur Louis / et il est malade. = and he's ill
+> His name is Monsieur Louis and he's ill.
+Son manteau = his coat / est sur une chaise. = is on a chair
+> His coat is on a chair.
+Le manteau = the coat / n'a pas de boutons ! = has no buttons
+> The coat has no buttons!
+« Maintenant, je comprends », = now I understand / dit Marthe. = says Marthe
+> “Now I understand,” says Marthe.
+=== 6
+Une semaine plus tard, = one week later / monsieur Louis va bien. = Monsieur Louis is well
+> One week later, Monsieur Louis is well.
+À huit heures, = at eight o'clock / deux clients entrent : = two customers come in / un homme et un chat. = a man and a cat
+> At eight o'clock, two customers come in: a man and a cat.
+Monsieur Louis porte son manteau. = Monsieur Louis is wearing his coat / Il a des boutons = it has buttons / de toutes les couleurs. = of every colour
+> Monsieur Louis is wearing his coat. It has buttons of every colour.
+« La table trois ? » = table three? / demande Marthe. = asks Marthe
+> “Table three?” asks Marthe.
+? À quelle heure arrive le chat ? = What time does the cat arrive? | À huit heures. | À neuf heures. | À onze heures.
+? Avec quoi paie le chat ? = What does the cat pay with? | Avec des boutons. | Avec de l'argent. | Avec des fleurs.
+? Où est le chat quand il ne va pas au café ? = Where is the cat when he doesn't go to the café? | Chez monsieur Louis. | Au marché. | Au parc.
+? Pourquoi monsieur Louis ne sort pas ? = Why doesn't Monsieur Louis go out? | Parce qu'il est malade. | Parce qu'il n'a pas de maison. | Parce qu'il n'aime pas le café.
+# piano | A2 | M2 .92 | Le piano du septième étage = The piano on the seventh floor | Someone plays the piano at night, but nobody lives up there.
+=== 1
+Dans notre immeuble, = in our building / il y avait un mystère. = there was a mystery
+> There was a mystery in our building.
+Certaines nuits, = some nights / on entendait un piano. = you could hear a piano
+> Some nights you could hear a piano.
+Ce n'était pas une chanson connue, = it wasn't a well-known song / mais elle était très jolie. = but it was very pretty
+> It wasn't a song anyone knew, but it was very pretty.
+J'ouvrais la fenêtre = I used to open the window / et je l'écoutais dans mon lit. = and listen to it in bed
+> I used to open the window and listen to it in bed.
+=== 2
+Un jour, = one day / j'ai demandé aux voisins. = I asked the neighbours
+> One day I asked the neighbours.
+« Un piano ? = a piano? / Je croyais que c'était vous », = I thought it was you / a dit la dame du deuxième. = said the lady from the second floor
+> “A piano? I thought it was you,” said the lady from the second floor.
+Le dentiste du quatrième = the dentist from the fourth floor / croyait que c'était la dame. = thought it was the lady
+> The dentist from the fourth floor thought it was the lady.
+Personne n'avait de piano. = nobody had a piano
+> Nobody had a piano.
+=== 3
+Cette nuit-là, il pleuvait fort, = it was raining hard that night / et la musique a recommencé. = and the music started again
+> It was raining hard that night, and the music started again.
+On a monté l'escalier ensemble, = we climbed the stairs together / avec des lampes de poche = with torches / et en pyjama. = and in pyjamas
+> We climbed the stairs together, with torches and in our pyjamas.
+La musique venait = the music came / du septième étage, = from the seventh floor / où personne n'habitait. = where nobody lived
+> The music was coming from the seventh floor, where nobody lived.
+=== 4
+La porte était ouverte. = the door was open
+> The door was open.
+Au milieu du salon, = in the middle of the living room / il y avait un vieux piano, = there was an old piano / sans pianiste. = without a pianist
+> In the middle of the room there was an old piano, with no pianist.
+Le plafond = the ceiling / avait beaucoup de trous, = had many holes / et la pluie tombait = and the rain was falling / sur les touches. = on the keys
+> The ceiling was full of holes, and the rain was falling on the keys.
+Chaque goutte = each drop / jouait une note. = played a note
+> Each drop played a note.
+=== 5
+Au printemps, = in the spring / on a réparé le toit. = they repaired the roof
+> In the spring they repaired the roof.
+Au début, = at first / on était contents, = we were happy / parce que l'immeuble = because the building / n'était plus humide. = was no longer damp
+> At first we were happy, because the building wasn't damp any more.
+Mais les nuits de pluie = but the rainy nights / étaient très silencieuses, = were very quiet / et personne ne dormait bien. = and nobody slept well
+> But rainy nights were very quiet, and nobody slept well.
+=== 6
+Un dimanche, = one Sunday / le dentiste est monté sur le toit = the dentist went up to the roof / avec un outil. = with a tool
+> One Sunday the dentist went up to the roof with a tool.
+Il a fait sept petits trous, = he made seven small holes / un pour chaque note. = one for each note
+> He made seven small holes, one for each note.
+On a mis des plantes = we put plants / autour du piano, = around the piano / pour l'eau. = for the water
+> We put plants around the piano, for the water.
+Maintenant, quand il pleut, = now, when it rains / on laisse les portes ouvertes. = we leave the doors open
+> Now, when it rains, we leave our doors open.
+? Qui habitait au septième étage ? = Who lived on the seventh floor? | Personne. | Le dentiste. | Une pianiste.
+? Quand est-ce que le piano jouait ? = When did the piano play? | Quand il pleuvait. | Tous les dimanches. | Quand les voisins montaient.
+? Pourquoi personne ne dormait bien au printemps ? = Why did nobody sleep well in the spring? | Parce que la musique manquait. | Parce qu'il y avait beaucoup de bruit. | Parce que l'eau entrait.
+? Pourquoi le dentiste a fait des trous ? = What did the dentist make holes for? | Pour entendre le piano de nouveau. | Pour voir les étoiles. | Pour mettre une antenne.
+# light | B1 | M1 .95 | Le feu rouge amoureux = The traffic light in love | A traffic light falls for a window and forgets to turn green.
+=== 1
+Le feu de la rue de l'Orme = the traffic light on rue de l'Orme / travaillait depuis vingt ans = had been working for twenty years / sans une seule erreur. = without a single mistake
+> The traffic light on rue de l'Orme had been working for twenty years without a single mistake.
+Rouge, vert, orange. = red, green, yellow / Il ne s'ennuyait jamais, = it never got bored / parce qu'il ne connaissait rien d'autre. = because it knew nothing else
+> Red, green, yellow. It never got bored, because it knew nothing else.
+Jusqu'au soir où = until one night / une fenêtre s'est allumée = a window lit up / de l'autre côté de la rue. = across the street
+> Until one night a window lit up on the other side of the street.
+=== 2
+C'était une lumière chaude, = it was a warm light / d'une couleur = of a colour / qu'il n'avait pas. = that he didn't have
+> It was a warm light, of a colour he didn't have.
+Derrière le rideau, = behind the curtain / une jeune fille = a girl / étudiait jusqu'au petit matin. = studied until the early hours
+> Behind the curtain, a girl studied until the early hours.
+Chaque fois que la fenêtre s'allumait, = every time the window lit up / le feu passait au rouge = the traffic light turned red / et oubliait de changer. = and forgot to change
+> Every time the window lit up, the traffic light turned red and forgot to change.
+=== 3
+La première nuit, = the first night / trois voitures ont attendu. = three cars waited
+> The first night, three cars waited.
+La cinquième nuit, = the fifth night / la file arrivait jusqu'au pont. = the queue reached the bridge
+> By the fifth night, the queue reached the bridge.
+Les gens klaxonnaient, = people honked / sortaient de leur voiture = got out of their cars / et, comme il n'y avait rien à faire, = and, since there was nothing to do / se mettaient à bavarder. = started to chat
+> People honked, got out of their cars and, since there was nothing to do, started to chat.
+Un chauffeur de taxi y a rencontré = a taxi driver met there / sa future femme. = his future wife
+> A taxi driver met his future wife there.
+=== 4
+La mairie a envoyé = the city council sent / une technicienne, Olga, = a technician, Olga / qui portait une échelle = who carried a ladder / et beaucoup d'expérience. = and plenty of experience
+> The city council sent a technician, Olga, who came with a ladder and plenty of experience.
+Elle a vérifié les fils = she checked the wires / et n'a trouvé = and didn't find / aucun problème. = any problem
+> She checked the wires and found nothing wrong.
+Puis elle s'est assise tout en haut, = then she sat at the top / a regardé là où il regardait, = looked where he was looking / et a vu la fenêtre. = and saw the window
+> Then she sat at the top, looked where he was looking, and saw the window.
+« Ah, = oh / a-t-elle dit. = she said / Ça ne se répare pas = that can't be fixed / avec un tournevis. » = with a screwdriver
+> “Oh,” she said. “You can't fix that with a screwdriver.”
+=== 5
+Olga pouvait le remplacer = Olga could replace him / par un neuf, = with a new one / mais elle a eu de la peine pour lui. = but she felt sorry
+> Olga could have replaced him with a new one, but she felt sorry for him.
+« Écoute-moi, = listen to me / lui a-t-elle chuchoté. = she whispered to him / Si tu restes rouge, = if you stay red / elle ne pourra jamais traverser. » = she'll never be able to cross
+> “Listen to me,” she whispered. “If you stay red, she'll never be able to cross.”
+Le feu = the traffic light / y a réfléchi toute la nuit, = thought about it all night / en clignotant à l'orange. = blinking yellow
+> The traffic light thought about it all night, blinking yellow.
+=== 6
+Le lendemain matin, = the next morning / la jeune fille est sortie en courant, = the girl ran out / ses livres à la main = with her books in her hand / et l'air endormi. = and a sleepy face
+> The next morning, the girl ran out with her books in her hand, looking half asleep.
+Elle avait un examen = she had an exam / et elle était en retard. = and she was running late
+> She had an exam and she was running late.
+Le feu est passé au vert = the traffic light turned green / avant qu'elle arrive = before she reached / au coin de la rue. = the corner
+> The traffic light turned green before she reached the corner.
+Depuis, = since then / elle n'a plus jamais dû attendre, = she has never had to wait / et elle croit toujours = and she still believes / que c'est de la chance. = that it's good luck
+> She has never had to wait since, and she still thinks it's good luck.
+? Pourquoi le feu restait-il rouge ? = Why did the traffic light stay red? | Parce qu'il regardait la fenêtre. | Parce qu'un fil était cassé. | Parce qu'Olga l'avait éteint.
+? Quelle bonne chose est sortie de l'embouteillage ? = What good thing came of the traffic jam? | Un chauffeur de taxi a rencontré sa femme. | On a construit un pont. | La jeune fille a trouvé du travail.
+? Que lui a expliqué Olga ? = What did Olga explain to him? | Que la jeune fille ne pouvait pas traverser au rouge. | Que la jeune fille allait déménager. | Qu'on allait le remplacer.
+? Que pense la jeune fille ? = What does the girl think? | Qu'elle a de la chance avec le feu. | Que le feu est cassé. | Que quelqu'un la suit.
+# jars | B2 | M3 .97 | Le collectionneur de silences = The collector of silences | A man keeps silences in jars. One is missing.
+=== 1
+Il y a des gens qui collectionnent les timbres ; = there are people who collect stamps / Abel Montes = Abel Montes / collectionnait les silences. = collected silences
+> Some people collect stamps; Abel Montes collected silences.
+Il les gardait dans des bocaux en verre, = he kept them in glass jars / avec des étiquettes écrites à la main : = with handwritten labels / « Après la neige », = after the snow / « Avant les applaudissements », = before the applause / « Bibliothèque, un mardi ». = library, a Tuesday
+> He kept them in glass jars with handwritten labels: “After the snow”, “Before the applause”, “Library, a Tuesday”.
+Il disait qu'il n'y en avait pas = he used to say that there weren't / deux pareils. = two alike
+> He used to say that no two were alike.
+=== 2
+Pour les obtenir, = to get them / il se levait avant l'aube, = he got up before dawn / montait dans les clochers = climbed bell towers / et attendait des heures durant = and waited for hours on end / sans bouger le petit doigt. = without moving a finger
+> To get them he got up before dawn, climbed bell towers and waited for hours on end without moving a finger.
+Son préféré était celui d'un couple = his favourite was that of a couple / marié depuis cinquante ans = who had been married for fifty years / et qui n'avait plus besoin de se parler. = and no longer needed to speak
+> His favourite came from a couple who had been married for fifty years and no longer needed to speak.
+=== 3
+Un vendredi, = one Friday / à l'heure de pointe, = at the busiest time / il a laissé tomber un bocal = he dropped a jar / en plein milieu de l'avenue. = right in the middle of the avenue
+> One Friday, at rush hour, he dropped a jar right in the middle of the avenue.
+Pendant exactement une minute, = for exactly one minute / on n'a rien entendu : = nothing was heard / ni moteurs, = neither engines / ni cris, = nor shouting / ni téléphones. = nor phones
+> For exactly one minute nothing could be heard: no engines, no shouting, no phones.
+Les gens se sont immobilisés, = people stood still / comme si quelqu'un = as if someone / leur avait enlevé = had taken off them / un poids. = a weight
+> People stood still, as if someone had lifted a weight off them.
+=== 4
+Le lendemain, = the next day / il y avait la queue = there was a queue / devant sa porte. = outside his door
+> The next day there was a queue outside his door.
+On lui a offert de l'argent, = they offered him money / des contrats = contracts / et même une émission de télévision, = and even a television show / ce qui, = which / s'agissant de silences, = considering it was about silences / l'a amusé. = struck him as funny
+> They offered him money, contracts and even a television show, which, considering the subject was silence, struck him as funny.
+Il n'en a vendu aucun. = he didn't sell any
+> He didn't sell a single one.
+En revanche, il a offert = he did give away / les plus doux = the softest ones / à l'hôpital du coin. = to the hospital on the corner
+> He did, however, give the softest ones to the hospital on the corner.
+=== 5
+Seule Elvire, = only Elvire / la voisine d'en face, = the neighbour across the hall / a remarqué l'étagère vide. = noticed the empty shelf
+> Only Elvire, the neighbour across the hall, noticed the empty shelf.
+« Et cette place ? » = and that gap? / a-t-elle demandé. = she asked
+> “And that gap?” she asked.
+« C'est pour un silence = it's for one / que je n'ai jamais osé chercher, = that I've never dared to look for / a avoué Abel : = Abel confessed / celui qui suit une question = the one that comes after a question / quand la réponse compte. » = when the answer matters
+> “It's for one I've never dared to look for,” Abel confessed: “the one that comes after a question, when the answer matters.”
+=== 6
+Abel a pris un bocal, = Abel took a jar / a enlevé le couvercle = took the lid off / et a respiré profondément. = and took a deep breath
+> Abel took a jar, opened it and took a deep breath.
+« Est-ce que vous aimeriez = would you like / dîner avec moi ? » = to have dinner with me
+> “Would you like to have dinner with me?”
+Elvire a mis longtemps à répondre. = Elvire took a while to answer
+> Elvire took her time to answer.
+C'était un silence magnifique, = it was a magnificent silence / peut-être le meilleur = perhaps the best / de toute la collection. = in the whole collection
+> It was a magnificent silence, perhaps the best in the whole collection.
+Mais quand elle a dit oui, = but when she said yes / Abel s'est aperçu = Abel realised that / qu'il avait oublié de fermer le bocal. = he had forgotten to close the jar
+> But when she said yes, Abel realised he had forgotten to close the jar.
+? Que s'est-il passé quand le bocal s'est cassé ? = What happened when the jar broke? | Tout est devenu silencieux pendant une minute. | Il y a eu un accident. | Les gens se sont mis à crier.
+? Qu'a fait Abel des silences les plus doux ? = What did Abel do with the softest silences? | Il les a donnés à l'hôpital. | Il les a vendus à la télévision. | Il les a jetés dans la rue.
+? Quel silence lui manquait ? = Which silence was he missing? | Celui qui suit une question importante. | Celui d'une bibliothèque vide. | Celui d'un couple qui se dispute.
+? Pourquoi n'a-t-il pas gardé le dernier silence ? = Why didn't he keep the last silence? | Parce qu'il a oublié le bocal. | Parce qu'Elvire a dit non. | Parce que le bocal était cassé.

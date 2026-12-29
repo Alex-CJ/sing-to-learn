@@ -1,0 +1,441 @@
+% family | Family | The people everyone asks about | A1
+la maman = mum | Ma {maman} habite à Grenoble. = My mum lives in Grenoble.
+le papa = dad | Mon {papa} travaille dans un hôpital. = My dad works in a hospital.
+les parents = parents | Mes {parents} arrivent samedi. = My parents are coming on Saturday.
+le frère = brother | J'ai un petit {frère}. = I have a younger brother.
+la sœur = sister | Ma {sœur} étudie la médecine. = My sister studies medicine.
+le fils = son | Leur {fils} a trois ans. = Their son is three.
+la fille = daughter | Ma {fille} parle trois langues. = My daughter speaks three languages.
+les grands-parents = grandparents | Mes {grands-parents} sont mariés depuis cinquante ans. = My grandparents have been married for fifty years.
+l'oncle = uncle | Mon {oncle} raconte toujours les mêmes blagues. = My uncle always tells the same jokes.
+la cousine = cousin (female) | Ma {cousine} se marie en mai. = My cousin is getting married in May.
+le neveu = nephew | Je vais garder mon {neveu} ce soir. = I’m going to look after my nephew tonight.
+le compagnon = partner | Je vis avec mon {compagnon} depuis janvier. = I’ve lived with my partner since January.
+la femme = wife | Je vous présente ma {femme}. = This is my wife.
+la copine = girlfriend | Ta {copine} est d'ici aussi ? = Is your girlfriend from here too?
+la belle-mère = mother-in-law | Ma {belle-mère} cuisine mieux que moi. = My mother-in-law cooks better than me.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+la maison = house, home | Aujourd'hui, je reste à la {maison}. = I’m staying at home today.
+la chambre = room, bedroom | Ma {chambre} donne sur la rue. = My room looks onto the street.
+la cuisine = kitchen | On est tous dans la {cuisine}. = We’re all in the kitchen.
+la salle de bains = bathroom | Je peux utiliser la {salle de bains} ? = May I use the bathroom?
+le salon = living room | Il y a un fauteuil dans le {salon}. = There’s an armchair in the living room.
+le lit = bed | Mon frère est encore au {lit}. = My brother is still in bed.
+la table = table | Mets les assiettes sur la {table}. = Put the plates on the table.
+la chaise = chair | Il nous manque une {chaise}. = We’re one chair short.
+la porte = door | Ferme la {porte}, s'il te plaît. = Close the door, please.
+la fenêtre = window | Ouvre la {fenêtre}, il fait chaud. = Open the window, it’s hot.
+la clé = key | Je ne trouve pas ma {clé}. = I can’t find my key.
+le courant = electricity, power | Il n'y a plus de {courant}. = The power’s gone again.
+le sol = floor | Le {sol} est mouillé, attention. = The floor’s wet, careful.
+le plafond = ceiling | De l'eau tombe du {plafond}. = Water’s dripping from the ceiling.
+la poubelle = bin, rubbish | Qui sort la {poubelle} aujourd'hui ? = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+l'assiette = plate, dish | Tu me passes une {assiette} ? = Can you pass me a plate?
+le verre = glass | Un {verre} d'eau, s'il vous plaît. = A glass of water, please.
+la tasse = cup, mug | Cette {tasse} est à ma grand-mère. = This cup is my grandmother’s.
+la cuillère = spoon | Il me faut une {cuillère} pour la soupe. = I need a spoon for the soup.
+la fourchette = fork | On ne mange pas les crêpes sans {fourchette}. = You don't eat crêpes without a fork.
+le couteau = knife | Ce {couteau} ne coupe rien. = This knife doesn’t cut anything.
+la serviette = napkin, towel | Tu me donnes une {serviette} ? = Can you give me a napkin?
+le sel = salt | Il manque du {sel}. = It needs salt.
+le poivre = pepper | Tu veux du {poivre} ? = Do you want pepper?
+le sucre = sugar | Le café sans {sucre}. = The coffee without sugar.
+l'addition = bill | Vous pouvez nous apporter l'{addition}, s'il vous plaît ? = Could you bring us the bill, please?
+le pourboire = tip | Le {pourboire} n'est pas compris. = The tip isn’t included.
+délicieux = tasty | Tout était {délicieux}. = It was all delicious.
+épicé = spicy | C'est très {épicé} ? = Is it very spicy?
+avoir assez mangé = to have had enough to eat | Merci, j'ai assez {mangé}. = Thanks, I've had enough to eat.
+
+% market | At the market | Fruit, vegetables and how much | A1
+le fruit = fruit | J'achète les {fruits} au marché. = I buy fruit at the market.
+le légume = vegetables | Ces {légumes} sont très frais. = These vegetables are very fresh.
+la tomate = tomato | Un demi-kilo de {tomates}, s'il vous plaît. = Half a kilo of tomatoes, please.
+l'oignon = onion | Avec de l'{oignon} et du persil. = With onion and parsley.
+la pomme de terre = potato | Une {pomme de terre} avec du beurre, et c'est tout. = A potato with butter and that’s it.
+la pêche = peach | Cette {pêche} est mûre pour aujourd'hui ? = Is this peach ripe for today?
+le citron = lemon | Mets un peu de {citron} dessus. = Squeeze some lemon on it.
+la pomme = apple | Je mange une {pomme} le matin. = I eat an apple in the morning.
+la banane = banana | La {banane} est très verte. = The banana is very green.
+l'orange = orange | Un grand jus d'{orange}. = A large orange juice.
+l'œuf = egg | Je veux un {œuf} avec du pain. = I want an egg with bread.
+le fromage = cheese | Quel {fromage} vous me conseillez ? = Which cheese do you recommend?
+la viande = meat | Je ne mange pas de {viande}. = I don’t eat meat.
+le sac = bag | Je n'ai pas besoin de {sac}, merci. = I don’t need a bag, thanks.
+moins cher = cheaper | Tout est {moins cher} ici. = Everything’s cheaper here.
+
+% day | A normal day | The verbs you use before noon | A1
+se réveiller = to wake up | Je me {réveille} à sept heures. = I wake up at seven.
+se lever = to get up | Le dimanche, je me {lève} tard. = On Sundays I get up late.
+se doucher = to have a shower or bath | Je me {douche} le soir. = I shower at night.
+s'habiller = to get dressed | Je m'{habille} en cinq minutes. = I get dressed in five minutes.
+prendre le petit déjeuner = to have breakfast | Qu'est-ce que tu prends au {petit déjeuner} ? = What do you usually have for breakfast?
+partir = to go out, to leave | Je {pars} de chez moi à huit heures. = I leave home at eight.
+arriver = to arrive | J'{arrive} toujours en avance. = I always arrive early.
+travailler = to work | Je {travaille} du lundi au vendredi. = I work Monday to Friday.
+déjeuner = to have lunch | On {déjeune} à treize heures. = We have lunch at one.
+rentrer = to come back | Je {rentre} chez moi en métro. = I go back home on the metro.
+se reposer = to rest | Aujourd'hui, je me {repose}. = Today I’m having a rest.
+cuisiner = to cook | Mon père {cuisine} le dimanche. = My dad cooks on Sundays.
+laver = to wash | Je {lave} la vaisselle. = I wash the dishes.
+se coucher = to go to bed | Tu te {couches} à quelle heure ? = What time do you go to bed?
+dormir = to sleep | Je {dors} six heures. = I sleep six hours.
+
+% time | Days and times | When, how often, how long | A1
+aujourd'hui = today | Je ne peux pas {aujourd'hui}. = I can’t today.
+hier = yesterday | Il a plu toute la journée, {hier}. = It rained all day yesterday.
+demain = tomorrow | À {demain} ! = See you tomorrow.
+la semaine = week | Je ne travaille pas la {semaine} prochaine. = I’m not working next week.
+le mois = month | Je paie le loyer chaque {mois}. = I pay the rent every month.
+le week-end = weekend | Tu fais quoi ce {week-end} ? = What are you doing this weekend?
+lundi = Monday | Je commence les cours {lundi}. = I start classes on Monday.
+jeudi = Thursday | Le musée ferme le {jeudi}. = The museum closes on Thursdays.
+tôt = early | C'est trop {tôt} pour un pastis. = It's too early for a pastis.
+le retard = lateness, delay | Désolé, je suis en {retard}. = Sorry I’m late.
+toujours = always | Tu commandes {toujours} la même chose. = You always order the same thing.
+parfois = sometimes | {Parfois}, je vais au travail à pied. = Sometimes I walk to work.
+jamais = never | Je ne bois {jamais} de café le soir. = I never drink coffee at night.
+encore = still, yet | Je ne suis pas {encore} prêt. = I’m not ready yet.
+bientôt = soon | Je reviens {bientôt}. = I’ll be back soon.
+
+% city | Around town | Finding places and asking the way | A1
+la rue = street | Comment s'appelle cette {rue} ? = What’s this street called?
+le coin = corner | Il y a une pharmacie au {coin}. = There’s a pharmacy on the corner.
+le pâté de maisons = block | C'est à un {pâté de maisons} d'ici. = It’s a block away.
+le parc = park | Le dimanche, je cours au {parc}. = On Sundays I run in the park.
+le magasin = shop | Le {magasin} ouvre à neuf heures. = The shop opens at nine.
+le marché = market | Le {marché} est fermé aujourd'hui. = The market’s closed today.
+la banque = bank | Il faut que je passe à la {banque}. = I need to go to the bank.
+la pharmacie = pharmacy | Il y a une {pharmacie} par ici ? = Is there a pharmacy around here?
+l'église = church | L'{église} date du dix-septième siècle. = The church is from the seventeenth century.
+l'arrêt = stop | Où est l'{arrêt} de bus ? = Where’s the bus stop?
+tout droit = straight on | Continuez {tout droit} pendant deux rues. = Go straight on for two blocks.
+la droite = right | C'est sur la {droite}. = It’s on the right.
+la gauche = left | Tournez à {gauche}. = Turn left.
+près = near | C'est tout {près} ? = Is it very near?
+loin = far | Ce n'est pas {loin}, dix minutes. = It’s not far, ten minutes.
+
+% clothes | Clothes | What to wear and whether it fits | A2
+la chemise = shirt | Cette {chemise} te va très bien. = That shirt really suits you.
+le tee-shirt = T-shirt | J'ai acheté un {tee-shirt} au concert. = I bought a T-shirt at the concert.
+le pantalon = trousers | Ce {pantalon} est trop grand pour moi. = These trousers are too big for me.
+la jupe = skirt | Vous avez cette {jupe} en bleu ? = Do you have this skirt in blue?
+la robe = dress | Elle a mis une {robe} rouge. = She put on a red dress.
+la chaussure = shoe | J'ai mal aux pieds avec ces {chaussures}. = My feet hurt in these shoes.
+les baskets = trainers | Viens plutôt en {baskets}. = Better come in trainers.
+le pull = jumper | Prends un {pull}, il fait froid. = Take a jumper, it’s cold.
+la veste = jacket | J'ai laissé ma {veste} dans le taxi. = I left my jacket in the taxi.
+les lunettes = glasses | Je ne vois rien sans mes {lunettes}. = I can’t see a thing without my glasses.
+la poche = pocket | Je l'ai dans ma {poche}. = I’ve got it in my pocket.
+la taille = size | Quelle {taille} faites-vous ? = What size are you?
+essayer = to try on | Je peux l'{essayer} ? = Can I try it on?
+aller = to go; to fit, to suit | Cette couleur te {va} bien. = This colour suits you.
+mettre = to put, to put on | Je ne sais pas quoi {mettre} pour le mariage. = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+la tête = head | J'ai mal à la {tête}. = I have a headache.
+le ventre = stomach | J'ai mal au {ventre}. = My stomach hurts.
+la gorge = throat | J'ai mal à la {gorge} quand je parle. = My throat hurts when I talk.
+le dos = back | Je me suis fait mal au {dos}. = I hurt my back.
+la main = hand | Donne-moi la {main}. = Give me your hand.
+le bras = arm | Il s'est cassé le {bras}. = He broke his arm.
+la jambe = leg | J'ai un bleu à la {jambe}. = I have a bruise on my leg.
+le pied = foot | On y va à {pied} ? = Shall we go on foot?
+la fièvre = fever | J'ai eu de la {fièvre} cette nuit. = I had a fever last night.
+le rhume = cold, flu | La moitié du bureau a un {rhume}. = Half the office has a cold.
+la toux = cough | J'ai cette {toux} depuis une semaine. = I’ve had a cough for a week.
+l'ordonnance = prescription | Il faut une {ordonnance} pour ça. = You need a prescription for this.
+le comprimé = pill | Un {comprimé} toutes les huit heures. = One pill every eight hours.
+la tête qui tourne = dizziness | J'ai la tête qui {tourne}. = I feel dizzy.
+guérir = to get better, to heal | J'espère que tu vas vite {guérir}. = I hope you get better soon.
+
+% weather | Weather | The safest small talk there is | A2
+le temps = weather, time | Quel drôle de {temps} ! = What strange weather!
+le soleil = sun | Il y a beaucoup de {soleil}. = It’s very sunny.
+la pluie = rain | La {pluie} commence à cinq heures pile. = The rain starts at five on the dot.
+pleuvoir = to rain | Il va {pleuvoir}. = It’s going to rain.
+le nuage = cloud | Il n'y a pas un seul {nuage}. = There’s not a single cloud.
+le vent = wind | On ne peut pas manger dehors avec ce {vent}. = You can’t eat outside in this wind.
+froid = cold | Il fait très {froid} ! = It’s so cold!
+la chaleur = heat | Impossible de dormir avec cette {chaleur}. = You can’t sleep in this heat.
+l'orage = storm | L'{orage} a fait tomber un arbre. = The storm knocked down a tree.
+la neige = snow | Je n'ai jamais vu de {neige} ici. = I’ve never seen snow here.
+le parapluie = umbrella | J'ai oublié mon {parapluie}. = I forgot my umbrella.
+le degré = degree | Il fait trente {degrés}. = It’s thirty degrees.
+nuageux = cloudy | C'est {nuageux}, mais il ne pleut pas. = It’s cloudy but it isn’t raining.
+trempé = soaked | Je suis rentré {trempé}. = I came home soaked.
+la saison = season | C'est la {saison} des pluies. = It’s the rainy season.
+
+% travel | Getting there | Metro, buses, airports | A2
+le billet = ticket | Combien coûte le {billet} ? = How much is the ticket?
+la gare = railway station | Le bus s'arrête devant la {gare}. = The bus stops in front of the station.
+le bus = bus | Le {bus} passe toutes les vingt minutes. = The bus comes every twenty minutes.
+le train = train | Le {train} part à six heures. = The train leaves at six.
+l'avion = plane | J'ai raté mon {avion}. = I missed my plane.
+le vol = flight | Mon {vol} est en retard. = My flight’s delayed.
+la valise = suitcase | Ma {valise} n'est pas arrivée. = My suitcase didn’t arrive.
+le passeport = passport | Je peux voir votre {passeport} ? = May I see your passport?
+la place = seat | Cette {place} est prise ? = Is this seat taken?
+les embouteillages = traffic jams | Désolé, il y avait des {embouteillages}. = Sorry, there was a lot of traffic.
+monter = to get on | On est {montés} dans le mauvais bus. = We got on the wrong bus.
+descendre = to get off | Je {descends} où pour le musée ? = Where do I get off for the museum?
+conduire = to drive | Je ne sais pas {conduire}. = I can’t drive.
+le retard = delay | Le train a une heure de {retard}. = The train’s an hour late.
+le voyage = trip | Bon {voyage} ! = Have a good trip!
+
+% money | Money and shopping | Paying, changing, taking back | A2
+l'argent = money | Je n'ai pas d'{argent} sur moi. = I have no money on me.
+les espèces = cash | Ils ne prennent que les {espèces} ici. = They only take cash here.
+la carte = card | Je peux payer par {carte} ? = Can I pay by card?
+la monnaie = change | Vous avez la {monnaie} sur cinquante euros ? = Do you have change for fifty euros?
+le prix = price | C'est votre dernier {prix} ? = Is that the final price?
+la réduction = discount | Vous me faites une {réduction} ? = Could you give me a discount?
+le ticket de caisse = receipt | Gardez bien votre {ticket de caisse}. = Keep your receipt.
+cher = expensive | C'est très {cher}, non ? = It’s very expensive, isn’t it?
+gratuit = free | L'entrée est {gratuite} le dimanche. = Entry is free on Sundays.
+dépenser = to spend | J'ai trop {dépensé} ce mois-ci. = I spent too much this month.
+économiser = to save | J'{économise} pour un voyage. = I’m saving for a trip.
+prêter = to lend | Tu peux me {prêter} dix euros ? = Can you lend me ten euros?
+devoir = to owe; must | Tu me {dois} encore un dîner. = You still owe me a dinner.
+rendre = to return, to give back | Je voudrais {rendre} ces chaussures. = I’d like to return these shoes.
+la queue = queue | C'est la {queue} pour payer ? = Is this the queue to pay?
+
+% people | What people are like | Describing someone fairly, or not | A2
+gentil = kind | Le voisin est très {gentil}. = The neighbour is very kind.
+sympa = nice, friendly | Ta cousine est très {sympa}. = Your cousin’s very nice.
+sérieux = serious | Il a l'air {sérieux}, mais il est très drôle. = He looks serious, but he’s great fun.
+discret = quiet, discreet | Il est {discret} tant qu'on ne le connaît pas. = He’s quiet until you get to know him.
+bavard = chatty | Mon chauffeur de taxi était très {bavard}. = My taxi driver was very chatty.
+paresseux = lazy | Il n'est pas {paresseux}, il est fatigué. = He’s not lazy, he’s tired.
+travailleur = hard-working | C'est le plus {travailleur} de l'équipe. = He’s the hardest worker on the team.
+têtu = stubborn | Il est {têtu}, comme son père. = He’s stubborn, like his dad.
+jaloux = jealous | Il est devenu {jaloux} pour rien. = He got jealous over nothing.
+généreux = generous | Il est {généreux} avec tout le monde. = He’s generous with everyone.
+radin = stingy | Ne sois pas {radin}, paie-moi un café. = Don’t be stingy, buy me a coffee.
+drôle = funny | Qu'est-ce que tu es {drôle} ! = You’re so funny.
+grand = tall | Mon frère est plus {grand} que moi. = My brother’s taller than me.
+jeune = young | Ils font très {jeunes} pour leur âge. = They look very young for their age.
+fiable = reliable | Il nous faut quelqu'un de {fiable}. = We need someone reliable.
+
+% feelings | How you feel | Past “ça va” | B1
+content = happy | Je suis très {content} pour toi. = I’m very happy for you.
+triste = sad | La nouvelle m'a rendu {triste}. = The news made me sad.
+fâché = angry | Tu es {fâché} contre moi ? = Are you angry with me?
+inquiet = worried | Il est {inquiet} pour son travail. = He’s worried about work.
+nerveux = nervous | Parler en public me rend {nerveux}. = Speaking in public makes me nervous.
+marre = (to have) enough | J'en ai {marre} d'attendre. = I'm fed up with waiting.
+s'ennuyer = to be bored | Les enfants s'{ennuient}. = The children are bored.
+fier = proud | Ta grand-mère serait {fière}. = Your grandmother would be proud.
+la peur = fear | J'ai {peur} de l'avion. = I’m scared of flying.
+la honte = embarrassment | J'ai {honte} de chanter en public. = I’m embarrassed to sing in public.
+le rêve = hope, dream | Son {rêve}, c'est d'étudier la musique. = Her dream is to study music.
+l'envie = desire, feeling like it | Je n'ai pas {envie} de sortir. = I don’t feel like going out.
+manquer = to miss | Tu me {manques} beaucoup. = I miss you a lot.
+oser = to dare | {Ose}, ça va te plaire ! = Go on, you’ll like it!
+regretter = to regret | Je ne {regrette} rien. = I don’t regret anything.
+
+% work | Work | Offices, bosses and Fridays | B1
+la réunion = meeting | La {réunion} est à dix heures. = The meeting’s at ten.
+le patron = boss | Mon {patron} est en vacances. = My boss is on holiday.
+le collègue = colleague, classmate | C'est un {collègue}. = He’s a colleague.
+l'entreprise = company | L'{entreprise} a ouvert un autre bureau. = The company opened another office.
+le salaire = salary | On a augmenté mon {salaire}. = They gave me a raise.
+le poste = position, job | On propose un {poste} à mi-temps. = They’re offering a part-time position.
+les horaires = schedule, hours | J'ai des {horaires} souples. = I have flexible hours.
+le mail = email | Je t'ai envoyé un {mail} hier. = I sent you an email yesterday.
+l'entretien = interview | J'ai un {entretien} demain. = I have an interview tomorrow.
+embaucher = to hire | Ils vont {embaucher} deux personnes. = They’re going to hire two people.
+démissionner = to resign | Il a {démissionné} sans prévenir. = He resigned without notice.
+licencier = to sack | Ils l'ont {licencié} en décembre. = They sacked him in December.
+rendre = to hand in | Il faut {rendre} ça aujourd'hui. = This has to be handed in today.
+à faire = to do | J'ai mille choses {à faire}. = I’ve got a thousand things to do.
+s'occuper de = to take care of | Je m'en {occupe}. = I’ll take care of that.
+
+% phone | Phone and internet | When the wifi goes | B1
+le mot de passe = password | J'ai oublié le {mot de passe}. = I’ve forgotten the password.
+le réseau = signal | Il n'y a pas de {réseau} ici. = There’s no signal here.
+la batterie = battery | Je n'ai presque plus de {batterie}. = I’m low on battery.
+le chargeur = charger | Quelqu'un a un {chargeur} ? = Does anyone have a charger?
+l'écran = screen | Mon {écran} s'est cassé. = My screen broke.
+le message = message | Je n'ai pas vu ton {message}. = I didn’t see your message.
+l'appel = call | J'ai trois {appels} manqués. = I’ve got three missed calls.
+le lien = link | Envoie-moi le {lien}. = Send me the link.
+le fichier = file | Je n'arrive pas à ouvrir le {fichier}. = I can’t open the file.
+télécharger = to download | Il faut {télécharger} l'application. = You have to download the app.
+effacer = to delete | J'ai {effacé} la photo sans faire exprès. = I deleted the photo by accident.
+enregistrer = to save | Tu l'as {enregistré} ? = Did you save it?
+raccrocher = to hang up | Il m'a {raccroché} au nez. = He hung up on me.
+taper = to type, to press | {Tapez} un pour le français. = Press one for French.
+marcher = to work | Internet ne {marche} pas. = The internet isn’t working.
+
+% free | Free time | What you do when nobody’s asking | B1
+le film = film | On a vu un très bon {film}. = We saw a really good film.
+la pièce de théâtre = play (theatre) | La {pièce} dure deux heures. = The play lasts two hours.
+la chanson = song | Remets cette {chanson}. = Play that song again.
+le concert = concert | On est allés à un {concert} gratuit. = We went to a free concert.
+le match = match | Qui a gagné le {match} ? = Who won the match?
+le terrain = pitch, court | On se voit sur le {terrain}. = See you at the pitch.
+l'équipe = team | Mon {équipe} a encore perdu. = My team lost again.
+le jeu = game | C'est un {jeu} de société. = It’s a board game.
+la lecture = reading | Je suis dans un club de {lecture}. = I’m in a reading club.
+dessiner = to draw | {Dessiner} me détend. = Drawing relaxes me.
+jouer de = to play (an instrument) | Tu {joues} de quel instrument ? = What instrument do you play?
+nager = to swim | Je vais {nager} deux fois par semaine. = I go swimming twice a week.
+promener = to take for a walk | On est sortis {promener} le chien. = We went out to walk the dog.
+donner rendez-vous = to arrange to meet | Je leur ai donné {rendez-vous} à huit heures. = I arranged to see them at eight.
+s'amuser = to have fun | On s'est bien {amusés}. = We had a lot of fun.
+
+% nature | Out of town | Hills, sea and what bites | B1
+la campagne = countryside | Mon oncle et ma tante habitent à la {campagne}. = My aunt and uncle live in the country.
+la montagne = mountain | On voit la {montagne} d'ici. = You can see the mountain from here.
+la forêt = forest | On s'est perdus dans la {forêt}. = We got lost in the forest.
+la rivière = river | La {rivière} a monté avec la pluie. = The river rose with the rain.
+le lac = lake | On a loué une barque sur le {lac}. = We rented a boat on the lake.
+la plage = beach | On a passé la journée à la {plage}. = We spent the day at the beach.
+la vague = wave | Cette {vague} était énorme. = That wave was huge.
+le sable = sand | J'ai du {sable} dans les chaussures. = I’ve got sand in my shoes.
+l'arbre = tree | On a mangé sous un {arbre}. = We ate under a tree.
+la fleur = flower | Comment s'appelle cette {fleur} ? = What’s this flower called?
+le chien = dog | Le {chien} ne mord pas. = The dog doesn’t bite.
+l'oiseau = bird | Un {oiseau} m'a réveillé. = A bird woke me up.
+le moustique = mosquito | Un {moustique} m'a piqué. = I got bitten by a mosquito.
+l'étoile = star | Là-bas, on voit toutes les {étoiles}. = You can see all the stars out there.
+le renard = fox | Un {renard} a traversé le jardin. = A fox crossed the garden.
+
+% links | Words that hold a sentence together | Because, although, so | B1
+parce que = because | Je ne suis pas venu {parce que} j'étais malade. = I didn't come because I was ill.
+donc = so | Il pleuvait, {donc} on est restés. = It was raining, so we stayed.
+même si = although, even if | {Même si} c'est cher, ça vaut le coup. = Although it’s expensive, it’s worth it.
+pourtant = however | Il est vieux ; {pourtant}, il marche bien. = It’s old; however, it works well.
+en plus = besides | {En plus}, il est déjà tard. = Besides, it’s late already.
+pendant que = while | Cuisine {pendant que} je mets la table. = Cook while I set the table.
+dès que = as soon as | Je te préviens {dès que} j'arrive. = I’ll let you know as soon as I arrive.
+c'est pour ça que = that’s why | {C'est pour ça que} je t'ai appelé. = That’s why I called you.
+par contre = on the other hand | Moi, je me lève tôt ; elle, {par contre}, dort jusqu'à dix heures. = I get up early; she, on the other hand, sleeps till ten.
+malgré = despite | On y est allés {malgré} la pluie. = We went despite the rain.
+à condition que = as long as | Je viens {à condition qu'}il ne chante pas. = I’ll go as long as he doesn’t sing.
+sauf si = unless | Je n'y vais pas, {sauf si} tu viens. = I’m not going unless you come.
+c'est-à-dire = that is | Je reviens lundi, {c'est-à-dire} après-demain. = I’ll be back on Monday, that is, the day after tomorrow.
+en fait = actually | {En fait}, ça ne me dérange pas. = Actually, it doesn’t bother me.
+au fait = by the way | {Au fait}, tu as déjà mangé ? = By the way, have you eaten?
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+le point de vue = point of view | Je comprends ton {point de vue}. = I understand your point of view.
+l'argument = argument, reasoning | Cet {argument} ne me convainc pas. = That argument doesn’t convince me.
+l'avantage = advantage | L'{avantage}, c'est que c'est près. = The advantage is that it’s close.
+l'inconvénient = disadvantage | Et l'{inconvénient} ? = And the disadvantage?
+la preuve = proof, evidence | Il n'y a pas de {preuve} de ça. = There’s no proof of that.
+le préjugé = prejudice | Pour moi, c'est un {préjugé}. = To me, that's a prejudice.
+la majorité = majority | La {majorité} a voté contre. = The majority voted against.
+supposer = to suppose | Je {suppose} que tu as raison. = I suppose you’re right.
+douter = to doubt | Je {doute} que ça change quelque chose. = I doubt it’ll change anything.
+admettre = to admit | J'{admets} que je me suis trompé. = I admit I was wrong.
+nier = to deny | Personne ne le {nie}. = Nobody denies it.
+prouver = to prove, to show | Ça ne {prouve} rien. = That doesn’t prove anything.
+convaincre = to convince | Tu m'as {convaincu}. = You’ve convinced me.
+soutenir = to support | Je {soutiens} l'idée, pas le plan. = I support the idea, not the plan.
+dépendre = to depend | Ça {dépend} de comment on voit les choses. = It depends how you look at it.
+
+% news | In the news | What people argue about at the next table | B2
+le journal = newspaper | Mon grand-père achète encore le {journal}. = My grandfather still buys the newspaper.
+la nouvelle = piece of news | Tu as entendu la {nouvelle} ? = Have you heard the news?
+le gouvernement = government | Le {gouvernement} a promis de l'aide. = The government promised help.
+la loi = law | C'est une nouvelle {loi}. = It’s a new law.
+le droit = right, what you’re entitled to | Vous avez le {droit} de savoir. = You have a right to know.
+la grève = strike | Les profs sont en {grève}. = The teachers are on strike.
+l'impôt = tax | Ils ont encore augmenté les {impôts}. = They’ve put taxes up again.
+le maire = mayor | Le {maire} n'a pas répondu. = The mayor didn’t answer.
+le logement = housing | Le {logement} est hors de prix. = Housing is extremely expensive.
+le sondage = survey, poll | Ils ont fait un {sondage} dans la rue. = They did a survey in the street.
+l'environnement = the environment | C'est mauvais pour l'{environnement}. = It’s bad for the environment.
+l'inégalité = inequality | Il y a de plus en plus d'{inégalités}. = There’s more and more inequality.
+voter = to vote | Tu es déjà allé {voter} ? = Have you been to vote yet?
+exiger = to demand | Les voisins {exigent} une réponse. = The neighbours demand an answer.
+porter plainte = to report a crime | On est allés porter {plainte} pour le vol. = We went to report the robbery.
+
+% deal | Deals and small print | Before you sign anything | B2
+le contrat = contract | Lis bien le {contrat}. = Read the contract carefully.
+signer = to sign | {Signez} ici, s'il vous plaît. = Sign here, please. (formal)
+la signature = signature | Il ne manque que votre {signature}. = Only your signature is missing.
+le délai = time limit | Le {délai} expire vendredi. = The time limit runs out on Friday.
+l'accord = agreement | On a enfin trouvé un {accord}. = We finally reached an agreement.
+l'amende = fine | J'ai reçu une {amende}. = They gave me a fine.
+le propriétaire = owner | Je veux parler au {propriétaire}. = I want to speak to the owner.
+la dette = debt | Elle a enfin remboursé sa {dette}. = She finally paid off her debt.
+la garantie = guarantee | C'est encore sous {garantie}. = It’s still under guarantee.
+tenir = to keep, to carry out | Elle {tient} toujours ses promesses. = She always keeps her promises.
+céder = to give way | Personne ne voulait {céder}. = Nobody wanted to give way.
+refuser = to reject | Ils ont {refusé} notre offre. = They rejected our offer.
+reporter = to postpone | Ils ont {reporté} la réunion. = They postponed the meeting.
+se plaindre = to complain, to claim | J'ai appelé pour me {plaindre}. = I phoned to complain.
+hériter = to inherit | Elle a {hérité} de la maison de sa grand-mère. = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+toutefois = nevertheless (formal) | C'est cher ; {toutefois}, je le recommande. = It’s expensive; nevertheless, I recommend it.
+en réalité = in fact | {En réalité}, c'est moi qui l'ai appelée en premier. = In fact, I called her first.
+d'un autre côté = on the other hand | {D'un autre côté}, c'est moins cher. = On the other hand, it’s cheaper.
+par conséquent = therefore | Il n'y a pas d'argent ; {par conséquent}, pas de voyage. = There’s no money; therefore, there’s no trip.
+plutôt = rather | Il n'est pas timide, il est {plutôt} réservé. = He isn’t shy, he’s reserved, rather.
+du moment que = as long as | Je te le prête, {du moment que} tu en prends soin. = I’ll lend it to you, as long as you look after it.
+quand même = even so | Il pleuvait ; on est sortis {quand même}. = It was raining; even so, we went out.
+quant à = as for | {Quant à} la date, rien ne presse. = As for the date, there’s no hurry.
+bref = anyway | {Bref}, il est déjà tard. = Anyway, it’s already late.
+au cas où = just in case | Prends un pull, {au cas où}. = Take a jumper, just in case.
+peut-être = maybe | Il est {peut-être} déjà parti. = Maybe he's already left.
+quitte à = just to, if it means | Il dira n'importe quoi, {quitte à} mentir. = He'll say anything, even if it means lying.
+en attendant = meanwhile | {En attendant}, je prépare le café. = Meanwhile, I’ll put the coffee on.
+puisque = since, seeing that | {Puisque} tu es là, aide-moi. = Since you’re here, help me.
+après tout = after all | {Après tout}, c'est ta maison. = After all, it’s your house.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+humble = humble | Elle est célèbre et très {humble}. = She’s famous and very humble.
+réservé = reserved | C'est un homme {réservé}. = He’s a reserved man.
+culotté = daring, cheeky | Quelle question {culottée} ! = What a cheeky question!
+mesquin = petty, mean | Ne sois pas {mesquin} avec le pourboire. = Don't be petty with the tip. (to a man)
+naïf = naive | J'ai été très {naïf}. = I was very naive. (a man speaking)
+envieux = envious | C'est une remarque {envieuse}. = It’s an envious comment.
+sensé = sensible | C'est la chose la plus {sensée} que j'aie entendue aujourd'hui. = It’s the most sensible thing I’ve heard today.
+sensible = sensitive | J'ai la peau très {sensible}. = I have very sensitive skin.
+arrogant = arrogant | Il a répondu d'un ton {arrogant}. = He answered in an arrogant tone.
+prudent = cautious | Mon avocat est très {prudent}. = My lawyer is very cautious.
+curieux = nosy, curious | J'ai un voisin très {curieux}. = I have a very nosy neighbour.
+exigeant = demanding | Ma cheffe est très {exigeante}. = My boss is very demanding. (a woman)
+distrait = absent-minded | Je suis {distrait} aujourd'hui. = I’m absent-minded today. (a man speaking)
+rancunier = resentful, one to hold a grudge | Je ne suis pas {rancunière}, mais je n'oublie pas. = I don't hold grudges, but I don't forget. (a woman speaking)
+spirituel = witty | Ta sœur est très {spirituelle}. = Your sister is very witty.
+
+% sayings | Things nobody means literally | Dead calm, dropped plates | C2
+mettre les pieds dans le plat = to put your foot in it | J'ai mis les {pieds} dans le plat avec ma belle-mère. = I put my foot in it with my mother-in-law.
+faire marcher quelqu'un = to pull someone's leg | Tu me fais {marcher} ? = Are you pulling my leg?
+donner un coup de main = to lend a hand | Tu me donnes un {coup de main} ? = Can you lend me a hand?
+mettre le doigt dessus = to hit the nail on the head | Tu as mis le {doigt} dessus. = You've hit the nail on the head.
+fermer les yeux = to turn a blind eye | Le patron {ferme les yeux}. = The boss turns a blind eye.
+ne pas mâcher ses mots = to speak your mind | Ma tante ne {mâche} pas ses mots. = My aunt speaks her mind.
+en avoir ras le bol = to be fed up | J'en ai {ras le bol} du bruit. = I’m fed up with the noise.
+rester les bras croisés = to stand by and do nothing | Je ne vais pas rester les {bras} croisés. = I’m not going to stand by and do nothing.
+coûter les yeux de la tête = to cost a fortune | La robe a coûté les {yeux} de la tête. = The dress cost a fortune.
+se grouiller = to get a move on | {Grouille}-toi, il est tard. = Get a move on, it’s late.
+jeter l'éponge = to throw in the towel | Ne jette pas l'{éponge} maintenant. = Don’t throw in the towel now.
+tourner autour du pot = to beat about the bush | Arrête de tourner autour du {pot}. = Stop beating about the bush.
+se donner à fond = to give it your all | Donne-toi à {fond}, c'est presque fini. = Give it your all, you’re nearly done.
+se faire avoir = to be ripped off | Je me suis fait {avoir}, c'est un faux. = I got ripped off, it's a fake.
+ne pas fermer l'œil = not to sleep a wink | Je n'ai pas fermé l'{œil} de la nuit. = I didn’t sleep a wink last night.
+
+% exact | The exact verb | One word instead of five | C2
+hésiter = to hesitate | Elle a répondu sans {hésiter}. = She answered without hesitating.
+chuchoter = to whisper | Il me l'a {chuchoté} à l'oreille. = He whispered it in my ear.
+gronder = to tell off | Ma mère m'a {grondé} parce que j'étais en retard. = My mum told me off for being late.
+frimer = to show off | Il adore {frimer} avec sa voiture. = He loves to show off his car.
+languir = to pine, to long for | Elle se {languit} de la mer de son enfance. = She longs for the sea of her childhood.
+vider son sac = to get it off your chest | J'avais juste besoin de {vider} mon sac. = I just needed to get it off my chest.
+supporter = to put up with, to stand | Je ne {supporte} pas cette chaleur. = I can’t stand this heat.
+esquiver = to dodge | Le maire a {esquivé} la question. = The mayor dodged the question.
+insinuer = to hint | Qu'est-ce que tu {insinues} ? = What are you hinting at?
+trébucher = to trip | J'ai {trébuché} sur le chien. = I tripped over the dog.
+gaspiller = to squander | Ne {gaspille} pas l'eau. = Don’t squander the water.
+faire semblant = to pretend | Il fait {semblant} de s'en moquer. = He pretends he doesn’t care.
+tomber juste = to get it right | Tu es tombé {juste} du premier coup. = You got it right first time.
+faire fuir = to scare away | Ce bruit fait {fuir} les clients. = That noise scares the customers away.
+nuancer = to qualify, to add nuance | Je voudrais {nuancer} ce que j'ai dit. = I'd like to qualify what I said.
