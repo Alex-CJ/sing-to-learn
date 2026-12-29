@@ -219,7 +219,7 @@ alto = tall | O meu irmão é mais {alto} do que eu. = My brother’s taller tha
 jovem = young | Parece muito {jovem} para a idade. = They look very young for their age.
 de confiança = reliable | Precisamos de alguém {de confiança}. = We need someone reliable.
 
-% feelings | How you feel | Past “bien” and “mal” | B1
+% feelings | How you feel | Past “bem” and “mal” | B1
 feliz = happy | Estou muito {feliz} por ti. = I’m very happy for you.
 triste = sad | A notícia deixou-me {triste}. = The news made me sad.
 zangado = angry | Estás {zangado} comigo? = Are you angry with me? (to a man)

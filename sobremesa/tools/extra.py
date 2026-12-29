@@ -130,9 +130,9 @@ def load_cases(lang):
         for p in c['who']: assert [l['k'] for l in p['lines']] == list('--?>?>'), (c['id'], p['name'])
     return out
 
-PUT = dict(es='Pon {} {}.', ru='{} {}.', fr='Mets {} {}.', pt='Põe {} {}.', ar='ضَعِ {} {}.', zh='把{}放{}。')
+PUT = dict(es='Pon {} {}.', ru='{} {}.', fr='Mets {} {}.', pt='Põe {} {}.', ar='ضَعِ {} {}.', zh='把 {} 放 {}。')
 WHERE = dict(es=lambda t: f"¿Dónde {'están' if t.startswith('los ') else 'está'} {t}?", ru=lambda t: f'Где {t}?', fr=lambda t: f"Où {'sont' if t.startswith('les ') else 'est'} {t} ?",
-             pt=lambda t: f"Onde {'estão' if re.match('[oa]s ', t) else 'está'} {t}?", ar=lambda t: f'أَيْنَ {t}؟', zh=lambda t: f'{t}在哪儿？')
+             pt=lambda t: f"Onde {'estão' if re.match('[oa]s ', t) else 'está'} {t}?", ar=lambda t: f'أَيْنَ {t}؟', zh=lambda t: f'{t} 在 哪儿？')
 def load_rooms(lang):
     import random
     out = []
