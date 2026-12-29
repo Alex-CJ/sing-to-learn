@@ -62,7 +62,7 @@ const LANGS = {
     at: (t, z) => { const many = /^les /.test(t), be = many ? 'sont' : 'est'; return [`${up(t)} ${be} ${z}.`, `${many ? 'Ils sont' : 'Il est'} ${z}.`, `${many ? 'Elles sont' : 'Elle est'} ${z}.`]; },
   },
   ar: {
-    name: 'Arabic', own: 'العربية', locale: 'ar-SA', persona: 'Modern Standard Arabic, the formal language of news, books and speeches',
+    soon: true, name: 'Arabic', own: 'العربية', locale: 'ar-SA', persona: 'Modern Standard Arabic, the formal language of news, books and speeches',
     head: 'Learn Arabic one conversation at a time',
     pitch: 'You rent a room on the roof of an old stone house in Amman, from a retired newsreader who only speaks formal Arabic at her table. Seventy-two lessons later you’re giving the toast.',
     pick: 'A room on Salma’s roof in Amman. Formal standard Arabic',

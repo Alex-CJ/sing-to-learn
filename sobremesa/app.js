@@ -130,7 +130,16 @@ const nextUp = () => { const top = outline.reduce((m, v, i) => S.cp[v.id] >= PAS
 
 /* ---------- Sound ---------- */
 let files = {}; const player = new Audio(); let stopNow = null;
-const sound = l => files[l.file || l.id] ??= fetch(`audio/${LANG}/${l.file || l.id}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { delete files[l.file || l.id]; return null; });
+/* tools/pack.py can join the recordings into fewer, bigger files for hosts that limit how many a site may have. PACKS then says where each one starts. */
+const packed = {}, piece = ([f, at, len]) => {
+  const u = `audio/${LANG}/${f}.mp3`;
+  return packed[u] ? packed[u].then(b => b.slice(at, at + len)) : fetch(u, { headers: { Range: `bytes=${at}-${at + len - 1}` } }).then(async r => {
+    if (!r.ok) throw 0; const b = await r.arrayBuffer(); if (r.status === 206 && b.byteLength === len) return b;
+    packed[u] = Promise.resolve(b); return b.slice(at, at + len);
+  });
+};
+const whole = f => fetch(`audio/${LANG}/${f}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); });
+const sound = l => { const f = l.file || l.id, p = window.PACKS?.[LANG]?.[f]; return files[f] ??= (p ? piece(p) : whole(f)).catch(() => { delete files[f]; return null; }); };
 function hush() { player.pause(); if (stopNow) { stopNow(false); stopNow = null; } tts?.stop?.(); try { speechSynthesis.cancel(); } catch {} }
 /* Resolves true when the clip has been heard, false when it was stopped or can't play. */
 async function clip(l, n, text) {
@@ -378,8 +387,8 @@ async function grammar() {
 /* The first thing a new visitor sees: which table to sit at. */
 function languages() {
   view = 'languages'; if (!P.hidden) close(); view = 'languages';
-  const was = KITCHEN, half = k => { KITCHEN = k; const c = CLOTH[k].hero, v = LANGS[k], s = store('sobremesa-' + k), n = Object.keys(s?.done || {}).length; return `<button data-l="${k}" style="--c:${c.c};background-color:${c.c};background-image:${c.p.replace(/"/g, '&quot;')};background-size:${c.s}px"><span class="tbl">${heroTable()}</span><span class="lab"><b lang="${k}">${v.own}</b><strong>${v.name}</strong><span>${esc(v.pick)}</span><em>${n ? `${n} of 72 lessons done` : 'Start here'}</em></span></button>`; };
-  const e = h(`<div id="pick2"><h1>Pull up a chair. Which language?</h1><div>${Object.keys(LANGS).map(half).join('')}</div></div>`); KITCHEN = was;
+  const ready = Object.keys(LANGS).filter(k => !LANGS[k].soon), was = KITCHEN, half = k => { KITCHEN = k; const c = CLOTH[k].hero, v = LANGS[k], s = store('sobremesa-' + k), n = Object.keys(s?.done || {}).length; return `<button data-l="${k}" style="--c:${c.c};background-color:${c.c};background-image:${c.p.replace(/"/g, '&quot;')};background-size:${c.s}px"><span class="tbl">${heroTable()}</span><span class="lab"><b lang="${k}">${v.own}</b><strong>${v.name}</strong><span>${esc(v.pick)}</span><em>${n ? `${n} of 72 lessons done` : 'Start here'}</em></span></button>`; };
+  const e = h(`<div id="pick2"><h1>Pull up a chair. Which language?</h1><div style="--n:${{ 4: 4, 5: 5 }[ready.length] || 3}">${ready.map(half).join('')}</div></div>`); KITCHEN = was;
   document.querySelector('#pick2')?.remove(); document.body.append(e); document.body.classList.add('busy');
   e.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { location.hash = b.dataset.l + '/'; }); e.querySelector('button').focus({ preventScroll: true });
 }
@@ -1774,7 +1783,7 @@ async function progress() {
   const st = streak(), lessonsDone = allLessons().filter(l => !l.cp && S.done[l.id]).length, draw = extra => page('progress', `<h1>How far you’ve come</h1>
     <p class="lead">${lessonsDone ? `${lessonsDone} of ${allLessons().filter(l => !l.cp).length} lessons, ${S.days.length} ${S.days.length === 1 ? 'day' : 'days'} at the table${st > 1 ? `, the last ${st} in a row` : ''}.` : 'Finish a lesson and this page starts to fill up.'}</p>
     <h2 class="sec">Levels</h2><ul class="lvbars">${outline.map(v => { const ls = v.lessons.filter(l => !l.cp), f = ls.filter(l => S.done[l.id]).length, ok = S.cp[v.id] >= PASS; return `<li><a href="#${LANG}/${v.id}"><b>${v.code}</b><span class="tr"><i style="width:${f / ls.length * 100}%"></i></span><em>${ok ? `Passed, ${S.cp[v.id]}%` : `${f} of ${ls.length}`}</em></a></li>`; }).join('')}</ul>
-    <h2 class="sec">What you’re holding on to</h2>${sum ? `<p class="lead">${sum} phrases, words and endings, by how long you’d remember each one without practice.</p><div class="hold" role="img" aria-label="${bands.map(b => `${b.t}: ${b.n}`).join(', ')}">${bands.map((b, i) => b.n ? `<i data-n="${i + 1}" data-t="${b.t}: ${b.n}" style="flex:${b.n}"></i>` : '').join('')}</div><ul class="key">${bands.map((b, i) => `<li><i data-n="${i + 1}"></i><b>${b.n}</b><span>${b.t}, ${b.s}</span></li>`).join('')}</ul>` : '<p class="lead">Phrases from your lessons collect here, and you can watch them move from just met to firm.</p>'}
+    <h2 class="sec">What you’re holding on to</h2>${sum ? `<p class="lead">${sum === 1 ? 'One phrase' : `${sum} phrases, words and endings`}, by how long you’d remember ${sum === 1 ? 'it' : 'each one'} without practice.</p><div class="hold" role="img" aria-label="${bands.map(b => `${b.t}: ${b.n}`).join(', ')}">${bands.map((b, i) => b.n ? `<i data-n="${i + 1}" data-t="${b.t}: ${b.n}" style="flex:${b.n}"></i>` : '').join('')}</div><ul class="key">${bands.map((b, i) => `<li><i data-n="${i + 1}"></i><b>${b.n}</b><span>${b.t}, ${b.s}</span></li>`).join('')}</ul>` : '<p class="lead">Phrases from your lessons collect here, and you can watch them move from just met to firm.</p>'}
     ${slipping.length ? `<h2 class="sec">What keeps slipping</h2><p class="lead">${weak.length === 1 ? 'You’ve forgotten this one' : weak.length > 5 ? `You’ve forgotten these ${weak.length} at least once. Here are the weakest` : 'You’ve forgotten these at least once'}. A few minutes here is time well spent.</p><ul class="moves list slips">${slipping.map(c => `<li><button class="sound" aria-label="Play: ${esc(c.es)}">${I.play}</button><div><b lang="${LANG}">${esc(c.es)}</b><span>${esc(c.en)}</span></div></li>`).join('')}</ul><p class="cta"><a class="btn" href="#${LANG}/slipping">${weak.length === 1 ? 'Practise it' : `Practise ${weak.length > 12 ? 'twelve of them' : 'just these'}`}</a></p>` : ''}
     <h2 class="sec">Days at the table</h2><div class="scroll"><div class="cal" role="img" aria-label="${S.days.length} days of practice, ${st} in a row now"><div class="mon">${months.map(m => `<span>${m}</span>`).join('')}</div><div class="cells">${cells.join('')}</div></div></div><p class="tipline" role="status">Tap a day to see what you did.</p>${extra}`);
   const wireBase = p => { const line = p.querySelector('.tipline'); p.querySelectorAll('[data-t]').forEach(c => { c.onpointerenter = c.onclick = () => { if (c.closest('.cal')) line.textContent = c.dataset.t; }; if (!c.closest('.cal')) c.title = c.dataset.t; }); const s = p.querySelector('.cal').parentElement; s.scrollLeft = s.scrollWidth; };
