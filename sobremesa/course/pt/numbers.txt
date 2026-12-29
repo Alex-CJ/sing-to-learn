@@ -1,0 +1,47 @@
+% prices | Prices | What people say at the counter
+28 = São vinte e oito euros. | Between the parts of a number there’s always an “e”.
+45 = São quarenta e cinco euros.
+67 = Sessenta e sete euros. | Sessenta is 60, setenta is 70. One letter.
+76 = Setenta e seis euros.
+99 = Noventa e nove euros.
+14 = Catorze euros.
+40 = São quarenta euros. | Quarenta is 40, catorze is 14.
+120 = Cento e vinte euros. | Cem is exactly 100. With anything after it: cento e.
+82 = Oitenta e dois.
+92 = Noventa e dois euros.
+215 = Duzentos e quinze euros.
+350 = São trezentos e cinquenta.
+580 = Quinhentos e oitenta euros. | 500 is quinhentos, not “cinco centos”.
+715 = Setecentos e quinze euros.
+940 = Novecentos e quarenta euros.
+1200 = Mil e duzentos euros. | Mil needs no “um” before it.
+1500 = Mil e quinhentos.
+71 = Setenta e um euros.
+13000 = Treze mil euros por ano. | Três is 3, treze is 13, trinta is 30.
+8.50 = Oito euros e meio. | “E meio”: and a half. You’ll also hear “oito e cinquenta”.
+% times | Times | When to turn up
+1:00 = É uma hora. | Only one o’clock is “é”. From two on: são.
+3:30 = Às três e meia.
+7:45 = Às oito menos um quarto. | Eight minus a quarter. In shops you’ll also hear “um quarto para as oito”.
+6:15 = São seis e um quarto.
+8:50 = São dez para as nove. | Ten to nine: the minutes come first.
+11:20 = Às onze e vinte.
+2:05 = São duas e cinco. | Hours are feminine: uma, duas.
+17:00 = Às dezassete horas. | Timetables, shops and doctors use the 24-hour clock.
+20:30 = Às vinte e trinta. | With the 24-hour clock you say trinta, not meia.
+3:40 = Às vinte para as quatro.
+12:00 = Encontramo-nos ao meio-dia. | Meio-dia is noon, meia-noite is midnight.
+10:00 = Às dez da manhã.
+12:45 = À uma menos um quarto. | “À uma”, one o’clock, with a single “à”.
+18:55 = O comboio parte às dezoito e cinquenta e cinco.
+9:10 = Às nove e dez.
+7:25 = São sete e vinte e cinco.
+% phones | Phone numbers | On the phone, 6 is often “meia dúzia”
+912 34 81 60 = Nove um dois, três quatro, oito um, seis zero. | Mobile numbers begin with 9.
+21 840 16 73 = Dois um, oito quatro zero, um seis, sete três. | Lisbon numbers begin with 21.
+936 70 15 44 = Nove três seis, sete zero, um cinco, quatro quatro.
+22 905 44 81 = Dois dois, nove zero cinco, quatro quatro, oito um. | 22 is Porto.
+965 18 92 27 = Nove seis cinco, um oito, nove dois, dois sete.
+21 330 62 99 = Dois um, três três zero, seis dois, nove nove.
+927 41 58 10 = Nove dois sete, quatro um, cinco oito, um zero.
+289 67 76 03 = Dois oito nove, seis sete, sete seis, zero três. | 289 is the Algarve.

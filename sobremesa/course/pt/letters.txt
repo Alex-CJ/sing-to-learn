@@ -1,0 +1,159 @@
+% a1 | O bilhete na porta | Dona Amélia leaves a note on the workshop door | note | C
+Bom dia, Alex, = Good morning, Alex,
+Não estou cá esta manhã. Vou ao mercado e depois a casa da minha amiga Rosa. = I’m not here this morning. I’m going to the market and then to my friend Rosa’s house.
+Há café na cozinha e pão em cima da mesa. A manteiga está no frigorífico. = There’s coffee in the kitchen and bread on the table. The butter’s in the fridge.
+Por favor, feche bem a porta. É velha e abre-se sozinha! = Please close the door properly. It’s old and it opens by itself!
+Volto ao meio-dia. Almoça connosco? Hoje há sopa. = I’m back at noon. Will you have lunch with us? There’s soup today.
+Amélia = Amélia
+? Where is Dona Amélia going first? | To the market | To Rosa’s | To work
+? What does she ask Alex to do? | Close the door properly | Buy butter | Make soup
+? When is lunch? | Around noon | In the evening | At ten
+! Leave Dona Amélia a note. Thank her for the coffee, say whether you’ll be there for lunch, and ask one question.
+= Bom dia, Dona Amélia. Obrigado pelo café e pelo pão. Sim, almoço convosco ao meio-dia. Compro fruta? Alex
++ Greet her by name | Say thank you for something | Answer about lunch | Ask one question
+
+% a1b | Aluga-se quarto | An advert in the window of the tasca | paper | N
+ALUGA-SE QUARTO = ROOM TO RENT
+Quarto com casa de banho, perto do metro. Tem uma cama, uma mesa e uma janela grande. = Room with bathroom, near the metro. It has a bed, a table and a big window.
+A renda é de quatrocentos euros por mês, com água e luz. A internet não está incluída. = The rent is four hundred euros a month, with water and electricity. Internet isn’t included.
+A casa é calma. Somos três pessoas e dois gatos. Não fumamos. = It’s a quiet house. We’re three people and two cats. We don’t smoke.
+Pode ver o quarto ao sábado, das dez à uma. Pergunte pela Dona Fátima. = You can see the room on Saturdays, from ten to one. Ask for Dona Fátima.
+? What costs extra? | The internet | The water | The electricity
+? Who lives in the house? | Three people and two cats | Two people and three cats | One woman on her own
+? When can you see the room? | On Saturday morning | On Sunday morning | Any day at one
+! Write a message to Dona Fátima. Say who you are, that you’re interested in the room, and ask two questions about it.
+= Bom dia, Dona Fátima. Chamo-me Alex e sou do Canadá. O quarto interessa-me. Está livre em maio? Posso vê-lo no sábado às onze?
++ Say your name | Say you’re interested in the room | Ask two questions | Suggest a time
+
+% a2 | A encomenda | A message from the neighbour on the second floor | message | V
+Olá, é a Inês, do segundo andar. Ontem chegou uma encomenda para ti e eu fiquei com ela. = Hi, it’s Inês, from the second floor. A parcel came for you yesterday and I kept it.
+O carteiro tocou três vezes à tua porta, mas não abriste. Acho que estavas a trabalhar. = The postman rang your bell three times but you didn’t open. I think you were working.
+É uma caixa grande e pesa imenso. O que é que compraste? Pedras? = It’s a big box and it weighs a ton. What did you buy? Rocks?
+Hoje estou em casa até às sete. Depois vou jantar com uns amigos. = I’m at home until seven today. After that I’m having dinner with some friends.
+Se hoje não puderes, não faz mal. Amanhã não trabalho e estou cá o dia todo. = If you can’t today, it doesn’t matter. I’m not working tomorrow and I’m here all day.
+Ah, e outra coisa: o meu gato dormiu em cima da caixa. Desculpa os pelos! = Oh, and one more thing: my cat slept on top of the box. Sorry about the hair!
+? Why does Inês have the box? | Alex didn’t open the door when it came | It was addressed to her | Alex asked her to keep it
+? When will she be at home tomorrow? | All day | Only until seven | Only in the evening
+? What does she apologise for? | Cat hair on the box | Opening the box | Breaking something
+! Answer Inês. Thank her, say what’s in the box, and agree when you’ll pick it up.
+= Olá, Inês! Muito obrigado por teres ficado com a caixa. São livros, por isso é que pesa tanto. Hoje chego tarde, mas amanhã posso passar às seis. Pode ser? E não te preocupes com os pelos, gosto de gatos.
++ Thank her | Say what’s in the box | Give a day and a time | Say something about the cat
+
+% a2b | Um fim de semana no Alentejo | A postcard that turned into an email | message | M
+Olá, Alex! Escrevo-te de casa dos meus pais. Chegámos na sexta à noite, depois de três horas de autocarro. = Hi, Alex! I’m writing from my parents’ house. We got here on Friday night, after three hours on the bus.
+No sábado passeámos pela aldeia e almoçámos na praça. Provei caracóis outra vez. Quando era miúdo tinha medo deles, mas desta vez gostei. = On Saturday we walked around the village and had lunch in the square. I tried snails again. I was scared of them as a kid, but this time I liked them.
+À tarde começou a chover e entrámos numa igreja. Não tínhamos guarda-chuva, claro. = In the afternoon it started to rain and we went into a church. We didn’t have an umbrella, of course.
+Ontem visitámos uma quinta onde se faz queijo. A dona explicou-me como se faz com leite de ovelha. Comprei dois para a tasca. = Yesterday we visited a farm where they make cheese. The owner explained to me how it’s made with sheep’s milk. I bought two for the tasca.
+Volto amanhã. Levo-te mel, mas caracóis não: comi-os todos. = I’m coming back tomorrow. I’m bringing you honey, but no snails: I ate them all.
+? How did they get to the village? | By bus | By train | By car
+? What did they do when it rained? | They went into a church | They bought umbrellas | They went back home
+? What are the cheeses for? | The tasca | Alex | Tiago’s parents
+! Write about a weekend of yours, real or invented. Say where you went, two things you did, and one thing that went wrong.
+= No fim de semana passado fui à praia com a minha irmã. No sábado nadámos e comemos peixe. À noite saímos para dançar. No domingo perdi o telemóvel na areia, mas um menino encontrou-o. Comprei-lhe um gelado.
++ Say where you went and when | Name two things you did | Say what went wrong | Say how it ended
+
+% b1 | Uma queixa com carinho | A sign on the stairs, and the answer under it | paper | R
+À PESSOA QUE TOCA TROMPETE = TO THE PERSON WHO PLAYS THE TRUMPET
+Moro no terceiro andar há sessenta anos e nunca me queixei de nada. Bem, quase nunca. = I’ve lived on the third floor for sixty years and I’ve never complained about anything. Well, almost never.
+Fico contente por alguém nesta rua ter uma paixão. O que não percebo é porque é que essa paixão começa às onze da noite. = I’m glad someone in this street has a passion. What I don’t understand is why that passion starts at eleven at night.
+Não lhe peço que pare. Peço-lhe que toque antes das nove, ou que aprenda outra música. Há três semanas que ouvimos a mesma. = I’m not asking you to stop. I’m asking you to play before nine, or to learn another tune. We’ve been hearing the same one for three weeks.
+Com os melhores cumprimentos, um vizinho que se levanta às seis. = Best regards, a neighbour who gets up at six.
+(Por baixo, a lápis:) Desculpe. Sou eu, da casa ao lado. Tenho dez anos e um concerto na sexta. Quer vir? = (Underneath, in pencil:) Sorry. It’s me, from the house next door. I’m ten and I’ve got a concert on Friday. Would you like to come?
+? What does the neighbour actually want? | For the music to stop earlier in the evening | For the trumpet to be sold | For the player to move out
+? Why is he tired of the tune? | It’s been the same one for three weeks | It’s too modern | It’s badly played
+? Who turns out to be playing? | A ten-year-old child | A professional musician | A student who works nights
+! Write the neighbour’s answer to the child. Accept or refuse the invitation, and find a solution for the evenings.
+= Caro vizinho do lado, não sabia que tinhas dez anos. Na sexta vou com muito gosto. Até lá, se quiseres, podes ensaiar em minha casa às seis: as minhas paredes são grossas. E depois do concerto, gostava muito que aprendesses outra música.
++ Answer the invitation | Suggest when or where to practise | Be kind about the mistake | Use “gostava que” or “se quiseres”
+
+% b1b | O anúncio do apartamento perfeito | An advert that hides things, and a friend who reads between the lines | paper | V
+ENCANTADOR T1 NO CORAÇÃO DO BAIRRO = CHARMING ONE-BEDROOM FLAT IN THE HEART OF THE NEIGHBOURHOOD
+Apartamento cheio de carácter, ideal para pessoa dinâmica. Cozinha compacta, luz suave durante todo o dia. = Flat full of character, ideal for an active person. Compact kitchen, soft light all day long.
+Ambiente animado, a dois passos dos bares. Pequenas obras ao gosto do comprador. Não perca tempo. = Lively atmosphere, a stone’s throw from the bars. A few small jobs to suit the buyer’s taste. Don’t waste time.
+Alex, eu traduzo. “Dinâmica” quer dizer quinto andar sem elevador. “Compacta” quer dizer que vais cozinhar de pé numa perna só. = Alex, let me translate. “Active” means fifth floor with no lift. “Compact” means you’ll cook standing on one leg.
+“Luz suave” é uma única janela, e dá para um muro. Quanto ao ambiente animado, já lá morei: ninguém dorme antes das três. = “Soft light” is one window, and it looks out on a wall. As for the lively atmosphere, I used to live there: nobody sleeps before three.
+Vai vê-lo na mesma, mas vai num sábado à noite, e abre as torneiras todas. Inês = Go and see it all the same, but go on a Saturday night, and turn on all the taps. Inês
+? What does “ideal for an active person” really mean? | There are five floors of stairs | There’s a gym in the building | You have to do sport
+? Why does Inês know about the noise? | She used to live there | She works in one of the bars | A friend told her
+? What is her advice? | To visit on a Saturday night | Not to visit at all | To sign quickly
+! Write an honest advert for a place you’ve lived in. Name two faults and one thing that makes up for them.
+= Estúdio pequeno no quarto andar, sem elevador. No inverno faz frio, e o duche fica na cozinha. Mas de manhã vê-se a cidade inteira, e a vizinha de baixo faz bolos ao domingo. Se gosta de escadas e de pessoas, este estúdio é para si.
++ Say what kind of place it is | Name two faults | Name one good thing | Say who it would suit
+
+% b2 | A resposta da câmara | An official letter that says no very politely | paper | N
+Exmos. Senhores, = Dear Sirs,
+Acusamos a receção da vossa carta de 4 de março, na qual solicitam a instalação de um banco na Travessa das Mónicas. Agradecemos o interesse que demonstram pelo vosso bairro. = We acknowledge receipt of your letter of 4 March, in which you request that a bench be installed in the Travessa das Mónicas. We thank you for the interest you show in your neighbourhood.
+Analisado o pedido, lamentamos informar que não é possível dar-lhe seguimento. A largura do passeio é, com efeito, inferior ao mínimo legal. = Having examined the request, we regret to inform you that it cannot be taken further. The width of the pavement is in fact below the legal minimum.
+Nada impede, contudo, que os comerciantes coloquem uma cadeira em frente à sua montra, desde que a recolham à noite. = Nothing prevents shopkeepers, however, from placing a chair in front of their window, provided they take it in at night.
+Com os melhores cumprimentos, = Yours faithfully,
+? What was asked for? | A bench in the street | A wider pavement | A new shop window
+? What is the official reason for refusing? | The pavement is too narrow | There’s no money | The letter came too late
+? What does the letter quietly allow? | A chair in front of a shop | A bench at night | A second request next year
+! Write back to the council. Thank them, accept their answer, and announce what the street is going to do instead.
+= Exmos. Senhores, agradeço a vossa resposta. Compreendo perfeitamente que o passeio seja demasiado estreito para um banco. Seguimos, por isso, o vosso conselho: a partir de segunda-feira, onze comerciantes põem cada um uma cadeira na rua. Serão, evidentemente, recolhidas à noite. Com os melhores cumprimentos.
++ Begin and end formally | Thank them for the reply | Show you accept the reason | Say what will happen instead
+
+% b2b | Cartas ao diretor | A letter to the local paper about self-service tills | paper | R
+A caixa número quatro = Till number four
+Acabam de instalar no meu supermercado seis caixas automáticas. Dizem-me que poupam tempo. Cronometrei: menos dois minutos, de facto, desde que não se comprem tomates. = Six self-service tills have just been installed in my supermarket. I’m told they save time. I timed it: two minutes less, indeed, as long as you don’t buy tomatoes.
+Não sou contra o progresso. Trabalhei a vida inteira com uma máquina, e gostei dela. Mas um elétrico nunca fingiu que me dizia bom dia. = I’m not against progress. I worked with a machine all my life, and I was fond of it. But a tram never pretended to be saying good morning to me.
+Na caixa número quatro estava a Sandra. Sabia que eu vivia sozinho, e quando eu não aparecia três dias seguidos, perguntava por mim na padaria. Que máquina fará o mesmo? = At till number four there was Sandra. She knew I lived alone, and when I didn’t turn up for three days running, she’d ask after me at the baker’s. What machine will do the same?
+Dir-me-ão que tempo é dinheiro. Seja. Proponho então à gerência que me devolva os meus dois minutos: eu saberei a quem os dar. = I’ll be told that time is money. So be it. Then I suggest the management give me back my two minutes: I’ll know who to give them to.
+? What does the writer admit about the new tills? | They really are a little faster | They never break down | They’re better with vegetables
+? Why does he mention the tram? | To show he has nothing against machines | To complain about the fares | To explain how it worked
+? What did Sandra do that a machine can’t? | She noticed when he was missing | She counted faster | She gave him discounts
+! Answer the letter in the paper. Say where you agree, and give one good argument for the other side.
+= Caro senhor, a sua carta comoveu-me, e também tenho saudades da Sandra. No entanto, nem toda a gente tem vontade de falar depois de dez horas de trabalho. Para algumas pessoas tímidas, estas caixas são um alívio. Porque não manter as duas? Que se possa escolher entre dois minutos e um bom dia: isso é que seria progresso.
++ Say what you agree with | Use “no entanto” or “contudo” | Give one argument for the machines | Finish with a proposal
+
+% c1 | Carta de demissão | A resignation that is really a thank-you | paper | N
+Exma. Senhora, = Dear Madam,
+Venho por este meio comunicar que cessarei funções a 30 de junho. Está escrita a frase obrigatória. Permita-me agora escrever algumas que não o são. = I hereby inform you that I shall leave my post on 30 June. That’s the compulsory sentence written. Allow me now to write a few that aren’t.
+Quando me contratou, eu nada sabia deste ofício, e tive o cuidado de não lho dizer. A senhora percebeu-o antes mesmo de eu me sentar, o que só me confessou anos mais tarde. = When you hired me I knew nothing of this trade, and I took care not to tell you. You understood it before I even sat down, which you only confessed to me years later.
+Não me vou embora por não gostar de aqui estar, mas por gostar demasiado. De tanto conhecer todas as respostas, acabei por deixar de fazer perguntas. = I’m not leaving because I don’t like being here, but because I like it too much. From knowing all the answers so well, I ended up no longer asking questions.
+Estou a formar quem me vai substituir. Garante que sabe tudo. Eu, claro, não disse nada. = I’m training the person who’ll replace me. She assures me she knows everything. I, of course, have said nothing.
+? Why is the writer leaving? | The work has stopped being a challenge | The boss is unpleasant | The company asked for it
+? What did the boss know from the start? | That the writer had no experience | That the writer would stay for years | That the name was false
+? What does the last paragraph suggest? | The writer recognises a younger self in the newcomer | The newcomer will be sacked | The writer regrets leaving
+! Write a formal goodbye that says something true. Keep the official sentence, then add what you’d really want them to know.
+= Exmo. Senhor, venho comunicar que o meu contrato termina a 15 de março, conforme combinado. Acrescento, sem que nada a isso me obrigue, que devo a esta equipa ter aprendido a pedir ajuda. Não que me tenham forçado: ofereceram-ma, simplesmente, todas as manhãs, com o café. Não sei se voltarei a encontrar isto noutro sítio, mas agora sei que existe.
++ Include one official sentence | Say what you learnt | Use a structure like “não que” or “de tanto” | Finish without a cliché
+
+% c1b | Crítica a um espetáculo de marionetas | A review that can’t quite make up its mind | paper | N
+O lobo, outra vez = The wolf, again
+Podia temer-se o pior: um palco improvisado, um lobo coçado, um artista regressado de Praga com, ao que consta, “uma visão”. Ao fim de dez minutos queria ir-me embora. Ao fim de vinte, não teria cedido o lugar a ninguém. = One could have feared the worst: a makeshift stage, a threadbare wolf, an artist back from Prague with, reportedly, “a vision”. After ten minutes I wanted to leave. After twenty, I wouldn’t have given up my seat to anyone.
+Não que tudo resulte. A música carrega onde o silêncio bastaria, e dispensava-se de bom grado um narrador que explica o que acabámos de ver. = Not that everything works. The music presses where silence would do, and one would gladly do without a narrator explaining what we’ve just seen.
+Mas há aquela cena em que o lobo, sozinho, tenta aprender a pedir desculpa. Tenta sete vezes. A sala, crianças incluídas, deixou de respirar. = But there’s that scene in which the wolf, alone, tries to learn to say sorry. He tries seven times. The audience, children included, stopped breathing.
+Saímos a pensar que o espetáculo é desigual. Depois, nas escadas, damos por nós a repetir uma palavra em voz baixa. = You leave thinking the show is uneven. Then, on the stairs, you catch yourself repeating a word under your breath.
+? How did the critic’s feelings change? | From boredom to total attention | From delight to disappointment | They didn’t change
+? What are the weak points? | The music and the narrator | The wolf and the stage | The length and the price
+? What does the ending imply? | The show has stayed with the critic | The stairs were dangerous | The critic will write a play
+! Review something you’ve seen or read. Praise one thing, criticise one thing, and end on an image instead of a verdict.
+= O filme dura três horas, e sentem-se passar duas. Os diálogos, demasiado escritos, dão a todos a mesma voz. Fica aquela mulher que, todas as noites, apaga a luz de um quarto onde já ninguém dorme. Nada é explicado, e ainda bem. Ao chegar a casa, deixei um candeeiro aceso, sem saber muito bem para quem.
++ Say what one might have feared or hoped | Criticise something specific | Describe one scene | End on an image
+
+% c2 | Carta a quem aqui vier morar | Left in a drawer for the next tenant | paper | R
+A quem abrir esta gaveta, = To whoever opens this drawer,
+Não sei o seu nome, e leva-me a vantagem de saber como acaba esta história. Permita, pois, a um velho que lhe fale como se já estivesse sentado. = I don’t know your name, and you have the advantage over me of knowing how this story ends. So allow an old man to talk to you as if you’d already sat down.
+A terceira tábua, junto à janela, range. Não lhe faça nada. Dizia a minha mulher que era a única da casa que sabia conversar, e, desde que ela cá não está, dou-lhe razão. = The third board, by the window, creaks. Do nothing to it. My wife used to say it was the only one in the house that knew how to hold a conversation, and since she’s been gone, I agree with her.
+Hão de dizer-lhe que a casa é escura. É que a vêm visitar ao meio-dia. É preciso ter sido infeliz aqui numa manhã de fevereiro, pelas oito, para saber o que a luz cá vem fazer. = They’ll tell you the flat is dark. That’s because they come to view it at noon. You have to have been unhappy here one February morning, around eight, to know what the light comes in to do.
+Não lhe deixo nada, a não ser uma cadeira. Está coxa; a gente habitua-se. E se porventura alguém bater, abra. Nesta escada, é sempre por alguma coisa. = I’m leaving you nothing but a chair. It’s lame; one gets used to it. And if by any chance someone knocks, open the door. On these stairs, it’s always for something.
+? Why shouldn’t the board be repaired? | It’s bound up with the memory of his wife | It would be too expensive | It holds up the floor
+? What does he say about the light? | It shows itself to those who’ve lived there | There isn’t any | It’s best at noon
+? What is his last piece of advice, underneath the words? | To let the neighbours in | To change the lock | To throw out the chair
+! Write to whoever will live in your home after you. Give one practical tip, one memory, and let something remain unsaid.
+= A si, portanto. A torneira da esquerda dá água fria, contra toda a lógica; há de acabar por gostar dela por isso mesmo. No corredor verá uns riscos a lápis, ao lado da porta. Pintei tudo o resto. São onze; o último é um pouco mais alto do que eu. Se tiver de os apagar, não lhe levo a mal. Comece só por baixo.
++ One practical tip | One memory hidden in an object | A formal but warm tone | Something left unsaid
+
+% c2b | Elogio da palavra certa | A short essay about a word that can’t be translated | paper | C
+De “saudade” = On “saudade”
+Perguntam-me às vezes como se diz saudade noutra língua. Respondo que não se diz, e que é essa, precisamente, a falta de que ela fala. = I’m sometimes asked how to say saudade in another language. I answer that it can’t be said, and that this is precisely the lack it speaks of.
+Os dicionários lá se arranjam como podem: “nostalgia”, “falta”, “desejo do que passou”. É como descrever o sal dizendo que é branco. = Dictionaries get by as best they can: “nostalgia”, “lack”, “longing for what’s past”. It’s like describing salt by saying it’s white.
+O que a palavra sabe, e as traduções ignoram, é que a saudade é uma companhia. Quem a tem não está inteiramente só. Dói, e ninguém a quereria perder; por isso é que dizemos que se matam as saudades, e nunca que se curam. = What the word knows, and its translations don’t, is that saudade is company. Whoever has it isn’t entirely alone. It hurts, and nobody would want to lose it; that’s why we say you “kill” your saudades, and never that you cure them.
+Ia eu nisto quando o meu inquilino, que não é de cá, olhou para os telhados e disse: “Pronto, cheguei a casa.” Há, portanto, também uma palavra para o contrário. É muito vulgar. Diz-se ao pousar as chaves. = That’s as far as I’d got when my lodger, who isn’t from here, looked at the rooftops and said: “There, I’m home.” So there is also a word for the opposite. It’s very ordinary. You say it when you put down your keys.
+? What does she hold against the dictionaries? | They describe the outside and miss the essence | They contain spelling mistakes | They leave the word out
+? What does the word contain, in her view? | Pain and company at the same time | Only sadness | The joy of returning
+? What is the “very ordinary” word at the end? | The one for coming home | The one for a key | The one for a roof
+! Choose a word from your own language that Portuguese doesn’t have. Explain it with a scene, not a definition.
+= O inglês tem “cosy”, que se traduz por confortável, à falta de melhor. Ora, uma cadeira de aeroporto pode ser confortável. Imagine antes que chove, que devia estar noutro sítio, e que alguém acaba de lhe pôr uma manta nos joelhos sem perguntar se tinha frio. A palavra está aí, naquilo que não lhe perguntaram. O resto é só aquecimento.
++ Name the word | Reject a poor translation | Explain it through a scene | Finish with a line that surprises

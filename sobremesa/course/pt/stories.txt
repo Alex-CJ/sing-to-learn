@@ -1,0 +1,589 @@
+% # id | level | voice speed | title = English | blurb
+% each line after "=== n" is a sentence: chunk = meaning / chunk = meaning, then "> natural English"
+% ? question = English | right answer | wrong | wrong
+# moon | A1 | M4 .84 | A lua no farol = The moon in the lighthouse | A lighthouse loses its light, and the moon comes down to help.
+=== 1
+Tomás = Tomás / vive num farol. = lives in a lighthouse
+> Tomás lives in a lighthouse.
+O farol = the lighthouse / é alto e branco. = is tall and white
+> The lighthouse is tall and white.
+Todas as noites, = every night / o Tomás acende = Tomás lights / uma luz grande. = a big light
+> Every night, Tomás lights a big light.
+Os barcos = the boats / veem a luz = see the light / e voltam para casa. = and go back home
+> The boats see the light and go home.
+=== 2
+Mas esta noite = but tonight / a luz = the light / não funciona. = doesn't work
+> But tonight the light doesn't work.
+Tudo = everything / está escuro. = is dark
+> Everything is dark.
+Há um barco pequeno = there's a small boat / no mar, = on the sea / e tem medo. = and it's scared
+> There's a small boat on the sea, and it's scared.
+O Tomás = Tomás / olha para a lua. = looks at the moon
+> Tomás looks at the moon.
+— Lua, = moon / ajudas-me? = will you help me?
+> “Moon, will you help me?”
+=== 3
+A lua = the moon / é muito velha = is very old / e muito simpática. = and very kind
+> The moon is very old and very kind.
+Desce = she comes down / do céu, = from the sky / devagar, devagarinho. = slowly, slowly
+> She comes down from the sky, slowly, slowly.
+Entra = she goes in / pela janela = through the window / e senta-se = and sits down / na cadeira do Tomás. = on Tomás's chair
+> She comes in through the window and sits on Tomás's chair.
+— Que casa tão bonita! = what a nice house! / — diz ela. = she says
+> “What a nice house!” she says.
+=== 4
+Agora = now / o farol = the lighthouse / tem a maior luz = has the biggest light / do mundo. = in the world
+> Now the lighthouse has the biggest light in the world.
+O barco pequeno = the small boat / vê a luz = sees the light / e volta para casa. = and goes back home
+> The small boat sees the light and goes home.
+No barco = on the boat / há uma menina. = there's a girl
+> There's a girl on the boat.
+— Pai, olha! = Dad, look! / A lua = the moon / está no farol! = is in the lighthouse
+> “Dad, look! The moon is in the lighthouse!”
+=== 5
+De manhã, = in the morning / a lua = the moon / tem sono = is sleepy / e tem fome. = and is hungry
+> In the morning, the moon is sleepy and hungry.
+O Tomás = Tomás / faz uma sopa. = makes a soup
+> Tomás makes a soup.
+A lua = the moon / come três pratos = eats three bowls / e dorme = and sleeps / o dia todo. = all day
+> The moon eats three bowls and sleeps all day.
+O Tomás = Tomás / arranja a luz = fixes the light / em silêncio. = in silence
+> Tomás fixes the light quietly.
+=== 6
+À noite, = at night / a lua = the moon / sobe outra vez = goes up again / para o céu. = to the sky
+> At night, the moon goes back up to the sky.
+— Obrigada = thank you / pela sopa = for the soup / — diz ela. = she says
+> “Thank you for the soup,” she says.
+Agora = now / há duas cadeiras = there are two chairs / no farol. = in the lighthouse
+> Now there are two chairs in the lighthouse.
+Uma cadeira = one chair / é para o Tomás. = is for Tomás
+> One chair is for Tomás.
+A outra = the other one / está perto da janela. = is near the window
+> The other one is near the window.
+? Onde vive o Tomás? = Where does Tomás live? | Num farol. | Num barco. | Numa escola.
+? Que problema há esta noite? = What's the problem tonight? | A luz não funciona. | Não há sopa. | A janela está aberta.
+? Quem vê a lua no farol? = Who sees the moon in the lighthouse? | Uma menina. | Um cão. | A mãe do Tomás.
+? Para quem é a outra cadeira? = Who is the other chair for? | Para a lua. | Para a menina. | Para o barco.
+# hat | A1 | F1 .88 | O chapéu vermelho = The red hat | The wind steals a hat. The hat finds a better job.
+=== 1
+A Dona Rosa = Dona Rosa / tem um chapéu vermelho. = has a red hat
+> Dona Rosa has a red hat.
+É velho, = it's old / mas = but / é o seu preferido. = it's her favourite
+> It's old, but it's her favourite.
+Hoje = today / está sol = it's sunny / e está muito vento. = and it's very windy
+> Today it's sunny and very windy.
+A Rosa caminha = Rosa walks / pelo campo = through the countryside / e canta. = and sings
+> Rosa walks through the fields and sings.
+=== 2
+De repente, = suddenly / o vento = the wind / leva o chapéu. = carries off the hat
+> Suddenly, the wind carries off the hat.
+— Ei! = hey! / Esse chapéu = that hat / é meu! = is mine
+> “Hey! That hat is mine!”
+Mas = but / o vento = the wind / não ouve. = doesn't listen
+> But the wind doesn't listen.
+O chapéu = the hat / voa = flies / por cima das árvores. = over the trees
+> The hat flies over the trees.
+=== 3
+A Rosa corre. = Rosa runs / Pergunta = she asks / a uma vaca: = a cow
+> Rosa runs. She asks a cow:
+— Viste = have you seen / o meu chapéu? = my hat?
+> “Have you seen my hat?”
+A vaca = the cow / não responde. = doesn't answer / Está a comer. = it's eating
+> The cow doesn't answer. It's eating.
+O chapéu = the hat / está na cabeça dela, = is on its head / entre as orelhas. = between its ears
+> The hat is on its head, between its ears.
+Mas a Rosa = but Rosa / já está longe. = is already far away
+> But Rosa is already far away.
+=== 4
+O vento = the wind / quer brincar mais. = wants to play more
+> The wind wants to play some more.
+O chapéu = the hat / atravessa o rio = crosses the river / e sobe a montanha. = and goes up the mountain
+> The hat crosses the river and goes up the mountain.
+No fim, = in the end / cai = it falls / numa árvore muito alta. = in a very tall tree
+> In the end, it falls into a very tall tree.
+Ali = there / vive = lives / um pássaro azul. = a blue bird
+> A blue bird lives there.
+O pássaro = the bird / está à procura de casa. = is looking for a home
+> The bird is looking for a home.
+=== 5
+A Rosa procura = Rosa looks / uma semana, = for a week / duas semanas, = two weeks / três semanas. = three weeks
+> Rosa looks for one week, two weeks, three weeks.
+Um dia, = one day / olha para cima. = she looks up
+> One day, she looks up.
+Lá está = there is / o seu chapéu! = her hat
+> There's her hat!
+E no chapéu = and in the hat / há três passarinhos = there are three little birds / de boca aberta. = with their mouths open
+> And in the hat there are three little birds with their mouths open.
+=== 6
+A Rosa pensa = Rosa thinks / um momento. = for a moment
+> Rosa thinks for a moment.
+— Bem. = all right / Hoje = today / não preciso de chapéu = I don't need a hat / — diz ela. = she says
+> “All right. I don't need a hat today,” she says.
+Agora = now / a Rosa tem = Rosa has / um chapéu verde. = a green hat
+> Now Rosa has a green hat.
+Todos os dias = every day / vai a pé até à árvore = she walks to the tree / com um pouco de pão. = with a little bread
+> Every day she walks to the tree with a little bread.
+E quando há vento, = and when it's windy / leva o chapéu = she carries the hat / na mão. = in her hand
+> And when it's windy, she carries the hat in her hand.
+? Quem leva o chapéu? = Who takes the hat? | O vento. | A vaca. | O pássaro.
+? Porque é que a vaca não responde? = Why doesn't the cow answer? | Porque está a comer. | Porque está a dormir. | Porque não há vaca.
+? O que há no chapéu no fim? = What's in the hat at the end? | Três passarinhos. | Um pouco de pão. | Dinheiro.
+? O que faz a Rosa quando há vento? = What does Rosa do when it's windy? | Leva o chapéu na mão. | Fica em casa. | Compra um chapéu vermelho.
+# bear | A2 | F5 .9 | Doze cartas para um urso = Twelve letters for a bear | A bear sleeps all winter while his mailbox fills up.
+=== 1
+Todos os anos, = every year / em novembro, = in November / o urso = the bear / ia dormir. = went to sleep
+> Every year, in November, the bear went to sleep.
+Fechava a porta, = he closed the door / apagava a vela = put out the candle / e dormia = and slept / até à primavera. = until spring
+> He closed the door, put out the candle and slept until spring.
+Tinha uma amiga, = he had a friend / a raposa, = the fox / que não dormia no inverno. = who didn't sleep in winter
+> He had a friend, the fox, who didn't sleep in winter.
+— Que pena = what a shame / — disse a raposa. = said the fox / — Perdes = you miss / o melhor. = the best part
+> “What a shame,” said the fox. “You miss the best part.”
+=== 2
+Numa manhã de dezembro, = one December morning / a carteira = the mail carrier / chegou à floresta = arrived in the forest / com uma carta. = with a letter
+> One December morning, the mail carrier came to the forest with a letter.
+No envelope = on the envelope / dizia: = it said / «Para o urso, = for the bear / árvore grande, = big tree / segunda porta.» = second door
+> The envelope said: “To the bear, big tree, second door.”
+Bateu três vezes, = she knocked three times / mas = but / ninguém abriu. = nobody opened
+> She knocked three times, but nobody opened.
+Só se ouvia = you could only hear / um ressonar enorme. = an enormous snore
+> All you could hear was an enormous snore.
+Então = so / deixou a carta = she left the letter / na caixa do correio. = in the mailbox
+> So she left the letter in the mailbox.
+=== 3
+Na semana seguinte = the following week / trouxe outra carta, = she brought another letter / e depois outra. = and then another
+> The next week she brought another letter, and then another.
+Nevou em janeiro = it snowed in January / e nevou mais em fevereiro. = and it snowed more in February
+> It snowed in January and it snowed more in February.
+A carteira = the mail carrier / caminhava = walked / com a neve = with the snow / pelos joelhos. = up to her knees
+> The mail carrier walked with the snow up to her knees.
+— Este urso = this bear / tem muita sorte = is very lucky / — pensava ela. = she thought / — A mim = to me / ninguém me escreve. = nobody writes
+> “This bear is very lucky,” she thought. “Nobody writes to me.”
+=== 4
+Em março = in March / apareceu o sol = the sun came out / e o urso acordou. = and the bear woke up
+> In March the sun came out and the bear woke up.
+Abriu a porta = he opened the door / e encontrou = and found / doze cartas. = twelve letters
+> He opened the door and found twelve letters.
+Eram todas = they were all / da raposa. = from the fox
+> They were all from the fox.
+«Hoje nevou = today it snowed / pela primeira vez. = for the first time / O rio = the river / está calado», = is quiet / dizia a primeira. = said the first one
+> “Today it snowed for the first time. The river is quiet,” said the first one.
+«Hoje caí = today I fell / no gelo = on the ice / e lembrei-me de ti», = and I thought of you / dizia a quinta. = said the fifth
+> “Today I fell on the ice and thought of you,” said the fifth.
+=== 5
+O urso leu as cartas = the bear read the letters / uma a uma, = one by one / sentado ao sol. = sitting in the sun
+> The bear read the letters one by one, sitting in the sun.
+Riu-se, = he laughed / e também chorou = and he also cried / um bocadinho. = a tiny bit
+> He laughed, and he cried a tiny bit too.
+A sua amiga = his friend / tinha-lhe guardado = had saved for him / o inverno inteiro. = the whole winter
+> His friend had saved the whole winter for him.
+Pegou num lápis = he took a pencil / e escreveu: = and wrote / «Obrigado. = thank you / Este ano = this year / quero ver a neve.» = I want to see the snow
+> He took a pencil and wrote: “Thank you. This year I want to see the snow.”
+=== 6
+Em novembro, = in November / o urso tinha = the bear was / imenso sono, = incredibly sleepy / mas não se deitou. = but he didn't go to bed
+> In November the bear was incredibly sleepy, but he didn't go to bed.
+Esperou lá fora = he waited outside / com a raposa, = with the fox / embrulhado numa manta. = wrapped in a blanket
+> He waited outside with the fox, wrapped in a blanket.
+Por fim, = at last / uma coisa branca e fria = something white and cold / caiu-lhe = fell / no nariz. = on his nose
+> At last, something white and cold fell on his nose.
+— É mais pequena = it's smaller / do que eu pensava = than I thought / — disse ele, = he said / e adormeceu. = and he fell asleep
+> “It's smaller than I thought,” he said, and fell asleep.
+Nesse inverno = that winter / chegou também uma carta = a letter also came / para a carteira. = for the mail carrier
+> That winter a letter came for the mail carrier too.
+? Porque é que o urso não abriu a porta em dezembro? = Why didn't the bear open the door in December? | Porque estava a dormir. | Porque estava zangado com a raposa. | Porque tinha saído.
+? Quem escreveu as doze cartas? = Who wrote the twelve letters? | A raposa. | A carteira. | O urso.
+? O que contavam as cartas? = What did the letters tell? | Como era o inverno. | Onde havia comida. | Quando voltava a carteira.
+? O que é que o urso queria ver? = What did the bear want to see? | A neve. | O mar. | A casa da raposa.
+# bus | B1 | F2 .94 | O último autocarro = The last bus | Nádia falls asleep on the night bus and wakes up at the wrong stop, ten years ago.
+=== 1
+A Nádia trabalhava = Nádia worked / até muito tarde = until very late / e apanhava sempre = and always took / o último autocarro. = the last bus
+> Nádia worked until very late and always took the last bus.
+Naquela noite = that night / chovia tanto = it was raining so hard / que as luzes da cidade = that the city lights / pareciam pintadas. = looked painted
+> That night it was raining so hard that the city lights looked painted.
+Sentou-se lá atrás, = she sat at the back / encostou a cabeça = rested her head / à janela = on the window / e fechou os olhos. = and closed her eyes
+> She sat at the back, rested her head on the window and closed her eyes.
+Ia só descansar = she was only going to rest / um minuto. = a minute
+> She was only going to rest for a minute.
+=== 2
+Quando acordou, = when she woke up / já não havia = there was no longer / nenhum passageiro. = any passenger
+> When she woke up, there were no passengers left.
+Lá fora = outside / não havia ruas, = there were no streets / mas sim campos = but fields / e uma lua enorme. = and an enormous moon
+> Outside there were no streets, only fields and an enormous moon.
+— Desculpe, = excuse me / para onde vai = where is … going / este autocarro? = this bus
+> “Excuse me, where is this bus going?”
+— Para a última paragem = to the last stop / — respondeu o motorista. = the driver answered / — Chama-se Ontem. = it's called Yesterday
+> “To the last stop,” the driver answered. “It's called Yesterday.”
+— Tem = you have / meia hora. = half an hour / Depois = afterwards / voltamos. = we go back
+> “You have half an hour. Then we head back.”
+=== 3
+A Nádia saiu = Nádia got off / sem perceber nada. = without understanding anything
+> Nádia got off without understanding a thing.
+Ao fundo do caminho = at the end of the path / havia uma casa = there was a house / que ela conhecia = that she knew / de cor. = by heart
+> At the end of the path was a house she knew by heart.
+Tinham-na vendido = they had sold it / há dez anos. = ten years ago
+> It had been sold ten years before.
+Na cozinha = in the kitchen / havia luz, = there was a light / e pela janela = and through the window / vinha um cheiro = came a smell / a canela. = of cinnamon
+> There was a light in the kitchen, and a smell of cinnamon was coming through the window.
+=== 4
+— Chegas tarde, = you're late / e ainda por cima = and besides / vens encharcada = you're soaked / — disse-lhe a avó, = her grandmother said to her / como se nada fosse. = as if it were nothing
+> “You're late, and you're soaked besides,” said her grandmother, as if it were nothing.
+A Nádia queria dizer-lhe = Nádia wanted to tell her / tantas coisas = so many things / que não lhe saiu = that she couldn't get out / nenhuma. = a single one
+> Nádia wanted to tell her so many things that not one of them came out.
+Por isso = so / sentou-se à mesa, = she sat down at the table / e a avó = and her grandmother / serviu-lhe chocolate quente. = poured her some hot chocolate
+> So she sat down at the table, and her grandmother poured her some hot chocolate.
+Falaram da chuva, = they talked about the rain / dos vizinhos = about the neighbours / e de um gato = and about a cat / que roubava sardinhas. = that stole sardines
+> They talked about the rain, the neighbours and a cat that stole sardines.
+=== 5
+A buzina tocou = the horn sounded / duas vezes. = twice
+> The horn sounded twice.
+— Posso levar alguma coisa? = can I take something with me? / — perguntou a Nádia = Nádia asked / à porta. = at the door
+> “Can I take something with me?” Nádia asked at the door.
+— Só o que = only what / te couber no bolso = fits in your pocket / — disse a avó, = said her grandmother / e deu-lhe = and gave her / um papel dobrado. = a folded piece of paper
+> “Only what fits in your pocket,” said her grandmother, and gave her a folded piece of paper.
+A Nádia abraçou-a = Nádia hugged her / até que = until / o motorista = the driver / apagou e acendeu = turned off and on / as luzes. = the lights
+> Nádia hugged her until the driver flashed the lights.
+=== 6
+— Menina, = miss / já chegámos = we've arrived / — disse uma voz. = said a voice
+> “Miss, we're here,” said a voice.
+A Nádia abriu os olhos = Nádia opened her eyes / na sua paragem de sempre. = at her usual stop
+> Nádia opened her eyes at her usual stop.
+Tinha parado de chover. = it had stopped raining
+> It had stopped raining.
+«Que sonho tão estranho», = what a strange dream / pensou, = she thought / e meteu a mão = and put her hand / no bolso. = in her pocket
+> “What a strange dream,” she thought, and put her hand in her pocket.
+Lá estava o papel: = there was the paper / «Chocolate para dois. = hot chocolate for two / Não lhe ponhas = don't put in it / tanto açúcar.» = so much sugar
+> There was the paper: “Hot chocolate for two. Don't put so much sugar in it.”
+? Porque é que a Nádia adormeceu? = Why did Nádia fall asleep? | Porque tinha trabalhado até tarde. | Porque a viagem durou dez anos. | Porque bebeu demasiado chocolate.
+? O que é que a casa tinha de especial? = What was special about the house? | Era da família dela há dez anos. | Ficava no centro da cidade. | Nunca ninguém tinha vivido lá.
+? O que aconteceu quando ela quis falar com a avó? = What happened when she wanted to talk to her grandmother? | Tinha tanto para dizer que não soube começar. | A avó não a reconheceu. | Zangaram-se por causa do gato.
+? Como sabemos que talvez não tenha sido um sonho? = How do we know it may not have been a dream? | O papel ainda estava no bolso. | Ainda chovia. | O motorista era o avô dela.
+# whale | B2 | M3 .97 | A colina que respirava = The hill that breathed | A village discovers that its hill goes up and down at night.
+=== 1
+A aldeia de Santa Maré = the village of Santa Maré / tinha sido construída = had been built / numa colina = on a hill / que não aparecia = that didn't appear / em nenhum mapa antigo. = on any old map
+> The village of Santa Maré had been built on a hill that didn't appear on any old map.
+Ninguém tinha ligado a isso = nobody had thought anything of it / até que = until / a professora, = the teacher / Irene Sales, = Irene Sales / reparou numa coisa estranha: = noticed something odd
+> Nobody had thought anything of it until the teacher, Irene Sales, noticed something odd:
+todas as noites, = every night / a água do seu copo = the water in her glass / inclinava-se = tilted / um pouco = a little / para a esquerda, = to the left / e depois = and then / para a direita. = to the right
+> every night, the water in her glass tilted a little to the left, and then to the right.
+=== 2
+Durante um mês = for a month / mediu o movimento = she measured the movement / com uma régua = with a ruler / e uma paciência admirável. = and admirable patience
+> For a month she measured the movement with a ruler and admirable patience.
+Por fim = in the end / reuniu os vizinhos = she gathered the neighbours / na praça. = in the square
+> In the end she gathered the neighbours in the square.
+— Não quero = I don't want / que se assustem = you to be frightened / — começou ela —, = she began / mas a colina = but the hill / respira. = is breathing
+> “I don't want you to be frightened,” she began, “but the hill is breathing.”
+Houve risos, = there was laughter / até que = until / alguém propôs = someone suggested / que se calassem todos. = that everyone be quiet
+> There was laughter, until someone suggested that everybody be quiet.
+Então sentiram-no = then they felt it / na planta dos pés. = in the soles of their feet
+> Then they felt it in the soles of their feet.
+=== 3
+Debaixo de Santa Maré = under Santa Maré / dormia uma baleia. = a whale was sleeping
+> A whale was sleeping under Santa Maré.
+Talvez = perhaps / tivesse ficado ali = it had stayed there / quando o mar recuou, = when the sea withdrew / há milhares de anos, = thousands of years ago / à espera de que ele voltasse. = waiting for it to come back
+> Perhaps it had stayed there when the sea withdrew thousands of years ago, waiting for it to come back.
+O presidente da junta propôs = the mayor proposed / cobrar entrada; = charging admission / o padre, = the priest / batizá-la. = baptising it
+> The mayor proposed charging admission; the priest, baptising it.
+A Irene só pediu = Irene only asked / que deixassem de tocar = that they stop ringing / os sinos. = the bells
+> Irene only asked them to stop ringing the bells.
+— Se ela acordar, = if it wakes up / que não seja = let it not be / por nossa culpa. = because of us
+> “If it wakes up, let it not be because of us.”
+=== 4
+Desde aquele dia, = from that day / a aldeia aprendeu = the village learned / a viver em voz baixa. = to live in a low voice
+> From that day on, the village learned to live in a low voice.
+As crianças = the children / corriam descalças, = ran barefoot / as portas = the doors / fechavam-se com cuidado = were closed carefully / e as discussões, = and arguments / como era preciso sussurrá-las, = since they had to be whispered / duravam muito pouco. = didn't last long
+> The children ran barefoot, doors were closed with care, and arguments, since they had to be whispered, didn't last long.
+Foram, = they were / segundo dizem, = so they say / os anos mais felizes = the happiest years / de que alguém se lembra. = that anyone remembers
+> They were, so people say, the happiest years anyone remembers.
+=== 5
+Numa primavera = one spring / choveu = it rained / durante quarenta dias. = for forty days
+> One spring it rained for forty days.
+O vale = the valley / encheu-se de água, = filled with water / e a colina = and the hill / respirou mais fundo do que nunca. = breathed more deeply than ever
+> The valley filled with water, and the hill breathed more deeply than ever.
+A Irene compreendeu = Irene understood / o que ia acontecer = what was going to happen / e mandou = and sent / toda a gente = everyone / para os barcos. = to the boats
+> Irene understood what was going to happen and sent everyone to the boats.
+Ao amanhecer, = at dawn / sem partir = without breaking / uma única chávena, = a single cup / a baleia = the whale / deslizou por baixo das casas = slid out from under the houses / e afastou-se a nadar. = and swam away
+> At dawn, without breaking a single cup, the whale slid out from under the houses and swam away.
+=== 6
+Hoje = today / Santa Maré é uma aldeia plana = Santa Maré is a flat village / à beira de um lago. = on the shore of a lake
+> Today Santa Maré is a flat village on the shore of a lake.
+Os turistas = tourists / perguntam = ask / porque é que as pessoas falam tão baixinho, = why people talk so softly / se já não há = if there's no longer / ninguém para acordar. = anyone to wake
+> Tourists ask why people talk so softly, if there's no longer anyone to wake.
+Os vizinhos sorriem = the locals smile / e encolhem os ombros. = and shrug
+> The locals smile and shrug.
+Mas = but / sempre que = every time / a água de um copo = the water in a glass / se inclina, = tilts / a aldeia inteira = the whole village / para o que está a fazer = stops what it's doing / e sustém a respiração. = and holds its breath
+> But every time the water in a glass tilts, the whole village stops what it's doing and holds its breath.
+? Como é que a Irene descobriu que a colina se mexia? = How did Irene discover that the hill was moving? | Pela água do seu copo. | Por um mapa antigo. | Pelo barulho dos sinos.
+? O que é que a Irene pediu aos vizinhos? = What did Irene ask of the neighbours? | Que não tocassem os sinos. | Que cobrassem entrada. | Que saíssem da aldeia.
+? Porque é que as discussões duravam pouco? = Why didn't arguments last long? | Porque era preciso sussurrá-las. | Porque eram proibidas. | Porque o presidente decidia tudo.
+? O que esperam os vizinhos quando a água se inclina? = What do the locals hope when the water tilts? | Que a baleia tenha voltado. | Que pare de chover. | Que cheguem mais turistas.
+# shadow | C1 | M5 1 | A sombra que se demitiu = The shadow that resigned | After fifty years of loyal service, a shadow hands in its notice.
+=== 1
+Na manhã em que = the morning on which / Ernesto Vidal = Ernesto Vidal / fez cinquenta anos, = turned fifty / a sua sombra = his shadow / apresentou-lhe a demissão. = handed him its resignation
+> The morning Ernesto Vidal turned fifty, his shadow handed him its resignation.
+Não houve = there was no / cena nenhuma: = scene whatsoever / simplesmente levantou-se = it simply got up / do chão, = from the floor / sacudiu o pó = dusted itself off / e pigarreou. = and cleared its throat
+> There was no scene: it simply got up off the floor, dusted itself down and cleared its throat.
+— Não é nada pessoal = it's nothing personal / — disse ela —, = it said / mas há meio século = but I've spent half a century / que vou aonde o senhor vai = going where you go / e, francamente, = and, frankly / o senhor não vai = you don't go / a lado nenhum. = anywhere
+> “It's nothing personal,” it said, “but I've spent half a century going where you go and, frankly, you don't go anywhere.”
+=== 2
+O Ernesto, = Ernesto / que era contabilista = who was an accountant / e, portanto, = and therefore / homem de princípios, = a man of principle / exigiu = demanded / quinze dias de pré-aviso. = two weeks' notice
+> Ernesto, who was an accountant and therefore a man of principle, demanded two weeks' notice.
+A sombra = the shadow / alegou que, = argued that / se tivesse lido o contrato, = had he read the contract / ele saberia = he would know / que nunca houve nenhum. = that there never was one
+> The shadow argued that, had he read the contract, he would know there never was one.
+Dito isto, = that said / pôs um chapéu = it put on a hat / que nunca ninguém lhe tinha visto = that no one had ever seen it with / e saiu = and went out / por baixo da porta. = under the door
+> That said, it put on a hat no one had ever seen on it and went out under the door.
+=== 3
+Ao princípio, = at first / o Ernesto convenceu-se = Ernesto convinced himself / de que mal se notava. = that it was hardly noticeable
+> At first, Ernesto convinced himself that it was hardly noticeable.
+No entanto, = however / os cães ladravam-lhe, = dogs barked at him / as crianças apontavam para o chão = children pointed at the ground / e no escritório = and at the office / correu o boato = the rumour spread / de que estava arruinado. = that he was ruined
+> However, dogs barked at him, children pointed at the ground, and at the office the rumour spread that he was ruined.
+O pior, = the worst part / apesar de tudo, = all the same / era o meio-dia: = was midday / sentia o sol = he felt the sun / como quem sente = like someone feeling / um olhar fixo. = a fixed stare
+> The worst part, all the same, was midday: he felt the sun the way one feels a fixed stare.
+=== 4
+Numa quinta-feira = one Thursday / viu o seu próprio perfil = he saw his own profile / no cartaz de um teatro. = on a theatre poster
+> One Thursday he saw his own profile on a theatre poster.
+Comprou um bilhete, = he bought a ticket / mais por indignação = more out of indignation / do que por curiosidade, = than curiosity / e lá estava ela, = and there it was / no ecrã, = on the screen / a dançar = dancing / como se nunca = as if it had never / tivesse carregado = carried / uma pasta. = a briefcase
+> He bought a ticket, more out of indignation than curiosity, and there it was on the screen, dancing as if it had never carried a briefcase.
+O público = the audience / sustinha a respiração. = was holding its breath
+> The audience was holding its breath.
+Ao Ernesto = to Ernesto / custou-lhe reconhecer = it was hard to recognise / que aqueles braços = that those arms / eram os seus. = were his
+> Ernesto found it hard to accept that those arms were his.
+=== 5
+Esperou-a = he waited for it / à saída, = at the exit / debaixo de um candeeiro, = under a street lamp / por hábito. = out of habit
+> He waited for it outside, under a street lamp, out of habit.
+— Eu não sei dançar = I can't dance / — disse-lhe, = he told it / quase em jeito de desculpa. = almost by way of apology
+> “I can't dance,” he told it, almost by way of apology.
+— Claro que sabe = of course you can / — respondeu a sombra. = the shadow replied / — Com quem julga = from whom do you think / que aprendi? = I learned it
+> “Of course you can,” the shadow replied. “Who do you think I learned it from?”
+O senhor dançava = you used to dance / na cozinha = in the kitchen / quando julgava = when you thought / que ninguém o via. = nobody was watching
+> “You used to dance in the kitchen, when you thought nobody was watching.”
+=== 6
+Não voltaram = they didn't return / ao acordo anterior; = to the previous arrangement / nenhum dos dois = neither of the two / o teria tolerado. = would have tolerated it
+> They didn't return to the previous arrangement; neither of them would have tolerated it.
+Agora = now / revezam-se: = they take turns / nos dias pares = on even days / guia ele, = he leads / e nos ímpares, = and on odd days / ela. = it does
+> Now they take turns: on even days he leads, and on odd days, it does.
+No escritório = at the office / continuam sem perceber = they still can't explain / porque é que o contabilista = why the accountant / chega algumas manhãs = arrives some mornings / às voltas pelo corredor, = spinning down the corridor / nem porque é que, = nor why / na sua silhueta, = in his silhouette / se olharmos com atenção, = if you look closely / há um chapéu = there's a hat / que ele não traz na cabeça. = that he isn't wearing
+> At the office they still can't explain why some mornings the accountant comes spinning down the corridor, or why in his silhouette, if you look closely, there's a hat he isn't wearing.
+? O que é que a sombra censura ao Ernesto? = What does the shadow reproach Ernesto for? | Que leva uma vida sem rumo nem novidade. | Que a tratou com crueldade. | Que lhe deve dinheiro.
+? O que se pensava do Ernesto no escritório? = What did people at the office think about Ernesto? | Que tinha perdido o dinheiro. | Que trabalhava no teatro. | Que estava apaixonado.
+? Porque é que ele entrou no teatro? = Why did he go into the theatre? | Sobretudo porque estava indignado. | Porque adorava dança. | Porque a sombra o convidou.
+? A que acordo chegam no fim? = What arrangement do they reach in the end? | Cada um manda em dias alternados. | A sombra obedece como dantes. | Separam-se para sempre.
+# cat | A1 | F1 .86 | O gato das oito = The eight o'clock cat | A cat comes to a café every morning, and pays.
+=== 1
+A Marta tem = Marta has / um café pequeno. = a small café
+> Marta has a small café.
+Todas as manhãs, = every morning / às oito, = at eight o'clock / entra um gato cinzento. = a grey cat comes in
+> Every morning, at eight, a grey cat comes in.
+Senta-se sempre = he always sits / na mesa três. = at table three
+> He always sits at table three.
+— Bom dia, senhor = good morning, sir / — diz a Marta. = says Marta
+> “Good morning, sir,” says Marta.
+=== 2
+O gato = the cat / bebe um copo de leite. = drinks a glass of milk
+> The cat drinks a glass of milk.
+Depois = afterwards / deixa uma coisa na mesa: = he leaves something on the table / um botão. = a button
+> Then he leaves something on the table: a button.
+Hoje o botão é vermelho. = today the button is red / Ontem era azul. = yesterday it was blue
+> Today the button is red. Yesterday it was blue.
+A Marta guarda os botões = Marta keeps the buttons / numa chávena. = in a cup
+> Marta keeps the buttons in a cup.
+=== 3
+Mas hoje = but today / são nove horas = it's nine o'clock / e o gato não está. = and the cat isn't here
+> But today it's nine o'clock and the cat isn't here.
+São dez horas. = it's ten o'clock / São onze horas. = it's eleven o'clock
+> It's ten o'clock. It's eleven o'clock.
+A mesa três = table three / está vazia. = is empty
+> Table three is empty.
+A Marta fecha o café = Marta closes the café / e sai para a rua. = and goes out into the street
+> Marta closes the café and goes out into the street.
+=== 4
+A Marta procura = Marta looks / no parque = in the park / e no mercado. = and in the market
+> Marta looks in the park and in the market.
+No fim, = in the end / vê o gato = she sees the cat / numa janela. = in a window
+> In the end, she sees the cat in a window.
+É uma casa velha, = it's an old house / com a porta verde. = with a green door
+> It's an old house with a green door.
+A Marta bate à porta. = Marta knocks on the door
+> Marta knocks on the door.
+=== 5
+Na casa = in the house / vive um senhor de idade. = lives an elderly man
+> An elderly man lives in the house.
+Chama-se Senhor Luís = his name is Senhor Luís / e está doente. = and he's ill
+> His name is Senhor Luís and he's ill.
+O casaco dele = his coat / está numa cadeira. = is on a chair
+> His coat is on a chair.
+O casaco = the coat / não tem botões! = has no buttons
+> The coat has no buttons!
+— Agora percebo = now I understand / — diz a Marta. = says Marta
+> “Now I understand,” says Marta.
+=== 6
+Uma semana depois, = one week later / o Senhor Luís está bom. = Senhor Luís is well
+> One week later, Senhor Luís is well.
+Às oito, = at eight o'clock / entram dois clientes: = two customers come in / um senhor e um gato. = a man and a cat
+> At eight o'clock, two customers come in: a man and a cat.
+O Senhor Luís traz o casaco vestido. = Senhor Luís is wearing his coat / Tem botões = it has buttons / de todas as cores. = of every colour
+> Don Luis is wearing his coat. It has buttons of every colour.
+— Mesa três? = table three? / — pergunta a Marta. = asks Marta
+> “Table three?” asks Marta.
+? A que horas chega o gato? = What time does the cat arrive? | Às oito. | Às nove. | Às onze.
+? Com que é que o gato paga? = What does the cat pay with? | Com botões. | Com dinheiro. | Com flores.
+? Onde está o gato quando não vai ao café? = Where is the cat when he doesn't go to the café? | Em casa do Senhor Luís. | No mercado. | No parque.
+? Porque é que o Senhor Luís não sai? = Why doesn't Senhor Luís go out? | Porque está doente. | Porque não tem casa. | Porque não gosta de café.
+# piano | A2 | M2 .92 | O piano do sétimo andar = The piano on the seventh floor | Someone plays the piano at night, but nobody lives up there.
+=== 1
+No nosso prédio = in our building / havia um mistério. = there was a mystery
+> There was a mystery in our building.
+Algumas noites = some nights / ouvia-se um piano. = you could hear a piano
+> Some nights you could hear a piano.
+Não era uma canção conhecida, = it wasn't a well-known song / mas era muito bonita. = but it was very pretty
+> It wasn't a song anyone knew, but it was very pretty.
+Eu abria a janela = I used to open the window / e ouvia-a na cama. = and listen to it in bed
+> I used to open the window and listen to it in bed.
+=== 2
+Um dia = one day / perguntei aos vizinhos. = I asked the neighbours
+> One day I asked the neighbours.
+— Um piano? = a piano? / Pensava que era o senhor = I thought it was you / — disse a senhora do segundo andar. = said the lady from the second floor
+> “A piano? I thought it was you,” said the lady from the second floor.
+O dentista do quarto = the dentist from the fourth floor / pensava que era a senhora. = thought it was the lady
+> The dentist from the fourth floor thought it was the lady.
+Ninguém tinha piano. = nobody had a piano
+> Nobody had a piano.
+=== 3
+Nessa noite chovia muito = it was raining hard that night / e a música começou outra vez. = and the music started again
+> It was raining hard that night, and the music started again.
+Subimos as escadas juntos, = we climbed the stairs together / com lanternas = with torches / e de pijama. = and in pyjamas
+> We climbed the stairs together, with torches and in our pyjamas.
+A música vinha = the music came / do sétimo andar, = from the seventh floor / onde não vivia ninguém. = where nobody lived
+> The music was coming from the seventh floor, where nobody lived.
+=== 4
+A porta estava aberta. = the door was open
+> The door was open.
+No meio da sala = in the middle of the living room / havia um piano velho, = there was an old piano / sem pianista. = without a pianist
+> In the middle of the room there was an old piano, with no pianist.
+O teto = the ceiling / tinha muitos buracos, = had many holes / e a chuva caía = and the rain was falling / nas teclas. = on the keys
+> The ceiling was full of holes, and the rain was falling on the keys.
+Cada gota = each drop / tocava uma nota. = played a note
+> Each drop played a note.
+=== 5
+Na primavera = in the spring / arranjaram o telhado. = they repaired the roof
+> In the spring they repaired the roof.
+Ao princípio = at first / estávamos contentes, = we were happy / porque o prédio = because the building / já não estava húmido. = was no longer damp
+> At first we were happy, because the building wasn't damp any more.
+Mas as noites de chuva = but the rainy nights / eram muito silenciosas, = were very quiet / e ninguém dormia bem. = and nobody slept well
+> But rainy nights were very quiet, and nobody slept well.
+=== 6
+Num domingo = one Sunday / o dentista subiu ao telhado = the dentist went up to the roof / com uma ferramenta. = with a tool
+> One Sunday the dentist went up to the roof with a tool.
+Fez sete buracos pequenos, = he made seven small holes / um para cada nota. = one for each note
+> He made seven small holes, one for each note.
+Pusemos plantas = we put plants / à volta do piano, = around the piano / para a água. = for the water
+> We put plants around the piano, for the water.
+Agora, quando chove, = now, when it rains / deixamos as portas abertas. = we leave the doors open
+> Now, when it rains, we leave our doors open.
+? Quem vivia no sétimo andar? = Who lived on the seventh floor? | Ninguém. | O dentista. | Uma pianista.
+? Quando é que o piano tocava? = When did the piano play? | Quando chovia. | Todos os domingos. | Quando os vizinhos subiam.
+? Porque é que ninguém dormia bem na primavera? = Why did nobody sleep well in the spring? | Porque faltava a música. | Porque havia muito barulho. | Porque entrava água.
+? Para que é que o dentista fez buracos? = What did the dentist make holes for? | Para ouvir o piano outra vez. | Para ver as estrelas. | Para pôr uma antena.
+# light | B1 | M1 .95 | O semáforo apaixonado = The traffic light in love | A traffic light falls for a window and forgets to turn green.
+=== 1
+O semáforo da Rua da Oliveira = the traffic light on Oliveira Street / trabalhava há vinte anos = had been working for twenty years / sem um único erro. = without a single mistake
+> The traffic light on Oliveira Street had been working for twenty years without a single mistake.
+Vermelho, verde, amarelo. = red, green, yellow / Nunca se aborrecia, = it never got bored / porque não conhecia outra coisa. = because it knew nothing else
+> Red, green, yellow. It never got bored, because it knew nothing else.
+Até que uma noite = until one night / se acendeu uma janela = a window lit up / do outro lado da rua. = across the street
+> Until one night a window lit up on the other side of the street.
+=== 2
+Era uma luz quente, = it was a warm light / de uma cor = of a colour / que ele não tinha. = that he didn't have
+> It was a warm light, of a colour he didn't have.
+Atrás da cortina, = behind the curtain / uma rapariga = a girl / estudava até de madrugada. = studied until the early hours
+> Behind the curtain, a girl studied until the early hours.
+Sempre que a janela se acendia, = every time the window lit up / o semáforo ficava vermelho = the traffic light turned red / e esquecia-se de mudar. = and forgot to change
+> Every time the window lit up, the traffic light turned red and forgot to change.
+=== 3
+Na primeira noite = the first night / esperaram três carros. = three cars waited
+> The first night, three cars waited.
+Na quinta noite, = the fifth night / a fila chegava até à ponte. = the queue reached the bridge
+> By the fifth night, the queue reached the bridge.
+As pessoas buzinavam, = people honked / saíam dos carros = got out of their cars / e, como não havia nada a fazer, = and, since there was nothing to do / começavam a conversar. = started to chat
+> People honked, got out of their cars and, since there was nothing to do, started to chat.
+Um taxista conheceu ali = a taxi driver met there / a sua futura mulher. = his future wife
+> A taxi driver met his future wife there.
+=== 4
+A câmara mandou = the city council sent / uma técnica, a Olga, = a technician, Olga / que trazia um escadote = who carried a ladder / e muita experiência. = and plenty of experience
+> The city council sent a technician, Olga, who came with a ladder and plenty of experience.
+Verificou os cabos = she checked the wires / e não encontrou = and didn't find / nenhum problema. = any problem
+> She checked the wires and found nothing wrong.
+Então sentou-se lá em cima, = then she sat at the top / olhou para onde ele olhava = looked where he was looking / e viu a janela. = and saw the window
+> Then she sat at the top, looked where he was looking, and saw the window.
+— Ah = oh / — disse ela. = she said / — Isso não se arranja = that can't be fixed / com uma chave de fendas. = with a screwdriver
+> “Oh,” she said. “You can't fix that with a screwdriver.”
+=== 5
+A Olga podia trocá-lo = Olga could replace him / por um novo, = with a new one / mas teve pena dele. = but she felt sorry
+> Olga could have replaced him with a new one, but she felt sorry for him.
+— Ouve lá = listen to me / — sussurrou-lhe. = she whispered to him / — Se ficares no vermelho, = if you stay red / ela nunca poderá atravessar. = she'll never be able to cross
+> “Listen to me,” she whispered. “If you stay red, she'll never be able to cross.”
+O semáforo = the traffic light / pensou nisso a noite toda, = thought about it all night / a piscar em amarelo. = blinking yellow
+> The traffic light thought about it all night, blinking yellow.
+=== 6
+Na manhã seguinte, = the next morning / a rapariga saiu a correr, = the girl ran out / com os livros na mão = with her books in her hand / e cara de sono. = and a sleepy face
+> The next morning, the girl ran out with her books in her hand, looking half asleep.
+Tinha um exame = she had an exam / e estava atrasada. = and she was running late
+> She had an exam and she was running late.
+O semáforo ficou verde = the traffic light turned green / antes de ela chegar = before she reached / à esquina. = the corner
+> The traffic light turned green before she reached the corner.
+Desde então = since then / nunca mais teve de esperar, = she has never had to wait / e ainda acredita = and she still believes / que é sorte. = that it's good luck
+> She has never had to wait since, and she still thinks it's good luck.
+? Porque é que o semáforo ficava no vermelho? = Why did the traffic light stay red? | Porque se distraía a olhar para a janela. | Porque tinha um cabo partido. | Porque a Olga o tinha desligado.
+? Que coisa boa saiu do trânsito? = What good thing came of the traffic jam? | Um taxista conheceu a mulher. | Construíram uma ponte. | A rapariga arranjou trabalho.
+? O que é que a Olga lhe explicou? = What did Olga explain to him? | Que no vermelho a rapariga não podia atravessar. | Que a rapariga ia mudar de casa. | Que o iam trocar por outro.
+? O que pensa a rapariga? = What does the girl think? | Que tem sorte com o semáforo. | Que o semáforo está avariado. | Que alguém a segue.
+# jars | B2 | M3 .97 | O colecionador de silêncios = The collector of silences | A man keeps silences in jars. One is missing.
+=== 1
+Há quem colecione selos; = there are people who collect stamps / Abel Montes = Abel Montes / colecionava silêncios. = collected silences
+> Some people collect stamps; Abel Montes collected silences.
+Guardava-os em frascos de vidro, = he kept them in glass jars / com etiquetas escritas à mão: = with handwritten labels / «Depois da neve», = after the snow / «Antes do aplauso», = before the applause / «Biblioteca, uma terça-feira». = library, a Tuesday
+> He kept them in glass jars with handwritten labels: “After the snow”, “Before the applause”, “Library, a Tuesday”.
+Dizia que não havia = he used to say that there weren't / dois iguais. = two alike
+> He used to say that no two were alike.
+=== 2
+Para os conseguir = to get them / levantava-se de madrugada, = he got up before dawn / subia às torres das igrejas = climbed bell towers / e esperava horas inteiras = and waited for hours on end / sem mexer um dedo. = without moving a finger
+> To get them he got up before dawn, climbed bell towers and waited for hours on end without moving a finger.
+O seu preferido era o de um casal = his favourite was that of a couple / casado há cinquenta anos = who had been married for fifty years / que já não precisava de falar. = and no longer needed to speak
+> His favourite came from a couple who had been married for fifty years and no longer needed to speak.
+=== 3
+Numa sexta-feira, = one Friday / à hora de ponta, = at the busiest time / caiu-lhe um frasco = he dropped a jar / em plena avenida. = right in the middle of the avenue
+> One Friday, at rush hour, he dropped a jar right in the middle of the avenue.
+Durante um minuto exato = for exactly one minute / não se ouviu nada: = nothing was heard / nem motores, = neither engines / nem gritos, = nor shouting / nem telefones. = nor phones
+> For exactly one minute nothing could be heard: no engines, no shouting, no phones.
+As pessoas ficaram quietas, = people stood still / como se alguém = as if someone / lhes tivesse tirado = had taken off them / um peso de cima. = a weight
+> People stood still, as if someone had lifted a weight off them.
+=== 4
+No dia seguinte = the next day / havia uma fila = there was a queue / à sua porta. = outside his door
+> The next day there was a queue outside his door.
+Ofereceram-lhe dinheiro, = they offered him money / contratos = contracts / e até um programa de televisão, = and even a television show / o que, = which / tratando-se de silêncios, = considering it was about silences / lhe pareceu engraçado. = struck him as funny
+> They offered him money, contracts and even a television show, which, considering the subject was silence, struck him as funny.
+Não vendeu nenhum. = he didn't sell any
+> He didn't sell a single one.
+Deu, isso sim, = he did give away / os mais suaves = the softest ones / ao hospital da esquina. = to the hospital on the corner
+> He did, however, give the softest ones to the hospital on the corner.
+=== 5
+Só a Elvira, = only Elvira / a vizinha da frente, = the neighbour across the hall / reparou na prateleira vazia. = noticed the empty shelf
+> Only Elvira, the neighbour across the hall, noticed the empty shelf.
+— E esse espaço? = and that gap? / — perguntou ela. = she asked
+> “And that gap?” she asked.
+— É para um = it's for one / que nunca me atrevi a procurar = that I've never dared to look for / — confessou o Abel —: = Abel confessed / o que vem depois de uma pergunta = the one that comes after a question / quando a resposta importa. = when the answer matters
+> “It's for one I've never dared to look for,” Abel confessed: “the one that comes after a question, when the answer matters.”
+=== 6
+O Abel pegou num frasco, = Abel took a jar / destapou-o = took the lid off / e respirou fundo. = and took a deep breath
+> Abel took a jar, opened it and took a deep breath.
+— Gostaria = would you like / de jantar comigo? = to have dinner with me
+> “Would you like to have dinner with me?”
+A Elvira demorou a responder. = Elvira took a while to answer
+> Elvira took her time to answer.
+Foi um silêncio magnífico, = it was a magnificent silence / talvez o melhor = perhaps the best / de toda a coleção. = in the whole collection
+> It was a magnificent silence, perhaps the best in the whole collection.
+Mas quando ela disse que sim, = but when she said yes / o Abel deu-se conta de que = Abel realised that / se tinha esquecido de fechar o frasco. = he had forgotten to close the jar
+> But when she said yes, Abel realised he had forgotten to close the jar.
+? O que aconteceu quando o frasco se partiu? = What happened when the jar broke? | Ficou tudo em silêncio durante um minuto. | Houve um acidente. | As pessoas começaram a gritar.
+? O que fez o Abel com os silêncios mais suaves? = What did Abel do with the softest silences? | Deu-os ao hospital. | Vendeu-os à televisão. | Atirou-os para a rua.
+? Que silêncio lhe faltava? = Which silence was he missing? | O que se segue a uma pergunta importante. | O de uma biblioteca vazia. | O de um casal que discute.
+? Porque é que não guardou o último silêncio? = Why didn't he keep the last silence? | Porque se esqueceu do frasco. | Porque a Elvira disse que não. | Porque o frasco estava partido.

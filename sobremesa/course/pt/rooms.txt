@@ -1,0 +1,105 @@
+% "# room | level | name = English | intro". "o id | with article | put me: the words after Pon | English". "z id | where = English".
+% "- item zone | instruction = English" are the eight spoken instructions, in order. z lines are both "put it there" and "it is there".
+# kitchen | A1 | A cozinha = The kitchen | Start here. Short instructions, everyday things.
+o cup | a chávena | a chávena | cup
+o pot | a panela | a panela | pot
+o plant | a planta | a planta | plant
+o cat | o gato | o gato | cat
+o bread | o pão | o pão | bread
+o bottle | a garrafa | a garrafa | bottle
+o basket | o cesto | o cesto | basket
+o book | o livro | o livro | book
+z table.on | em cima da mesa = on the table
+z table.under | debaixo da mesa = under the table
+z fridge.on | em cima do frigorífico = on top of the fridge
+z fridge.by | ao lado do frigorífico = next to the fridge
+z shelf | na prateleira = on the shelf
+z stove | no fogão = on the stove
+z chair | na cadeira = on the chair
+z sill | à janela = in the window
+- bread table.on | Primeiro, o pão. Põe-no em cima da mesa, por favor. = First, the bread. Put it on the table, please.
+- pot stove | A panela vai no fogão. = The pot goes on the stove.
+- plant sill | Põe a planta à janela. Precisa de sol. = Put the plant in the window. It needs sun.
+- cup shelf | A chávena vai na prateleira, com cuidado. = The cup goes on the shelf, carefully.
+- basket fridge.by | Põe o cesto ao lado do frigorífico. = Put the basket next to the fridge.
+- cat chair | Ai, o gato! O lugar dele é na cadeira. = Oh, the cat! His place is on the chair.
+- bottle table.under | A garrafa? Debaixo da mesa, por agora. = The bottle? Under the table, for now.
+- book fridge.on | E o livro de cozinha, em cima do frigorífico. Pronto! = And the cookbook, on top of the fridge. Done!
+
+# living | A2 | A sala = The living room | Longer instructions, two cushions, and a dog who won’t help.
+o red | a almofada vermelha | a almofada vermelha | red cushion
+o blue | a almofada azul | a almofada azul | blue cushion
+o guitar | a guitarra | a guitarra | guitar
+o dog | o cão | o cão | dog
+o box | a caixa | a caixa | box
+o radio | o rádio | o rádio | radio
+o vase | a jarra | a jarra | vase
+o ball | a bola | a bola | ball
+z sofa.on | no sofá = on the sofa
+z sofa.behind | atrás do sofá = behind the sofa
+z wall | por cima do sofá = above the sofa
+z rug | no tapete = on the rug
+z coffee.on | na mesinha = on the coffee table
+z coffee.under | debaixo da mesinha = under the coffee table
+z lamp | ao lado do candeeiro = next to the lamp
+z door | junto à porta = by the door
+- red sofa.on | A almofada vermelha, põe-na no sofá. A azul não, espera. = Put the red cushion on the sofa. Not the blue one, wait.
+- blue rug | A azul quero-a no tapete, para me sentar no chão. = I want the blue one on the rug, so I can sit on the floor.
+- vase coffee.on | Se não for muito pesada, põe a jarra na mesinha. = If it isn’t too heavy, put the vase on the coffee table.
+- guitar wall | A guitarra, vamos pendurá-la por cima do sofá. = We’re going to hang the guitar above the sofa.
+- box sofa.behind | A caixa é feia. Esconde-a atrás do sofá. = The box is ugly. Hide it behind the sofa.
+- radio lamp | Deixa o rádio ao lado do candeeiro, que ali há uma tomada. = Leave the radio next to the lamp, there’s a socket there.
+- ball coffee.under | A bola foi parar debaixo da mesinha. Deixa-a lá. = The ball has gone under the coffee table. Leave it there.
+- dog door | E o cão, junto à porta, porque já quer sair. = And the dog, by the door, because he wants to go out now.
+
+# bedroom | A2 | O quarto = The bedroom | Small things in particular places: in, between, behind.
+o shoes | os sapatos | os sapatos | shoes
+o hat | o chapéu | o chapéu | hat
+o suitcase | a mala | a mala | suitcase
+o shirt | a camisa | a camisa | shirt
+o glasses | os óculos | os óculos | glasses
+o umbrella | o guarda-chuva | o guarda-chuva | umbrella
+o teddy | o ursinho de peluche | o ursinho de peluche | teddy bear
+o phone | o telemóvel | o telemóvel | phone
+z bed.on | na cama = on the bed
+z bed.under | debaixo da cama = under the bed
+z night | na mesa de cabeceira = on the bedside table
+z drawer | na gaveta = in the drawer
+z ward.in | dentro do armário = inside the wardrobe
+z ward.on | em cima do armário = on top of the wardrobe
+z between | entre a janela e o armário = between the window and the wardrobe
+z curtain | atrás da cortina = behind the curtain
+- suitcase ward.on | A mala já está vazia. Põe-na em cima do armário. = The suitcase is empty now. Put it up on top of the wardrobe.
+- shirt ward.in | Pendura a camisa dentro do armário antes que se amarrote. = Hang the shirt inside the wardrobe before it creases.
+- shoes bed.under | Os sapatos não vão na cama, mas debaixo da cama. = The shoes don’t go on the bed, but under it.
+- phone drawer | Guarda o telemóvel na gaveta. Hoje não atendemos. = Put the phone away in the drawer. We’re not answering today.
+- glasses night | Deixa os óculos na mesa de cabeceira, que os procuro todas as manhãs. = Leave the glasses on the bedside table, I look for them every morning.
+- umbrella between | O guarda-chuva cabe entre a janela e o armário. = The umbrella fits between the window and the wardrobe.
+- hat curtain | Vem aí alguém? Esconde o chapéu atrás da cortina! É um presente. = Is someone coming? Hide the hat behind the curtain! It’s a present.
+- teddy bed.on | E o ursinho de peluche, na cama. Não digas a ninguém. = And the teddy bear, on the bed. Don’t tell anyone.
+
+# patio | B1 | O pátio = The courtyard | Real speech: reasons, changes of mind and things you shouldn’t do.
+o bike | a bicicleta | a bicicleta | bicycle
+o can | o regador | o regador | watering can
+o kite | o papagaio de papel | o papagaio de papel | kite
+o bucket | o balde | o balde | bucket
+o lantern | a lanterna | a lanterna | lantern
+o hen | a galinha | a galinha | hen
+o broom | a vassoura | a vassoura | broom
+o pumpkin | a abóbora | a abóbora | pumpkin
+z tree.under | à sombra da árvore = in the shade of the tree
+z tree.in | entre os ramos = among the branches
+z bench.on | em cima do banco = on the bench
+z bench.behind | atrás do banco = behind the bench
+z fountain.in | dentro da fonte = in the fountain
+z wall | em cima do muro = on top of the wall
+z gate | em frente à porta = in front of the door
+z steps | ao pé da escada = at the foot of the steps
+- bike tree.under | Com este calor, é melhor deixares a bicicleta à sombra da árvore. = In this heat, better leave the bicycle in the shade of the tree.
+- lantern wall | A lanterna costumava estar à porta, mas ilumina mais em cima do muro. = The lantern used to go by the door, but it gives more light on top of the wall.
+- can fountain.in | Mete o regador dentro da fonte, para se ir enchendo. = Put the watering can in the fountain so it starts filling up.
+- pumpkin steps | A abóbora pesa imenso, por isso deixa-a ao pé da escada. = The pumpkin weighs a ton, so leave it at the foot of the steps.
+- kite tree.in | O papagaio de papel? Ficou preso entre os ramos, e fica bonito ali. = The kite? It got stuck among the branches, and it looks nice there.
+- broom bench.behind | Não deixes a vassoura à vista. Atrás do banco está bem. = Don’t leave the broom where people can see it. Behind the bench is fine.
+- bucket gate | Põe o balde em frente à porta, para que ninguém entre com os pés sujos. = Put the bucket in front of the door, so nobody comes in with dirty feet.
+- hen bench.on | A galinha, ninguém a consegue mexer. Que fique em cima do banco. = Nobody can move that hen. Let her stay on the bench.

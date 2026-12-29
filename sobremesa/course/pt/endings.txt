@@ -1,0 +1,297 @@
+% present | I, you, she | Habits and facts | A1
+~ The ending says who’s talking, so “eu” and “tu” are often left out. Take off -ar, -er or -ir and add the new ending. “Você” and “o senhor” take the same form as “ele”.
+| | falar | comer | abrir
+| eu | falo | como | abro
+| tu | falas | comes | abres
+| ele, ela, você | fala | come | abre
+| nós | falamos | comemos | abrimos
+| eles, elas, vocês | falam | comem | abrem
+falar | Não {falo} alemão. = I don’t speak German. | “Eu” always ends in -o here.
+morar | Onde é que tu {moras}? = Where do you live? (to a friend) | For “tu”, -ar verbs take -as.
+trabalhar | A minha irmã {trabalha} num banco. = My sister works in a bank. | One other person, an -ar verb: -a.
+almoçar | Nós {almoçamos} à uma. = We have lunch at one. | “Nós” takes -mos.
+estudar | Eles {estudam} à noite. = They study in the evening. | “Eles”, an -ar verb: -am.
+beber | O que é que {bebes}? = What do you drink? (to a friend) | For “tu”, -er verbs take -es.
+vender | Vocês {vendem} azulejos, não é? = You sell tiles, don’t you? (to several people) | “Vocês” takes the same form as “eles”: -em.
+fechar | A loja {fecha} às sete. = The shop closes at seven. | One thing, an -ar verb: -a.
+comer | Eu {como} sempre tarde. = I always eat late. | It looks like the word for “how”, and sounds almost like it.
+abrir | O senhor {abre} a janela, por favor? = Would you open the window, please? (politely) | “O senhor” takes the same form as “ele”.
+
+% odd | Verbs that go their own way | Vou, tenho, quero, faço | A1
+~ The busiest verbs don’t follow the pattern, mostly in the “eu” form. Learn these by heart, you’ll need them every day.
+| | ter | ir | querer | fazer
+| eu | tenho | vou | quero | faço
+| tu | tens | vais | queres | fazes
+| ele, ela, você | tem | vai | quer | faz
+| nós | temos | vamos | queremos | fazemos
+| eles, elas, vocês | têm | vão | querem | fazem
+ter | Eu {tenho} fome. = I’m hungry. | In Portuguese you have hunger.
+ir | Hoje {vou} ao mercado. = Today I’m going to the market. | Ir looks like nothing else: vou, vais, vai.
+querer | Tu {queres} um café? = Do you want a coffee? | For “tu”: queres.
+poder | {Posso} entrar? = Can I come in? | Poder: eu posso.
+fazer | O que é que vocês {fazem}? = What do you do? (to several people) | “Vocês” goes with “eles”: fazem.
+ter | Eles {têm} dois gatos. = They have two cats. | “Tem” for one, “têm” with a hat for several. They sound almost alike.
+vir | Ela {vem} do Porto. = She comes from Porto. | Vir: eu venho, ela vem.
+ir | Nós {vamos} de autocarro. = We’re going by bus. | “Vamos” also means “let’s go”.
+saber | Não {sei}. = I don’t know. | Saber: eu sei.
+dizer | O que é que tu {dizes}? = What do you say? | Dizer: digo, dizes, diz.
+
+% be | Ser, estar or ficar | Three ways to say “to be” | A1
+~ “Ser” says what something is. “Estar” says how it is right now. “Ficar” says where a place is, and what someone becomes.
+| | ser | estar | ficar
+| eu | sou | estou | fico
+| tu | és | estás | ficas
+| ele, ela, você | é | está | fica
+| nós | somos | estamos | ficamos
+| eles, elas, vocês | são | estão | ficam
+ser, estar | Eu {sou} do Canadá. = I’m from Canada. | Where you’re from doesn’t change: ser.
+ser, estar | Hoje {estou} cansado. = I’m tired today. | How you are right now: estar.
+ser, estar | A sopa {está} fria! = The soup’s cold! | It’s cold at the moment: estar.
+ser, estar | A Inês {é} bióloga. = Inês is a biologist. | A job: ser, with no “uma”.
+ser, estar | Que horas {são}? = What time is it? | The time takes ser. From two o’clock on it’s plural.
+ser, estar | Onde é que tu {estás}? = Where are you? | A person’s place right now: estar.
+estar, ficar | A farmácia {fica} na esquina. = The pharmacy is on the corner. | Buildings don’t move: ficar.
+ser, estar | Eles {são} irmãos. = They’re brothers. | What they are to each other: ser.
+estar | Nós {estamos} a jantar. = We’re having dinner. | “Estar a” plus the plain verb: what’s happening now.
+ficar | Eu {fico} sempre nervoso no avião. = I always get nervous on a plane. (a man speaking) | “To get” or “to become”: ficar.
+
+% like | Gosto de, dói-me, apetece-me | Liking, hurting, fancying | A2
+~ “Gostar” always takes “de”, which melts into the next word: do, da, dos, das. With doer, apetecer, faltar and fazer falta, the thing does the action and the person is me, te, lhe, nos, lhes.
+| person | word | example
+| to me, to you | me, te | Dói-me a cabeça.
+| to him, to her, to you (polite) | lhe | Dói-lhe a mão?
+| to us | nos | Falta-nos uma cadeira.
+| to them, to you all | lhes | Apetece-lhes sair.
+gostar | Eu {gosto} deste bairro. = I like this neighbourhood. | Gostar works like any -ar verb. The “de” does the rest.
+de, do, da | Gostas {da} sopa? = Do you like the soup? | De + a = da.
+de, do, da | Gosto muito {do} teu irmão. = I like your brother a lot. | De + o = do.
+doer | {Dói}-me a garganta. = My throat hurts. | One thing hurts: dói.
+doer | {Doem}-me os pés. = My feet hurt. | Several things hurt: doem.
+me, te, lhe | A Dona Amélia está mal. Dói-{lhe} a cabeça. = Dona Amélia isn’t well. She has a headache. | “To her” and “to him” are both “lhe”.
+apetecer | {Apetece}-me um gelado. = I fancy an ice cream. | The ice cream does the tempting.
+faltar | Falta-{nos} uma cadeira. = We’re one chair short. | “To us”: nos.
+fazer | Tu {fazes}-me falta. = I miss you. | You are what’s lacking, so the “tu” form.
+de, do, da | Preciso {de} ajuda. = I need help. | Precisar takes “de” too.
+
+% past | What happened | The past for finished events | A2
+~ One short past covers “I ate” and “I’ve eaten”. The endings change for every person. In Portugal the “nós” form of -ar verbs takes an accent, falámos, so it isn’t confused with the present.
+| | falar | comer | abrir
+| eu | falei | comi | abri
+| tu | falaste | comeste | abriste
+| ele, ela, você | falou | comeu | abriu
+| nós | falámos | comemos | abrimos
+| eles, elas, vocês | falaram | comeram | abriram
+comer | Ontem eu {comi} sardinhas. = Yesterday I ate sardines. | “Eu”, -er verbs: -i.
+acabar | Já {acabaste} o livro? = Have you finished the book? (to a friend) | “Tu”: -aste. With “já”, English says “have you”.
+esperar | Nós {esperámos} uma hora. = We waited an hour. | “Nós”, -ar verbs: -ámos, with an accent.
+telefonar | Ela {telefonou} esta manhã. = She phoned this morning. | One other person, -ar verbs: -ou.
+perder | Eu {perdi} as chaves. = I’ve lost my keys. | -er verbs: -i.
+abrir | Quem {abriu} a janela? = Who opened the window? | “Who” counts as one person: -iu.
+responder | Eles não {responderam}. = They didn’t answer. | “Eles”: -eram.
+vender | O meu tio {vendeu} o carro. = My uncle sold his car. | -er verbs, one other person: -eu.
+comprar | Eu {comprei} pão. = I bought bread. | “Eu”, -ar verbs: -ei.
+dançar | Vocês {dançaram} a noite toda! = You danced all night! (to several people) | “Vocês”, -ar verbs: -aram.
+
+% oddpast | Fui, fiz, tive | The past of the busiest verbs | A2
+~ The most useful verbs have a past of their own. “Ser” and “ir” share one: “fui” is both “I was” and “I went”.
+| | ser, ir | ter | estar | fazer
+| eu | fui | tive | estive | fiz
+| tu | foste | tiveste | estiveste | fizeste
+| ele, ela, você | foi | teve | esteve | fez
+| nós | fomos | tivemos | estivemos | fizemos
+| eles, elas, vocês | foram | tiveram | estiveram | fizeram
+fazer | O que é que tu {fizeste} ontem? = What did you do yesterday? | Fazer: fiz, fizeste, fez.
+ir | A minha mãe {foi} a Coimbra. = My mother went to Coimbra. | Ir: fui, foste, foi.
+ter | Ela {teve} uma ideia. = She had an idea. | Ter: tive, tiveste, teve.
+ver | Nós {vimos} um filme muito bom. = We saw a very good film. | Ver: vi, viste, viu, vimos.
+ser | O jantar {foi} ótimo. = The dinner was great. | Ser and ir share this past.
+estar | Eu {estive} em casa o dia todo. = I was at home all day. | Estar: estive, estiveste, esteve.
+pôr | Onde é que {puseste} o meu saco? = Where did you put my bag? (to a friend) | Pôr: pus, puseste, pôs.
+vir | Os meus amigos {vieram} tarde. = My friends came late. | Vir: vim, vieste, veio, viemos, vieram.
+dizer | O que é que ele {disse}? = What did he say? | Dizer: disse for “eu” and for “ele”.
+trazer | Eu {trouxe} vinho. = I’ve brought wine. | Trazer: trouxe. The x sounds like s.
+
+% usedto | How things were | The past for scenes and habits | A2
+~ For what used to happen, or what was going on in the background. -ar verbs take -ava, the others take -ia. Only four are different: era (ser), tinha (ter), vinha (vir), punha (pôr).
+| | falar | comer | ser
+| eu | falava | comia | era
+| tu | falavas | comias | eras
+| ele, ela, você | falava | comia | era
+| nós | falávamos | comíamos | éramos
+| eles, elas, vocês | falavam | comiam | eram
+morar | Antes eu {morava} no campo. = I used to live in the country. | “I used to”, -ar verbs: -ava.
+ser | Quando eu {era} pequeno, tinha medo do escuro. = When I was little, I was afraid of the dark. (a man speaking) | Ser: era.
+fazer | {Fazia} muito frio naquele dia. = It was very cold that day. | Weather as background: -ia.
+ir | Todos os verões {íamos} à praia. = Every summer we went to the beach. | Ir: ia, ias, ia, íamos.
+ter | Tu {tinhas} o cabelo comprido. = You had long hair. | Ter: tinha, tinhas.
+comer | Ao domingo eles {comiam} em casa da avó. = On Sundays they used to eat at their grandmother’s. | “Eles”, -er verbs: -iam.
+brincar | As crianças {brincavam} na rua. = The children used to play in the street. | Several people, -ar verbs: -avam.
+querer | {Queria} um café, por favor. = I’d like a coffee, please. | In Portugal this past is how you order politely.
+saber | Vocês já {sabiam} ler aos cinco anos? = Could you already read at five? (to several people) | “Vocês”: -iam.
+haver | {Havia} sempre barulho naquela casa. = There was always noise in that house. | Há becomes havia, for one thing or for many.
+
+% story | Telling a story | Which past, and when | B1
+~ Use the -ava, -ia past for the scene: what was going on, how things were. Use the short past for what happened next. A story needs both: “eu dormia quando o telefone tocou”. For something even earlier, tinha plus -ado or -ido.
+| for | ending | example
+| the scene | -ava, -ia | Chovia. Eu estava cansado.
+| the event | -ou, -eu, -iu | De repente, o telefone tocou.
+| even earlier | tinha + -ado, -ido | Ela já tinha saído.
+dormir | Eu {dormia} quando o telefone tocou. = I was asleep when the phone rang. | What was going on: the scene.
+tocar | Estávamos a comer, e de repente {tocou} o telefone. = We were eating, and suddenly the phone rang. | “De repente” announces an event.
+chover | {Chovia}, por isso apanhei um táxi. = It was raining, so I took a taxi. | The weather is the scene.
+haver | Eu estava no autocarro quando {houve} um grande barulho. = I was on the bus when there was a loud noise. | It happened once: houve, the event form of haver.
+conhecer | Antes dessa viagem eu não {conhecia} ninguém aqui. = Before that trip I didn’t know anyone here. | A state that lasted: the scene.
+sair | Quando eu cheguei, ela já tinha {saído}. = When I arrived, she’d already left. | Earlier than the past: tinha plus -ido.
+ter | Eu {tinha} esquecido as chaves, por isso toquei à porta do vizinho. = I’d forgotten my keys, so I rang the neighbour’s bell. | The forgetting came first: tinha esquecido.
+ler | Enquanto tu dormias, eu {lia}. = While you were sleeping, I was reading. | Two things going on side by side: both are scene.
+conhecer | Foi ali que eu {conheci} a minha mulher. = That’s where I met my wife. | One moment that changed things: the event.
+ser | Ela trazia um casaco vermelho e {era} muito alta. = She was wearing a red coat and was very tall. | A description belongs to the scene.
+
+% ahead | Will and would | Plans, guesses and politeness | B1
+~ For plans, people mostly say “ir” plus the plain verb: vou ligar. The one-word future sounds firmer, or like a guess. “Would” is -ia on the whole verb, but in speech the -ava, -ia past usually does its job: gostava, podia.
+| | plan | will | would
+| eu | vou falar | falarei | falaria
+| tu | vais falar | falarás | falarias
+| ele, ela, você | vai falar | falará | falaria
+| nós | vamos falar | falaremos | falaríamos
+| eles, elas, vocês | vão falar | falarão | falariam
+ir | Amanhã eu {vou} ligar-te, prometo. = I’ll call you tomorrow, I promise. | The everyday future: vou plus the plain verb.
+ir | Eles {vão} casar em junho. = They’re going to get married in June. | “Eles”: vão.
+ser | Quem {será} a esta hora? = Who can that be at this hour? | The one-word future makes a guess: será.
+poder | {Podia} ajudar-me, por favor? = Could you help me, please? | Spoken “could”: the -ia past of poder.
+gostar | Eu {gostava} de viver ao pé do mar. = I’d like to live by the sea. | Spoken “I’d like to”: gostava de.
+gostar | A empresa {gostaria} de o convidar. = The company would like to invite you. (a letter to a man) | In writing, the “would” form: gostaria.
+estar | Vais ver, na segunda tudo {estará} pronto. = You’ll see, everything will be ready on Monday. | A firm promise about one thing: estará.
+fazer | No teu lugar, eu não {fazia} isso. = In your place I wouldn’t do that. | Spoken advice uses the -ia past.
+ter | Amanhã não {vamos} ter tempo. = We won’t have time tomorrow. | “Nós”: vamos plus the plain verb.
+dever | Tu {devias} dormir um pouco. = You should sleep a little. | “You should”: devias, the -ia past of dever.
+
+% orders | Telling people what to do | Vem, sente-se, não vás | B1
+~ To a friend, a yes is the “ele” form of the present: fala, come. To someone polite, and in every no, the vowel swaps: -ar verbs take -e, the others take -a. In a yes the little words go after with a hyphen, in a no they go in front.
+| | to a friend | not, to a friend | politely
+| falar | fala | não fales | fale
+| comer | come | não comas | coma
+| vir | vem | não venhas | venha
+| ir | vai | não vás | vá
+| ser | sê | não sejas | seja
+| fazer | faz | não faças | faça
+olhar | {Olha}! Está a nevar! = Look! It’s snowing! (to a friend) | A yes to a friend: the “ele” form.
+vir | {Vem} connosco, há lugar. = Come with us, there’s room. (to a friend) | Vir: vem.
+entrar | {Entre}, minha senhora, por favor. = Come in, please, madam. | Politely, -ar verbs take -e.
+sentar-se | {Sente}-se, por favor. = Sit down, please. (politely) | In a yes, “se” goes after with a hyphen.
+ir | Não {vás} já, fiz café. = Don’t go yet, I’ve made coffee. (to a friend) | A no to a friend: não vás.
+ser | Não {sejas} mau para o teu irmão. = Don’t be mean to your brother. (to a child) | Ser: sejas.
+ter | Não {tenha} medo, ele não morde. = Don’t be afraid, he doesn’t bite. (politely) | Ter: tenha.
+preocupar-se | Não te {preocupes}, está tudo bem. = Don’t worry, everything’s fine. (to a friend) | A no swaps the vowel: -es. “Te” goes in front.
+ir | {Vamos} ao mercado, os dois. = Let’s go to the market, the two of us. | “Let’s go”: vamos.
+dizer | {Diga}-me, é de cá? = Tell me, are you from here? (politely) | Dizer: diga.
+
+% wish | Wanting other people to do things | Quero que tu venhas | B1
+~ After “quero que”, “é preciso que”, “espero que” and feelings about someone else, the vowel swaps: -ar verbs take -e, the others -a. It’s built on the “eu” form: tenho gives tenha. If both halves are about the same person, use the plain verb: quero sair.
+| | falar | ser | ter | fazer
+| eu | fale | seja | tenha | faça
+| tu | fales | sejas | tenhas | faças
+| ele, ela, você | fale | seja | tenha | faça
+| nós | falemos | sejamos | tenhamos | façamos
+| eles, elas, vocês | falem | sejam | tenham | façam
+vir | Quero que tu {venhas} comigo. = I want you to come with me. | Venho gives venhas.
+estar | Espero que {estejas} bem. = I hope you’re well. (to a friend) | Estar: esteja.
+ser | Fico contente que {sejam} amigos. = I’m glad you’re friends. (to several people) | A feeling about someone else. Ser: seja.
+ter | É preciso que tu {tenhas} cuidado. = You have to be careful. | Ter: tenha.
+ir | Queres que eu {vá} comprar pão? = Do you want me to go and buy bread? | Ir: vá.
+sair | Quero {sair} cedo amanhã. = I want to leave early tomorrow. | The same person in both halves, so the plain verb.
+haver | Tenho medo que não {haja} dinheiro que chegue. = I’m afraid there isn’t enough money. | Haver: haja.
+poder | Falo devagar para que os senhores {possam} acompanhar. = I speak slowly so that you can follow. | After “para que”. Poder: possa.
+saber | Talvez ele {saiba} a verdade. = Maybe he knows the truth. | “Talvez” takes this form too. Saber: saiba.
+falar | O professor quer que nós {falemos} mais. = The teacher wants us to speak more. | “Nós”, -ar verbs: -emos.
+
+% if | If I were you | Se eu tivesse tempo, ia contigo | B2
+~ For something that may really happen, “se” takes a form of its own: se eu tiver, se puderes, se quiser. For imagined things, “se” takes -asse, -esse, -isse and the other half takes “would”, or the -ava, -ia past in speech.
+| kind | pattern | example
+| real | se + tiver, puder, for | Se chover, fico em casa.
+| imagined | se + -sse, then -ia | Se chovesse, ficava em casa.
+| too late | se tivesse, tinha + -ado, -ido | Se tivesse chovido, tinha ficado em casa.
+ter | Se eu {tivesse} tempo, ia contigo. = If I had time, I’d go with you. | Imagined: tivesse, from tiveram.
+ser | Se eu {fosse} a ti, dizia que sim. = If I were you, I’d say yes. | “Se eu fosse a ti”: a fixed phrase.
+poder | Se {puderes}, liga-me amanhã. = If you can, call me tomorrow. (to a friend) | A real possibility: puder, puderes.
+querer | Se {quiser}, eu mostro-lhe o caminho. = If you like, I’ll show you the way. (politely) | Real and polite: se quiser.
+saber | Se eu {soubesse}, não perguntava. = If I knew, I wouldn’t ask. | Imagined: soubesse, from souberam.
+ter | Se eu {tivesse} sabido, tinha ficado na cama. = If I’d known, I’d have stayed in bed. | Too late: tivesse plus -ido.
+ir | Quando {fores} a Lisboa, telefona-me. = When you go to Lisbon, call me. (to a friend) | “Quando” about the future takes the same form as a real “se”. Ir: for, fores.
+ganhar | Se nós {ganhássemos} a lotaria, comprávamos o prédio. = If we won the lottery, we’d buy the building. | “Nós”: -ássemos, with an accent.
+ir | E se {fôssemos} ao cinema? = How about going to the cinema? | “E se” plus this form makes a suggestion.
+fazer | O que é que tu {fazias} se fosses eu? = What would you do if you were me? | The other half in speech: the -ia past.
+
+% it | It, him, to her | Vi-o, dei-lhe, não o vi | B1
+~ In Portugal the little word goes after the verb with a hyphen: vi-o. After não, que, já, também and question words it goes in front: não o vi. After -r, -s, -z the letter drops and o becomes lo: vou comprá-lo. After -m it becomes no.
+| | it, him, her | to him, to her
+| after the verb | Vi-o. Vi-a. | Dei-lhe um livro.
+| after “não” | Não o vi. | Não lhe dei nada.
+| after -r | Vou vê-lo. | Vou dar-lhe isto.
+| after -m | Compraram-no. | Deram-lhe isto.
+| both together | Dei-lho. | lhe + o
+o, a, lhe | Esse filme? Já {o} vi. = That film? I’ve already seen it. | “Já” pulls it in front. “Filme” is masculine.
+o, a, lhe | A chave? Pus-{a} em cima da mesa. = The key? I put it on the table. | “Chave” is feminine, and it follows the verb.
+os, as, lhes | As chaves! Não {as} encontro. = My keys! I can’t find them. | “Não” pulls it in front.
+o, a, lhe | Falaste com a Leonor? Sim, telefonei-{lhe} ontem. = Did you talk to Leonor? Yes, I phoned her yesterday. | You phone “a” someone: lhe.
+os, as, lhes | Escrevo aos meus pais. Escrevo-{lhes} todas as semanas. = I write to my parents. I write to them every week. | “To them”: lhes.
+lo, la, lhe | Este vestido é lindo. Vou comprá-{lo}! = This dress is lovely. I’m going to buy it! | After -r the r drops and o becomes lo.
+me, te, se | Não {me} lembro do nome dele. = I don’t remember his name. | “Não” pulls “me” in front.
+me, te, se | Como é que {te} chamas? = What’s your name? (to a friend) | A question word pulls “te” in front.
+no, na, lhe | Eles encontraram o gato. Encontraram-{no} no telhado. = They found the cat. They found it on the roof. | After -m, o becomes no.
+mo, to, lho | Queres o livro? Eu dou-{to}. = Do you want the book? I’ll give it to you. | Te + o = to.
+
+% for | Por, para, há | Three ways to say “for” and “ago” | B1
+~ “Para” looks ahead: a purpose, a person, a place you’re heading for. “Por” looks behind or through: a reason, a price, a route. With o and a it becomes pelo and pela. “Há” is for time that began in the past.
+| word | example | meaning
+| para | Isto é para ti. Vou para casa. | aim
+| por | Obrigado por tudo. Passo por lá. | reason, route
+| há | Moro aqui há dois anos. | for, still true
+| há | Cheguei há dois anos. | ago
+| daqui a | Volto daqui a dois anos. | from now
+há, durante | Moro em Lisboa {há} três anos, e ainda cá estou. = I’ve lived in Lisbon for three years, and I’m still here. | Still going on: há, with the present.
+há, durante | Ontem choveu {durante} cinco horas. = Yesterday it rained for five hours. | It lasted and it’s over: durante.
+por, para | Este presente é {para} ti. = This present is for you. | For a person: para.
+há, daqui a | O comboio partiu {há} dez minutos. = The train left ten minutes ago. | “Ago” is “há”, and it goes before the time.
+morar | {Moro} aqui há vinte anos. = I’ve lived here for twenty years. (still true) | With “há”, Portuguese uses the plain present.
+por, para | Estou a poupar {para} comprar uma bicicleta. = I’m saving to buy a bike. | A purpose: para plus the plain verb.
+por, para | Obrigado {por} teres vindo. = Thank you for coming. | A reason: por.
+pelo, para o | Fomos {pelo} parque, era mais bonito. = We went through the park, it was nicer. | Through a place: por + o = pelo.
+por, para | Vou ao dentista duas vezes {por} ano. = I go to the dentist twice a year. | “Twice a year”: por.
+há, daqui a | Espera por mim, chego {daqui a} cinco minutos. = Wait for me, I’ll be there in five minutes. | From now until then: daqui a.
+
+% mine | For us to do it | The verb form only Portuguese has | C1
+~ Portuguese can put a person on the plain verb: para eu fazer, para nós fazermos. It saves a whole “que” sentence after para, sem, antes de, depois de, até and é melhor. Only the “tu”, “nós” and “eles” forms look different.
+| person | ending | example
+| eu, ele, ela, você | none | para eu falar
+| tu | -es | para tu falares
+| nós | -mos | para nós falarmos
+| eles, elas, vocês | -em | para eles falarem
+sair | É melhor {sairmos} agora, já é tarde. = We’d better leave now, it’s late. | “For us to leave”: -mos.
+comer | Trouxe isto para tu {comeres}. = I brought this for you to eat. | “For you to eat”: -es.
+chegar | Vamos jantar antes de eles {chegarem}. = Let’s have dinner before they arrive. | “Before they arrive”: -em.
+ver | Saiu sem nós o {vermos}. = He left without us seeing him. | “Without us seeing”: -mos.
+fazer | Isto é para eu {fazer}? = Is this for me to do? | “Eu” adds nothing.
+ser | Apesar de {serem} irmãs, não se falam. = Although they’re sisters, they don’t speak to each other. | “In spite of their being”: serem.
+ter | Obrigado por {teres} vindo. = Thank you for coming. (to a friend) | “For your having come”: teres vindo.
+dizer | Fica aqui até eu {dizer}. = Stay here until I say so. | “Until I say”: nothing added.
+esperar | Pediu para {esperarmos} cá fora. = He asked us to wait out here. | “For us to wait”: -mos.
+saber | É normal vocês não {saberem} isto. = It’s normal for you all not to know this. | “Vocês” goes with “eles”: -em.
+
+% known | Known, or not yet | Acho que é, duvido que seja | C1
+~ When you present something as a fact, use the plain form. When it’s doubted, wished for or not yet found, use the special one. “Embora” and “antes que” always take the special form, “porque” and “depois” never do. Watch “acho que é” and “não acho que seja”.
+| | starts with | example
+| a fact | sei que, acho que | Ele está cá.
+| a doubt | duvido que, não acho que | Ele esteja cá.
+| found | Tenho uma amiga que sabe coser. | she exists
+| not found yet | Procuro alguém que saiba coser. | I hope so
+estar | Sei que ele {está} em casa. = I know he’s at home. | A fact: the plain form.
+estar | Duvido que ele {esteja} em casa. = I doubt he’s at home. | A doubt: the special form.
+saber | Procuro alguém que {saiba} arranjar um piano. = I’m looking for someone who can repair a piano. | You haven’t found them yet: the special form.
+saber | Tenho um vizinho que {sabe} arranjar pianos. = I’ve got a neighbour who can repair pianos. | He exists: the plain form.
+fazer | Embora {faça} frio, estão a comer lá fora. = Although it’s cold, they’re eating outside. | “Embora” always takes the special form, fact or not.
+sair | Diz-lhe antes que ela {saia}. = Tell her before she leaves. | “Antes que” always takes the special form.
+ser | Não acho que {seja} boa ideia. = I don’t think it’s a good idea. | A negative opinion counts as a doubt.
+ser | Acho que {é} boa ideia. = I think it’s a good idea. | A positive opinion counts as a fact.
+poder | Digas o que disseres, talvez ele {possa} ajudar. = Whatever you say, maybe he can help. | “Talvez” before the verb: the special form.
+ter | Não conheço ninguém que {tenha} paciência para isto. = I don’t know anyone who has the patience for this. | Nobody found: the special form of ter.
