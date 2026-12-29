@@ -1,0 +1,480 @@
+% A1 | Arriving | الوُصول | You land in Amman with a suitcase and an address. By the end you can introduce yourself, order, ask the way, shop and make a simple plan.
+
+# a1-01 | مَرْحَباً! | Meet your landlady at the door | llave
+can Greet someone, say your name and accept a cup of coffee
+scene You're Alex. You've rented a room in an old stone house on a hill in Amman. Mrs Salma read the news on the radio for forty years, and she has one rule: her tenants come from everywhere, so at her table everybody speaks formal Arabic.
+C: مَرْحَباً! = Hello!
+T: مَرْحَباً! أَنا أَلِيكْس. = Hello! I'm Alex.
+C: أَهْلاً وَسَهْلاً يا أَلِيكْس. أَنا سَلْمى. = Welcome, Alex. I'm Salma.
+^T: تَشَرَّفْنا يا سَيِّدَة سَلْمى. = Pleased to meet you, Mrs Salma.
+C: تَفَضَّلْ. هٰذا هُوَ المِفْتاح. = Come in. This is the key.
+T: شُكْراً. = Thank you.
+C: الغُرْفَةُ فَوْق. = The room is upstairs.
+T: فَوْق؟ حَسَناً. = Upstairs? OK.
+C: قَهْوَةٌ أَوَّلاً؟ = Coffee first?
+^T: نَعَم، مِنْ فَضْلِك. شُكْراً. = Yes, please. Thank you.
+? What does Salma give you? = The key / A book / The bill
+? Where is your room? = Upstairs / In the garden / Next to the kitchen
++ مَرْحَباً! = Hello! | Works at any hour, with anyone. The answer is often “أَهْلاً”.
++ أَنا أَلِيكْس. = I'm Alex. | There's no word for “am” or “is” in Arabic. “I Alex” is the whole sentence.
++ تَشَرَّفْنا. = Pleased to meet you. | Literally “we have been honoured”. One word does the job.
++ تَفَضَّلْ. = Come in, here you are, go ahead. | One word for every kind of offering. To a woman: “تَفَضَّلي”.
++ مِنْ فَضْلِك. = Please. | Goes at the end. Spelled out in full it's “مِنْ فَضْلِكَ” to a man and “مِنْ فَضْلِكِ” to a woman.
+! He or she | Arabic changes “you” depending on who you talk to: “أَنْتَ” to a man, “أَنْتِ” to a woman. In this story people speak to Alex as a man. If you're a woman, the notes show what they'd say to you.
+g {أَنا|هُوَ|هِيَ} أَلِيكْس. = I'm Alex. | “أَنا” is I. “هُوَ” is he and “هِيَ” is she.
+g الغُرْفَةُ {فَوْق|شُكْراً|أَوَّلاً}. = The room is upstairs. | “فَوْق” is up or upstairs. No word for “is” is needed.
+g {هٰذا|هٰذِهِ|أَنا} هُوَ المِفْتاح. = This is the key. | “المِفْتاح” is masculine, so “هٰذا”. For feminine words it's “هٰذِهِ”.
+s Say hello and say who you are. = مَرْحَباً، أَنا أَلِيكْس / مَرْحَباً أَنا أَلِيكْس / أَهْلاً، أَنا أَلِيكْس / مَرْحَباً، اِسْمي أَلِيكْس
+s Someone offers you a coffee. Accept politely. = نَعَم، مِنْ فَضْلِك / نَعَم، شُكْراً / نَعَم، مِنْ فَضْلِك، شُكْراً / نَعَم مِنْ فَضْلِك
+C: مَرْحَباً! = Hello!
+> (Greet her and say who you are) مَرْحَباً! أَنا أَلِيكْس. = Hello! I'm Alex. ~ Perfect. Two pieces, no “am”. / شُكْراً! أَنا أَلِيكْس. ~ “شُكْراً” is thank you. Start with “مَرْحَباً”. / مَرْحَباً! هُوَ أَلِيكْس. ~ That says “he is Alex”. You need “أَنا”.
+C: أَهْلاً وَسَهْلاً. أَنا سَلْمى. = Welcome. I'm Salma.
+> (Say you're pleased to meet her) تَشَرَّفْنا. = Pleased to meet you. ~ Just right. / حَسَناً. ~ That's “OK”. A little cold for a first meeting. / مِنْ فَضْلِك. ~ That's “please”. She hasn't offered anything yet.
+C: قَهْوَة؟ = Coffee?
+> (Yes, please) نَعَم، مِنْ فَضْلِك. = Yes, please. ~ Polite and natural. / نَعَم، أَنا قَهْوَة. ~ That says “yes, I am coffee”. / فَوْق، مِنْ فَضْلِك. ~ “فَوْق” is upstairs. The coffee's down here.
+C: تَفَضَّلْ. وَهٰذا هُوَ المِفْتاح. = Here you are. And this is the key.
+> (Thank her) شُكْراً. = Thank you. ~ Exactly. / مَرْحَباً. ~ You've already said hello. / تَفَضَّلْ. ~ That's what the giver says. You're the one receiving.
+C: أَهْلاً بِكَ في بَيْتِك. = Welcome to your home.
+t You are Salma, 67, a retired radio news reader in Amman who rents out rooms in her old stone house. You are warm, exact about language and a little ironic. The learner, Alex, has just arrived. | Greet her and say who you are / Say you're pleased to meet her / Accept or turn down a coffee
+
+# a1-02 | قَهْوَةٌ وَخُبْز | Order breakfast at Yusuf's | cafe
+can Order food and drink, answer a simple question and pay
+scene The restaurant next door has six tables and smells of fresh bread. Yusuf is from Aleppo. He cooks, serves and sings, all at the same time.
+M: صَباحَ الخَيْر! = Good morning!
+T: صَباحَ النّور. = Good morning.
+M: ماذا تُريد؟ = What would you like?
+^T: أُريدُ قَهْوَةً مِنْ فَضْلِك. = I'd like a coffee, please.
+M: مَعَ السُّكَّر؟ = With sugar?
+T: لا، بِدونِ سُكَّر. = No, without sugar.
+M: وَماذا تُريدُ أَنْ تَأْكُل؟ = And what would you like to eat?
+^T: أُريدُ خُبْزاً وَجُبْناً. = I'd like bread and cheese.
+M: تَفَضَّلْ. شَيْءٌ آخَر؟ = Here you are. Anything else?
+T: لا، شُكْراً. الحِسابَ مِنْ فَضْلِك. = No, thank you. The bill, please.
+M: دينارانِ فَقَط. = Only two dinars.
+? How does Alex take the coffee? = Without sugar / With sugar / With milk
+? What does Alex eat? = Bread and cheese / Eggs / Nothing
++ صَباحَ الخَيْر. = Good morning. | “A morning of goodness”. The answer is different: “صَباحَ النّور”, a morning of light.
++ أُريدُ قَهْوَةً. = I'd like a coffee. | “أُريدُ” is “I want”, and in formal Arabic it isn't rude. Add “مِنْ فَضْلِك”.
++ بِدونِ سُكَّر = without sugar | Swap in anything: “بِدونِ لَحْم” is without meat.
++ شَيْءٌ آخَر؟ = Anything else? | You'll hear it in every shop.
++ الحِسابَ مِنْ فَضْلِك. = The bill, please. | Two words and you're ready to go.
+! The thing you want | After a verb like “أُريدُ”, the thing you want takes an extra ending, usually “-an”: “قَهْوَة” becomes “قَهْوَةً”, “خُبْز” becomes “خُبْزاً”. People will understand you without it.
+g أُريدُ {قَهْوَةً|قَهْوَةٌ|القَهْوَةُ} مِنْ فَضْلِك. = I'd like a coffee, please. | The thing you want ends in “-an”.
+g قَهْوَةٌ {بِدونِ|مَعَ|في} سُكَّر. = Coffee without sugar. | “بِدونِ” is without, “مَعَ” is with.
+g ماذا {تُريد|أُريد|يُريد}؟ = What do you want? | “أُـ” is I, “تُـ” is you, “يُـ” is he.
+s Order a coffee without sugar. = أُريدُ قَهْوَةً بِدونِ سُكَّر / أُريدُ قَهْوَةً بِدونِ سُكَّر، مِنْ فَضْلِك / قَهْوَةٌ بِدونِ سُكَّر، مِنْ فَضْلِك
+s You've finished. Ask for the bill. = الحِسابَ مِنْ فَضْلِك / الحِساب، مِنْ فَضْلِك / أُريدُ الحِسابَ مِنْ فَضْلِك
+M: صَباحَ الخَيْر! = Good morning!
+> (Answer his greeting) صَباحَ النّور! = Good morning! ~ The light for his goodness. Exactly how it's done. / شُكْراً. ~ Understandable, but a morning greeting wants one back. / تَفَضَّلْ. ~ That's what he says when he gives you something.
+M: ماذا تُريد؟ = What would you like?
+> (Order a coffee) أُريدُ قَهْوَةً مِنْ فَضْلِك. = I'd like a coffee, please. ~ Clear and polite. / تُريدُ قَهْوَة. ~ That tells him he wants a coffee. / أَنا قَهْوَةٌ مِنْ فَضْلِك. ~ That makes you the coffee.
+M: مَعَ السُّكَّر؟ = With sugar?
+> (No, without) لا، بِدونِ سُكَّر. = No, without sugar. ~ Good. He nods with respect. / لا، مَعَ السُّكَّر. ~ That says “no, with sugar”. He's confused. / نَعَم، بِدون. ~ Yes, without. He has to ask again.
+M: شَيْءٌ آخَر؟ = Anything else?
+> (No, and ask for the bill) لا، شُكْراً. الحِسابَ مِنْ فَضْلِك. = No, thank you. The bill, please. ~ Smooth, like a regular. / لا، الخُبْزَ مِنْ فَضْلِك. ~ That asks for the bread. / نَعَم، شُكْراً. ~ Then he'll stand there waiting for the rest.
+M: دينارانِ. إِلى اللِّقاء! = Two dinars. See you!
+t You are Yusuf, 34, a cheerful cook from Aleppo with a tiny restaurant in Amman. It's breakfast time. Offer coffee, bread, cheese, eggs and olives. | Answer his good morning / Order a drink and say how you like it / Order something to eat / Ask for the bill
+
+# a1-03 | أَيْنَ الحَمّام؟ | Find your way round the house | mapa
+can Ask where something is and understand simple directions
+scene Four floors, one staircase and eleven doors that all look the same. Layla, the doctor from Tunis, meets you in the corridor. You look lost.
+V: مَساءَ الخَيْر. هَلْ أَنْتَ أَلِيكْس؟ = Good evening. Are you Alex?
+T: نَعَم. مَساءَ النّور. = Yes. Good evening.
+V: أَنا لَيْلى. أَسْكُنُ هُنا. = I'm Layla. I live here.
+^T: عَفْواً، أَيْنَ الحَمّام؟ = Excuse me, where's the bathroom?
+V: هُناك، عَلى اليَمين. = Over there, on the right.
+T: وَأَيْنَ المَطْبَخ؟ = And where's the kitchen?
+V: المَطْبَخُ تَحْت، بِجانِبِ الباب. = The kitchen's downstairs, next to the door.
+^T: وَما هٰذا البابُ الأَزْرَق؟ = And what's this blue door?
+V: هٰذِهِ هِيَ الإِذاعَة! = That's the radio station!
+T: إِذاعَة؟ في البَيْت؟ = A radio station? In the house?
+V: نَعَم. اِسْمُها إِذاعَةُ الياسَمين. = Yes. It's called Radio Jasmine.
+? Where is the bathroom? = On the right / Downstairs / Behind the blue door
+? What is behind the blue door? = A radio station / The kitchen / Layla's room
++ أَيْنَ الحَمّام؟ = Where's the bathroom? | “أَيْنَ” plus the thing. No “is”.
++ عَفْواً = Excuse me | Also “sorry” and “you're welcome”. A word that earns its keep.
++ عَلى اليَمين = on the right | On the left is “عَلى اليَسار”.
++ بِجانِبِ الباب = next to the door | “بِجانِبِ” is “at the side of”.
++ أَسْكُنُ هُنا. = I live here. | “هُنا” is here, “هُناك” is there.
+! The | “The” is “الـ” and sticks to the front of its word: “باب” is a door, “الباب” is the door. Before some letters the l disappears in speech: “السُّكَّر” is said “as-sukkar”.
+g {أَيْنَ|ماذا|هَلْ} المَطْبَخ؟ = Where's the kitchen? | “أَيْنَ” asks where, “ماذا” asks what, “هَلْ” starts a yes-or-no question.
+g الحَمّامُ {عَلى|في|بِجانِبِ} اليَمين. = The bathroom's on the right. | It's “on” the right here too: “عَلى”.
+g أَنا {أَسْكُنُ|تَسْكُنُ|يَسْكُنُ} هُنا. = I live here. | “أَـ” at the front of a verb means I.
+s Stop someone politely and ask where the kitchen is. = عَفْواً، أَيْنَ المَطْبَخ / عَفْواً، أَيْنَ المَطْبَخُ مِنْ فَضْلِك / مِنْ فَضْلِك، أَيْنَ المَطْبَخ / عَفْواً أَيْنَ المَطْبَخ
+s Say that it's on the left. = عَلى اليَسار / هُوَ عَلى اليَسار / هُناك، عَلى اليَسار
+V: مَساءَ الخَيْر! = Good evening!
+> (Answer her) مَساءَ النّور! = Good evening! ~ The evening works just like the morning. / صَباحَ النّور! ~ That's for the morning. It's dark outside. / عَفْواً. ~ That's “excuse me” or “you're welcome”.
+V: هَلْ تَبْحَثُ عَنْ شَيْء؟ = Are you looking for something?
+> (Ask where the bathroom is) نَعَم. أَيْنَ الحَمّام؟ = Yes. Where's the bathroom? ~ Short, clear, urgent. / نَعَم. ما الحَمّام؟ ~ That asks what a bathroom is. / نَعَم. هَلِ الحَمّام؟ ~ “هَلْ” needs a whole sentence after it.
+V: هُناك، عَلى اليَسار. = Over there, on the left.
+> (Check you understood) عَلى اليَسار؟ شُكْراً! = On the left? Thank you! ~ Repeating it back is the best way not to walk into a wardrobe. / عَلى اليَمين؟ شُكْراً! ~ That's the right. Behind that door is a mop. / تَحْت؟ شُكْراً! ~ That's downstairs.
+V: عَفْواً. = You're welcome.
+> (Ask if she lives here) هَلْ تَسْكُنينَ هُنا؟ = Do you live here? ~ To a woman the verb ends in “-īna”. Beautiful. / هَلْ أَسْكُنُ هُنا؟ ~ That asks whether you live here yourself. / أَيْنَ تَسْكُنينَ هُنا؟ ~ Where do you live here? Half right.
+V: نَعَم، في الطّابَقِ الثّاني. = Yes, on the second floor.
+t You are Layla, 30, a doctor from Tunis who rents a room in Salma's house in Amman. You're on your way to a night shift but kind. The kitchen is downstairs, the bathroom on the left, the radio station behind the blue door. | Greet her / Ask where two places are / Repeat the directions back / Ask her one question
+
+# a1-04 | مِنْ أَيْنَ أَنْت؟ | Say where you're from | globo
+can Say where you're from, what languages you speak and ask the same
+scene Dinner at the long table. Mr Hamdan, eighty, a calligrapher from Baghdad, pours the tea and looks at you as if you were an interesting letter.
+R: مَرْحَباً يا بُنَيّ. مِنْ أَيْنَ أَنْت؟ = Hello, my son. Where are you from?
+^T: أَنا مِنْ كَنَدا. وَأَنْت؟ = I'm from Canada. And you?
+R: أَنا عِراقِيّ. مِنْ بَغْداد. = I'm Iraqi. From Baghdad.
+T: وَلَيْلى؟ = And Layla?
+R: لَيْلى مِنْ تونِس، وَيوسُفُ مِنْ حَلَب. = Layla's from Tunisia, and Yusuf's from Aleppo.
+T: وَهَلْ تَتَكَلَّمونَ العَرَبِيَّةَ الفُصْحى هُنا؟ = And do you all speak formal Arabic here?
+R: نَعَم! عَلى هٰذِهِ الطّاوِلَةِ فَقَط. = Yes! Only at this table.
+^T: أَنا أَتَكَلَّمُ قَليلاً مِنَ العَرَبِيَّة. = I speak a little Arabic.
+R: قَليلاً؟ كَلامُكَ واضِح! = A little? You speak clearly!
+T: شُكْراً. أَنا أَتَعَلَّم. = Thank you. I'm learning.
+? Where is Mr Hamdan from? = Baghdad / Tunis / Aleppo
+? Where do they speak formal Arabic? = At this table / Everywhere in town / Only on the radio
++ مِنْ أَيْنَ أَنْت؟ = Where are you from? | To a woman: “مِنْ أَيْنَ أَنْتِ؟”
++ أَنا مِنْ كَنَدا. = I'm from Canada. | “مِنْ” is from. Any country fits after it.
++ أَنا عِراقِيّ. = I'm Iraqi. | A man's word ends in “-iyy”, a woman's in “-iyya”: “عِراقِيَّة”.
++ أَتَكَلَّمُ قَليلاً مِنَ العَرَبِيَّة. = I speak a little Arabic. | Say it well and nobody believes you.
++ أَنا أَتَعَلَّم. = I'm learning. | The sentence that makes everyone patient.
+! One language for all | At home these people speak Tunisian, Iraqi or Syrian Arabic, which differ a lot. Formal Arabic is the one they share, along with books, news and signs. Speak it anywhere and you'll be understood.
+g أَنا {مِنْ|في|عَلى} كَنَدا. = I'm from Canada. | “مِنْ” is from, “في” is in.
+g لَيْلى {تونِسِيَّة|تونِسِيّ|تونِس}. = Layla is Tunisian. | A woman takes the ending “-iyya”.
+g أَنا {أَتَكَلَّمُ|يَتَكَلَّمُ|تَتَكَلَّمُ} الإِنْجِليزِيَّة. = I speak English. | I is “أَـ” at the front.
+s Ask an older man where he's from. = مِنْ أَيْنَ أَنْت / مِنْ أَيْنَ أَنْتَ يا سَيِّدي / مِنْ أَيْنَ حَضْرَتُك
+s Say you speak a little Arabic. = أَتَكَلَّمُ قَليلاً مِنَ العَرَبِيَّة / أَنا أَتَكَلَّمُ قَليلاً مِنَ العَرَبِيَّة / أَتَكَلَّمُ العَرَبِيَّةَ قَليلاً / أَنا أَتَكَلَّمُ العَرَبِيَّةَ قَليلاً
+R: مِنْ أَيْنَ أَنْتَ يا أَلِيكْس؟ = Where are you from, Alex?
+> (Say you're from Canada and ask back) أَنا مِنْ كَنَدا. وَأَنْت؟ = I'm from Canada. And you? ~ Asking back is what makes it a conversation. / أَنا في كَنَدا. وَأَنْت؟ ~ That says you're in Canada right now. / أَنا كَنَدا. وَأَنْت؟ ~ That makes you the whole country.
+R: مِنْ بَغْداد. هَلْ تَتَكَلَّمُ العَرَبِيَّة؟ = From Baghdad. Do you speak Arabic?
+> (A little) نَعَم، قَليلاً. أَنا أَتَعَلَّم. = Yes, a little. I'm learning. ~ Modest, and clearly said. / لا، أَنا أَتَعَلَّم. ~ You just answered him in Arabic, so “no” isn't quite true. / نَعَم، هُوَ يَتَعَلَّم. ~ That's “he is learning”.
+R: وَأَيُّ لُغَةٍ تَتَكَلَّمُ في البَيْت؟ = And what language do you speak at home?
+> (English) أَتَكَلَّمُ الإِنْجِليزِيَّة. = I speak English. ~ Languages end in “-iyya”, like Tunisian women. / أَنا الإِنْجِليزِيَّة. ~ That says you are the English language. / تَتَكَلَّمُ الإِنْجِليزِيَّة. ~ That says he speaks it.
+R: كَلامُكَ واضِحٌ جِدّاً. = You speak very clearly.
+> (Thank him) شُكْراً يا أُسْتاذ حَمْدان. = Thank you, Mr Hamdan. ~ “أُسْتاذ” is teacher, and a warm title for anyone learned. / عَفْواً يا أُسْتاذ. ~ That answers a thank you. He paid you a compliment. / لا، شُكْراً. ~ That refuses the compliment like a second helping.
+R: اِشْرَبِ الشّايَ يا بُنَيّ. = Drink your tea, my son.
+t You are Mr Hamdan, 80, a calligrapher from Baghdad living in Salma's house in Amman. You're gentle, curious and love precise words. | Say where you're from / Ask him where he's from / Say which languages you speak / Thank him for a compliment
+
+# a1-05 | بِكَمْ هٰذا؟ | Buy fruit at the market | balanza
+can Ask a price, understand small numbers and buy fruit
+scene Friday, the market downtown. Pyramids of oranges, and a man who sells them as if he were singing opera.
+X(البائِع): تَفَضَّلْ! بُرْتُقالٌ حُلْو! = Come on! Sweet oranges!
+T: مَرْحَباً. بِكَمْ هٰذا؟ = Hello. How much is this?
+X(البائِع): الكيلو بِدينار. = A dinar a kilo.
+T: وَبِكَمِ التُّفّاح؟ = And how much are the apples?
+X(البائِع): بِدينارٍ وَنِصْف. = A dinar and a half.
+^T: هٰذا غالٍ قَليلاً. = That's a bit expensive.
+X(البائِع): لا، هٰذا رَخيصٌ جِدّاً! ذُقْ! = No, it's very cheap! Taste it!
+T: مم… لَذيذ! = Mm… delicious!
+^T: أُريدُ كيلو تُفّاحٍ، مِنْ فَضْلِك. = I'd like a kilo of apples, please.
+X(البائِع): كيلو واحِدٌ أَمِ اثْنان؟ = One kilo or two?
+T: واحِدٌ فَقَط. تَفَضَّل. = Just one. Here you are.
+? How much are the oranges? = One dinar a kilo / Two dinars a kilo / Half a dinar a kilo
+? What does Alex buy? = A kilo of apples / Two kilos of oranges / Nothing
++ بِكَمْ هٰذا؟ = How much is this? | “بِـ” is “for” with prices: for how much?
++ هٰذا غالٍ. = That's expensive. | Said with a smile, it's an invitation to talk.
++ هٰذا رَخيص. = That's cheap. | What the seller says, always.
++ كيلو تُفّاح = a kilo of apples | No word for “of”. The two nouns stand side by side.
++ لَذيذ! = Delicious! | You can say it with your mouth full.
+! One, two, many | Arabic has a special ending for two: “دينار” is a dinar, “دينارانِ” is two dinars. No number needed. From three on it's a new plural: “ثَلاثَةُ دَنانير”.
+g {بِكَمْ|أَيْنَ|ما} التُّفّاح؟ = How much are the apples? | “بِكَمْ” asks for a price.
+g هٰذا {غالٍ|لَذيذ|حُلْو} جِدّاً، عِشْرونَ ديناراً! = This is very expensive, twenty dinars! | “غالٍ” is expensive.
+g أُريدُ {كيلو تُفّاح|تُفّاح كيلو|كيلو مِنَ} مِنْ فَضْلِك. = I'd like a kilo of apples, please. | First the measure, then the thing.
+s Point at something and ask the price. = بِكَمْ هٰذا / بِكَمْ هٰذا، مِنْ فَضْلِك / كَمْ سِعْرُ هٰذا
+s Say it's a bit expensive. = هٰذا غالٍ قَليلاً / غالٍ قَليلاً / هُوَ غالٍ قَليلاً
+X(البائِع): مَرْحَباً! ماذا تُريد؟ = Hello! What would you like?
+> (Ask how much the oranges are) بِكَمِ البُرْتُقال؟ = How much are the oranges? ~ The vowel at the end of “بِكَمِ” is only there to glide into the next word. / أَيْنَ البُرْتُقال؟ ~ He points at the mountain of oranges beside you. / بِكَمْ أَنْت؟ ~ That asks how much he costs. He's laughing.
+X(البائِع): بِدينارَيْن. = Two dinars.
+> (A bit expensive) هٰذا غالٍ قَليلاً. = That's a bit expensive. ~ Perfect opening move. / هٰذا رَخيصٌ جِدّاً. ~ That says it's very cheap. He agrees at once. / هٰذا لَذيذٌ قَليلاً. ~ That's “a bit delicious”.
+X(البائِع): حَسَناً، بِدينارٍ وَنِصْف. = All right, a dinar and a half.
+> (Buy a kilo) شُكْراً. أُريدُ كيلو واحِداً. = Thank you. I'd like one kilo. ~ Settled. He's already weighing. / شُكْراً. أُريدُ ديناراً. ~ That asks him for a dinar. / لا شُكْراً. كيلو. ~ No thank you, kilo. He's not sure.
+X(البائِع): تَفَضَّلْ. شَيْءٌ آخَر؟ = Here you are. Anything else?
+> (That's all) لا، هٰذا كُلُّ شَيْء. = No, that's everything. ~ “كُلُّ شَيْء”: everything. The words that close every shopping trip. / لا، كُلُّ هٰذا. ~ That's “no, all of this”. / نَعَم، لا شَيْء. ~ Yes, nothing. A philosopher.
+X(البائِع): مَعَ السَّلامَة! = Goodbye!
+t You are a loud, funny fruit seller at the market in downtown Amman. Your prices start a little high and come down with good humour. | Ask the price of two things / Say it's expensive / Buy an amount / Close politely
+
+# a1-06 | هٰذِهِ عائِلَتي | Talk about family over photos | foto
+can Say who's in your family and ask about someone else's
+scene Yusuf's wall is covered in photographs. Closing time, two glasses of tea, and he takes one down and wipes the glass with his sleeve.
+M: اُنْظُرْ، هٰذِهِ عائِلَتي. = Look, this is my family.
+T: مَنْ هٰذِهِ؟ = Who's this?
+M: هٰذِهِ أُمّي. اِسْمُها فاطِمَة. = This is my mother. Her name's Fatima.
+^T: هِيَ جَميلَةٌ جِدّاً. وَمَنْ هٰذا؟ = She's very beautiful. And who's this?
+M: هٰذا أَخي سامِر. هُوَ في أَلْمانْيا. = This is my brother Samer. He's in Germany.
+T: كَمْ أَخاً عِنْدَك؟ = How many brothers do you have?
+M: عِنْدي أَخٌ وَأُخْتان. وَأَنْت؟ = I have one brother and two sisters. And you?
+^T: عِنْدي أُخْتٌ واحِدَة. اِسْمُها إِيمّا. = I have one sister. Her name's Emma.
+M: وَأَيْنَ تَسْكُن؟ = And where does she live?
+T: في تورونْتو، مَعَ أَبي وَأُمّي. = In Toronto, with my father and mother.
+? Where is Yusuf's brother? = In Germany / In Aleppo / In Amman
+? Who is Emma? = Alex's sister / Alex's mother / Yusuf's sister
++ هٰذِهِ أُمّي. = This is my mother. | “ـي” at the end of a word is “my”.
++ اِسْمُها فاطِمَة. = Her name's Fatima. | “ـها” is her, “ـهُ” is his: “اِسْمُهُ سامِر”.
++ عِنْدي أَخ. = I have a brother. | There's no verb “to have”. You say “with me is a brother”.
++ مَنْ هٰذا؟ = Who's this? | For a woman or girl: “مَنْ هٰذِهِ؟”
++ عائِلَة = family | “My family” is “عائِلَتي”. The hidden t wakes up when something is added.
+! My, your, his, her | Possession is an ending: “بَيْتي” my house, “بَيْتُكَ” your house, “بَيْتُهُ” his house, “بَيْتُها” her house. One little tail, and the noun belongs to someone.
+g هٰذِهِ {أُمّي|أُمُّها|أُمّ}. = This is my mother. | “ـي” is my, “ـها” is her.
+g {عِنْدي|أُريدُ|أَنا} أُخْتٌ واحِدَة. = I have one sister. | “عِنْدي” is “I have”.
+g هٰذا أَخي. {اِسْمُهُ|اِسْمُها|اِسْمي} سامِر. = This is my brother. His name's Samer. | “ـهُ” is his.
+s Say that you have one brother. = عِنْدي أَخٌ واحِد / عِنْدي أَخ / لي أَخٌ واحِد / لي أَخ
+s Point to a woman in a photo and ask who she is. = مَنْ هٰذِهِ / مَنْ هِيَ / مَنْ هٰذِهِ المَرْأَة
+M: هٰذِهِ عائِلَتي. = This is my family.
+> (Point to a man and ask who he is) مَنْ هٰذا؟ = Who's this? ~ “مَنْ” with an a is who. “مِنْ” with an i is from. / ما هٰذا؟ ~ That asks what he is. / أَيْنَ هٰذا؟ ~ That asks where.
+M: هٰذا أَبي. هُوَ طَبّاخٌ أَيْضاً. = This is my father. He's a cook too.
+> (Ask his name) ما اسْمُهُ؟ = What's his name? ~ Three little sounds and a whole question. / ما اسْمُها؟ ~ That's “her name”. / ما اسْمي؟ ~ That asks your own name.
+M: اِسْمُهُ إِبْراهيم. وَأَنْت، هَلْ عِنْدَكَ إِخْوَة؟ = His name's Ibrahim. And you, do you have brothers and sisters?
+> (One sister) نَعَم، عِنْدي أُخْتٌ واحِدَة. = Yes, I have one sister. ~ Exactly. “أُخْت” is feminine, so “واحِدَة”. / نَعَم، أَنا أُخْتٌ واحِدَة. ~ That says you are one sister. / نَعَم، عِنْدَكَ أُخْت. ~ That says he has a sister. He does, two in fact.
+M: وَأَيْنَ عائِلَتُك؟ = And where's your family?
+> (In Canada) عائِلَتي في كَنَدا. = My family's in Canada. ~ “عائِلَتي”: there's the hidden t. / عائِلَتُكَ في كَنَدا. ~ That moves his family to Canada. / عائِلَتي مِنْ في كَنَدا. ~ One little word too many. Just “في”.
+M: وَعائِلَتُكَ هُنا أَيْضاً الآن. = And your family's here now, too.
+t You are Yusuf, a cook from Aleppo in Amman. You're showing the learner photos of your family and you want to know about theirs. | Ask who someone is / Ask a name / Say who's in your family / Say where they live
+
+# a1-07 | كَمِ السّاعَة؟ | Tell the time and make a plan | reloj
+can Ask the time, name the days and agree when to meet
+scene Maryam plays the oud on the roof every evening. She's twenty-four, from Cairo, and always late. Tonight she wants to know exactly how late.
+I: كَمِ السّاعَةُ الآن؟ = What time is it now?
+T: السّاعَةُ السّابِعَة. = It's seven o'clock.
+I: السّابِعَة! تَأَخَّرْت! = Seven! I'm late!
+^T: مَتى يَبْدَأُ الدَّرْس؟ = When does the lesson start?
+I: في السّابِعَةِ وَالرُّبْع. = At a quarter past seven.
+T: عِنْدَكِ رُبْعُ ساعَة. = You've got a quarter of an hour.
+I: صَحيح! ماذا تَفْعَلُ يَوْمَ الخَميس؟ = True! What are you doing on Thursday?
+T: لا شَيْء. لِماذا؟ = Nothing. Why?
+I: عِنْدي حَفْلَةٌ في الثّامِنَةِ مَساءً. = I have a concert at eight in the evening.
+^T: رائِع! أَراكِ يَوْمَ الخَميس. = Great! See you on Thursday.
+? When does the lesson start? = At quarter past seven / At seven / At eight
+? What happens on Thursday? = A concert / An oud lesson / A dinner
++ كَمِ السّاعَة؟ = What time is it? | “How many is the hour?”
++ السّاعَةُ السّابِعَة. = It's seven o'clock. | “The seventh hour”. Only one o'clock is irregular: “السّاعَةُ الواحِدَة”.
++ مَتى؟ = When? | On its own or in front of a sentence.
++ يَوْمَ الخَميس = on Thursday | “The day of the fifth”. The week starts on Sunday, “الأَحَد”, the first.
++ رائِع! = Great! | For good news of any size.
+! The past the hour | After the hour, add “وَ” (and): “وَالرُّبْع” quarter past, “وَالنِّصْف” half past. For quarter to, use “إِلّا”: “الثّامِنَةُ إِلّا رُبْعاً” is eight minus a quarter.
+g {كَمِ|ما|مَتى} السّاعَة؟ = What time is it? | For the time, Arabic asks “how many”.
+g السّاعَةُ السّابِعَةُ {وَالنِّصْف|إِلّا رُبْعاً|وَالرُّبْع}. = It's half past seven. | “النِّصْف” is the half.
+g أَراكَ {يَوْمَ|ساعَةَ|في} الجُمُعَة. = See you on Friday. | Days take “يَوْمَ” in front.
+s Ask what time it is. = كَمِ السّاعَة / كَمِ السّاعَةُ الآن / كَمِ السّاعَةُ مِنْ فَضْلِك
+s Say you'll see her on Friday. = أَراكِ يَوْمَ الجُمُعَة / أَراكِ الجُمُعَة / إِلى اللِّقاءِ يَوْمَ الجُمُعَة
+I: كَمِ السّاعَةُ الآن؟ = What time is it now?
+> (Eight o'clock) السّاعَةُ الثّامِنَة. = It's eight o'clock. ~ “The eighth hour”. She's already looking for her shoes. / السّاعَةُ ثَمانِيَة. ~ People do say this at home. In formal Arabic it's “الثّامِنَة”. / الثّامِنُ يَوْم. ~ That's “the eighth day”, more or less.
+I: عِنْدي دَرْسٌ في الثّامِنَةِ وَالنِّصْف. = I have a lesson at half past eight.
+> (She has half an hour) عِنْدَكِ نِصْفُ ساعَة. = You've got half an hour. ~ Calm and exact. She sits down again. / عِنْدي نِصْفُ ساعَة. ~ That says you have half an hour. / نِصْفُ ساعَةٍ أَنْتِ. ~ That makes her half an hour long.
+I: هَلْ تَأْتي إِلى الحَفْلَة؟ = Are you coming to the concert?
+> (Ask when it is) طَبْعاً! مَتى؟ = Of course! When? ~ “طَبْعاً”: naturally. Yes first, details second. / طَبْعاً! أَيْنَ السّاعَة؟ ~ That asks where the clock is. / طَبْعاً! كَم؟ ~ “How many?” She isn't sure what you're counting.
+I: يَوْمَ الخَميسِ في الثّامِنَة. = Thursday at eight.
+> (Say you'll see her then) رائِع! أَراكِ يَوْمَ الخَميس. = Great! See you on Thursday. ~ Agreed. / رائِع! أَرى الخَميس. ~ That says “I see the Thursday”. / رائِع! يَوْمَ الثّامِنَة. ~ That's “eighth day”. The day is Thursday, the hour is eight.
+I: لا تَتَأَخَّرْ! = Don't be late!
+t You are Maryam, 24, an oud player from Cairo living in Salma's house. You're always in a hurry. Invite the learner to something this week. | Ask or tell the time / Ask when something starts / Agree on a day and an hour
+
+# a1-08 | أُحِبُّ المَشْي | Talk about what you like | dado
+can Say what you like and don't like and find something in common
+scene Break on Layla's ward. Two paper cups of terrible coffee on the hospital steps. She has eleven minutes and wants to talk about anything except work.
+V: ماذا تُحِبُّ أَنْ تَفْعَلَ في وَقْتِ الفَراغ؟ = What do you like doing in your free time?
+^T: أُحِبُّ المَشْيَ وَالقِراءَة. = I like walking and reading.
+V: أَنا أَيْضاً أُحِبُّ القِراءَة! = I like reading too!
+T: وَهَلْ تُحِبّينَ المَشْي؟ = And do you like walking?
+V: لا، لا أُحِبُّ المَشْي. أَمْشي هُنا طَوالَ اللَّيْل! = No, I don't like walking. I walk here all night long!
+T: هٰذا صَحيح. وَالموسيقى؟ = That's true. And music?
+V: أُحِبُّ الموسيقى كَثيراً. وَأَنْت؟ = I love music. And you?
+^T: نَعَم، خاصَّةً العود. = Yes, especially the oud.
+V: إِذَنْ نَذْهَبُ مَعاً إِلى حَفْلَةِ مَرْيَم. = Then we'll go to Maryam's concert together.
+T: فِكْرَةٌ جَيِّدَة! = Good idea!
+? What does Layla not like? = Walking / Reading / Music
+? What will they do together? = Go to a concert / Go for a walk / Read a book
++ أُحِبُّ القِراءَة. = I like reading. | “أُحِبُّ” is both like and love. The thing takes “الـ”.
++ لا أُحِبُّ المَشْي. = I don't like walking. | Put “لا” in front of the verb and it's a no.
++ أَنا أَيْضاً. = Me too. | The shortest friendship in the world.
++ خاصَّةً = especially | “Yes, especially…” turns an answer into a conversation.
++ فِكْرَةٌ جَيِّدَة! = Good idea! | “جَيِّدَة” because an idea is feminine.
+! Saying no | “لا” is no, and also don't: “لا أُحِبُّ”, I don't like, “لا أُريدُ”, I don't want. For sentences without a verb it's “لَيْسَ”: “هٰذا لَيْسَ غالِياً”, this isn't expensive.
+g {لا|لَيْسَ|بِدونِ} أُحِبُّ القَهْوَة. = I don't like coffee. | Before a verb, “لا”.
+g أَنا {أُحِبُّ|تُحِبُّ|يُحِبُّ} الموسيقى. = I like music. | “أُـ” at the front: I.
+g هَلْ {تُحِبّينَ|تُحِبُّ|أُحِبُّ} القِراءَةَ يا لَيْلى؟ = Do you like reading, Layla? | To a woman, the ending “-īna”.
+s Say you like music a lot. = أُحِبُّ الموسيقى كَثيراً / أَنا أُحِبُّ الموسيقى كَثيراً / أُحِبُّ الموسيقى جِدّاً
+s Say you don't like coffee. = لا أُحِبُّ القَهْوَة / أَنا لا أُحِبُّ القَهْوَة
+V: ماذا تُحِبُّ أَنْ تَفْعَل؟ = What do you like doing?
+> (Reading) أُحِبُّ القِراءَة. = I like reading. ~ Simple and true. / تُحِبُّ القِراءَة. ~ That says she likes it, or that you do, said by someone else. / أُريدُ القِراءَة. ~ That's “I want to read”, now. She offers you a leaflet.
+V: أَنا أَيْضاً! وَهَلْ تُحِبُّ كُرَةَ القَدَم؟ = Me too! And do you like football?
+> (Not really) لا، لا أُحِبُّ كُرَةَ القَدَمِ كَثيراً. = No, I don't like football much. ~ Two times “لا”: one is no, the other is don't. / لا، أُحِبُّ كُرَةَ القَدَم. ~ “No, I like football”. One “لا” is missing. / لَيْسَ كُرَةُ القَدَم. ~ That's “it isn't football”.
+V: وَأَنا أَيْضاً لا أُحِبُّها. وَالموسيقى؟ = I don't like it either. And music?
+> (Yes, especially the oud) نَعَم، خاصَّةً العود. = Yes, especially the oud. ~ A detail she can hold on to. / نَعَم، العودُ فَقَطْ خاصَّة. ~ The words are in a knot. “خاصَّةً العود”. / نَعَم، بِدونِ العود. ~ That's “without the oud”. Don't tell Maryam.
+V: مَرْيَمُ تَعْزِفُ يَوْمَ الخَميس. هَلْ نَذْهَبُ مَعاً؟ = Maryam's playing on Thursday. Shall we go together?
+> (Good idea) فِكْرَةٌ جَيِّدَة! = Good idea! ~ She writes it on her hand with a pen. / فِكْرَةٌ لَذيذَة! ~ A delicious idea. Charming, really. / لا فِكْرَة. ~ That's “no idea”.
+V: إِلى الخَميس! = Until Thursday!
+t You are Layla, 30, a doctor from Tunis on a short break outside a hospital in Amman. You're dry, tired and funny. | Say two things you like / Say one thing you don't like / Ask what she likes / Agree to do something together
+
+# a1-09 | لا يوجَدُ ماءٌ ساخِن | Sort out your room | grifo
+can Say something doesn't work and understand what happens next
+scene Seven in the morning, a towel round your neck. The shower makes a sound like a camel and then gives you water from a mountain stream.
+T: سَيِّدَة سَلْمى! عِنْدي مُشْكِلَة. = Mrs Salma! I've got a problem.
+C: ما المُشْكِلَة؟ = What's the problem?
+^T: لا يوجَدُ ماءٌ ساخِن. = There's no hot water.
+C: لا يوجَد؟ أَمْسِ كانَ يَعْمَل. = There isn't any? It was working yesterday.
+T: وَالمِصْباحُ أَيْضاً لا يَعْمَل. = And the lamp doesn't work either.
+C: يا إِلٰهي! أَيُّ مِصْباح؟ = My goodness! Which lamp?
+^T: المِصْباحُ الصَّغيرُ بِجانِبِ السَّرير. = The little lamp beside the bed.
+C: حَسَناً. يَأْتي أَبو سَمير بَعْدَ ساعَة. = OK. Abu Samir will come in an hour.
+T: مَنْ أَبو سَمير؟ = Who's Abu Samir?
+C: السَّبّاك. يُصْلِحُ كُلَّ شَيْء! = The plumber. He fixes everything!
+T: الحَمْدُ لِلّٰه! = Thank goodness!
+? What are the two problems? = No hot water and a broken lamp / No key and no light / A noisy door and cold coffee
+? When does the plumber come? = In an hour / Tomorrow / In the evening
++ عِنْدي مُشْكِلَة. = I've got a problem. | Say it first. Everybody will stop what they're doing.
++ لا يوجَدُ ماءٌ ساخِن. = There's no hot water. | “يوجَدُ” is “there is”, “لا يوجَدُ” is “there isn't”.
++ لا يَعْمَل. = It doesn't work. | Said of lamps, phones and people on Fridays.
++ بَعْدَ ساعَة = in an hour | “After an hour”. Arabic counts forward from now.
++ الحَمْدُ لِلّٰه! = Thank goodness! | “Praise be to God”. Everyone says it, of every faith, for good news and after meals.
+! Things first | Describing words come after the thing and copy it: “ماءٌ ساخِن” hot water, “المِصْباحُ الصَّغير” the little lamp. If the thing has “الـ”, so does the description.
+g لا {يوجَدُ|يَعْمَلُ|عِنْدي} ماءٌ ساخِن. = There's no hot water. | “يوجَدُ”: there is.
+g المِصْباحُ لا {يَعْمَل|يوجَد|يَأْتي}. = The lamp doesn't work. | “يَعْمَلُ” is work, for people and machines.
+g المِصْباحُ {الصَّغير|صَغير|الصَّغيرَة} بِجانِبِ السَّرير. = The little lamp beside the bed. | “المِصْباح” has “الـ” and is masculine, and so its describing word does the same.
+s Tell your landlady you have a problem: no hot water. = عِنْدي مُشْكِلَة، لا يوجَدُ ماءٌ ساخِن / لا يوجَدُ ماءٌ ساخِن / عِنْدي مُشْكِلَة. لا يوجَدُ ماءٌ ساخِنٌ في الحَمّام
+s Say the lamp doesn't work. = المِصْباحُ لا يَعْمَل / لا يَعْمَلُ المِصْباح
+C: صَباحَ الخَيْر! هَلْ كُلُّ شَيْءٍ بِخَيْر؟ = Good morning! Is everything all right?
+> (Say you have a problem) لا، عِنْدي مُشْكِلَةٌ صَغيرَة. = No, I have a little problem. ~ “صَغيرَة” makes it easier to hear. / لا، أَنا مُشْكِلَةٌ صَغيرَة. ~ That says you are a little problem. / نَعَم، مُشْكِلَة. ~ Yes, problem. She's waiting for the rest.
+C: ما هِيَ؟ = What is it?
+> (No hot water) لا يوجَدُ ماءٌ ساخِن. = There's no hot water. ~ Clear, even before coffee. / لا أُحِبُّ الماءَ السّاخِن. ~ That says you don't like hot water. Then all is well. / لا يوجَدُ سّاخِن. ~ No hot what? The thing comes first.
+C: يَأْتي السَّبّاكُ اليَوْم. = The plumber's coming today.
+> (Ask when) مَتى يَأْتي؟ = When's he coming? ~ The right question, with any plumber. / أَيْنَ يَأْتي؟ ~ That asks where he's coming. / مَتى أَنا؟ ~ “When am I?” A deep question for this hour.
+C: بَعْدَ ساعَةٍ إِنْ شاءَ الله. = In an hour, God willing.
+> (Good, thank you) جَيِّد. شُكْراً جَزيلاً. = Good. Many thanks. ~ “شُكْراً جَزيلاً” is thanks with a bow on it. / جَيِّد. لا شُكْر. ~ That's “no thanks” in a strange suit. / ساعَةٌ جَزيلَة. ~ An abundant hour. Lovely, and wrong.
+C: قَهْوَة؟ القَهْوَةُ ساخِنَة! = Coffee? The coffee's hot!
+t You are Salma, the landlady. The learner comes down in a towel with a problem in the room. You promise the plumber Abu Samir, “in an hour, God willing”. | Say you have a problem / Explain two things that are wrong / Ask when someone's coming / Thank her
+
+# a1-10 | عَلى الهاتِف | Your first phone call | celular
+can Answer the phone, ask someone to slow down and take a message
+scene Salma is on air behind the blue door, and the telephone in the hall is ringing. And ringing. You look at it. It looks at you.
+T: أَلو؟ مَرْحَباً. = Hello? Hi.
+X(رَجُل): السَّلامُ عَلَيْكُم. هَلِ السَّيِّدَةُ سَلْمى مَوْجودَة؟ = Hello. Is Mrs Salma there?
+T: وَعَلَيْكُمُ السَّلام. لا، هِيَ مَشْغولَةٌ الآن. = Hello. No, she's busy now.
+^T: مَنْ يَتَكَلَّمُ، مِنْ فَضْلِك؟ = Who's speaking, please?
+X(رَجُل): أَنا ابْنُها كَريم، مِنْ دُبَيّ. = I'm her son Karim, from Dubai.
+T: عَفْواً، أَتَكَلَّمُ قَليلاً مِنَ العَرَبِيَّة. = Sorry, I speak a little Arabic.
+^T: بِبُطْءٍ مِنْ فَضْلِك. = Slowly, please.
+X(رَجُل): أَنا… اِبْنُها… كَريم. = I… am… her son… Karim.
+T: آه، كَريم! هَلْ هُناكَ رِسالَة؟ = Ah, Karim! Is there a message?
+X(رَجُل): نَعَم. قُلْ لَها: اِتَّصِلي بِابْنِك! = Yes. Tell her: call your son!
+T: حَسَناً. مَعَ السَّلامَة! = OK. Goodbye!
+? Who is calling? = Salma's son / The plumber / Yusuf's brother
+? What is the message? = She should call him / He's coming tomorrow / The radio is too loud
++ السَّلامُ عَلَيْكُم. = Peace be upon you. | The greeting that works everywhere. The answer turns it round: “وَعَلَيْكُمُ السَّلام”.
++ مَنْ يَتَكَلَّمُ؟ = Who's speaking? | “مَنْ” is who.
++ بِبُطْءٍ مِنْ فَضْلِك. = Slowly, please. | Nobody will be offended. Use it every day.
++ هِيَ مَشْغولَة. = She's busy. | He's busy: “هُوَ مَشْغول”.
++ مَعَ السَّلامَة. = Goodbye. | “With safety”. For anyone who's leaving or hanging up.
+! His son, her son | “اِبْن” is son. “اِبْنُها” is her son, “اِبْنُهُ” his son, “اِبْني” my son. On the phone, that one last sound tells you who's calling.
+g {مَنْ|ما|مِنْ} يَتَكَلَّمُ، مِنْ فَضْلِك؟ = Who's speaking, please? | “مَنْ” with an a: who.
+g السَّيِّدَةُ سَلْمى {مَشْغولَة|مَشْغول|مَشْغولي} الآن. = Mrs Salma is busy now. | For a woman the word ends in “-a”.
+g أَنا {اِبْنُها|اِبْنُهُ|اِبْني}. = I'm her son. | “ـها” is her.
+s You didn't catch it. Ask them to speak slowly. = بِبُطْءٍ مِنْ فَضْلِك / عَفْواً، بِبُطْءٍ مِنْ فَضْلِك / تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِك
+s Ask who's speaking. = مَنْ يَتَكَلَّم / مَنْ يَتَكَلَّمُ، مِنْ فَضْلِك / مَنْ مَعي
+X(اِمْرَأَة): السَّلامُ عَلَيْكُم. = Peace be upon you.
+> (Give the answer) وَعَلَيْكُمُ السَّلام. = And upon you peace. ~ The words turn round like two people meeting in a doorway. / مَعَ السَّلامَة. ~ That's goodbye. She's only just called. / شُكْراً. ~ Polite, but peace asks for peace.
+X(اِمْرَأَة): هَلْ يوسُفُ مَوْجود؟ = Is Yusuf there?
+> (No, he's busy) لا، هُوَ مَشْغولٌ الآن. = No, he's busy now. ~ Good. You sound like the head of the house. / لا، هِيَ مَشْغولَةٌ الآن. ~ That's “she's busy”. / لا، أَنا مَشْغول. ~ That says you're busy. A bit cold.
+X(اِمْرَأَة): قُلْ لَهُ إِنَّ أُخْتَهُ تَنْتَظِرُهُ في المَطار! = Tell him his sister's waiting for him at the airport!
+> (Too fast) عَفْواً، بِبُطْءٍ مِنْ فَضْلِك. = Sorry, slowly please. ~ Exactly. / نَعَم، مَعَ السَّلامَة. ~ And the sister is still at the airport. / عَفْواً، بِدونِ سُكَّر. ~ That's without sugar.
+X(اِمْرَأَة): أُخْتُهُ… في… المَطار. = His sister… at the… airport.
+> (Say you understand) آه، فَهِمْت! شُكْراً. = Ah, I've understood! Thank you. ~ “فَهِمْتُ”: I've understood. Keep it for victories. / آه، تَشَرَّفْنا! ~ Pleased to meet you! The sister isn't. / آه، لا يوجَد! ~ “There isn't any!”
+X(اِمْرَأَة): شُكْراً لَك. مَعَ السَّلامَة. = Thank you. Goodbye.
+t You are a caller with urgent news for someone in the house. You speak a little too fast at first and slow down when asked. | Answer the greeting / Ask who's speaking / Ask them to slow down / Take the message and say goodbye
+
+# a1-11 | الجَوُّ بارِد | Weather, clothes and a scarf | camisa
+can Say what the weather's like, how you feel and what you need
+scene Nobody told you it can snow in Amman. You stand at the door in a T-shirt. Mr Hamdan looks at the sky, then at your arms.
+R: الجَوُّ بارِدٌ اليَوْم. = It's cold today.
+^T: نَعَم، أَنا بَرْدان! = Yes, I'm cold!
+R: أَيْنَ مِعْطَفُك؟ = Where's your coat?
+T: لَيْسَ عِنْدي مِعْطَف. = I haven't got a coat.
+R: لَيْسَ عِنْدَكَ مِعْطَف؟ في الشِّتاء؟ = You haven't got a coat? In winter?
+T: في الصّورَةِ كانَتِ الشَّمْسُ ساطِعَة! = In the picture the sun was shining!
+R: خُذْ هٰذا الوِشاح. = Take this scarf.
+^T: شُكْراً! هُوَ دافِئٌ جِدّاً. = Thank you! It's very warm.
+R: وَاشْتَرِ مِعْطَفاً. الثَّلْجُ يَأْتي غَداً. = And buy a coat. Snow's coming tomorrow.
+T: ثَلْج؟ في عَمّان؟ = Snow? In Amman?
+? Why is Alex cold? = There's no coat / The window's open / The heating is broken
+? What is coming tomorrow? = Snow / Rain / Sunshine
++ الجَوُّ بارِد. = It's cold. | “The weather is cold”. Hot is “حارّ”.
++ أَنا بَرْدان. = I'm cold. | A woman says “بَرْدانَة”. The weather is “بارِد”, a person is “بَرْدان”.
++ لَيْسَ عِنْدي مِعْطَف. = I haven't got a coat. | “لَيْسَ عِنْدي”: with me there is not.
++ خُذْ هٰذا. = Take this. | To a woman: “خُذي”.
++ غَداً = tomorrow | Yesterday is “أَمْسِ”, today is “اليَوْمَ”.
+! Not having | “عِنْدي” is I have. Put “لَيْسَ” in front and you haven't: “لَيْسَ عِنْدي وَقْت”, I have no time. You'll need that one.
+g {الجَوُّ|أَنا|هُوَ} حارٌّ اليَوْم، ثَلاثونَ دَرَجَة. = It's hot today, thirty degrees. | “الجَوّ” is the weather.
+g {لَيْسَ|لا|بِدونِ} عِنْدي مِعْطَف. = I haven't got a coat. | “عِنْدي” isn't a verb, so it takes “لَيْسَ”.
+g الثَّلْجُ يَأْتي {غَداً|أَمْسِ|الآن}. = Snow's coming tomorrow. | “غَداً” is tomorrow, “أَمْسِ” is yesterday.
+s Say that it's cold today. = الجَوُّ بارِدٌ اليَوْم / اليَوْمَ الجَوُّ بارِد / الجَوُّ بارِد
+s Say you haven't got an umbrella (مِظَلَّة). = لَيْسَ عِنْدي مِظَلَّة / لَيْسَتْ عِنْدي مِظَلَّة / أَنا لَيْسَ عِنْدي مِظَلَّة
+R: كَيْفَ الجَوُّ في الخارِج؟ = What's the weather like outside?
+> (Very cold) الجَوُّ بارِدٌ جِدّاً. = It's very cold. ~ He already has a second scarf in his hand. / أَنا بارِدٌ جِدّاً. ~ That says you're a cold person. For feeling cold: “بَرْدان”. / الجَوُّ بَرْدانٌ جِدّاً. ~ That's the word for a person who's freezing.
+R: هَلْ عِنْدَكَ مِعْطَف؟ = Have you got a coat?
+> (No) لا، لَيْسَ عِنْدي مِعْطَف. = No, I haven't got a coat. ~ Honest, and he sighs deeply. / لا، أَنا لَيْسَ مِعْطَف. ~ That says you're not a coat. / لا، لا مِعْطَفُك. ~ No, not your coat.
+R: خُذْ مِعْطَفي القَديم. = Take my old coat.
+> (Thank him, it's warm) شُكْراً! هُوَ دافِئٌ جِدّاً. = Thank you! It's very warm. ~ “دافِئ” is the good kind of warm. / شُكْراً! هُوَ حارٌّ جِدّاً. ~ That's hot like an oven. / شُكْراً! هُوَ لَذيذٌ جِدّاً. ~ Delicious. The moths thought so too.
+R: وَغَداً يَأْتي الثَّلْج. = And tomorrow snow's coming.
+> (Say you like snow) أُحِبُّ الثَّلْج! أَنا مِنْ كَنَدا. = I like snow! I'm from Canada. ~ He laughs for the first time this week. / أُريدُ الثَّلْجَ مِنْ فَضْلِك. ~ That orders snow. / لا يوجَدُ كَنَدا. ~ There is no Canada. Bold.
+R: إِذَنْ أَنْتَ تَعْرِفُ الشِّتاء! = Then you know winter!
+t You are Mr Hamdan, 80, standing at the front door on a freezing morning in Amman. The learner has no coat. | Say what the weather's like / Say you're cold / Say what you haven't got / Accept something and thank him
+
+# a1-12 | في التّاكْسي | Give an address and small talk | camino
+can Tell a driver where to go, say stop and chat a little
+scene A yellow taxi, a dashboard full of prayer beads and photos, and a driver who's delighted that you speak like the evening news.
+X(السّائِق): إِلى أَيْن؟ = Where to?
+^T: إِلى جَبَلِ اللُّوَيْبِدَة، مِنْ فَضْلِك. = To Jabal al-Lweibdeh, please.
+X(السّائِق): ما شاءَ الله! تَتَكَلَّمُ الفُصْحى! = Wow! You speak formal Arabic!
+T: نَعَم، هٰذا قانونُ البَيْت. = Yes, it's the rule of the house.
+X(السّائِق): أَنْتَ تَتَكَلَّمُ مِثْلَ نَشْرَةِ الأَخْبار! = You talk like the news!
+T: شُكْراً… رُبَّما؟ = Thank you… maybe?
+X(السّائِق): هَلْ أَنْتَ طالِب؟ = Are you a student?
+^T: لا، أَنا أَعْمَلُ في إِذاعَة. = No, I work at a radio station.
+X(السّائِق): إِلى اليَمينِ أَمْ إِلى اليَسار؟ = Right or left?
+T: إِلى اليَسار، ثُمَّ إِلى الأَمام. = Left, then straight on.
+T: هُنا! قِفْ هُنا مِنْ فَضْلِك. = Here! Stop here, please.
+? What surprises the driver? = Alex speaks formal Arabic / Alex pays with a card / Alex has no luggage
+? Where does Alex work? = At a radio station / At a school / At a hospital
++ إِلى أَيْن؟ = Where to? | “إِلى” is to. The first thing every driver asks.
++ إِلى اليَسار = to the left | Straight on: “إِلى الأَمام”.
++ أَعْمَلُ في إِذاعَة. = I work at a radio station. | “أَعْمَلُ في” plus the place.
++ قِفْ هُنا مِنْ فَضْلِك. = Stop here, please. | Say it ten metres early.
++ رُبَّما = maybe | For when you didn't quite understand and don't want to say so.
+! You'll be noticed | On the street people speak their own Arabic, so formal Arabic makes them smile. They'll understand every word and usually answer with care. Think of it as arriving in a very good suit.
+g {إِلى|مِنْ|في} المَطارِ مِنْ فَضْلِك. = To the airport, please. | “إِلى” is to, “مِنْ” is from.
+g أَنا {أَعْمَلُ|تَعْمَلُ|يَعْمَلُ} في مَطْعَم. = I work in a restaurant. | “أَـ”: I.
+g إِلى اليَمين، {ثُمَّ|أَمْ|مِثْلَ} إِلى الأَمام. = Right, then straight on. | “ثُمَّ” is then, “أَمْ” is or.
+s Tell the driver to go to the airport. = إِلى المَطار، مِنْ فَضْلِك / إِلى المَطارِ مِنْ فَضْلِك / أُريدُ أَنْ أَذْهَبَ إِلى المَطار / المَطارَ مِنْ فَضْلِك
+s Tell the driver to stop here. = قِفْ هُنا مِنْ فَضْلِك / قِفْ هُنا، مِنْ فَضْلِك / هُنا مِنْ فَضْلِك / تَوَقَّفْ هُنا مِنْ فَضْلِك
+X(السّائِق): أَهْلاً! إِلى أَيْن؟ = Hello! Where to?
+> (To the market) إِلى السّوق، مِنْ فَضْلِك. = To the market, please. ~ Clear. He's already moving. / مِنَ السّوق، مِنْ فَضْلِك. ~ That's from the market. / السّوقُ أَنا. ~ That says you are the market.
+X(السّائِق): إِلى اليَمينِ أَمْ إِلى اليَسار؟ = Right or left?
+> (Right, then straight on) إِلى اليَمين، ثُمَّ إِلى الأَمام. = Right, then straight on. ~ “ثُمَّ” puts the steps in order. / إِلى اليَمين، أَمْ إِلى الأَمام. ~ That asks him: right, or straight on? / نَعَم. ~ Yes to right or left. He's a patient man.
+X(السّائِق): وَماذا تَعْمَل؟ = And what do you do?
+> (You work at a radio station) أَعْمَلُ في إِذاعَة. = I work at a radio station. ~ He turns down the radio out of respect. / أَنا إِذاعَة. ~ That says you are a radio station. / أُحِبُّ في إِذاعَة. ~ “I like at a station”. You need “أَعْمَلُ”.
+X(السّائِق): هٰذا هُوَ السّوق. = This is the market.
+> (Stop here) قِفْ هُنا مِنْ فَضْلِك. شُكْراً! = Stop here, please. Thank you! ~ Perfect landing. / قِفْ إِلى هُنا أَمام. ~ Too many directions at once. “قِفْ هُنا”. / خُذْ هُنا. ~ That's “take here”.
+X(السّائِق): مَعَ السَّلامَة يا صَديقي! = Goodbye, my friend!
+t You are a chatty taxi driver in Amman, delighted by a passenger who speaks formal Arabic. | Say where you're going / Give two directions / Say what you do / Ask him to stop
+
+# a1-cp | عَلى طاوِلَةِ سَلْمى | First Friday dinner at the long table | olla
+can introduce yourself to a stranger / say what you like and need / make a simple plan
+scene Friday evening. Salma has cooked mansaf, a mountain of rice and lamb. Everybody is there, and beside you sits a guest you don't know: Mrs Huda from the bookshop.
+C: تَفَضَّلوا! الطَّعامُ جاهِز. = Come on, everyone! The food's ready.
+Y(هُدى): مَرْحَباً. أَنا هُدى. مَنْ أَنْت؟ = Hello. I'm Huda. Who are you?
+T: أَنا أَلِيكْس. أَسْكُنُ هُنا، فَوْق. = I'm Alex. I live here, upstairs.
+Y(هُدى): وَمِنْ أَيْنَ أَنْت؟ = And where are you from?
+T: مِنْ كَنَدا. وَأَعْمَلُ في الإِذاعَة. = From Canada. And I work at the station.
+M: أَلِيكْس! هَلْ تُريدُ مَزيداً مِنَ الأَرُزّ؟ = Alex! Would you like more rice?
+T: نَعَم، مِنْ فَضْلِك. هٰذا لَذيذٌ جِدّاً! = Yes, please. It's delicious!
+R: وَغَداً؟ ماذا تَفْعَلُ غَداً؟ = And tomorrow? What are you doing tomorrow?
+T: غَداً أَذْهَبُ إِلى السّوق. = Tomorrow I'm going to the market.
+Y(هُدى): أَنا أَيْضاً! نَذْهَبُ مَعاً في العاشِرَة؟ = Me too! Shall we go together at ten?
+? Who is Huda? = A guest from the bookshop / Salma's daughter / A new tenant
+? What does Alex want more of? = Rice / Bread / Coffee
+? What's the plan for tomorrow? = The market at ten / The bookshop at noon / A concert at eight
+Y(هُدى): مَساءَ الخَيْر. أَنا هُدى. = Good evening. I'm Huda.
+> (Greet her and introduce yourself) مَساءَ النّور. أَنا أَلِيكْس. تَشَرَّفْنا. = Good evening. I'm Alex. Pleased to meet you. ~ Three small pieces, and she already likes you. / صَباحَ الخَيْر. أَنا أَلِيكْس. ~ That's the morning greeting. The stars are out. / مَساءَ النّور. هِيَ أَلِيكْس. ~ That says “she is Alex”.
+Y(هُدى): هَلْ تَسْكُنُ في عَمّان؟ = Do you live in Amman?
+> (Yes, upstairs in this house) نَعَم، أَسْكُنُ هُنا في هٰذا البَيْت. = Yes, I live here in this house. ~ “هٰذا البَيْت”: this house. / نَعَم، أَسْكُنُ مِنْ هٰذا البَيْت. ~ “مِنْ” is from. You live “في”. / نَعَم، يَسْكُنُ هُنا. ~ That's “he lives here”.
+C: مَزيدٌ مِنَ الطَّعامِ يا أَلِيكْس؟ = More food, Alex?
+> (You're full: no, but it's delicious) لا، شُكْراً. الطَّعامُ لَذيذٌ جِدّاً. = No, thank you. The food's delicious. ~ A no wrapped in a compliment. She gives you more anyway. / لا، لا أُحِبُّ الطَّعام. ~ That says you don't like the food. Silence at the table. / لا يوجَدُ طَعام. ~ “There is no food”. There's a mountain of it.
+M: هَلْ تُحِبُّ المَنْسَف؟ = Do you like mansaf?
+> (Yes, a lot) نَعَم، أُحِبُّهُ كَثيراً. = Yes, I like it a lot. ~ “ـهُ” is it. Neat. / نَعَم، أُريدُهُ كَثيراً. ~ That's “I want it a lot”. You're about to get it. / نَعَم، تُحِبُّهُ كَثيراً. ~ That says he likes it. True, but he asked you.
+Y(هُدى): غَداً أَذْهَبُ إِلى السّوق. هَلْ تَأْتي مَعي؟ = I'm going to the market tomorrow. Are you coming with me?
+> (Good idea, ask when) فِكْرَةٌ جَيِّدَة! مَتى؟ = Good idea! When? ~ Exactly. / فِكْرَةٌ جَيِّدَة! أَمْسِ؟ ~ “Yesterday?” That bus has left. / فِكْرَةٌ جَيِّد! أَيْن؟ ~ She just said where. And an idea is “جَيِّدَة”.
+Y(هُدى): في العاشِرَةِ صَباحاً. = At ten in the morning.
+t You are Huda, 45, who runs the bookshop on the corner in Amman. You're a guest at Salma's Friday dinner, sitting next to a new face. Be curious and friendly. | Introduce yourself / Say where you live and what you do / Say what you like about the food / Make a plan for tomorrow
