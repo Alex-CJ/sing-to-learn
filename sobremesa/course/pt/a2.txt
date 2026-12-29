@@ -1,0 +1,509 @@
+% A2 | Settling in | Instalar-se | The city stops being new. You can talk about yesterday, sort out problems, ask favours and turn people down without hurting them.
+
+# a2-01 | O que fizeste no fim de semana? | Tell someone about your weekend | paleta
+can Talk about what you did and ask someone the same
+scene Monday morning at Tiago's counter. He was closed on Sunday and has questions. He always has questions.
+M: Então, o que fizeste no fim de semana? = So, what did you do at the weekend?
+^T: No sábado fui ver os golfinhos. = On Saturday I went to see the dolphins.
+M: E viste algum? = And did you see any?
+T: Vi um. Ou uma onda. = I saw one. Or a wave.
+M: E no domingo? = And on Sunday?
+T: Dormi até às onze. Depois almocei com a Leonor. = I slept till eleven. Then I had lunch with Leonor.
+M: Comeram onde? = Where did you eat?
+^T: Fomos a Alfama. Comi demais. = We went to Alfama. I ate too much.
+M: Num restaurante? No meu dia de folga? = In a restaurant? On my day off?
+T: Estava… mais ou menos. = It was… so-so.
+M: Boa resposta. = Good answer.
+T: E tu, o que fizeste? = And you, what did you do?
+M: Fui à terra ver a minha avó. = I went back home to see my grandmother.
+? What did Alex do on Saturday? = Went to see dolphins / Slept until eleven / Worked
+? Why does Tiago look hurt? = Alex ate in another restaurant / Alex didn't call / Alex forgot to pay
++ O que fizeste? = What did you do? | "Fizeste" is the past of "fazer", for a friend.
++ Fui ver os golfinhos. = I went to see the dolphins. | "Fui" is both "I went" and "I was". The rest of the sentence tells you.
++ Comi demais. = I ate too much. | "Demais": too much, of anything.
++ Dia de folga. = Day off. | The day you don't work. "Feriado" is a public holiday.
++ Fui à terra. = I went back to my home town. | "A terra" is the village you're from, even if you were born in Lisbon.
+! One past does the job | For finished things Portuguese uses one simple form: "comi", "dormi", "fui". No "have" needed. -AR verbs end in -ei for "I" (almocei), -ER and -IR verbs in -i (comi, dormi).
+g Ontem {comi|como|comia} peixe. = Yesterday I ate fish. | Finished, yesterday: comi.
+g No domingo {fomos|vamos|somos} à praia. = On Sunday we went to the beach. | The past of "ir" for us: fomos.
+g O que {fizeste|fazes|fez} ontem? = What did you do yesterday? | For "tu" in the past: fizeste.
+s Say you went to the cinema on Saturday. = No sábado fui ao cinema / Fui ao cinema no sábado / Sábado fui ao cinema
+s Ask a friend what they did yesterday. = O que fizeste ontem / O que é que fizeste ontem / Que fizeste ontem / Ontem, o que fizeste
+V: Olá! Que tal o fim de semana? = Hi! How was the weekend?
+> (Good. You went to the beach) Bom! Fui à praia. = Good! I went to the beach. ~ Short and sunny. / Bom! Vou à praia. ~ "Vou" is now or tomorrow. Last weekend: "fui". / Bom! Fui na praia. ~ In Portugal you go "à praia".
+V: Com quem? = Who with?
+> (With Leonor. You swam) Com a Leonor. Nadámos muito. = With Leonor. We swam a lot. ~ The accent in "nadámos" is how Portugal marks the past. / Com a Leonor. Nadar muito. ~ Who swam? "Nadámos." / Com a Leonor. Nadei-nos. ~ "Nadámos": we swam.
+V: Em maio? A água estava gelada! = In May? The water was freezing!
+> (Yes. She screamed) Estava! Ela gritou. = It was! She screamed. ~ "Estava" for how it was, "gritou" for what happened. / Estava! Ela gritei. ~ "Gritei" is you. She "gritou". / Está! Ela grita. ~ That's happening now. Is she all right?
+V: E depois? = And then?
+> (Then you ate fish) Depois comemos peixe. = Then we ate fish. ~ The perfect weekend, in three words. / Depois comeu peixe. ~ That's he or she. We: "comemos". / Depois como peixe. ~ That's now. "Comemos peixe."
+V: Para a próxima levas-me contigo. = Next time you're taking me with you.
+t You are Inês, 29, on a Monday morning in Lisbon. You spent the weekend counting dolphins and you want to hear about something else. Ask the learner what they did, with whom, where, and what it was like. Use "tu". | Say two things you did / Say what it was like / Ask Inês about her weekend
+
+# a2-02 | Dói-me a garganta | Describe symptoms at the pharmacy | limon
+can Say what hurts, since when, and understand simple advice
+scene After swimming in May. The pharmacist on the square looks at you over her glasses before you've opened your mouth.
+Y(Farmacêutica): Boa tarde. Diga. = Good afternoon. Go ahead.
+^T: Dói-me a garganta. = My throat hurts.
+Y(Farmacêutica): Desde quando? = Since when?
+T: Desde ontem. E tenho tosse. = Since yesterday. And I have a cough.
+Y(Farmacêutica): Tem febre? = Do you have a temperature?
+^T: Acho que não. Mas dói-me a cabeça. = I don't think so. But my head hurts.
+Y(Farmacêutica): É alérgico a alguma coisa? = Are you allergic to anything?
+T: Não, que eu saiba. = Not that I know of.
+Y(Farmacêutica): Tome isto três vezes por dia, depois de comer. = Take this three times a day, after food.
+T: Durante quantos dias? = For how many days?
+Y(Farmacêutica): Cinco. E chá com mel e limão. = Five. And tea with honey and lemon.
+T: E posso nadar? = And can I swim?
+Y(Farmacêutica): Em agosto. As melhoras! = In August. Get well soon!
+? How long has Alex been ill? = Since yesterday / For a week / Since this morning
+? When should Alex take the medicine? = After eating / Before going to bed / Only in the morning
++ Dói-me a garganta. = My throat hurts. | "The throat hurts me." For several things: "doem-me as costas".
++ Tenho tosse. = I have a cough. | Also "tenho febre" (a temperature) and "tenho dores" (pain).
++ Acho que não. = I don't think so. | And "acho que sim": I think so.
++ Três vezes por dia. = Three times a day. | "Vez" is a time, "vezes" times.
++ As melhoras! = Get well soon! | Everyone says it to anyone with so much as a cold.
+! It hurts me | You don't say "my throat hurts". You say "to me hurts THE throat": "dói-me a garganta". It's obvious whose it is. With "não" the "me" jumps ahead: "não me dói nada".
+g {Dói-me|Doem-me|Dói-se} a cabeça. = My head hurts. | One head: dói-me.
+g {Doem-me|Dói-me|Doer-me} os pés. = My feet hurt. | Several feet: doem-me.
+g Estou doente {desde|para|durante} segunda-feira. = I've been ill since Monday. | A starting point: desde.
+s Say your stomach hurts and you have a temperature. = Dói-me a barriga e tenho febre / Dói-me o estômago e tenho febre / Tenho febre e dói-me a barriga / Tenho febre e dói-me o estômago
+s Ask how many times a day. = Quantas vezes por dia / Quantas vezes ao dia
+C: Alex, que cara é essa? = Alex, what's that face?
+> (Your head hurts) Dói-me a cabeça. = My head hurts. ~ "A cabeça", not "minha". She's already up. / Dói a minha cabeça. ~ She understands. A Portuguese person says "dói-me a cabeça". / Sou cabeça. ~ That says "I am head".
+C: Tem febre? = Do you have a temperature?
+> (You think so) Acho que sim. = I think so. ~ Two hands land on your forehead. / Acho sim. ~ "Acho QUE sim." / Sou febre. ~ You HAVE a fever: "tenho febre".
+C: Desde quando? = Since when?
+> (Since last night) Desde ontem à noite. = Since last night. ~ "Ontem à noite", clear as day. / Para ontem à noite. ~ A starting point is "desde". / Durante ontem. ~ "Desde ontem."
+C: Então nada de trabalho. Quer canja? = Then no work. Would you like chicken broth?
+> (Yes please, that's very kind) Quero, sim. É muito simpática. = Yes, please. You're very kind. ~ Said to her, about her: no "you" needed. / Quero, sim. És muito simpática. ~ "És" is "tu". She isn't there yet. / Quero, sim. Está muito simpática. ~ "Está" sounds like it's only today.
+C: Já para a cama. As melhoras! = Off to bed. Get well soon!
+t You are a calm pharmacist in Lisbon. The learner comes in with a cold. Ask what hurts, since when, about fever and allergies, then recommend something simple and say how often to take it. Use polite third-person forms. | Say what hurts / Say since when / Ask how to take the medicine
+
+# a2-03 | Podes fazer-me um favor? | Ask for favours politely | llave
+can Ask for help with different degrees of politeness and react to a yes or no
+scene Your cousin arrives at six in the morning. You have no car, a small bed and a very large favour to ask. You start with Tiago.
+T: Tiago, podes fazer-me um favor? = Tiago, can you do me a favour?
+M: Depende. É grande? = Depends. Is it big?
+^T: Podias emprestar-me a carrinha amanhã? = Could you lend me the van tomorrow?
+M: A minha carrinha? Porquê? = My van? Why?
+T: Tenho de ir ao aeroporto às seis. = I have to go to the airport at six.
+M: Da manhã?! = In the morning?!
+T: Eu sei. Se não puderes, não há problema. = I know. If you can't, it's no problem.
+M: Posso, mas a marcha-atrás não entra. = I can, but it won't go into reverse.
+T: Não entra? = It won't?
+M: Só para a frente. Como a vida. = Only forwards. Like life.
+^T: Obrigado. Fico a dever-te uma. = Thanks. I owe you one.
+M: Ficas. E enche o depósito! = You do. And fill the tank!
+? What does Alex want to borrow? = Tiago's van / Money / A bed
+? What's the problem with the van? = It can't reverse / It has no petrol / It's in the garage
++ Podes fazer-me um favor? = Can you do me a favour? | The opener. Then pause and wait for "diz".
++ Podias emprestar-me…? = Could you lend me …? | "Podias" is softer than "podes". To older people: "podia".
++ Tenho de ir. = I have to go. | "Ter de" and a verb: have to. You'll also hear "tenho que".
++ Não há problema. = No problem. | Leaves the other person free to say no.
++ Fico a dever-te uma. = I owe you one. | Say it and mean it.
+! Three steps of polite | "Podes…?" to a friend for small things. "Podias…?" for bigger things. "Importa-se de…?" to a stranger: "importa-se de abrir a janela?", would you mind opening the window?
+g {Podias|Podes-te|Poder} ajudar-me? = Could you help me? | Softer, to a friend: podias.
+g Tenho {de|a|por} trabalhar. = I have to work. | Ter de + verb.
+g Podes {emprestar-me|me emprestar|emprestas-me} dez euros? = Can you lend me ten euros? | After "podes", the plain verb, with "me" hooked on.
+s Ask a friend if they could help you tomorrow. = Podias ajudar-me amanhã / Podes ajudar-me amanhã / Amanhã podias ajudar-me / Amanhã podes ajudar-me
+s Tell them it's no problem if they can't. = Se não puderes, não há problema / Se não puderes, não faz mal / Não há problema se não puderes
+I: Olá, vizinho! Que se passa? = Hi, neighbour! What's up?
+> (Can she do you a favour?) Podes fazer-me um favor? = Can you do me a favour? ~ She puts her guitar down. You have her attention. / Podes fazer-me uma favor? ~ "Favor" is masculine: um favor. / Faz-me um favor! ~ That can sound annoyed. "Podes…?" is safer.
+I: Diz lá. = Go on.
+> (Could she lend you a pillow?) Podias emprestar-me uma almofada? = Could you lend me a pillow? ~ "Emprestar" is when she gives and you take. / Podias pedir-me uma almofada? ~ That asks her to ask you for one. / Podias emprestar-te uma almofada? ~ To you: "emprestar-me".
+I: Uma almofada? Para quê? = A pillow? What for?
+> (Your cousin is coming tomorrow) O meu primo chega amanhã. = My cousin arrives tomorrow. ~ A reason, and it's a good one. / O meu primo chegou amanhã. ~ Yesterday "chegou". Tomorrow "chega". / Tenho primo amanhã. ~ Say what he does: "chega".
+I: Claro. Só tenho uma cor-de-rosa. = Of course. I only have a pink one.
+> (Perfect. You owe her one) Perfeito. Fico a dever-te uma. = Perfect. I owe you one. ~ She'll collect. Possibly in front of an audience. / Perfeito. Ficas a dever-me uma. ~ That says SHE owes YOU. / Perfeito. Devo-te uma almofada. ~ That's true too, and she wants it back.
+I: Aceito em pastéis de nata. = I accept custard tarts.
+t You are Leonor, 22, a hairdresser and fado singer in the same house in Lisbon. The learner needs a favour. Ask what for, make a small condition, then say yes. Use "tu". | Open with a polite request / Explain why you need it / Thank her and offer something back
+
+# a2-04 | Perdi o telemóvel | Report something you lost | celular
+can Say what you lost, describe it and retrace your steps
+scene Tram 28, the end of the line. You got off, the tram turned the corner, and then you felt your pocket. At the lost property office a man is eating an orange.
+^T: Boa tarde. Perdi o meu telemóvel. = Good afternoon. I've lost my mobile phone.
+X(Funcionário): Onde? = Where?
+T: No elétrico, acho eu. No 28. = On the tram, I think. The 28.
+X(Funcionário): No 28 perdem-se muitas coisas. A que horas? = Lots of things get lost on the 28. What time?
+T: Há uma hora, mais ou menos. = About an hour ago.
+X(Funcionário): Como é o telemóvel? = What does the phone look like?
+^T: É preto, com uma capa azul. = It's black, with a blue cover.
+X(Funcionário): Tem alguma coisa especial? = Is there anything special about it?
+T: Tem um azulejo desenhado na capa. = It has a tile drawn on the cover.
+X(Funcionário): Um azulejo… Este? = A tile… This one?
+T: Esse mesmo! Onde é que estava? = That's the one! Where was it?
+X(Funcionário): Debaixo do banco. Um senhor alto entregou-o. = Under the seat. A tall gentleman handed it in.
+T: Com as costas muito direitas? = With a very straight back?
+? Where was the phone? = Under a seat on the tram / At the viewpoint / In Alex's bag
+? Who probably handed it in? = Senhor Joaquim / The driver / Inês
++ Perdi o meu telemóvel. = I've lost my phone. | One past tense, for "I lost" and "I've lost".
++ Há uma hora. = An hour ago. | "Há" and a time looks back: "há dois dias", two days ago.
++ É preto, com uma capa azul. = It's black, with a blue cover. | Colour first, then what makes it yours.
++ Esse mesmo! = That's the one! | "Mesmo" underlines whatever it follows.
++ Debaixo do banco. = Under the seat. | "Banco" is a bench, a seat and a bank.
+! Este, esse, aquele | "Este" is near me, "esse" near you, "aquele" far from both of us. The man holds the phone out: "este?". You point at his hand: "esse!".
+g Cheguei {há|a|desde} três meses. = I arrived three months ago. | Looking back in time: há.
+g {Perdi|Perco|Perdeu} as chaves no metro. = I lost my keys on the metro. | "I", finished: perdi.
+g É uma mala {vermelha|vermelho|vermelhas}. = It's a red suitcase. | "Mala" is feminine: vermelha.
+s Say you lost your keys two hours ago. = Perdi as chaves há duas horas / Perdi as minhas chaves há duas horas / Há duas horas perdi as chaves
+s Say your bag is black and small. = A minha mala é preta e pequena / A minha mala é pequena e preta / É preta e pequena / O meu saco é preto e pequeno
+Y(Empregada): Boa tarde. Posso ajudar? = Good afternoon. Can I help?
+> (You lost your umbrella here) Perdi o meu guarda-chuva aqui. = I lost my umbrella here. ~ Clear and simple. / Perco o meu guarda-chuva aqui. ~ That says you lose it here regularly. / Perdeu o meu guarda-chuva. ~ That says SHE lost it.
+Y(Empregada): Quando esteve cá? = When were you here?
+> (Yesterday, at about four) Ontem, por volta das quatro. = Yesterday, at about four. ~ "Por volta de": round about. / Amanhã, às quatro. ~ "Amanhã" is tomorrow. / Há ontem, às quatro. ~ Just "ontem". "Há" goes with an amount of time.
+Y(Empregada): Como é o guarda-chuva? = What does the umbrella look like?
+> (Green, with a wooden handle) É verde, com um cabo de madeira. = It's green, with a wooden handle. ~ With that she can find it. / Está verde, com um cabo. ~ "Está verde" says it isn't ripe yet. / É grande e molha. ~ Colour helps more.
+Y(Empregada): Verde… É este? = Green… Is it this one?
+> (That's the one!) É esse mesmo! Obrigado! = That's the one! Thank you! ~ "Esse", because it's in her hand. / É aquele mesmo! ~ "Aquele" is far away. It's right in front of you: "esse". / É o mesmo guarda. ~ That says "it's the same guard".
+Y(Empregada): De nada. Ficou aqui a dormir. = You're welcome. It slept here.
+t You are a patient clerk at a lost property office in Lisbon. The learner has lost something. Ask what, where, when and what it looks like, then find something that's nearly right before finding the right one. Use polite third-person forms. | Say what you lost and where / Say when / Describe it
+
+# a2-05 | É muito simpático, mas… | Turn down an invitation gracefully | pastel
+can Say no kindly, give a reason and offer something else
+scene Alberto, the cousin from Coimbra, has your number. He has invited you to his choir, his birthday and his cousin's wedding. Today it's a six-hour lunch.
+X(Alberto): Alex! No domingo há cozido em minha casa! = Alex! On Sunday there's stew at my place!
+^T: É muito simpático, mas não posso. = That's very kind, but I can't.
+X(Alberto): Não pode? Porquê? = You can't? Why not?
+T: Já tenho planos com a Inês. = I already have plans with Inês.
+X(Alberto): Traga a Inês! = Bring Inês!
+T: Ela trabalha no domingo. = She's working on Sunday.
+X(Alberto): Então ela trabalha e o Alex vem. = Then she works and you come.
+T: Tenho mesmo muita pena, Senhor Alberto. = I really am sorry, Senhor Alberto.
+X(Alberto): São só seis horas de almoço… = It's only a six-hour lunch…
+^T: E se for noutro dia? Um café, talvez? = What about another day? A coffee, maybe?
+X(Alberto): Um café. Está bem. No sábado? = A coffee. All right. Saturday?
+T: No sábado, combinado. = Saturday, it's a deal.
+? What does Alberto invite Alex to? = A long lunch / A choir / A wedding
+? What do they agree on? = A coffee on Saturday / Lunch with Inês / Nothing
++ É muito simpático, mas não posso. = That's very kind, but I can't. | Thanks first, "no" second.
++ Já tenho planos. = I already have plans. | You don't have to say which.
++ Tenho muita pena. = I'm very sorry. | "Pena" is regret. "Que pena!": what a shame!
++ E se for noutro dia? = What about another day? | "Noutro" is em + outro.
++ Fica para a próxima. = Next time, then. | The classic way out, for both sides.
+! The soft no | The Portuguese rarely say a bare "não". They say "é complicado", "vou ver" or "depois digo-te". All three usually mean no. A clear, warm refusal with a reason and an alternative is kinder.
+g Gostava muito, {mas|e|ou} não posso. = I'd love to, but I can't. | "But": mas.
+g Tenho {muita pena|muito pena|muita penas}. = I'm very sorry. | "Pena" is feminine: muita.
+g E se for {noutro|no outro|em outra} dia? = What about another day? | Em + outro = noutro.
+s Turn down an invitation: kind, but you can't, you're working. = É muito simpático, mas não posso, trabalho / É muito simpático, mas não posso. Tenho de trabalhar / É muito simpático, mas não posso, tenho de trabalhar / Obrigado, mas não posso. Tenho de trabalhar
+s Suggest another day. = E se for noutro dia / Pode ser noutro dia / E noutro dia / Que tal noutro dia
+I: Alex! Hoje canto em Alfama. À meia-noite! Vens? = Alex! I'm singing in Alfama tonight. At midnight! Are you coming?
+> (You'd love to, but you can't) Gostava muito, mas não posso. = I'd love to, but I can't. ~ The "gostava" does the comforting. / Não. ~ She looks as if you'd stepped on her guitar. / Gostava muito, mas não pode. ~ "Pode" is he or she. You: "não posso".
+I: Oh! Porquê? = Oh! Why?
+> (You get up at five tomorrow) Amanhã levanto-me às cinco. = I'm getting up at five tomorrow. ~ A reason nobody argues with. Except Inês. / Amanhã me levanto às cinco. ~ In Portugal: "amanhã levanto-me". / Ontem levantei-me às cinco. ~ That was yesterday. It won't save you tonight.
+I: É só uma horinha… = Just one little hour…
+> (You're really sorry) Tenho mesmo muita pena. = I'm really sorry. ~ Warm and closed. / Tenho uma pena. ~ "Uma pena" is also a feather. / Sou muita pena. ~ "Tenho muita pena."
+I: Está bem… = OK…
+> (When do you sing again?) Quando é que cantas outra vez? = When are you singing again? ~ Now it's a "no" with a door in it. / Quando cantaste? ~ That asks about the past. / Quanto cantas? ~ "Quanto" is how much. "Quando" is when.
+I: Na sexta! E aí não há desculpas! = On Friday! And then no excuses!
+t You are Alberto, 60, Dona Amélia's cousin from Coimbra. You love company and don't take the first no. Invite the learner to a long family lunch, insist twice with charm, then accept an alternative. Use "o Alex" and third-person verbs. | Refuse kindly / Give a reason / Suggest something else
+
+# a2-06 | Quando eu era pequena | Ask an older person about the past | azulejo
+can Understand and describe how things used to be
+scene Sunday, late. Dona Amélia is washing the big blue wall in the courtyard with a soft cloth, tile by tile. She stops at the gap in the middle.
+^T: Quem pintou esta parede? = Who painted this wall?
+C: O meu pai, em 1958. Eu era pequena. = My father, in 1958. I was little.
+T: E a senhora ajudava? = And did you help?
+C: Lavava os pincéis. A minha irmã misturava os azuis. = I washed the brushes. My sister mixed the blues.
+^T: Como era a rua nessa altura? = What was the street like back then?
+C: Havia crianças por todo o lado. E ninguém fechava a porta. = There were children everywhere. And nobody locked their door.
+T: E esta menina na varanda? = And this girl on the balcony?
+C: É a Graça. Estava sempre à janela. = That's Graça. She was always at the window.
+T: O que havia aqui, no meio? = What was here, in the middle?
+C: Um azulejo que desapareceu. Há muitos anos. = A tile that disappeared. Many years ago.
+T: Quem o levou? = Who took it?
+C: Ah, se eu soubesse… Passe-me o balde. = Ah, if only I knew… Pass me the bucket.
+? What did Dona Amélia do as a child? = She washed the brushes / She painted the tiles / She sold milk
+? What do we learn about the missing tile? = Nobody knows who took it / It broke in 1958 / Her father sold it
++ Quando eu era pequena… = When I was little… | A man says "pequeno".
++ Como era a rua nessa altura? = What was the street like back then? | "Nessa altura": at that time.
++ Havia crianças por todo o lado. = There were children everywhere. | "Havia" is the past of "há".
++ Ninguém fechava a porta. = Nobody locked their door. | "Used to": the ending -ava.
++ Estava sempre à janela. = She was always at the window. | How things were, day after day.
+! The film and the photo | "Pintou" is a photo: it happened, click. "Pintava" is a film: it was going on, or it used to. "O meu pai pintou a parede" (once). "O meu pai pintava à noite" (he used to).
+g Quando era criança, {morava|morei|moro} em Setúbal. = When I was a child, I lived in Setúbal. | How things were: morava.
+g Um dia o azulejo {desapareceu|desaparecia|desaparece}. = One day the tile disappeared. | It happened once: desapareceu.
+g {Havia|Houve|Há} sempre música na rua. = There was always music in the street. | "Sempre", in the past: havia.
+s Say that when you were little you played in the street. = Quando era pequeno, brincava na rua / Quando eu era pequeno, brincava na rua / Quando era pequena, brincava na rua / Quando eu era pequena, brincava na rua / Quando era criança, brincava na rua
+s Ask what Lisbon was like back then. = Como era Lisboa nessa altura / Como é que era Lisboa nessa altura / Como era Lisboa / Como era Lisboa antigamente
+R: Eu conduzi o 28 durante quarenta anos. = I drove the 28 for forty years.
+> (Ask what the tram was like back then) Como era o elétrico nessa altura? = What was the tram like back then? ~ His whole face changes. / Como foi o elétrico? ~ That sounds as if he'd just got off it. / Como está o elétrico? ~ That's today.
+R: Barulhento! Os miúdos penduravam-se atrás. = Noisy! The kids used to hang on at the back.
+> (Did you know everyone?) O senhor conhecia toda a gente? = Did you know everyone? ~ "Toda a gente": everybody. "Conhecia": used to know. / O senhor conheceu toda a gente? ~ That's meeting them, once. / O senhor sabia toda a gente? ~ People you "conhece". Facts you "sabe".
+R: Conhecia. E esperava por quem corria. = I did. And I waited for anyone who was running.
+> (And did you know Graça?) E conhecia a Graça? = And did you know Graça? ~ You asked it lightly. He put his cup down slowly. / E conhecia o Graça? ~ Graça the woman: "a Graça". / E sabia a Graça? ~ "Conhecia."
+R: … Ela apanhava o elétrico das oito. = … She used to take the eight o'clock tram.
+> (Say: every day?) Todos os dias? = Every day? ~ Two words, and he's back in 1970. / Todo dia? ~ In Portugal: "todos os dias". / Um dia? ~ That's "one day".
+R: Todos os dias. Tenho de ir. Boa noite. = Every day. I have to go. Good night.
+t You are Senhor Joaquim, 81, who drove tram 28 in Lisbon for forty years. You love describing how things were, but you change the subject whenever Graça, your landlady's sister, comes up. Speak simply. Address the learner as "o senhor" or "a senhora". | Ask what life was like back then / Ask about his work / Say something about your own childhood
+
+# a2-07 | O que me aconselha? | Choose from a menu with the waiter | bacalhau
+can Ask what's good, ask what's in it and send something back
+scene Your cousin wants "something typical". You choose a small place in Alfama with paper tablecloths. The waiter has a moustache and opinions.
+X(Empregado): Boa noite. Já escolheram? = Good evening. Have you chosen?
+^T: Ainda não. O que nos aconselha? = Not yet. What do you recommend?
+X(Empregado): O bacalhau à Brás está divinal. = The bacalhau à Brás is divine.
+T: O que leva? = What's in it?
+X(Empregado): Bacalhau, ovos, cebola e batata palha. = Cod, eggs, onion and thin fried potatoes.
+T: O meu primo não come ovos. = My cousin doesn't eat eggs.
+X(Empregado): Então o polvo. Ou só batatas, coitado. = The octopus, then. Or just potatoes, poor man.
+T: Traga um bacalhau e um polvo, por favor. = Bring one cod and one octopus, please.
+X(Empregado): E para beber? = And to drink?
+T: Meia garrafa de tinto da casa. = Half a bottle of the house red.
+X(Empregado): Aqui estão. Bom apetite! = Here they are. Enjoy!
+^T: Desculpe, pedimos polvo e isto é frango. = Excuse me, we ordered octopus and this is chicken.
+X(Empregado): É verdade! Já foi polvo. = So it is! It used to be octopus.
+? Why can't the cousin have the cod? = It has eggs in it / He doesn't like fish / It's too expensive
+? What goes wrong? = They get chicken instead of octopus / The wine is white / The bill is too high
++ O que me aconselha? = What do you recommend? | Waiters love it. It means "I trust you".
++ O que leva? = What's in it? | Literally "what does it carry?".
++ Ainda não. = Not yet. | The answer to "já escolheram?". The other one is "já".
++ Traga… = Bring … | With "por favor" it's quite polite. Also "traga-me a conta".
++ Desculpe, pedimos polvo. = Excuse me, we ordered octopus. | Say what you ordered, not what he did wrong.
+! The bread isn't a gift | In many restaurants bread, olives and cheese arrive before you've ordered. They're called "couvert" and you pay for what you eat. If you don't want them, say "não queremos o couvert, obrigado".
+g Já escolheu? {Ainda não|Já não|Não ainda}. = Have you chosen? Not yet. | "Not yet": ainda não. "Já não" is "not any more".
+g O que é que {leva|leve|levou} a sopa? = What's in the soup? | What it has in it: leva.
+g {Traga|Trazer|Trago} a conta, por favor. = Bring the bill, please. | Polite request: traga.
+s Ask the waiter what he recommends. = O que me aconselha / O que nos aconselha / O que é que me aconselha / O que aconselha / O que recomenda
+s Say you ordered fish, not meat. = Pedi peixe, não pedi carne / Desculpe, pedi peixe / Eu pedi peixe, não carne / Desculpe, pedi peixe, não carne
+Y(Empregada): Boa noite! Já escolheu? = Good evening! Have you chosen?
+> (Not yet. Ask for a recommendation) Ainda não. O que me aconselha? = Not yet. What do you recommend? ~ She pulls out her pencil. She's been waiting for this. / Já não. O que me aconselha? ~ "Já não" is "not any more". / Ainda não. O que me conselho? ~ "O que me aconselha?"
+Y(Empregada): As lulas recheadas. = The stuffed squid.
+> (What's in it?) O que levam? = What's in them? ~ Several squid, so "levam". Beautiful. / O que trazem? ~ That's "what do they bring?". / Quem são? ~ That asks who they are.
+Y(Empregada): Chouriço, arroz e tomate. = Chorizo, rice and tomato.
+> (Fine: bring the squid, please) Está bem, traga as lulas, por favor. = All right, bring the squid, please. ~ Decided. / Está bem, sou as lulas. ~ That says "I'm the squid". / Está bem, trago as lulas. ~ "Trago" is "I bring". She "traz": "traga".
+Y(Empregada): E no fim, está tudo bem? = And at the end, is everything all right?
+> (It was delicious. Ask for the bill) Estava delicioso. Traga-me a conta, por favor. = It was delicious. Could you bring me the bill? ~ She'll remember your face. / É delicioso. Traga-me o conto. ~ "Um conto" is a short story. The bill is "a conta". / Estava delicioso. Não pago. ~ She'll remember your face for another reason.
+Y(Empregada): E um cafezinho? Oferta da casa. = And a little coffee? On the house.
+t You are a proud, chatty waiter with a moustache in a small restaurant in Alfama, Lisbon. Recommend dishes, explain what's in them, take the order, and get one thing wrong. Use polite third-person forms. | Ask for a recommendation / Ask what's in a dish / Point out the mistake politely
+
+# a2-08 | Está lá? | Survive a phone call | telefono
+can Open and close a call, ask for someone and leave a message
+scene You need the tile museum to call you back about a photo job. On the phone nobody can see your hands.
+Y(Rececionista): Museu do Azulejo, bom dia. = Tile Museum, good morning.
+^T: Bom dia. Queria falar com a doutora Marta Reis. = Good morning. I'd like to speak to Dr Marta Reis.
+Y(Rececionista): Quem fala, por favor? = Who's calling, please?
+T: Fala o Alex Martin. Sou fotógrafo. = This is Alex Martin. I'm a photographer.
+Y(Rececionista): Só um momento… Ela não está. = Just a moment… She isn't in.
+^T: Posso deixar recado? = Can I leave a message?
+Y(Rececionista): Claro. Diga. = Of course. Go ahead.
+T: É sobre as fotografias de sexta-feira. = It's about Friday's photos.
+Y(Rececionista): E o seu número? = And your number?
+T: Nove um dois, três quatro cinco, seis sete oito. = Nine one two, three four five, six seven eight.
+Y(Rececionista): Ela liga-lhe à tarde. = She'll call you in the afternoon.
+T: Muito obrigado. Com licença, bom dia. = Thank you very much. Good day.
+? Why can't Alex talk to Marta Reis? = She isn't there / She's in a meeting / She doesn't want to
+? What is the call about? = Friday's photos / A missing tile / A ticket
++ Está lá? = Hello? | How the Portuguese answer the phone: "are you there?". Also "está?" and "estou?".
++ Queria falar com… = I'd like to speak to … | Works for any office.
++ Quem fala? = Who's calling? | Answer "fala o Alex" or "é o Alex".
++ Posso deixar recado? = Can I leave a message? | "Recado" is the message you leave with a person.
++ Ela liga-lhe à tarde. = She'll call you in the afternoon. | "Ligar" is to call. "Lhe" is "to you", politely.
+! Doutor, engenheiro | In offices anyone with a degree may be "doutor" or "doutora", and engineers are "engenheiro". It's a habit more than a title. When in doubt use what the receptionist uses.
+g {Queria|Quero-me|Querer} falar com o doutor Silva. = I'd like to speak to Dr Silva. | Polite wish: queria.
+g Ela {não está|não é|não fica}. Volta às três. = She isn't in. She's back at three. | Being there or not: estar.
+g Ligo-{te|ti|tu} amanhã. = I'll call you tomorrow. | "To you", for a friend: te.
+s Ask to speak to Dona Amélia. = Queria falar com a Dona Amélia / Posso falar com a Dona Amélia / Queria falar com a Dona Amélia, por favor / Bom dia, queria falar com a Dona Amélia
+s Ask if you can leave a message. = Posso deixar recado / Posso deixar um recado / Posso deixar uma mensagem
+Y(Marta): Está? Alex Martin? = Hello? Alex Martin?
+> (Yes, speaking. Who's calling?) Sou eu. Quem fala? = Speaking. Who's calling? ~ Two tiny sentences, completely Portuguese. / Eu sou. Quem és? ~ "És" is too familiar for a call like this. / Está. Quem está? ~ That's "who's there?".
+Y(Marta): Marta Reis, do Museu do Azulejo. Ligou-me? = Marta Reis, from the Tile Museum. You called me?
+> (Yes, about Friday's photos) Liguei, sim. É sobre as fotografias de sexta. = Yes, I did. It's about Friday's photos. ~ Straight to it. / Ligou, sim. ~ "Ligou" is he or she. You: "liguei". / Liguei, sim. É em cima das fotografias. ~ "About": "sobre". "Em cima de" is on top of.
+Y(Marta): Estou a ouvi-lo mal… Pode repetir? = I can't hear you well… Could you repeat?
+> (Say it again: the photos. What time on Friday?) As fotografias. A que horas, na sexta? = The photos. What time on Friday? ~ On a bad line, short wins. / Repetir! ~ That's only the verb. / As fotografias. Que horas são? ~ That asks the time now.
+Y(Marta): Às dez. E traga o seu escadote! = At ten. And bring your stepladder!
+> (Repeat it back, and close) Sexta às dez, com escadote. Até sexta! = Friday at ten, with a stepladder. See you Friday! ~ Repeating it back saves a second call. / Sexta às dois, com escadote. ~ "Dez" is ten, "duas" is two. / Sexta. Adeus para sempre! ~ Dramatic, for a stepladder.
+Y(Marta): Até sexta! = See you Friday!
+t You are the receptionist at a museum in Lisbon. The line is bad and the person the learner wants isn't in. Ask who's calling, offer to take a message, ask for the number and repeat it back with one mistake. Use polite third-person forms. | Ask for the person / Leave a message / Give a number and correct the mistake
+
+# a2-09 | A internet não funciona | Complain and get it fixed | foco
+can Explain a problem that keeps coming back and insist without shouting
+scene Third week without internet. You've been on hold with music for thirty-one minutes. It's fado.
+X(Operador): Bom dia, em que posso ajudar? = Good morning, how can I help?
+^T: Bom dia. A internet não funciona desde segunda-feira. = Good morning. The internet hasn't been working since Monday.
+X(Operador): Já desligou e ligou o router? = Have you turned the router off and on?
+T: Já. Quatro vezes. = Yes. Four times.
+X(Operador): E as luzes estão verdes? = And are the lights green?
+T: Há uma vermelha. = There's a red one.
+X(Operador): Ah. Então vai aí um técnico. = Ah. Then a technician will come.
+T: Já me disseram isso na semana passada. = I was told that last week.
+X(Operador): E ele não foi? = And he didn't come?
+^T: Esperei o dia todo e ninguém apareceu. = I waited all day and nobody turned up.
+X(Operador): Peço desculpa. Quinta entre as oito e as vinte? = I do apologise. Thursday between eight and eight?
+T: Doze horas? Não pode ser mais certo? = Twelve hours? Can't it be more exact?
+X(Operador): … Entre as nove e as dez. = … Between nine and ten.
+T: Ótimo. Pode mandar-me isso por escrito? = Great. Could you send me that in writing?
+? What happened last week? = The technician never came / The router broke / The bill went up
+? What does Alex get in the end? = A time between nine and ten / A new router / Money back
++ Não funciona desde segunda-feira. = It hasn't worked since Monday. | Portuguese uses the present: it still doesn't.
++ Já me disseram isso. = I've already been told that. | "They told me that already."
++ Ninguém apareceu. = Nobody turned up. | "Aparecer": to show up.
++ Peço desculpa. = I apologise. | More formal than "desculpe".
++ Por escrito. = In writing. | Two magic words.
+! Complain with facts | Dates, times, how often. "É a terceira vez" and "esperei o dia todo" do more than a raised voice. Finish with a question that has a small answer: "a que horas, exatamente?".
+g Estou {à espera|a espera|em espera de} há uma hora. = I've been waiting for an hour. | "Estar à espera", with the accent.
+g Já {liguei|ligo|ligava} três vezes. = I've already called three times. | Already done: liguei.
+g {Ninguém|Alguém|Nada} respondeu. = Nobody answered. | "Nobody": ninguém.
+s Say the heating hasn't worked for a week. = O aquecimento não funciona há uma semana / O aquecedor não funciona há uma semana / Há uma semana que o aquecimento não funciona
+s Say you've already called three times. = Já liguei três vezes / Eu já liguei três vezes / Já telefonei três vezes
+X(Técnico): Bom dia. Então, qual é o problema? = Good morning. So, what's the problem?
+> (The internet hasn't worked for three weeks) A internet não funciona há três semanas. = The internet hasn't worked for three weeks. ~ Present tense and "há". Just right. / A internet não funcionou em três semanas. ~ Closer to English than to Portuguese: "não funciona há três semanas". / A internet não trabalha. ~ It "não funciona". People "trabalham".
+X(Técnico): E já reiniciou? = And have you restarted it?
+> (Yes, four times) Já, quatro vezes. = Yes, four times. ~ "Já" says yes and "I've done it". / Já, quarto vezes. ~ "Quarto" is a bedroom, or fourth. Four is "quatro". / Ainda não, quatro vezes. ~ "Ainda não" is "not yet".
+X(Técnico): Hum. O cabo está roído. Tem um rato? = Hm. The cable's been chewed. Do you have a mouse?
+> (No! But there's a cat) Não! Mas há um gato. = No! But there's a cat. ~ The cat leaves the room. / Não! Mas é um gato. ~ "It's a cat"? "There is": "há". / Não! Mas havia um gato. ~ That's past, and sounds like bad news.
+X(Técnico): Pronto, é um cabo novo. Quarenta euros. = Right, that's a new cable. Forty euros.
+> (On the phone they told you it was free) Ao telefone disseram-me que era grátis. = On the phone they told me it was free. ~ Calm, factual. He checks his papers. / Ao telefone disse-me que é caro. ~ You've just argued his side. / Não pago nada! ~ Maybe, but first say why.
+X(Técnico): É verdade, está aqui escrito. Grátis. = So it is, it's written here. Free.
+t You are a phone agent for an internet company in Lisbon, polite and scripted. Ask the standard questions, offer a vague appointment, and give a better one only if the learner insists with facts. Use polite third-person forms. | Explain the problem and how long it's lasted / Say what you've already tried / Get a precise time
+
+# a2-11 | Posso experimentar? | Buy clothes that fit | camisa
+can Ask for sizes and colours, try things on and decide
+scene The museum wants you at an opening on Friday, in "something smart". Everything you own has blue paint on it. Leonor comes along as adviser.
+X(Lojista): Boa tarde. Precisa de ajuda? = Good afternoon. Do you need any help?
+T: Procuro uma camisa branca. = I'm looking for a white shirt.
+X(Lojista): Que tamanho veste? = What size are you?
+^T: Acho que é o M. Posso experimentar? = I think it's M. Can I try it on?
+X(Lojista): Claro, os provadores são ao fundo. = Of course, the fitting rooms are at the back.
+I: Então? Mostra! = Well? Show me!
+^T: Fica-me grande, não fica? = It's too big on me, isn't it?
+I: Pareces um fantasma. Um fantasma simpático. = You look like a ghost. A nice ghost.
+T: Tem um tamanho abaixo? = Do you have a size smaller?
+X(Lojista): Em branco, não. Em azul, sim. = Not in white. In blue, yes.
+I: Azul! Fica-te bem. E não se nota a tinta. = Blue! It suits you. And you can't see the paint.
+T: Levo esta. = I'll take this one.
+? What's wrong with the white shirt? = It's too big / It's too expensive / It's dirty
+? Why does Leonor like the blue one? = It suits Alex and hides paint / It's cheaper / It's the last one
++ Posso experimentar? = Can I try it on? | "O provador" is the fitting room.
++ Fica-me grande. = It's too big on me. | "Ficar" again: how it sits on you.
++ Fica-te bem. = It suits you. | The nicest thing you can say in a shop.
++ Tem um tamanho abaixo? = Do you have a size smaller? | And "um tamanho acima": a size bigger.
++ Levo esta. = I'll take this one. | "I carry this one". Done.
+! Ficar, the busy verb | "Ficar" is to stay, to be located, to suit and to become. "Fico em casa" (I'm staying home), "fica na esquina" (it's on the corner), "fica-te bem" (it suits you), "fiquei triste" (I got sad).
+g Esta camisa {fica-te|ficas-te|fica-tu} bem. = This shirt suits you. | The shirt does it, to you: fica-te.
+g Tem estas calças {em preto|de preto|no preto}? = Do you have these trousers in black? | In a colour: em.
+g São {caros|caro|caras} demais, estes sapatos. = They're too expensive, these shoes. | Sapatos: masculine, several.
+s Say it's too small and ask for a bigger size. = Fica-me pequeno. Tem um tamanho acima / Fica-me pequena. Tem um tamanho acima / É pequeno. Tem um tamanho acima / Está pequeno. Tem um tamanho acima
+s Say you'll take the blue one. = Levo a azul / Levo o azul / Fico com a azul / Fico com o azul
+X(Lojista): Então, ficam bem, os sapatos? = So, do the shoes fit?
+> (No, they're too tight) Não, ficam-me apertados. = No, they're too tight. ~ Several shoes, so "ficam". / Não, fica-me apertado. ~ Two shoes: "ficam-me apertados". / Não, estou apertado. ~ That usually means you need the toilet.
+X(Lojista): Que número calça? = What shoe size do you take?
+> (Forty-two) O quarenta e dois. = Forty-two. ~ Shoes have a "número", clothes a "tamanho". / A quarenta e dois. ~ "Número" is masculine: o quarenta e dois. / Tenho quarenta e dois. ~ She heard your age.
+X(Lojista): Tenho em castanho e em preto. = I have them in brown and in black.
+> (Try the brown ones) Posso experimentar os castanhos? = Can I try the brown ones? ~ Leave out "sapatos". Everyone does. / Posso provar os castanhos? ~ People do say it, but "provar" is mostly for food. "Experimentar" is surer. / Posso experimentar castanhas? ~ "Castanhas" are chestnuts. Later, in November.
+X(Lojista): Ficam-lhe muito bem! = They look very good on you!
+> (You'll take them. How much are they?) Levo estes. Quanto custam? = I'll take these. How much are they? ~ Decide first, faint later. / Levo estes. Quanto custa? ~ "Estes… custam." / Trago estes. ~ "Trago" is towards here. You're taking them away: "levo".
+X(Lojista): Hoje têm vinte por cento de desconto. = There's twenty per cent off today.
+t You are a frank and friendly shop assistant in a clothes shop in Lisbon. Help the learner find something for a smart event: ask about size, colour and budget, bring the wrong size once, and give an honest opinion. Use polite third-person forms. | Say what you're looking for / Ask to try it on / Say how it fits and decide
+
+# a2-12 | Como é que ela é? | Describe a person so others can spot them | sombrero
+can Describe what someone looks like and what they're like
+scene Santa Apolónia station. Dona Amélia has sent you and Tiago to fetch her friend Fernanda, whom neither of you has ever seen. The train has just emptied.
+M: Então, como é que ela é? = So, what's she like?
+^T: É baixa e tem cabelo branco. = She's short and has white hair.
+M: Alex, olha à tua volta. = Alex, look around you.
+T: Usa óculos. E traz um casaco verde. = She wears glasses. And she's got a green coat.
+M: Aquela ali? Com o chapéu? = That one? With the hat?
+T: Não, essa é muito alta. = No, that one's very tall.
+M: E como é ela, de feitio? = And what's she like as a person?
+^T: A Dona Amélia disse: teimosa e simpática. = Dona Amélia said: stubborn and nice.
+M: Isso é toda a gente em Portugal. = That's everybody in Portugal.
+Y(Fernanda): Desculpem. Procuram uma velha de casaco verde? = Excuse me. Are you looking for an old lady in a green coat?
+T: A Dona Fernanda? O casaco é azul! = Dona Fernanda? Your coat's blue!
+Y(Fernanda): É verde-mar. A Amélia nunca soube as cores. = It's sea green. Amélia never knew her colours.
+? What does Fernanda look like? = Short, with white hair and glasses / Tall, with a hat / Young, with a green bag
+? Why didn't they recognise her? = They thought the coat was blue / She took off her glasses / She came by bus
++ Como é que ela é? = What's she like? | For looks and for character.
++ Tem cabelo branco. = She has white hair. | Hair, eyes and beards: "ter".
++ Usa óculos. = She wears glasses. | "Usar" for what someone always wears.
++ Traz um casaco verde. = She's wearing a green coat. | "Trazer" for what they have on today.
++ É teimosa. = She's stubborn. | Said with love, usually.
+! É or está | "É alta" (always), "está cansada" (now). "É bonita" is a beautiful person. "Está bonita" is "you look lovely today", which is also nice, if you mean it.
+g Ela {tem|é|está} olhos castanhos. = She has brown eyes. | You have eyes: tem.
+g O meu irmão {é|está|tem} muito alto. = My brother is very tall. | That doesn't change: é.
+g A Leonor {está|é|fica} nervosa hoje. = Leonor is nervous today. | Today only: está.
+s Describe a friend: tall, with short hair. = É alto e tem cabelo curto / É alta e tem cabelo curto / É alto, com cabelo curto / É alta, com cabelo curto
+s Ask what your new neighbour is like. = Como é o novo vizinho / Como é que é o novo vizinho / Como é o vizinho novo / Como é a nova vizinha / Como é a vizinha nova
+V: Vou buscar o teu primo ao aeroporto. Como é que ele é? = I'm picking up your cousin at the airport. What does he look like?
+> (Tall and thin) É alto e magro. = He's tall and thin. ~ "Ser" for what doesn't change. / Está alto e magro. ~ "Está alto" sounds as if he'd grown since Sunday. / Tem alto e magro. ~ Tall and thin he IS: "é".
+V: E o cabelo? = And his hair?
+> (He has red hair and a beard) Tem cabelo ruivo e barba. = He has red hair and a beard. ~ "Ruivo" is for hair. Now she can't miss him. / Tem cabelo vermelho e barba. ~ "Vermelho" is fire-engine red. Natural red hair is "ruivo". / É cabelo ruivo e barba. ~ He HAS hair: "tem".
+V: E o que é que traz? = And what's he wearing?
+> (A yellow coat) Traz um casaco amarelo. = He's wearing a yellow coat. ~ She laughs. In Lisbon only trams are yellow. / Leva um casaco amarelo. ~ Close. For someone arriving here, "traz". / Usa um casaco amarelo. ~ That says he always does. Today: "traz".
+V: E é simpático? = And is he nice?
+> (Very, but he talks a lot) Muito, mas fala imenso. = Very, but he talks a lot. ~ "Imenso": loads. Warned and ready. / Muito, mas fala imensa. ~ After a verb it stays "imenso". / Está simpático. ~ That says he's nice today. For once.
+V: Então vamos dar-nos bem! = Then we'll get along!
+t You are Tiago, 34. You have to meet a guest of the learner's at Santa Apolónia station in Lisbon and you've never seen them. Ask about height, hair, clothes and character, and make a comic guess or two. Use "tu". | Say what the person looks like / Say what they're wearing / Say what they're like
+
+# a2-10 | Vamos para onde? | Plan a trip together | maleta
+can Compare options, agree on a plan and divide the jobs
+scene A long weekend is coming. Tiago wants the mountains, Inês wants the sea, Leonor wants to sleep. There's a map on the table and no agreement.
+V: Então, vamos para onde? = So, where are we going?
+M: Para a serra! É mais fresca do que Lisboa. = To the mountains! It's cooler than Lisbon.
+I: A praia é mais perto. = The beach is nearer.
+^T: E se fôssemos a Sesimbra? = What if we went to Sesimbra?
+V: Sim! Tem mar e tem serra. = Yes! It has sea and hills.
+M: E peixe. Está bem. = And fish. All right.
+I: Quem leva o carro? = Who's bringing the car?
+M: Eu levo a carrinha. = I'll bring the van.
+^T: Eu trato do alojamento. = I'll take care of the accommodation.
+V: Eu faço as sandes. = I'll make the sandwiches.
+I: E eu? = And me?
+T: Tu trazes a guitarra. = You bring the guitar.
+M: Partimos sexta às sete. Em ponto! = We're leaving on Friday at seven. On the dot!
+? Why does everyone accept Sesimbra? = It has sea and hills / It's the cheapest / Tiago's grandmother lives there
+? What is Alex in charge of? = The place to stay / The sandwiches / The van
++ E se fôssemos a Sesimbra? = What if we went to Sesimbra? | The gentlest way to propose.
++ É mais fresca do que Lisboa. = It's cooler than Lisbon. | "Mais… do que": more… than.
++ Eu trato do alojamento. = I'll take care of the accommodation. | "Tratar de": the person who sorts it out.
++ Em ponto! = On the dot! | It's needed. In Lisbon "às sete" is an idea.
++ Partimos na sexta. = We're leaving on Friday. | The plain present, for a plan.
+! Better, worse, bigger | "Mais bom" doesn't exist: it's "melhor". "Pior" is worse, "maior" bigger. But "mais pequeno" is fine in Portugal.
+g O comboio é {mais rápido do que|mais rápido como|muito rápido que} o autocarro. = The train is faster than the bus. | Mais… do que…
+g Este hotel é {melhor|mais bom|bom} do que o outro. = This hotel is better than the other. | "Better": melhor.
+g E se {fôssemos|vamos|fomos} de comboio? = What if we went by train? | A suggestion with "se": fôssemos.
+s Suggest going to Porto. = E se fôssemos ao Porto / Vamos ao Porto / Podemos ir ao Porto / E se formos ao Porto
+s Say you'll take care of the tickets. = Eu trato dos bilhetes / Trato dos bilhetes / Trato eu dos bilhetes
+I: Praia ou campo? = Beach or countryside?
+> (You prefer the beach. It's nearer) Prefiro a praia. É mais perto. = I prefer the beach. It's nearer. ~ Opinion plus reason. Planning gold. / Prefiro a praia. É mais perto como. ~ "Mais perto do que…" or simply "mais perto". / Prefere a praia. ~ That's she. You: "prefiro".
+I: E vamos como? De comboio? = And how do we get there? By train?
+> (The bus is cheaper) O autocarro é mais barato. = The bus is cheaper. ~ And you said "autocarro", so you live here. / O autocarro é mais bom. ~ "Mais bom" is "melhor". / O autocarro está barato mais. ~ "Mais" goes first: "mais barato".
+I: E quem marca o quarto? = And who's booking the room?
+> (You'll take care of it) Eu trato disso. = I'll take care of it. ~ "Disso": of that. Three words everyone loves. / Eu trato isso. ~ "Tratar DE": "trato disso". / Tu tratas disso. ~ Then why did she bring you?
+I: E se chover? = And if it rains?
+> (Then you'll play cards) Então jogamos às cartas. = Then we'll play cards. ~ "Jogar às cartas". She's already shuffling. / Então tocamos cartas. ~ You "tocar" a guitar and "jogar" cards. / Então jogámos às cartas ontem. ~ That's the past.
+I: Eu ganho sempre. Aviso já. = I always win. You've been warned.
+t You are Inês, 29, planning a weekend away with friends from Lisbon. You want the sea, but you can be persuaded. Compare places, transport and prices, and share out the jobs. Use "tu". | Suggest a place / Compare two options / Say what you'll take care of
+
+# a2-cp | A avaria | Things go wrong on the road | camino
+can Tell people what happened / Ask strangers for help / Deal with problems by phone / Refuse and accept politely / Compare and decide
+scene Friday, twenty to nine at night, a hill road above Sesimbra. The van made a noise like a goat and stopped. Tiago is looking at the engine as if it owed him money. No signal, no light, four people, one guitar. No translations this time.
+M: Já fez isto uma vez. Em 2011. = It did this once before. In 2011.
+V: E o que fizeste em 2011? = And what did you do in 2011?
+M: Vendi-a. Depois comprei-a outra vez. = I sold it. Then I bought it back.
+I: Há uma luz lá em baixo! = There's a light down there!
+T: É uma casa. Vou perguntar se têm telefone. = It's a house. I'll go and ask if they have a phone.
+V: Leva a lanterna. E um bocado de queijo. = Take the torch. And a bit of cheese.
+T: Queijo? = Cheese?
+V: Para o cão. Há sempre um cão. = For the dog. There's always a dog.
+? What did Tiago do when it happened in 2011? = He sold the van and bought it again / He called a taxi / He repaired it with a guitar string
+? Why does Alex go to the house? = To ask for a phone / To buy food / To sleep there
+? What is the cheese for? = A dog / The people in the house / Tiago
+X(Agricultor): Quem é? A esta hora! = Who is it? At this hour!
+> (Say sorry, and that your van has broken down) Boa noite, desculpe. A nossa carrinha avariou. = Good evening, sorry. Our van has broken down. ~ Sorry first, problem second. The door opens a little more. / Boa noite. A nossa carrinha está partida. ~ A cup is "partida". A van "avariou". / Quero o telefone! ~ It's dark, he has a dog, and you've just given an order.
+X(Agricultor): Onde? = Where?
+> (Up on the road, two hundred metres away) Lá em cima na estrada, a duzentos metros. = Up on the road, two hundred metres from here. ~ "A duzentos metros" for the distance. / Em baixo na estrada, há duzentos metros. ~ It's up, and "há" is for time. Distance is "a". / Na estrada. Não sei. ~ He knows five roads.
+X(Agricultor): E o que aconteceu? = And what happened?
+> (It made a noise and stopped) Fez um barulho e parou. = It made a noise and stopped. ~ Two events, two pasts. / Fazia um barulho e parava. ~ That describes a habit. Once: "fez… e parou". / Fiz um barulho e parei. ~ "I made a noise and stopped." Did you?
+X(Agricultor): Hum. Parece a bateria. Têm fome? = Hm. Sounds like the battery. Are you hungry?
+> (That's very kind, but could you phone first?) É muito simpático, mas podia telefonar primeiro? = That's very kind, but could I phone first? ~ Kind, clear, in the right order. / Não. O telefone. ~ He was going to give you soup. / É muito simpático, mas podias telefonar? ~ "Podias" is for a friend. "Podia."
+X(Agricultor): Claro. Está ali. = Of course. It's over there.
+X(Assistência): Assistência em viagem, boa noite. = Roadside assistance, good evening.
+> (Say what's wrong and where you are) A nossa carrinha avariou perto de Sesimbra. = Our van has broken down near Sesimbra. ~ What and where, in one breath. / A nossa carrinha avariou longe de Sesimbra. ~ "Longe" is far. He'll send someone to Spain. / Perdi a carrinha em Sesimbra. ~ That says you've lost it.
+X(Assistência): O reboque chega daqui a duas horas. = The tow truck will be there in two hours.
+> (There are four of you and it's cold. Can't it be sooner?) Somos quatro e está frio. Não pode ser mais cedo? = There are four of us and it's cold. Can't it be sooner? ~ Facts and a question. You save half an hour. / Somos quatro e estamos frio. ~ The weather "está frio". You "têm frio". / Duas horas é bom. ~ Three people on a dark road disagree.
+X(Assistência): Uma hora e meia. = An hour and a half.
+X(Agricultor): Então? Dormem cá. Tenho sopa e quatro colchões. = Well? You'll sleep here. I have soup and four mattresses.
+> (Accept warmly) Aceitamos com muito gosto. Muito obrigado! = We'd be delighted. Thank you very much! ~ A yes with both hands. / Fica para a próxima. ~ That's a no. The soup smells of coriander, and it's raining. / Aceito muito gosto. ~ "Com muito gosto": with much pleasure.
+X(Agricultor): Chamo-me Custódio. E ela é a Pantufa. = I'm Custódio. And this is Pantufa.
+t You are Custódio, a gruff but kind farmer above Sesimbra. It's late, and a stranger is at your door because their van has broken down. Ask who they are, what happened and who's with them, offer help and soup, and tell them something about life here before. Use polite third-person forms. | Explain what happened / Ask for help politely / Accept or refuse an offer / Ask about how things used to be

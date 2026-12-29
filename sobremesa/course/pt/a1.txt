@@ -1,0 +1,502 @@
+% A1 | Arriving | Chegar | You land in Lisbon with a suitcase and an address. By the end you can introduce yourself, order, ask the way, shop and make a simple plan.
+
+# a1-01 | Bom dia! | Meet your landlady at the door | llave
+can Greet someone politely, say your name and accept a cup of coffee
+scene You're Alex. You've rented the top-floor room in an old house on the Graça hill in Lisbon, above a workshop where broken tiles are mended. The door is open. Dona Amélia looks up with a brush in her hand and blue paint on her nose.
+C: Bom dia! = Good morning!
+T: Bom dia. Sou o Alex. = Good morning. I'm Alex.
+C: Ah, o Alex! Eu sou a Amélia. = Ah, Alex! I'm Amélia.
+^T: Muito prazer, Dona Amélia. = Pleased to meet you, Dona Amélia.
+C: Bem-vindo a Lisboa! Aqui está a chave. = Welcome to Lisbon! Here's the key.
+T: Obrigado. = Thank you.
+C: O quarto é lá em cima. No quarto andar. = The room is upstairs. On the fourth floor.
+T: No quarto andar? Está bem… = On the fourth floor? OK…
+C: Quer um café primeiro? = Would you like a coffee first?
+^T: Quero, sim. Obrigado. = Yes, I would. Thank you.
+? What does Dona Amélia give you? = The key / A tile / The bill
+? Where is your room? = On the fourth floor / Behind the workshop / On the first floor
++ Bom dia! = Good morning! | Until lunch. Then it's "boa tarde", and after dark "boa noite".
++ Sou o Alex. = I'm Alex. | Portuguese puts "the" in front of names: "o Alex", "a Amélia".
++ Muito prazer. = Pleased to meet you. | Literally "much pleasure". "Prazer" alone will do.
++ Está bem. = OK. | You'll hear it squeezed down to "tá bem".
++ Obrigado. = Thank you. | A woman says "obrigada", whoever she's talking to.
+! Dona Amélia, not "you" | With older people the Portuguese avoid the word "you" and use the name instead. "A Dona Amélia quer um café?" is how you ask her if she wants a coffee. Friends are "tu".
+g Eu {sou|és|é} o Alex. = I'm Alex. | "Eu" goes with "sou". "És" is for "tu", "é" for he or she.
+g O quarto é lá em {cima|cime|alto}. = The room is upstairs. | "Em cima" is one fixed piece. Its opposite is "em baixo".
+g Um café? {Quero|Quer|Queres}, sim. = A coffee? Yes, please. | You answer with the verb: "quer?", "quero".
+s Say good morning and say who you are. = Bom dia, sou o Alex / Bom dia. Sou o Alex / Bom dia, eu sou o Alex / Bom dia, sou a Alex / Bom dia, chamo-me Alex
+s Someone offers you a coffee. Accept warmly. = Quero, sim. Obrigado / Quero, sim. Obrigada / Sim, obrigado / Sim, obrigada / Quero, obrigado / Sim, por favor
+C: Bom dia! = Good morning!
+> (Greet her and say who you are) Bom dia. Sou o Alex. = Good morning. I'm Alex. ~ Short and complete. She's already smiling. / Boa noite. Sou o Alex. ~ "Boa noite" is for the evening. It's ten in the morning. / Bom dia. És o Alex. ~ "És" is "you are". You are "sou".
+C: Eu sou a Amélia. = I'm Amélia.
+> (Say you're pleased to meet her) Muito prazer, Dona Amélia. = Pleased to meet you, Dona Amélia. ~ "Dona" and the first name is exactly right. / Está bem, Dona Amélia. ~ That's "OK". Fine for a rule, a little cold for a person. / Quero, sim. ~ That accepts an offer. She has only told you her name.
+C: Quer um café? = Would you like a coffee?
+> (Yes, please) Quero, sim. Obrigado. = Yes, I would. Thank you. ~ You answered with the verb, like a local. (A woman says "obrigada".) / Sou um café. ~ That says "I am a coffee". / Quer, sim. ~ That's "you want" or "she wants". You want: "quero".
+C: Aqui está. E aqui está a chave. = Here you are. And here's the key.
+> (Thank her) Muito obrigado, Dona Amélia. = Thank you very much, Dona Amélia. ~ Exactly. / Bom dia, Dona Amélia. ~ You've already said hello. Now you need "obrigado". / Por favor, Dona Amélia. ~ That's "please". You already have the key in your hand.
+C: Bem-vindo a casa, Alex. = Welcome home, Alex.
+t You are Dona Amélia, 74, who restores old tiles in a workshop on the Graça hill in Lisbon and lets the room upstairs. You are warm, quick and a little ironic. The learner, Alex, has just walked in. Speak politely, with "o Alex" and third-person verbs. | Greet her and say who you are / Say you're pleased to meet her / Accept or turn down a coffee
+
+# a1-02 | Uma bica e um pastel de nata | Buy breakfast at the counter | nata
+can Order at a counter, answer the follow-up questions and pay
+scene Half past eight. Across the street is Tiago's place, eleven tables and a counter where everyone stands. He came from the Alentejo with his grandmother's recipes. There are six people behind you.
+M: Bom dia! Diga. = Good morning! Go ahead.
+T: Bom dia. Um pastel de nata, se faz favor. = Good morning. A custard tart, please.
+M: Com canela? = With cinnamon?
+^T: Sim, com canela. = Yes, with cinnamon.
+M: E para beber? = And to drink?
+T: Queria um café. = I'd like a coffee.
+M: Uma bica? = An espresso?
+T: Desculpe? = Sorry?
+M: Uma bica é um café. Pequeno e forte. = A "bica" is a coffee. Small and strong.
+^T: Ah! Então, uma bica. = Ah! A bica, then.
+M: Mais alguma coisa? = Anything else?
+T: É tudo, obrigado. Quanto é? = That's all, thanks. How much is it?
+M: Dois euros e vinte. = Two euros twenty.
+? What does Alex eat? = A custard tart with cinnamon / Two croissants / A cheese sandwich
+? What is a "bica"? = A small strong coffee / A glass of milk / A kind of cake
++ Um pastel de nata, se faz favor. = A custard tart, please. | "Se faz favor" and "por favor" both mean please. In shops you'll hear the first one more.
++ Queria um café. = I'd like a coffee. | Literally "I wanted". Softer than "quero".
++ E para beber? = And to drink? | Answer with the drink. No verb needed.
++ É tudo, obrigado. = That's all, thanks. | It closes your order.
++ Quanto é? = How much is it? | At the counter, when you're ready to pay.
+! Um, uma | Every Portuguese thing is masculine or feminine: "um café", "um pastel", but "uma bica", "uma chave". Words in -o are mostly "um" and words in -a mostly "uma". Learn the rest with their little word.
+g {Uma|Um|Umas} bica, se faz favor. = An espresso, please. | "Bica" ends in -a and is feminine: uma.
+g {Queria|Queres|Quer} um café, se faz favor. = I'd like a coffee, please. | "Queria" is the polite way to order.
+g É {tudo|todo|toda}, obrigado. = That's all, thank you. | "É tudo" is fixed.
+s Order a coffee politely. = Um café, se faz favor / Um café, por favor / Queria um café, se faz favor / Queria um café, por favor / Uma bica, se faz favor / Uma bica, por favor
+s Say that's all and ask how much it is. = É tudo, obrigado. Quanto é / É tudo. Quanto é / É tudo, obrigada. Quanto é
+M: Bom dia! Diga. = Good morning! Go ahead.
+> (Say good morning, then order a custard tart) Bom dia. Um pastel de nata, se faz favor. = Good morning. A custard tart, please. ~ Hello first, order second. / Um pastel de nata. ~ He'll give you one, but with no "bom dia" it sounds like an order. / Bom dia. Uma pastel de nata. ~ "Pastel" is masculine: um pastel.
+M: E para beber? = And to drink?
+> (A coffee) Queria um café. = I'd like a coffee. ~ Polite and easy. / Sou um café. ~ That says "I am a coffee". / Para beber? ~ That's his question. He's waiting for an answer.
+M: Mais alguma coisa? = Anything else?
+> (No. Ask how much it is) É tudo, obrigado. Quanto é? = That's all, thanks. How much is it? ~ Two short pieces and you're done. / Mais, obrigado. ~ "Mais" means "more". He's reaching for another tart. / É todo. ~ Nearly: "é tudo".
+M: Dois euros e vinte. = Two euros twenty.
+> (Pay and wish him a good day) Aqui está. Obrigado, bom dia! = Here you are. Thanks, have a good day! ~ "Bom dia" works for hello and for goodbye. / Aqui está. Boa noite! ~ That's for the evening. It's half past eight in the morning. / Aqui é. ~ "Aqui está" is "here it is".
+M: Até amanhã! = See you tomorrow!
+t You are Tiago, 34, who runs a small tasca with a breakfast counter on the Graça hill in Lisbon. You're cheerful and fast. Serve the learner: greet, ask what they'd like, ask about cinnamon and drinks, give the price. | Order something to eat / Order something to drink / Ask how much it is and say goodbye
+
+# a1-03 | Mais devagar, por favor | Rescue a conversation you can't follow | libro
+can Say you don't understand, ask for a repeat and check a word
+scene Your second evening. On the stairs you meet a very tall man with a very straight back: Senhor Joaquim, third floor, forty years at the front of tram 28. He speaks the way he drove, without stopping.
+R: Boa noite. O senhor é o novo vizinho do quarto andar? = Good evening. Are you the new neighbour from the fourth floor?
+T: Desculpe, não percebo. = Sorry, I don't understand.
+R: O vizinho. Do quarto andar. = The neighbour. From the fourth floor.
+^T: Pode falar mais devagar, por favor? = Could you speak more slowly, please?
+R: O senhor… mora… lá em cima? = You… live… upstairs?
+T: Ah, sim! Moro lá em cima. = Ah, yes! I live upstairs.
+R: Então cuidado com o degrau. = Then mind the step.
+T: O que quer dizer “degrau”? = What does "degrau" mean?
+R: Isto é um degrau. O sétimo está partido. = This is a step. The seventh one is broken.
+T: Como se escreve? = How do you spell it?
+R: D, E, G, R, A, U. = D, E, G, R, A, U.
+^T: Obrigado. O meu português é fraco. = Thank you. My Portuguese is weak.
+R: O português, sim. Os ouvidos são bons. = The Portuguese, yes. The ears are good.
+? What does Senhor Joaquim warn you about? = A broken step / A loud neighbour / The front door
+? What was his job? = He drove a tram / He mended tiles / He was a teacher
++ Não percebo. = I don't understand. | In Portugal it's "percebo". You'll also hear "não entendo", and it's fine.
++ Pode falar mais devagar, por favor? = Could you speak more slowly, please? | The most useful sentence in this course.
++ O que quer dizer “degrau”? = What does "degrau" mean? | "Quer dizer": literally "wants to say".
++ Como se escreve? = How do you spell it? | Hold out your phone as you ask. People like to type.
++ Pode repetir? = Could you repeat that? | "Pode" is the polite "can you".
+! Swallowed vowels | The Portuguese swallow the vowels they don't need. "Pequeno" sounds like "pkenu" and "está" like "shtah". The words are all there. Listen for the strong beat and let the rest go.
+g Desculpe, não {percebo|percebe|percebes}. = Sorry, I don't understand. | "Eu" ends in -o: percebo.
+g Pode falar mais {devagar|lento|baixo}, por favor? = Could you speak more slowly, please? | Speaking slowly is "devagar". "Baixo" is quietly.
+g O que {quer|quero|queres} dizer “vizinho”? = What does "vizinho" mean? | The word does the meaning, so "quer".
+s You didn't catch that. Ask the person to repeat it. = Pode repetir / Pode repetir, por favor / Desculpe, pode repetir / Desculpe, não percebo. Pode repetir
+s Ask what "chave" means. = O que quer dizer chave / O que quer dizer “chave” / O que é uma chave / O que significa chave
+R: O elétrico está avariado, sabia? = The tram has broken down, did you know?
+> (You didn't understand) Desculpe, não percebo. = Sorry, I don't understand. ~ Honest and quick. He'll try again. / Sim, sim. ~ Now he thinks you know about the tram. / Desculpe, não percebe. ~ That says HE doesn't understand. "Não percebo."
+R: O elétrico. Está avariado. = The tram. It has broken down.
+> (Ask what "avariado" means) O que quer dizer “avariado”? = What does "avariado" mean? ~ You picked out the one word you need. / Como se escreve “avariado”? ~ Useful, but spelling won't tell you what it means. / Quero dizer “avariado”. ~ That says "I mean 'avariado'".
+R: Não anda. Não funciona. Parou! = It doesn't move. It doesn't work. It stopped!
+> (Too fast. Ask him to slow down) Pode falar mais devagar, por favor? = Could you speak more slowly, please? ~ He slows right down. To about tram speed. / Pode falar mais alto? ~ That's louder. You want slower: "mais devagar". / Fala devagar! ~ That's an order. "Pode falar…?" keeps the peace.
+R: O elétrico… não… anda. = The tram… doesn't… move.
+> (Got it. Thank him) Ah, já percebi. Obrigado! = Ah, I've got it. Thank you! ~ "Já percebi" is what everybody says when the penny drops. / Ah, não percebo. Obrigado! ~ That says you still don't understand. / Ah, está partido. ~ "Partido" is for steps and cups. A machine is "avariado".
+R: Vai a pé, então. Bom exercício. = You're walking, then. Good exercise.
+t You are Senhor Joaquim, 81, a retired Lisbon tram driver, precise and dry. You talk a little too fast and use one or two words a beginner won't know, such as "avariado", "degrau" or "rés-do-chão". When the learner asks, slow down, repeat or explain simply. Address them as "o senhor" or "a senhora". | Say you don't understand / Ask for slower speech or a repeat / Ask what a word means
+
+# a1-04 | De onde és? | Small talk with someone your age | kruzhka
+can Say where you're from, what you do and ask the same back
+scene Inês lives on the second floor and studies the dolphins that have come back to the Tagus. She's sitting on the front step with wet boots and two mugs.
+V: Olá! És o Alex, não és? = Hi! You're Alex, aren't you?
+T: Sou. E tu? = I am. And you?
+V: Inês, do segundo andar. De onde és? = Inês, from the second floor. Where are you from?
+^T: Sou do Canadá, de Toronto. = I'm from Canada, from Toronto.
+V: Que frio! E o que fazes? = So cold! And what do you do?
+^T: Sou fotógrafo. E tu, o que fazes? = I'm a photographer. And you, what do you do?
+V: Sou bióloga. Trabalho com golfinhos. = I'm a biologist. I work with dolphins.
+T: Golfinhos? Em Lisboa? = Dolphins? In Lisbon?
+V: No rio, sim! Falas bem português. = In the river, yes! You speak Portuguese well.
+T: Um bocadinho. Estou a aprender. = A little bit. I'm learning.
+V: Há quanto tempo estás cá? = How long have you been here?
+T: Há três dias. = Three days.
+? Where does Inês live? = On the second floor / On the fourth floor / By the river
+? What does Inês do? = She studies dolphins / She takes photos / She sells coffee
++ De onde és? = Where are you from? | To someone older: "de onde é?".
++ Sou do Canadá. = I'm from Canada. | "Do" for masculine countries, "da" for feminine: "da Irlanda". Some take plain "de": "de Portugal".
++ O que fazes? = What do you do? | On its own it means your job.
++ Um bocadinho. = A little bit. | The ending -inho makes things small and friendly. You'll hear it all day.
++ Estou a aprender. = I'm learning. | "Estar a" and the verb is what's happening now. Brazilians say "aprendendo".
+! Tu | With people your age, in class, on the stairs, use "tu". The verb usually ends in -s: "és", "fazes", "falas". You can drop the word "tu" itself, because the -s has already said it.
+g {Sou|És|Estou} do Canadá. = I'm from Canada. | Where you come from doesn't change: "ser", so "sou".
+g O que {fazes|fazer|faço}? = What do you do? | For "tu", the verb ends in -s.
+g Estou {a aprender|aprender|aprendo} português. = I'm learning Portuguese. | Right now: "estar a" and the plain verb.
+s Say you're from Canada, then ask a new friend where they're from. = Sou do Canadá. E tu, de onde és / Sou do Canadá. E tu / Eu sou do Canadá. De onde és / Sou do Canadá, e tu
+s Someone says you speak well. Say "a little bit, I'm learning". = Um bocadinho. Estou a aprender / Um bocadinho, estou a aprender / Só um bocadinho. Estou a aprender
+V: E tu, de onde és? = And you, where are you from?
+> (Say Canada, and ask back) Sou do Canadá. E tu? = I'm from Canada. And you? ~ Answer plus question. That's all small talk is. / Estou do Canadá. ~ Origin takes "ser": "sou do Canadá". / Vou ao Canadá. ~ That says you're going there.
+V: Sou de Setúbal. O que fazes cá? = I'm from Setúbal. What are you doing here?
+> (You're a photographer) Sou fotógrafo. = I'm a photographer. ~ No "um" before a job. (A woman is "fotógrafa".) / Estou fotógrafo. ~ A job takes "ser": "sou". / Faço fotógrafo. ~ "Sou fotógrafo", or "faço fotografias".
+V: Que giro! E falas português! = How nice! And you speak Portuguese!
+> (A little, you're learning) Um bocadinho. Estou a aprender. = A little bit. I'm learning. ~ Modest, and true. / Sim, muito português. ~ She'll now speak at full speed. / Um bocadinho. Sou a aprender. ~ Right now is "estar": "estou a aprender".
+V: Queres um chá? = Do you want some tea?
+> (Yes, thanks) Quero, obrigado. = Yes, thanks. ~ The verb is the yes. / Queres, obrigado. ~ "Queres" is "you want". You: "quero". / Sou chá. ~ That says "I am tea".
+V: Boa. Tens de ver o rio comigo. = Great. You have to see the river with me.
+t You are Inês, 29, a biologist who studies the dolphins in the Tagus, sitting on the front step of the house in Lisbon. You're open, funny and curious. Use "tu". Ask the learner about origins, work and how long they've been here. | Say where you're from / Say what you do / Ask Inês two questions
+
+# a1-05 | Onde é que fica? | Ask for directions and follow them | mapa
+can Ask where something is and understand left, right and straight on
+scene Lisbon has seven hills and you've climbed four by mistake. You're looking for the viewpoint, the "miradouro". Your phone says you're standing in the river.
+T: Desculpe, onde é que fica o miradouro? = Excuse me, where's the viewpoint?
+X(Senhor): O miradouro da Graça? É já ali. = The Graça viewpoint? It's just over there.
+^T: É longe? = Is it far?
+X(Senhor): Não, cinco minutos a pé. = No, five minutes on foot.
+T: Cinco minutos. Está bem. = Five minutes. OK.
+X(Senhor): Vai sempre em frente até à igreja. = Go straight on as far as the church.
+T: Sempre em frente… = Straight on…
+X(Senhor): Depois vira à esquerda. = Then you turn left.
+^T: À esquerda na igreja? = Left at the church?
+X(Senhor): Isso. E sobe um bocadinho. = That's it. And go up a little.
+T: Sobe? Outra vez? = Up? Again?
+X(Senhor): É Lisboa, amigo. É sempre a subir. = It's Lisbon, my friend. It's always uphill.
+? How far is the viewpoint? = Five minutes on foot / Fifteen minutes by tram / Two streets back
+? Where do you turn left? = At the church / At the river / At the café
++ Onde é que fica o miradouro? = Where's the viewpoint? | "Ficar" is "to stay", and it's how you say where a place is.
++ É longe? = Is it far? | Say "é perto?" for "is it near?".
++ Sempre em frente. = Straight on. | Literally "always in front".
++ À esquerda. = On the left, to the left. | And "à direita" is right.
++ É já ali. = It's just over there. | It may be two minutes or twenty. Ask "é longe?" as well.
+! É que | "Onde fica?" is correct. "Onde é que fica?" is what people say. The little "é que" slips into nearly every spoken question: "o que é que queres?", "como é que se diz?".
+g {Onde|Quando|Como} é que fica o metro? = Where's the metro? | "Onde" asks for a place.
+g Vire {à direita|direita|o direito}. = Turn right. | "À" with a little accent: "to the".
+g Vá sempre em {frente|direito|frento}. = Go straight on. | "Sempre em frente" is fixed.
+s Ask a passer-by where the metro is. = Desculpe, onde é que fica o metro / Onde é que fica o metro / Desculpe, onde fica o metro / Onde fica o metro / Desculpe, onde é o metro
+s Check that you heard: left at the church? = À esquerda na igreja / Viro à esquerda na igreja / É à esquerda na igreja
+Y(Senhora): Está perdido? = Are you lost?
+> (Yes. Ask where the metro is) Estou. Onde é que fica o metro? = I am. Where's the metro? ~ Verb for yes, then the question. / Sou. Onde é que fica o metro? ~ Being lost passes: "estou". / Sim. Quando é que fica o metro? ~ "Quando" is "when".
+Y(Senhora): É já ali em baixo. = It's just down there.
+> (Is it far?) É longe? = Is it far? ~ Wise. "Já ali" can be a long way. / É largo? ~ "Largo" is wide. "Longe" is far. / Está grande? ~ That asks about size.
+Y(Senhora): Dez minutos. Desce esta rua e vira à direita. = Ten minutes. You go down this street and turn right.
+> (Check: right at the end of the street?) À direita no fim da rua? = Right at the end of the street? ~ Repeating it back saves you a hill. / À esquerda no fim da rua? ~ She said "direita". / Direito no fim? ~ "Direito" is straight. "À direita" is to the right.
+Y(Senhora): Isso mesmo! = Exactly!
+> (Thank her) Muito obrigado. Boa tarde! = Thank you very much. Good afternoon! ~ Friendly and finished. / De nada. ~ That's her line: "you're welcome". / Sempre em frente! ~ She's going home, thank you.
+Y(Senhora): De nada. Cuidado com o elétrico! = You're welcome. Mind the tram!
+t You are a friendly passer-by on the Graça hill in Lisbon. The learner is lost and stops you. Give simple directions with left, right, straight on and one landmark. Use polite third-person forms. | Stop someone politely / Ask where a place is / Repeat the directions to check them
+
+# a1-06 | Quanto custa? | Buy fruit and fish at the market | sardinha
+can Ask prices, buy by weight and say that's enough
+scene Saturday, the Graça market. The lady with the fish has known every customer for thirty years, and now she has seen you.
+Y(Peixeira): Ó amor, diga lá! = Yes, my love, what'll it be?
+T: Bom dia. Quanto custam as sardinhas? = Good morning. How much are the sardines?
+Y(Peixeira): Seis euros o quilo. Fresquinhas! = Six euros a kilo. Nice and fresh!
+^T: Queria meio quilo, se faz favor. = I'd like half a kilo, please.
+Y(Peixeira): Só meio? O amor está muito magro. = Only half? You're too thin, my love.
+T: É só para mim. = It's just for me.
+Y(Peixeira): Pronto, meio quilo. E limões? = Right, half a kilo. And lemons?
+T: Sim, dois limões. Quanto é tudo? = Yes, two lemons. How much is it all together?
+Y(Peixeira): Três e cinquenta. = Three fifty.
+^T: Posso pagar com cartão? = Can I pay by card?
+Y(Peixeira): Aqui é só dinheiro, meu amor. = Here it's cash only, my love.
+T: Está bem. Aqui tem. = OK. Here you are.
+? How many sardines does Alex buy? = Half a kilo / A kilo / Six
+? How do you pay here? = In cash / By card / By phone
++ Quanto custam as sardinhas? = How much are the sardines? | One thing "custa", several "custam".
++ Queria meio quilo. = I'd like half a kilo. | "Um quilo", "meio quilo", "duzentos gramas".
++ Quanto é tudo? = How much is it all together? | For the total.
++ Posso pagar com cartão? = Can I pay by card? | Ask before they weigh it. At markets the answer is often no.
++ Pronto. = Right. There. Done. | It opens and closes everything in Portugal. It doesn't really mean "ready".
+! Amor, querida, filho | Market women call everyone "amor", "querida" or "filho". It isn't flirting and it isn't rude. Smile, and answer with "bom dia".
+g Quanto {custam|custa|custas} as laranjas? = How much are the oranges? | Several things: custam.
+g {Posso|Pode|Podes} pagar com cartão? = Can I pay by card? | "Can I": posso.
+g Queria {meio|meia|metade} quilo de uvas. = I'd like half a kilo of grapes. | "Quilo" is masculine: meio.
+s Ask how much the oranges are. = Quanto custam as laranjas / Quanto são as laranjas / A quanto são as laranjas / A como são as laranjas
+s Ask for a kilo of oranges. = Queria um quilo de laranjas / Um quilo de laranjas, se faz favor / Um quilo de laranjas, por favor / Queria um quilo de laranjas, se faz favor / Queria um quilo de laranjas, por favor
+X(Vendedor): Bom dia! Olhe estas laranjas! = Good morning! Look at these oranges!
+> (Ask how much they are) Bom dia. Quanto custam? = Good morning. How much are they? ~ Many oranges, so "custam". / Bom dia. Quanto custa? ~ One orange "custa". Oranges "custam". / Bom dia. Quantos anos? ~ That asks how old they are.
+X(Vendedor): Um euro e meio o quilo. Do Algarve! = One euro fifty a kilo. From the Algarve!
+> (Ask for a kilo) Queria um quilo, se faz favor. = I'd like a kilo, please. ~ Polite, and he's already weighing. / Quero ser um quilo. ~ That says you want to be a kilo. / Uma quilo. ~ "Quilo" is masculine: um quilo.
+X(Vendedor): Mais alguma coisa? Uvas? = Anything else? Grapes?
+> (No thanks. Ask for the total) Não, obrigado. Quanto é tudo? = No, thank you. How much is it all together? ~ Clear stop, clear question. / Não, obrigado. Quanto é todo? ~ "Tudo" is "everything". / Não quero nada! ~ That's sharp. "Não, obrigado" does it.
+X(Vendedor): Um euro e meio. = One fifty.
+> (Ask if you can pay by card) Posso pagar com cartão? = Can I pay by card? ~ Worth asking. / Pode pagar com cartão? ~ That asks whether HE can pay. / Posso pagar com carta? ~ "Carta" is a letter. The card is "cartão".
+X(Vendedor): Pode, pode. O mundo mudou. = You can, you can. The world has changed.
+t You are a loud, affectionate market seller in Lisbon. You call the customer "amor" or "filho". Sell fruit and vegetables by the kilo, praise everything, give prices and try to add one more thing. | Ask the price of something / Ask for an amount / Ask for the total and how to pay
+
+# a1-07 | Esta é a minha família | Talk about family over a photo | foto
+can Say who's who, how old they are and what they're like
+scene Rain. Dona Amélia is drying tiles by the stove and wants to see your family. You find a photo on your phone. She finds her glasses.
+C: Quem é esta senhora? = Who's this lady?
+T: É a minha mãe. Chama-se Ruth. = It's my mother. Her name's Ruth.
+C: É tão nova! E este rapaz? = She's so young! And this boy?
+^T: É o meu irmão. Tem trinta anos. = It's my brother. He's thirty.
+C: É casado? = Is he married?
+T: É. Tem dois filhos. = He is. He has two children.
+C: Que bom! Eu também tenho uma irmã. = How lovely! I have a sister too.
+^T: Ela mora em Lisboa? = Does she live in Lisbon?
+C: Não. Mora longe. Já não falamos muito. = No. She lives far away. We don't talk much any more.
+T: Ah. Como se chama? = Ah. What's her name?
+C: Graça. Como o bairro. = Graça. Like the neighbourhood.
+T: É um nome bonito. = It's a pretty name.
+C: É. Quer mais café? = It is. More coffee?
+? How old is Alex's brother? = Thirty / Thirteen / Twenty
+? What do you learn about Dona Amélia's sister? = She lives far away / She lives upstairs / She's a tram driver
++ É a minha mãe. = It's my mother. | "The my mother": Portuguese keeps the "the".
++ Chama-se Ruth. = Her name's Ruth. | "She calls herself Ruth."
++ Tem trinta anos. = He's thirty. | You HAVE years in Portuguese.
++ Quem é? = Who is it? | One question, at the door and over a photo.
++ Tenho uma irmã. = I have a sister. | "Tenho": I have. You'll need it every day.
+! O meu, a minha | "My" matches the thing, not you: "o meu irmão", "a minha irmã", "os meus filhos". A man and a woman both say "a minha mãe".
+g É {a minha|o meu|a meu} irmã. = It's my sister. | "Irmã" is feminine: a minha.
+g O meu pai {tem|é|está} sessenta anos. = My father is sixty. | You have years: tem.
+g Como {se chama|chama|me chamo} a tua mãe? = What's your mother's name? | "Chama-se", and in a question the "se" jumps in front.
+s Say you have a brother and he's twenty. = Tenho um irmão. Tem vinte anos / Tenho um irmão, tem vinte anos / Tenho um irmão. Ele tem vinte anos / Tenho um irmão de vinte anos / Tenho um irmão com vinte anos
+s Someone shows you a photo. Ask who it is. = Quem é / Quem é este / Quem é esta / E este, quem é
+C: Tem irmãos, Alex? = Do you have brothers or sisters, Alex?
+> (Yes, one brother) Tenho, tenho um irmão. = Yes, I have a brother. ~ The verb is the yes again. / Sou um irmão. ~ That says "I'm a brother". / Sim, tem um irmão. ~ "Tem" is he or she. You: "tenho".
+C: E que idade tem ele? = And how old is he?
+> (Thirty) Tem trinta anos. = He's thirty. ~ With "ter" and "anos". / É trinta. ~ Age takes "ter": "tem trinta anos". / Tem treze anos. ~ That's thirteen. Thirty is "trinta".
+C: E esta senhora, quem é? = And this lady, who's she?
+> (It's your mother) É a minha mãe. = It's my mother. ~ With "a" in front, just as it should be. / É o meu mãe. ~ "Mãe" is feminine: a minha mãe. / É a sua mãe. ~ That's "your mother", and she'd know.
+C: Tem os seus olhos. = She has your eyes.
+> (Ask about her family: does she have children?) Obrigado. E a Dona Amélia, tem filhos? = Thank you. And you, do you have children? ~ Her name instead of "you". She notices. / Obrigado. E tu, tens filhos? ~ "Tu" is too soon for a landlady of seventy-four. / Obrigado. É filhos? ~ You HAVE children: "tem filhos?".
+C: Não. Tenho inquilinos. É parecido. = No. I have tenants. It's similar.
+t You are Dona Amélia, 74, drying tiles by the stove on a rainy day in Lisbon. You love other people's family photos. Ask who is who, ages and names, and react warmly. If asked, say you have a sister called Graça who lives far away. Use "o Alex" and third-person verbs. | Introduce two people in your family / Say how old someone is / Ask Dona Amélia a question about her family
+
+# a1-08 | A que horas? | Make a plan and agree a time | reloj
+can Suggest something, agree a time and a place
+scene Friday. Inês has two tickets for the ferry and the sun is out for the first time this week.
+V: Alex! O que fazes amanhã? = Alex! What are you doing tomorrow?
+T: Nada. Porquê? = Nothing. Why?
+V: Vamos ver os golfinhos? = Shall we go and see the dolphins?
+^T: Boa ideia! A que horas? = Good idea! What time?
+V: Às sete e meia. = At half past seven.
+T: Da manhã? = In the morning?
+V: Os golfinhos não esperam! = Dolphins don't wait!
+^T: E se for às nove? = What about nine?
+V: Às oito e meia. Última oferta. = Half past eight. Last offer.
+T: Combinado. Onde nos encontramos? = Deal. Where do we meet?
+V: No Cais do Sodré, ao pé dos barcos. = At Cais do Sodré, by the boats.
+T: Até amanhã, então. = See you tomorrow, then.
+? What time do they agree on? = Half past eight / Half past seven / Nine o'clock
+? Where will they meet? = By the boats / At the house / At Tiago's
++ O que fazes amanhã? = What are you doing tomorrow? | The plain present does for tomorrow too.
++ A que horas? = At what time? | Answer with "às": "às oito", "às nove e meia". Only one o'clock is "à uma".
++ Vamos ver os golfinhos? = Shall we go and see the dolphins? | "Vamos" and a verb: let's.
++ Combinado. = Deal. Agreed. | It ends the planning.
++ Até amanhã. = See you tomorrow. | "Até logo" is later today, "até já" in a minute.
+! Half past, quarter to | "Oito e meia" is half past eight, "oito e um quarto" a quarter past. For a quarter to nine you'll hear "um quarto para as nove" and "nove menos um quarto".
+g {Às|Aos|A} oito e meia. = At half past eight. | Hours are feminine and several: às.
+g {Vamos|Vai|Vou} ao cinema? = Shall we go to the cinema? | "Let's": vamos.
+g Encontramo-nos {à uma|às uma|a um}. = We're meeting at one. | One hour, so "à uma".
+s Suggest going to the beach tomorrow. = Vamos à praia amanhã / Amanhã vamos à praia / Queres ir à praia amanhã / E se formos à praia amanhã
+s Ask a friend what time you're meeting. = A que horas nos encontramos / A que horas é que nos encontramos / A que horas / Encontramo-nos a que horas
+M: Ó Alex, jantas cá amanhã? = Hey Alex, having dinner here tomorrow?
+> (Good idea. What time?) Boa ideia! A que horas? = Good idea! What time? ~ Yes and the useful question. / Boa ideia! Que horas são? ~ That asks what time it is now. / Boa ideia! Quando horas? ~ "A que horas?"
+M: Às oito? = At eight?
+> (Eight is early. Half past eight?) E se for às oito e meia? = What about half past eight? ~ "E se for…?" is a gentle counter-offer. / Às oito e meio. ~ "Hora" is feminine: "oito e meia". / Não. ~ And then?
+M: Pode ser. Trazes a Inês? = That works. Are you bringing Inês?
+> (Yes, you'll come with Inês) Sim, venho com a Inês. = Yes, I'm coming with Inês. ~ "Venho" and "a Inês". Perfect. / Sim, vem com a Inês. ~ That's "he comes". You: "venho". / Sim, sou com a Inês. ~ Not "ser". "Venho com a Inês."
+M: Então, combinado? = So, is it a deal?
+> (Confirm: tomorrow, half past eight) Combinado. Amanhã, às oito e meia. = Deal. Tomorrow, half past eight. ~ Repeating the time saves friendships. / Combinado. Ontem, às oito e meia. ~ "Ontem" is yesterday. / Combinado. São oito e meia. ~ That says "it's half past eight".
+M: Há bacalhau. Tragam fome! = There's cod. Bring an appetite!
+t You are Inês, 29, a biologist in Lisbon who wants to do something this weekend. Suggest an activity, propose a time that's a bit too early, and negotiate. Use "tu". | Accept or suggest an activity / Agree a time / Agree where to meet
+
+# a1-09 | Gosto muito! | Talk about what you like | guitarra
+can Say what you like and don't, and find something in common
+scene Somebody in the house plays the guitar at night. It's Leonor, first floor, twenty-two, hairdresser by day. She sings fado in the stairwell because the echo is free.
+I: Desculpa, a música incomoda? = Sorry, does the music bother you?
+T: Não, gosto muito! = No, I like it a lot!
+I: A sério? Gostas de fado? = Really? You like fado?
+^T: Gosto, mas não percebo as palavras. = I do, but I don't understand the words.
+I: Não faz mal. É sempre a saudade. = Doesn't matter. It's always "saudade".
+T: O que é a saudade? = What's "saudade"?
+I: É ter falta de alguém e gostar disso. = It's missing somebody and enjoying it.
+T: Que triste. E bonito. = How sad. And beautiful.
+I: E tu, de que é que gostas? = And you, what do you like?
+^T: Gosto de fotografia e de andar a pé. = I like photography and walking.
+I: Eu detesto andar a pé. Sou de Lisboa! = I hate walking. I'm from Lisbon!
+? What does Leonor do at night? = She plays and sings / She cuts hair / She studies
+? What does Leonor hate? = Walking / Fado / Photography
++ Gosto muito! = I like it a lot! | "Gosto" alone is a yes.
++ Gostas de fado? = Do you like fado? | "Gostar" always brings "de" with it.
++ De que é que gostas? = What do you like? | The "de" jumps to the front.
++ Não faz mal. = It doesn't matter. | Also the kind answer to "sorry".
++ Detesto andar a pé. = I hate walking. | "Detestar" needs no "de".
+! Gostar de | In Portuguese you don't like something, you like OF it: "gosto de fado", "gosto de ti". With "o" and "a" it melts: "gosto do mar", "gosto da praia".
+g Gosto {de|a|o} cozinhar. = I like cooking. | Gostar de, always.
+g Gostas {do|de|da} mar? = Do you like the sea? | De + o mar = do mar.
+g {Não gosto|Não gosta|Não gostas} de acordar cedo. = I don't like getting up early. | "I" ends in -o.
+s Say you like music but you don't like dancing. = Gosto de música, mas não gosto de dançar / Eu gosto de música, mas não gosto de dançar / Gosto de música mas não de dançar
+s Ask a friend if they like cooking. = Gostas de cozinhar / Tu gostas de cozinhar / Gostas de cozinhar ou não
+I: Então, de que música gostas? = So, what music do you like?
+> (You like jazz) Gosto de jazz. = I like jazz. ~ With its "de". / Gosto jazz. ~ "Gostar" wants its "de": "gosto de jazz". / Sou jazz. ~ A bold claim.
+I: Também eu! E gostas de cantar? = Me too! And do you like singing?
+> (No, but you like listening) Não, mas gosto de ouvir. = No, but I like listening. ~ She's found her audience. / Não, mas gosto ouvir. ~ "Gosto de ouvir". / Não, detesto de ouvir. ~ Ouch. And "detestar" has no "de".
+I: Perfeito. E comida? Gostas de bacalhau? = Perfect. And food? Do you like cod?
+> (Yes, a lot) Gosto muito! = I like it a lot! ~ In Portugal this is the correct answer. / Gosta muito! ~ "Gosta" is he or she. "Gosto." / Muito gosta. ~ "Gosto muito."
+I: Já és quase português. = You're almost Portuguese already.
+> (Ask her: and you, what don't you like?) E tu, de que é que não gostas? = And you, what don't you like? ~ The "de" is right where it belongs. / E tu, que não gostas? ~ Missing its "de": "de que é que não gostas?". / E tu, não gosto? ~ "Gosto" is you, not her.
+I: De despedidas. E de coentros. = Goodbyes. And coriander.
+t You are Leonor, 22, a hairdresser who sings fado in the stairwell of an old house in Lisbon. You're dreamy and direct. Talk about tastes in music, food and free time, and look for things in common. Use "tu". | Say two things you like / Say something you don't like / Ask Leonor what she likes
+
+# a1-11 | Não há água quente | Sort out your room | grifo
+can Name what's in a room and say what's missing or broken
+scene Your first cold shower. You go down to the workshop with wet hair. Dona Amélia puts down her brush.
+C: Então, está tudo bem lá em cima? = So, is everything all right up there?
+T: Mais ou menos. Não há água quente. = More or less. There's no hot water.
+C: Outra vez! E a luz, funciona? = Again! And the light, does it work?
+^T: A luz da casa de banho não funciona. = The bathroom light doesn't work.
+C: Ai, esta casa! Tem cobertores? = Oh, this house! Do you have blankets?
+T: Tenho um. Há mais algum? = I have one. Is there another?
+C: Há, no armário, ao lado da janela. = There is, in the wardrobe, next to the window.
+^T: E a janela não fecha bem. = And the window doesn't close properly.
+C: Essa nunca fechou. Desde 1958. = That one never has. Since 1958.
+T: Desde 1958? = Since 1958?
+C: O meu pai dizia que era para ouvir o mar. = My father used to say it was so we could hear the sea.
+T: Então fica assim. = Then it stays like that.
+? What's wrong in the bathroom? = There's no hot water and the light is broken / The door is stuck / There are no towels
+? Where are the blankets? = In the wardrobe / Under the bed / In the workshop
++ Não há água quente. = There's no hot water. | "Há" is "there is" and "there are". One word for both.
++ A luz não funciona. = The light doesn't work. | Good for lamps, lifts, phones and plans.
++ Há mais algum? = Is there another one? | For feminine things: "mais alguma".
++ Ao lado da janela. = Next to the window. | Also "em cima de" (on) and "debaixo de" (under).
++ Mais ou menos. = More or less. | The honest answer to "tudo bem?".
+! Casa de banho | In Portugal the toilet is "a casa de banho". Brazilians say "banheiro", which here is the lifeguard on the beach. In the same way it's "autocarro" for bus, "comboio" for train and "pequeno-almoço" for breakfast.
+g {Há|É|Tem} uma cadeira no quarto. = There's a chair in the room. | "There is": há.
+g A televisão não {funciona|funcionam|funciono}. = The television doesn't work. | One thing: funciona.
+g O livro está {em cima da|em cima de|cima da} mesa. = The book is on the table. | Em cima de + a mesa = em cima da mesa.
+s Tell your landlady there's no light in the kitchen. = Não há luz na cozinha / Dona Amélia, não há luz na cozinha / A luz da cozinha não funciona / A luz da cozinha não funciona, Dona Amélia
+s Ask if there's a towel. = Há uma toalha / Há alguma toalha / Tem uma toalha / Tem alguma toalha
+C: Alex! Já tem água quente? = Alex! Do you have hot water now?
+> (Yes, but the heater doesn't work) Já, mas o aquecedor não funciona. = Yes, but the heater doesn't work. ~ "Já" is a one-word yes to "já…?". / Já, mas o aquecedor não trabalha. ~ People "trabalham". Machines "funcionam". / Já, mas não há aquecedor funciona. ~ Pick one: "não há" or "não funciona".
+C: Ai, meu Deus. Tem frio? = Oh, my goodness. Are you cold?
+> (A bit. Ask for another blanket) Um bocadinho. Há mais um cobertor? = A little. Is there another blanket? ~ "Há mais um…?" works for everything. / Um bocadinho. Sou frio. ~ You HAVE cold: "tenho frio". "Sou frio" is a cold person. / Um bocadinho. É mais um cobertor? ~ "Is there": "há".
+C: Há, no armário da entrada. = There is, in the cupboard in the hall.
+> (Check: next to the door?) Ao lado da porta? = Next to the door? ~ Now you won't open the wrong one. / Ao lado de porta? ~ De + a porta = "da porta". / A porta funciona? ~ It does. You're looking for a blanket.
+C: Isso. E leve dois! = That's it. And take two!
+> (Thank her. You love the room) Obrigado. Gosto muito do quarto. = Thank you. I like the room a lot. ~ After three complaints, very wise. / Obrigado. Gosto muito o quarto. ~ "Gostar de": "gosto muito do quarto". / Obrigado. O quarto não há. ~ That says there's no room.
+C: E o quarto gosta de si. = And the room likes you.
+t You are Dona Amélia, 74, who owns an old house in Lisbon where something is always broken. The learner rents the top room and has come down with problems. Be apologetic and funny, and tell them where to find things. Use "o Alex" and third-person verbs. | Say what's missing or broken / Ask for something you need / Check where it is
+
+# a1-12 | Vai chover | Talk about the weather, and the week | zont
+can Talk about the weather and say what you're going to do
+scene Monday, the counter at Tiago's. Everyone is looking at the same grey cloud over the river. In Lisbon rain is news.
+M: Olha para aquilo. Vai chover. = Look at that. It's going to rain.
+R: Não vai. O vento é do norte. = It isn't. The wind's from the north.
+T: No telemóvel diz que chove às três. = My phone says it rains at three.
+R: O telemóvel não tem joelhos. = Your phone doesn't have knees.
+^T: Joelhos? = Knees?
+M: Quando chove, doem-lhe os joelhos. = When it rains, his knees hurt.
+T: E hoje? = And today?
+R: Hoje estão ótimos. Vai fazer sol. = Today they're great. It's going to be sunny.
+^T: Então vou tirar fotografias. = Then I'm going to take photos.
+M: Leva o guarda-chuva! = Take the umbrella!
+R: Não leva nada. = You'll do no such thing.
+T: Vou levar. Desculpe, Senhor Joaquim. = I'm going to take it. Sorry, Senhor Joaquim.
+? How does Senhor Joaquim know the weather? = From his knees / From his phone / From the radio
+? What is Alex going to do? = Take photos / Stay at home / Buy an umbrella
++ Vai chover. = It's going to rain. | "Ir" and a verb is the everyday future.
++ Está frio. = It's cold. | "Está calor", "está sol", "está vento". The weather passes, so "estar".
++ Vou tirar fotografias. = I'm going to take photos. | You "pull" photos in Portuguese.
++ O telemóvel. = The mobile phone. | "Celular" is Brazilian.
++ Leva o guarda-chuva. = Take the umbrella. | "Guard-rain", and it never bends in the right wind.
+! Segunda, terça, quarta | Portuguese counts its working days: Monday is "segunda-feira", the second, then "terça", "quarta", "quinta", "sexta". People drop the "feira". The weekend is "sábado" and "domingo".
+g Amanhã {vai|vou|vais} chover. = Tomorrow it's going to rain. | Weather is "it": vai.
+g Hoje {está|é|há} muito calor. = Today it's very hot. | Weather passes: estar.
+g Na {terça-feira|terceira-feira|três-feira} trabalho. = On Tuesday I work. | "Terça", not "terceira".
+s Say it's going to rain tomorrow. = Amanhã vai chover / Vai chover amanhã
+s Say what you're going to do on Saturday: cook. = No sábado vou cozinhar / Vou cozinhar no sábado / Sábado vou cozinhar / Vou cozinhar sábado
+M: Que calor! Trinta e oito graus! = It's so hot! Thirty-eight degrees!
+> (Agree: today it's very hot) Pois, hoje está muito calor. = Yeah, it's very hot today. ~ "Pois" is the most Portuguese way to agree. / Pois, hoje é muito calor. ~ Weather is "estar": "está muito calor". / Pois, sou muito quente. ~ That's a line for another kind of bar.
+M: E amanhã, o que vais fazer? = And tomorrow, what are you going to do?
+> (You're going to the beach) Amanhã vou à praia. = Tomorrow I'm going to the beach. ~ When the verb is "go", you say it once: "vou à praia". / Amanhã vou na praia. ~ In Portugal you go "à praia". / Amanhã vai à praia. ~ "Vai" is he or she. You: "vou".
+M: Com a Inês? = With Inês?
+> (Yes, and with Leonor) Sim, e com a Leonor. = Yes, and with Leonor. ~ Names bring their "a". / Sim, e com o Leonor. ~ Leonor is a woman: a Leonor. / Sim, comigo Leonor. ~ "Comigo" is "with me".
+M: Levem água. E protetor! = Take water. And sunscreen!
+> (Ask: is there wind on the beach?) Há vento na praia? = Is there wind on the beach? ~ Good question. There's always wind. / É vento na praia? ~ "Há vento" or "está vento". / Onde é o vento? ~ Everywhere, usually.
+M: Há sempre. É o ar condicionado. = There always is. It's the air conditioning.
+t You are Tiago, 34, behind the counter of your tasca in Lisbon on a slow Monday. Chat about the weather today and tomorrow and ask the learner about their plans for the week, day by day. Use "tu". | Say what the weather is like / Say what you're going to do on two days / Ask Tiago about his plans
+
+# a1-10 | Como foi o teu dia? | Chat about an ordinary day | bobine
+can Describe your daily routine and ask about someone else's
+scene Eleven at night on the stairs. Inês is coming in and Leonor is going out. You sit down on the seventh step, the broken one, and everyone tells you to move.
+V: Uf, estou cansada. = Phew, I'm tired.
+T: A que horas te levantas? = What time do you get up?
+V: Às cinco. Os barcos saem às seis. = At five. The boats leave at six.
+I: Às cinco estou eu a deitar-me! = At five I’m only just going to bed!
+^T: E a que horas começas a trabalhar? = And what time do you start work?
+I: Às dez. Corto cabelos até às sete. = At ten. I cut hair until seven.
+V: E tu, Alex? Como é o teu dia? = And you, Alex? What's your day like?
+^T: Levanto-me às oito e bebo uma bica. = I get up at eight and drink a bica.
+I: Só uma? = Only one?
+T: Duas. Depois ando pela cidade e tiro fotografias. = Two. Then I walk around the city and take photos.
+V: E à noite? = And in the evening?
+T: À noite janto no Tiago. = In the evening I have dinner at Tiago's.
+I: Que vida difícil. = What a hard life.
+? What time does Inês get up? = At five / At six / At eight
+? Where does Alex have dinner? = At Tiago's / At home / On the boat
++ Levanto-me às oito. = I get up at eight. | "I raise myself." In Portugal the "me" goes after the verb.
++ A que horas te levantas? = What time do you get up? | In questions like this the "te" jumps in front.
++ Estou cansado. = I'm tired. | A woman says "cansada".
++ Depois… = Then…, after that… | One word, and your list becomes a story.
++ À noite janto no Tiago. = In the evening I have dinner at Tiago's. | "No Tiago" is at his place.
+! Me, te, se: after the verb | In Portugal it's "chamo-me", "levanto-me", with a hyphen. The little word jumps to the front after "não", after question words and after "que": "não me levanto", "como te chamas?".
+g {Levanto-me|Me levanto|Levanto} às sete. = I get up at seven. | At the start of a sentence, the "me" goes behind.
+g Não {me deito|deito-me|deito} tarde. = I don't go to bed late. | After "não" it jumps in front.
+g Trabalho {das|de|às} nove às cinco. = I work from nine to five. | From… to…: das… às…
+s Say you get up at seven and drink a coffee. = Levanto-me às sete e bebo um café / Levanto-me às sete e tomo um café / Eu levanto-me às sete e bebo um café / Levanto-me às sete. Bebo um café
+s Ask a friend what time they start work. = A que horas começas a trabalhar / A que horas é que começas a trabalhar / Começas a trabalhar a que horas
+V: Então, como foi o teu dia? = So, how was your day?
+> (Good, but you're tired) Bom, mas estou cansado. = Good, but I'm tired. ~ Tired passes, so "estou". (A woman: "cansada".) / Bom, mas sou cansado. ~ "Sou cansado" means you're a tiring person. "Estou." / Bom, mas tenho cansado. ~ "Estou cansado."
+V: A que horas te levantas? = What time do you get up?
+> (At half past seven) Levanto-me às sete e meia. = I get up at half past seven. ~ The "me" sits neatly behind. / Me levanto às sete e meia. ~ Very Brazilian. In Lisbon: "levanto-me". / Levanto-te às sete e meia. ~ That says you get HER up.
+V: Tão tarde! E depois? = So late! And then?
+> (Then you walk around the city) Depois ando pela cidade. = Then I walk around the city. ~ "Pela": through the. / Depois estou cidade. ~ You've become the city. / Depois anda pela cidade. ~ "Anda" is he or she. You: "ando".
+V: E ao fim de semana? = And at the weekend?
+> (You don't get up early) Não me levanto cedo. = I don't get up early. ~ After "não" the "me" goes first. Lovely. / Não levanto-me cedo. ~ "Não" pulls it forward: "não me levanto". / Levanto-me não cedo. ~ "Não" goes first.
+V: Ninguém se levanta cedo ao domingo. Só eu. = Nobody gets up early on Sundays. Only me.
+t You are Inês, 29, a biologist who gets up at five for the boats. You're sitting on the stairs in Lisbon late at night, comparing days with the learner. Ask about their routine, morning to evening. Use "tu". | Say when you get up / Describe two things you do in the day / Ask Inês about her routine
+
+# a1-cp | O almoço de domingo | Your first Sunday lunch with the whole house | sardinha
+can Introduce yourself to anyone / Order, shop and pay / Ask for help and directions / Talk about family, tastes and your day / Make a simple plan
+scene Sunday, one o'clock, the courtyard behind the workshop. The whole back wall is one big picture in blue tiles: the street in 1958, with the tram, the tasca and a girl on a balcony. One tile is missing, right in the middle. Under it there's a long table and everyone you know. So is Dona Amélia's cousin Alberto, who has never met you. No translations this time. Listen first, then hold your own.
+C: Alex, este é o meu primo Alberto. Mora em Coimbra. = Alex, this is my cousin Alberto. He lives in Coimbra.
+X(Alberto): Muito prazer! É o senhor que tira fotografias? = Pleased to meet you! Are you the one who takes photos?
+T: Sou eu, muito prazer. Veio de comboio? = That's me, pleased to meet you. Did you come by train?
+X(Alberto): De carro. Duas horas, e uma hora para estacionar! = By car. Two hours, and an hour to park!
+M: As sardinhas estão prontas! = The sardines are ready!
+R: Finalmente. São duas horas, Tiago. = At last. It's two o'clock, Tiago.
+M: Uma boa brasa não olha para o relógio, Senhor Joaquim. = Good coals don't look at the clock, Senhor Joaquim.
+? How did Alberto get here? = By car / By train / On foot
+? What took him an hour? = Parking / Finding the street / Buying bread
+? What is Senhor Joaquim complaining about? = Lunch is late / The sardines are cold / There's no bread
+X(Alberto): Então, de onde é? = So, where are you from?
+> (Answer, add, ask) Sou do Canadá, de Toronto. E o senhor, é de Coimbra? = I'm from Canada, from Toronto. And you, are you from Coimbra? ~ Answer, detail, question, and "o senhor" for a man you've just met. / Sou de o Canadá. ~ De + o = "do": "sou do Canadá". / Moro lá em cima. ~ True, but he asked where you're from.
+X(Alberto): Sou, sim. E tem irmãos? = I am, yes. And do you have brothers or sisters?
+> (One brother, he's thirty) Tenho um irmão. Tem trinta anos. = I have a brother. He's thirty. ~ "Ter" twice, right both times. / Tenho um irmão. É trinta anos. ~ Age takes "ter": "tem trinta anos". / Sou um irmão. ~ That says "I'm a brother".
+M: Alex, sardinhas ou salada? = Alex, sardines or salad?
+> (Ask for two sardines) Duas sardinhas, se faz favor. = Two sardines, please. ~ "Duas", because sardines are feminine. Smooth. / Dois sardinhas, se faz favor. ~ Even the number changes: "duas sardinhas". / Sou sardinhas. ~ That says "I am sardines".
+R: E não tem saudades de casa? = And don't you miss home?
+> (You didn't catch it) Desculpe, Senhor Joaquim, não percebi. Saudades? = Sorry, Senhor Joaquim, I didn't understand. "Saudades"? ~ You repeated exactly what you missed. He'll explain gladly. / Não, não tenho casa. ~ That says you have no home. / Sim, sim. ~ Now he thinks you're sad.
+R: O Canadá. A família. Está triste? = Canada. Your family. Are you sad?
+> (Ah! No, you like Lisbon a lot) Ah, já percebi! Não, gosto muito de Lisboa. = Ah, I see! No, I like Lisbon a lot. ~ The whole table lifts its glasses. / Ah! Não, gosto muito Lisboa. ~ "Gostar de": "gosto muito de Lisboa". / Ah! Prefiro o Canadá. ~ Honest, but the sardines have gone quiet.
+C: Mais uma sardinha, Alex? = Another sardine, Alex?
+> (Politely stop) Não, obrigado. Estava ótimo! = No, thank you. It was great! ~ A no with a compliment. She'll still give you one more. / Não gosto. ~ She'd hear that you didn't like it. / Não. A conta. ~ It's a family table, not a restaurant.
+I: Alex, o que fazes amanhã? Queres ouvir a minha guitarra nova? = Alex, what are you doing tomorrow? Do you want to hear my new guitar?
+> (Yes. What time?) Quero! A que horas? = Yes! What time? ~ Warm yes, useful question. / Quero! Que horas são? ~ That asks the time now. / Sou amanhã. ~ That says "I am tomorrow".
+I: Às seis, ao pé do miradouro? = At six, by the viewpoint?
+> (Confirm it) Combinado. Às seis, ao pé do miradouro. = Deal. At six, by the viewpoint. ~ Time, place, done. / Combinado. São seis horas. ~ "It's six o'clock". You want "às seis". / Não funciona. ~ You've just told her the viewpoint is broken.
+I: Boa! = Great!
+t You are Alberto, Dona Amélia's talkative cousin from Coimbra, meeting Alex for the first time at Sunday lunch in a courtyard in Lisbon. Ask about origins, family, work, tastes and routine, one question at a time. Use "o senhor" or "a senhora" and third-person verbs. | Introduce yourself and answer his questions / Ask him at least three questions / Say something about the food / Make a plan to see each other again

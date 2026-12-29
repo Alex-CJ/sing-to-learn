@@ -1,0 +1,505 @@
+% B2 | Making your case | Defender | Six months to save a house. You negotiate, chair a meeting, speak on the radio and hold your ground when people push back.
+
+# b2-01 | O cerne da questão | Explain a complicated problem clearly | sobre
+can Lay out a problem in order: what, why, and what happens next
+scene The Citizen's Shop again, but another floor. An engineer from the city council, Engenheiro Falcão, has seven minutes and a file as thick as a loaf of bread. You've come with Dona Amélia, who has promised to let you talk.
+X(Falcão): Ora então, qual é o assunto? = So, what's this about?
+^T: Trata-se da fachada de um prédio na Graça. = It's about the front of a building in Graça.
+X(Falcão): Há centenas. O que tem esta de especial? = There are hundreds. What's special about this one?
+T: O problema é que não é só uma fachada. Há um painel de 1958 no pátio. = The problem is that it isn't just a front. There's a panel from 1958 in the courtyard.
+X(Falcão): E o que é que uma coisa tem a ver com a outra? = And what has one thing got to do with the other?
+^T: A parede do painel segura a da frente. Se mexerem numa, a outra cai. = The panel wall holds up the front one. If you touch one, the other falls.
+X(Falcão): Quem é que diz isso? = Who says so?
+C: O meu pai. Que a construiu. = My father. Who built it.
+X(Falcão): Preciso de um relatório, não de um pai. = I need a report, not a father.
+T: Ou seja, com um relatório ganhamos tempo? = In other words, with a report we gain time?
+X(Falcão): Em princípio, sim. Mas o prazo continua a contar. = In principle, yes. But the deadline keeps running.
+T: Então, resumindo: um relatório, um pedido de adiamento, e até lá ninguém toca na parede. = So, to sum up: a report, a request for more time, and until then nobody touches the wall.
+? Why is the case complicated? = The two walls depend on each other / The file has been lost / Dona Amélia has no documents
+? What does the engineer ask for? = A report / Money / A new wall
++ Trata-se de… = It's about … | A neat, neutral way to open. It never changes.
++ O cerne da questão é… = The heart of the matter is … | "Cerne" is the hard middle of a tree.
++ O que é que uma coisa tem a ver com a outra? = What has one thing got to do with the other? | "Ter a ver com": to be connected with.
++ Ou seja… = In other words … | When you check that you've understood, or that they have.
++ Resumindo… = To sum up … | Then no more than three points.
+! Problem, cause, consequence | A complicated thing gets simple when it's in order. "O problema é que…", "isto deve-se a…", "por isso…", and then what you want: "o que pedimos é…". Officials love the last one, because it's the only part they can answer.
+g {Trata-se|Trata|Tratam-se} de uma parede antiga. = It's about an old wall. | "Trata-se de" stays the same, always.
+g O atraso deve-se {à|a|da} chuva. = The delay is due to the rain. | Dever-se a + a chuva = à chuva.
+g Se {mexerem|mexem|mexessem-se} na parede, ela cai. = If you touch the wall, it'll fall. | "Se" and a real future: mexerem.
+s Explain what it's about: a leak on the third floor. = Trata-se de uma fuga de água no terceiro andar / Trata-se de uma inundação no terceiro andar / É por causa de uma fuga de água no terceiro andar
+s Check you've understood: "In other words, we have to wait?" = Ou seja, temos de esperar / Quer dizer que temos de esperar / Ou seja, é preciso esperar
+Y(Jornalista): Não percebo nada desta história. Pode explicar? = I don't understand any of this story. Can you explain?
+> (Open: it's about a house that could fall down) Trata-se de uma casa que pode cair. = It's about a house that could fall down. ~ One clean sentence. She's writing. / Tratam-se de casas e azulejos e uma irmã e um engenheiro. ~ "Trata-se de", and one thing at a time. / É complicado. ~ She knows. That's why she's asking.
+Y(Jornalista): E porque é que não a arranjam? = And why don't they repair it?
+> (The heart of the matter: half belongs to the sister) O cerne da questão é que metade é da irmã. = The heart of the matter is that half belongs to the sister. ~ Now she sees it. / O cerne da questão é metade irmã. ~ "É QUE metade é da irmã." / Porque não querem. ~ They do want to. Badly.
+Y(Jornalista): E a irmã não assina? = And the sister won't sign?
+> (Nobody knows where she lives, so nothing can go forward) Ninguém sabe onde ela mora, por isso nada avança. = Nobody knows where she lives, so nothing can go forward. ~ Cause, consequence, full stop. / Ninguém sabe onde ela mora, porque nada avança. ~ Back to front. "Por isso": that's why. / Ela é má. ~ You've never met her.
+Y(Jornalista): E o que é que vocês pedem? = And what are you asking for?
+> (Sum up: time and a hundred thousand euros) Resumindo: tempo e cem mil euros. = To sum up: time and a hundred thousand euros. ~ That's her headline. / Resumindo, é uma longa história. ~ Then it isn't a summary. / Pedimos que tudo está bem. ~ "Que tudo ESTEJA bem", and even then it's vague.
+Y(Jornalista): Isto dá uma página. Com fotografia. = That's worth a page. With a photo.
+t You are Engenheiro Falcão, 55, from the building department of Lisbon city council: correct, overworked, not unkind. You have seven minutes. Interrupt when it gets long, ask "o que é que pede, concretamente?" and reward clear order. Use formal third-person forms. | Say what it's about in one sentence / Explain cause and consequence / Say exactly what you're asking for
+
+# b2-02 | Se eu tivesse sabido | Talk about regrets and what might have been | reloj
+can Imagine a different past and talk about it honestly
+scene Midnight in the workshop. Dona Amélia has taken a biscuit tin from the top shelf. Inside there are postcards from Paris, all from 1975 and 1976, none of them answered.
+C: Ela escreveu-me onze vezes. = She wrote to me eleven times.
+^T: E a Dona Amélia nunca respondeu? = And you never answered?
+C: Estava zangada. Ela foi-se embora sem uma palavra. = I was angry. She left without a word.
+T: Quando? = When?
+C: Em abril de 1974. No meio daquilo tudo. = In April 1974. In the middle of all that.
+T: E se tivesse respondido? = And if you had answered?
+C: Se eu tivesse respondido à primeira, teria sido fácil. À décima primeira já era impossível. = If I'd answered the first one, it would have been easy. By the eleventh it was impossible.
+^T: Percebo. Quanto mais se espera… = I understand. The longer you wait …
+C: Devia ter ido a Paris. Tinha o bilhete na mão. = I should have gone to Paris. I had the ticket in my hand.
+T: O que a impediu? = What stopped you?
+C: Um forno cheio de azulejos. Imagine. = A kiln full of tiles. Imagine.
+T: Se calhar ela também se arrepende. = Maybe she regrets it too.
+C: Se calhar. Se calhar já nem se lembra da minha cara. = Maybe. Maybe she doesn't even remember my face.
+? How many times did Graça write? = Eleven times / Once / Every year
+? What kept Dona Amélia from going to Paris? = A kiln full of tiles / She had no passport / She had lost the address
++ Se eu tivesse sabido… = If I had known … | The most common sigh in the language.
++ Teria sido mais fácil. = It would have been easier. | You'll also hear "tinha sido mais fácil". Both are good.
++ Devia ter ido. = I should have gone. | Regret in three words.
++ Quanto mais se espera… = The longer you wait … | The rest is "pior é", and often left unsaid.
++ Se calhar… = Maybe … | More spoken than "talvez", and it doesn't change the verb.
+! Two halves of "if" | The part with "se" takes "tivesse": "se tivesse sabido". The other half takes "teria" or, in speech, "tinha": "teria ido", "tinha ido". Never "teria" after "se".
+g Se eu {tivesse sabido|teria sabido|tinha saber}, tinha-te telefonado. = If I'd known, I'd have called you. | After "se": tivesse.
+g Sem ti {teria perdido|tivesse perdido|perderia-me} o comboio. = Without you I'd have missed the train. | The result: teria.
+g {Quanto mais|Tanto mais|Como mais} espero, pior é. = The longer I wait, the worse it is. | Quanto mais…, pior…
+s Say: "If I had known, I would have come." = Se eu tivesse sabido, tinha vindo / Se eu soubesse, tinha vindo / Se eu tivesse sabido, teria vindo / Se tivesse sabido, tinha vindo / Se tivesse sabido, teria vindo
+s Say you should have asked. = Devia ter perguntado / Eu devia ter perguntado / Tinha de ter perguntado
+V: Recusei os Açores. Fiz mal, não fiz? = I turned down the Azores. That was a mistake, wasn't it?
+> (Ask: what would have happened if she'd gone?) O que é que teria acontecido se tivesses ido? = What would have happened if you'd gone? ~ Both halves perfect, and it's a question, not an opinion. / O que acontece se vais? ~ That's now. She's already said no. / O que é que tivesse acontecido se terias ido? ~ The other way round: "teria… se tivesses…".
+V: Teria visto baleias. Todos os dias. = I'd have seen whales. Every day.
+> (But then she wouldn't have seen the calf) Mas não terias visto a cria. = But you wouldn't have seen the calf. ~ She smiles for the first time tonight. / Mas não tivesses visto a cria. ~ That's the other half: "terias". / Mas baleias cheiram mal. ~ Dolphins too. Ask her boots.
+V: É verdade. Mas devia ter ido ver, pelo menos. = That's true. But I should have gone to look, at least.
+> (Maybe it's not too late) Se calhar ainda não é tarde. = Maybe it isn't too late yet. ~ "Se calhar" and hope. / Se calhar ainda não seja tarde. ~ "Se calhar" doesn't bend the verb: "é". / Já é tarde. ~ It's midnight, yes. That isn't what she meant.
+V: Achas que lhes posso telefonar? = Do you think I can phone them?
+> (The longer she waits, the harder it gets) Quanto mais esperares, mais difícil é. = The longer you wait, the harder it is. ~ Dona Amélia would have needed that sentence in 1975. / Quanto mais esperas-te, mais difícil. ~ "Esperares". No "te". / Espera mais um ano. ~ Look at the biscuit tin.
+V: Amanhã. Às nove. Antes que mude de ideias. = Tomorrow. At nine. Before I change my mind.
+t You are Dona Amélia, 74, late at night in your Lisbon workshop with a tin of old postcards from your sister in Paris. You talk about what you should have done. Let the learner ask and comfort you, and bristle if they judge. Use "o Alex" and third-person verbs. | Ask what would have happened if… / Share a regret of your own / Say something comforting that isn't false
+
+# b2-03 | Vamos partir a diferença | Negotiate so both sides win | balanza
+can Make an offer, react to one, set conditions and close a deal
+scene Mestre Zé has been repairing walls in Graça since he was fourteen. He walks along the front of the house, knocks twice, listens, and writes a number on the back of a cigarette packet.
+X(Mestre Zé): Noventa e oito mil. E é preço de amigo. = Ninety-eight thousand. And that's a friend's price.
+^T: É bastante mais do que esperávamos. = That's quite a bit more than we expected.
+X(Mestre Zé): Só os andaimes são vinte mil. = The scaffolding alone is twenty thousand.
+^T: E se partilhássemos os andaimes com o prédio do lado? = What if we shared the scaffolding with the building next door?
+X(Mestre Zé): O do lado também precisa, é verdade. = The one next door needs it too, that's true.
+T: Nesse caso, a quanto ficava? = In that case, what would it come to?
+X(Mestre Zé): Oitenta e seis. Mas metade à cabeça. = Eighty-six. But half up front.
+T: Metade é muito. Um terço, e o resto no fim. = Half is a lot. A third, and the rest at the end.
+X(Mestre Zé): E se chover? = And if it rains?
+T: Se chover, damos-vos mais duas semanas. E almoço no Tiago. = If it rains, we'll give you two more weeks. And lunch at Tiago's.
+X(Mestre Zé): Com vinho? = With wine?
+T: Com vinho. Depois das cinco. = With wine. After five.
+X(Mestre Zé): O senhor sabe negociar. Negócio fechado. = You know how to negotiate. It's a deal.
+? How does the price come down? = They share the scaffolding with next door / They leave out the back wall / They pay in cash
+? What does Mestre Zé get besides money? = Lunch at Tiago's / A tile / A free room
++ É mais do que esperávamos. = It's more than we expected. | No outrage, just a pause. Silence negotiates too.
++ Nesse caso… = In that case … | Ties every step to a condition.
++ A quanto ficava? = What would it come to? | The imperfect keeps the price soft.
++ Partir a diferença. = To split the difference. | When you're close and tired.
++ Negócio fechado. = It's a deal. | Then shake hands and stop talking.
+! Never give without "if" | Every step has a price: "se pagarmos um terço agora, conseguem começar em março?". Give and ask in the same sentence. A present without a condition only makes the other side wonder what else is possible.
+g Se {pagarmos|pagamos|pagássemos-nos} já, fazem desconto? = If we pay now, will you give a discount? | A real condition: pagarmos.
+g {Desde que|Desde|Até que} comecem em março, aceitamos. = As long as you start in March, we accept. | "As long as": desde que.
+g É {bastante|bastantes|muita} mais caro. = It's quite a bit more expensive. | Before "mais": bastante.
+s Say it's more than you expected. = É mais do que esperávamos / É mais do que eu esperava / É mais do que esperava / É bastante mais do que esperávamos
+s Offer: if they start in March, you'll pay a third now. = Se começarem em março, pagamos um terço já / Se começarem em março, pagamos já um terço / Se começar em março, pago um terço já / Se começar em março, pagamos um terço já
+Y(Vizinha): Partilhar os andaimes? E porque é que eu havia de querer isso? = Share the scaffolding? And why would I want that?
+> (Because then you'd both save ten thousand) Porque assim poupávamos dez mil euros cada uma das casas. = Because that way each house would save ten thousand euros. ~ Begin with what's in it for her. / Porque nós precisamos. ~ That's your reason, not hers. / Porque sim. ~ She's about to close the window.
+Y(Vizinha): Hum. E o barulho? O meu marido dorme de dia. = Hm. And the noise? My husband sleeps during the day.
+> (In that case they'd start on the other side) Nesse caso começavam pelo outro lado. = In that case they'd start on the other side. ~ Problem taken, solution given. / Nesse caso que durma à noite. ~ He's a baker. / Neste caso começam ontem. ~ "Nesse caso começavam…"
+Y(Vizinha): E pagam a pintura da minha porta? = And you'll pay for painting my door?
+> (If you sign today, you will) Se assinar hoje, pagamos. = If you sign today, we will. ~ A small yes with a big "if". / Se assina hoje, pagamos. ~ After "se" for the future: "assinar". / Pagamos tudo o que quiser. ~ Dona Amélia, behind you, drops a brush.
+Y(Vizinha): Azul. Quero-a azul. = Blue. I want it blue.
+> (Deal) Azul. Negócio fechado! = Blue. It's a deal! ~ In Graça, blue was never going to be the problem. / Azul. Negócio aberto! ~ That would mean you're starting again. / Vamos ver. ~ In Portuguese that's a no. She was ready!
+Y(Vizinha): Entre, que eu vou buscar a caneta. = Come in, I'll get a pen.
+t You are Mestre Zé, 63, a builder from Graça in Lisbon: proud, humorous and expensive. The learner wants a lower price. Give way only in return for something: time, lunch, less scaffolding. Use polite third-person forms. | React calmly to the price / Make an offer with a condition / Close the deal
+
+# b2-04 | Tenho uma má notícia | Give bad news with care | pan
+can Prepare someone, say it clearly, and stay with them afterwards
+scene The kiln has cracked. It's forty years old, and sixty tiles for the first big order were inside. Tiago found it this morning. He's asking you to tell Dona Amélia, because he can't.
+C: Bom dia! Hoje abrimos o forno. = Good morning! We're opening the kiln today.
+^T: Dona Amélia, sente-se um bocadinho. = Dona Amélia, sit down for a moment.
+C: Não gosto dessa cara. O que foi? = I don't like that face. What is it?
+T: Infelizmente tenho uma má notícia. = I'm afraid I have bad news.
+C: Diga. Depressa. = Tell me. Quickly.
+^T: O forno rachou durante a noite. = The kiln cracked during the night.
+C: … E os azulejos? = … And the tiles?
+T: Perderam-se quase todos. Lamento muito. = Almost all of them are lost. I'm so sorry.
+C: Sessenta. O nosso primeiro grande trabalho. = Sixty. Our first big job.
+T: Eu sei. Não precisa de decidir nada agora. = I know. You don't have to decide anything now.
+C: Quarenta anos trabalhou. Nunca faltou um dia. = It worked for forty years. It never missed a day.
+T: Quer ficar um bocado sozinha, ou faço um café? = Would you like to be alone for a bit, or shall I make a coffee?
+C: As duas coisas. Primeiro o café. = Both. Coffee first.
+? What happened to the kiln? = It cracked during the night / It was stolen / Somebody left it open
+? What does Alex offer? = Time alone or a coffee / A new kiln / To paint sixty tiles
++ Tenho uma má notícia. = I have bad news. | One sentence of warning, so the next doesn't come from nowhere.
++ Infelizmente… = Unfortunately … | At the front, and then straight to it.
++ Lamento muito. = I'm very sorry. | For someone else's loss. "Desculpe" would mean it's your fault.
++ Não precisa de decidir nada agora. = You don't have to decide anything now. | Takes away the pressure.
++ Estou aqui. = I'm here. | When nothing else fits.
+! Clear, then quiet | Warn, say it in one plain sentence, and then stop talking. Don't start with the bright side ("pelo menos…"). Someone who's just heard bad news can't hear a second thing.
+g {Lamento|Lamenta|Lamentar} informar que o concerto foi cancelado. = I'm sorry to tell you that the concert has been cancelled. | "I": lamento.
+g O azulejo {partiu-se|partiu|se partiu}. = The tile broke. | By itself: partiu-se.
+g {Por mais que|Por muito|Mais que} me custe, tenho de dizer. = However hard it is for me, I have to say it. | "However much": por mais que.
+s Prepare someone: you're afraid you have bad news. = Infelizmente tenho uma má notícia / Tenho uma má notícia / Infelizmente tenho más notícias / Tenho más notícias / Receio ter uma má notícia
+s Say you're very sorry (you're not to blame). = Lamento muito / Lamento imenso / Sinto muito / Tenho muita pena
+I: Então, já saíram os nomes? Vou ao festival? = So, are the names out? Am I going to the festival?
+> (Warn her gently: sit down, there's bad news) Senta-te um bocadinho. Tenho uma má notícia. = Sit down for a moment. I have bad news. ~ She knows now, and she's sitting. / Não. ~ Fast, clear, and she's still in her coat. / Sente-se um bocadinho. ~ With a friend: "senta-te".
+I: Não me escolheram. = They didn't choose me.
+> (Say it clearly: no, unfortunately not) Infelizmente não. Lamento muito. = Unfortunately not. I'm so sorry. ~ Two sentences. Then nothing. / Se calhar esqueceram-se de ti. ~ False hope takes longer to hurt, and hurts more. / Infelizmente não. A culpa é minha. ~ It isn't. "Lamento muito."
+I: Eu sabia. Cantei tão mal. = I knew it. I sang so badly.
+> (You were there. That isn't true) Eu estava lá. Isso não é verdade. = I was there. That isn't true. ~ No compliment, just a witness. / Pois foi. ~ Oh, Alex. / Para o ano há mais. ~ True. But not in the first five minutes.
+I: Agora não quero ver ninguém. = I don't want to see anybody now.
+> (You're here if she needs you) Está bem. Se precisares, estou aqui. = All right. If you need me, I'm here. ~ You go two steps down and sit. / Está bem. Se precisas, telefona ao Tiago. ~ She wanted to know that YOU are there. / Está bem. Se precisares, estou ali em Coimbra. ~ That's far away from this staircase.
+I: … Fica. Mas não fales. = … Stay. But don't talk.
+t You are Leonor, 22, a singer. The learner has to tell you that the festival didn't choose you. You ask fast, react first with jokes, then with silence. If they comfort you too quickly, get irritated. Use "tu". | Prepare her gently / Say it clearly / Offer to stay, without pushing
+
+# b2-05 | Deixe-me só acabar | Hold the floor in a meeting | megafono
+can Take your turn, keep it, and hand it on
+scene The residents' association, a room that smells of wax and old arguments. Twenty people, one agenda, and Doutor Pacheco from number 12, who has been talking since 1998.
+X(Pacheco): …e, como eu já dizia em 1998, o estacionamento… = …and, as I was saying back in 1998, the parking…
+^T: Se me permite, gostava de acrescentar uma coisa. = If I may, I'd like to add something.
+X(Pacheco): Ainda não acabei. = I haven't finished.
+T: Claro. Só um minuto, sobre a casa da Dona Amélia. = Of course. Just one minute, about Dona Amélia's house.
+X(Pacheco): Ora, essa casa… = Now, that house…
+^T: Deixe-me só acabar, por favor. = Let me just finish, please.
+Y(Presidente): Deixe-o acabar, doutor. = Let him finish, Doctor.
+T: Obrigado. A rua tem trinta e duas casas com azulejos. Em dez anos perdemos doze. = Thank you. The street has thirty-two houses with tiles. In ten years we've lost twelve.
+X(Pacheco): E o que é que isso tem a ver com o estacionamento? = And what has that got to do with the parking?
+T: Já lá vou. Se vier um hotel, vêm quarenta carros. = I'm coming to that. If a hotel comes, forty cars will come.
+X(Pacheco): … Quarenta? = … Forty?
+T: Por noite. E agora passo-lhe a palavra. = A night. And now I'll hand over to you.
+? What is Doutor Pacheco interested in? = Parking / Tiles / The hotel's breakfast
+? How does Alex win him over? = By mentioning forty cars / By apologising / By talking louder
++ Se me permite… = If I may … | The polite foot in the door.
++ Deixe-me só acabar. = Let me just finish. | Friendly, firm, and don't lower your voice at the end.
++ Já lá vou. = I'm coming to that. | "I'll go there in a moment." Keeps your thread.
++ Gostava de acrescentar uma coisa. = I'd like to add something. | One thing. If it's three, say three.
++ Passo-lhe a palavra. = I'll hand over to you. | Literally "I pass you the word".
+! Taking turns, Portuguese style | People overlap in Portugal, and it often means interest. If you wait for a silence, you'll wait until dinner. Come in with "olhe", "desculpe, só uma coisa" or "se me permite", and keep going.
+g {Deixe-me|Deixa-se|Deixe-mim} acabar a frase. = Let me finish the sentence. | Polite: deixe-me.
+g Gostava {de|a|por} dizer uma coisa. = I'd like to say something. | Gostar de, here too.
+g Como eu {estava a dizer|estou dito|era a dizer}, é urgente. = As I was saying, it's urgent. | "Was saying": estava a dizer.
+s Politely ask to finish. = Deixe-me só acabar, por favor / Deixe-me acabar, por favor / Posso só acabar / Posso acabar, por favor / Deixe-me só acabar
+s Get back to your point: "As I was saying…" and it's urgent. = Como eu estava a dizer, é urgente / Como estava a dizer, é urgente / Como eu dizia, é urgente / Como dizia, é urgente
+X(Pacheco): Isso é tudo muito bonito, mas em 1998… = That's all very nice, but in 1998…
+> (Come in politely: one thing on that) Desculpe, só uma coisa sobre isso. = Sorry, just one thing on that. ~ In the door, politely. / Cale-se! ~ That works once. Then never again. / Desculpe, sou só uma coisa. ~ That says you're only a thing.
+X(Pacheco): Já estou a acabar! … e a rampa, por exemplo… = I'm just finishing! … and the ramp, for example…
+> (Hold on: let him let you finish) Deixe-me só acabar a ideia. = Let me just finish the thought. ~ "Só" makes it small. It isn't. / Deixa-me só acabar a ideia. ~ With a "doutor": "deixe-me". / Está bem, fale. ~ See you in 2031.
+X(Pacheco): Pois então, qual é a ideia? = Well then, what is the idea?
+> (You suggest voting on it today) Proponho que votemos hoje. = I suggest we vote today. ~ Short and concrete. Somebody claps. / Proponho que votamos hoje. ~ After "proponho que": "votemos". / Não me lembro. ~ It happens. Write it on your hand.
+X(Pacheco): Hoje?! Sem falar da rampa? = Today?! Without talking about the ramp?
+> (You're coming to the ramp. First the vote) Já lá vamos à rampa. Primeiro a votação. = We'll get to the ramp. First the vote. ~ He nods. You said the word "rampa". / A rampa não interessa. ~ To him it's the only thing that does. / Já foi a rampa. Primeiro a votação. ~ That says the ramp is over. He'll deny it.
+Y(Presidente): Então vamos votar. Mãos no ar! = Then let's vote. Hands up!
+t You are Doutor Pacheco, 70, at a residents' meeting in Lisbon. You interrupt, you drift, and you always come back to parking and to 1998. If someone holds on to the floor politely and firmly, you give way. Use formal third-person forms. | Get into the conversation politely / Keep the floor when interrupted / Make one concrete proposal
+
+# b2-06 | Convença-me | Change a stubborn person's mind | domino
+can Find out what someone really objects to, and answer that
+scene Everybody in the house has signed the petition except one. Senhor Joaquim reads it, folds it in four and puts it under his domino box.
+^T: O que é que o faz hesitar, Senhor Joaquim? = What makes you hesitate, Senhor Joaquim?
+R: Não gosto de papéis. = I don't like papers.
+T: Compreendo. Mas é a sua casa também. = I understand. But it's your house too.
+R: Se a casa for salva, vão mexer na parede. = If the house is saved, they'll touch the wall.
+T: Vão restaurá-la. O painel fica como era. = They'll restore it. The panel will be as it was.
+R: Como era? Com o azulejo do meio? = As it was? With the middle tile?
+^T: É só isso que o preocupa? O azulejo? = Is that the only thing that worries you? The tile?
+R: Não disse isso. = I didn't say that.
+T: E se ninguém o substituísse? Se ficasse o vazio? = And if nobody replaced it? If the gap stayed?
+R: … O vazio fica? = … The gap stays?
+T: Podemos pôr isso por escrito. = We can put that in writing.
+R: Então dê cá a caneta. E não me pergunte porquê. = Then give me the pen. And don't ask me why.
+? What does Senhor Joaquim care about? = The gap where the tile is missing / The price / The noise
+? What promise convinces him? = The gap will stay as it is / He'll pay less rent / The tram will stop outside
++ O que é que o faz hesitar? = What makes you hesitate? | Better than "porque não?". It assumes there's a reason.
++ É só isso que o preocupa? = Is that the only thing that worries you? | Finds out whether there's something behind it.
++ Compreendo, mas… = I understand, but … | Only if you've really understood.
++ E se…? = And what if …? | The key that turns.
++ Podemos pôr isso por escrito. = We can put that in writing. | For people who've been promised a lot.
+! The reason behind the reason | The first "no" is rarely the real one. "Não gosto de papéis" meant something else entirely. Repeat, ask, wait. When people feel understood, they often give you the solution themselves.
+g O que é que {o|lhe|se} faz hesitar? = What makes you hesitate? | "Makes you": o (or a, to a woman).
+g E se o vazio {ficasse|fica|ficaria}? = And what if the gap stayed? | After "e se": ficasse.
+g Convenci-{a|lhe|ela} a vir. = I convinced her to come. | You convince HER: a.
+s Ask a customer politely what makes them hesitate. = O que é que o faz hesitar / O que é que a faz hesitar / O que o faz hesitar / O que a faz hesitar
+s Suggest: "What if we tried it for a week?" = E se experimentássemos durante uma semana / E se experimentássemos uma semana / E se tentássemos durante uma semana / E se experimentássemos por uma semana
+M: Não. Nada de cartazes no meu balcão. = No. No posters on my counter.
+> (Ask what bothers him about it) O que é que te incomoda nisso? = What bothers you about it? ~ An open question, no push. / Porque és tão teimoso? ~ Nobody has ever answered that with "good question". / O que é que se incomoda nisso? ~ "Te incomoda": he's the one.
+M: Os turistas perguntam, e eu não tenho tempo para explicar. = Tourists ask, and I've no time to explain.
+> (So it's only the explaining that worries you?) Então o problema é só ter de explicar? = So the problem is just having to explain? ~ Now you both know what it's really about. / Então não gostas da Dona Amélia? ~ He's put the knife down. That's not a good sign. / Então o problema é explica? ~ "Ter de explicar."
+M: Pois é. Meu inglês é “fish” e “good”. = Yeah. My English is "fish" and "good".
+> (What if the poster explained it all, in English too?) E se o cartaz explicasse tudo, também em inglês? = And what if the poster explained everything, in English too? ~ His objection just became your design. / E se o cartaz explica tudo? ~ After "e se": "explicasse". / Aprende inglês! ~ He's been up since five.
+M: E se me perguntarem na mesma? = And if they ask me anyway?
+> (Then say "fish", "good" and point to the poster) Dizes “good” e apontas para o cartaz. = You say "good" and point to the poster. ~ He's laughing. It's up. / Dizias “good” e apontaste. ~ Two different pasts. It's the future: "dizes e apontas". / Então ficas calado. ~ Tiago? Silent?
+M: Ao lado da caixa. Mas sem tapar as natas! = Next to the till. But don't cover the custard tarts!
+t You are Senhor Joaquim, 81. You refuse to sign a petition to save your own house in Lisbon and give false reasons at first: papers, your eyes, the time. The real one has to do with a missing tile, and you only hint at it. You sign when someone asks patiently and offers a guarantee. Address the learner as "o senhor" or "a senhora". | Ask what makes him hesitate / Show that you've understood / Propose something that meets his real worry
+
+# b2-07 | O que quer dizer com isso? | Ask questions that get real answers | grabadora
+can Follow up, notice when someone dodges, and stay polite
+scene The man in the suit is called Vasco Teles and has a card with gold edges. He has invited you for coffee. You've brought a notebook, and Inês at the next table behind a newspaper.
+X(Teles): Nós não compramos casas. Criamos experiências. = We don't buy houses. We create experiences.
+^T: O que quer dizer com isso, exatamente? = What do you mean by that, exactly?
+X(Teles): Que a casa ganharia uma nova vida. = That the house would get a new life.
+T: E as pessoas que lá vivem? = And the people who live there?
+X(Teles): Encontramos sempre uma solução. = We always find a solution.
+^T: Pode dar-me um exemplo? = Can you give me an example?
+X(Teles): Há apoios à mudança. Generosos. = There's help with moving. Generous help.
+T: Ou seja, os inquilinos teriam de sair. = In other words, the tenants would have to leave.
+X(Teles): Eu não diria isso assim. = I wouldn't put it like that.
+T: Como é que diria? = How would you put it?
+X(Teles): … Teriam a oportunidade de sair. = … They'd have the opportunity to leave.
+T: E o painel do pátio? = And the panel in the courtyard?
+X(Teles): Ficaria lindo no nosso lobby. = It would look wonderful in our lobby.
+? What does Vasco Teles want to do with the panel? = Put it in the hotel lobby / Destroy it / Give it to the museum
+? What happens to the tenants, in plain words? = They'd have to leave / They'd pay less / They'd work in the hotel
++ O que quer dizer com isso? = What do you mean by that? | Neutral tone. The word "exatamente" does the rest.
++ Pode dar-me um exemplo? = Can you give me an example? | The enemy of all beautiful words.
++ Ou seja… = In other words … | Say it back in plain language and see if they flinch.
++ Não respondeu à minha pergunta. = You haven't answered my question. | Calm, with a smile. Use it once.
++ Como é que diria? = How would you put it? | When someone says "I wouldn't put it like that".
+! Open, then closed | Start open: "o que…", "como…", "porquê…". When the answer is fog, close the question: "sim ou não: os inquilinos ficam?". And after a good question, be quiet. The silence works for you.
+g O que quer dizer {com|para|de} isso? = What do you mean by that? | "By that": com isso.
+g Pergunto-me {se|que|quando que} é verdade. = I wonder whether it's true. | "Whether": se.
+g Não {respondeu|responde-se|respondido} à minha pergunta. = You haven't answered my question. | One finished past: respondeu.
+s Ask for a concrete example. = Pode dar-me um exemplo / Pode dar-me um exemplo concreto / Pode dar um exemplo / Tem um exemplo concreto
+s Say politely that your question hasn't been answered. = Não respondeu à minha pergunta / Desculpe, mas não respondeu à minha pergunta / Ainda não respondeu à minha pergunta
+X(Teles): A nossa proposta é muito justa. = Our offer is very fair.
+> (Ask what he means by "fair") O que quer dizer com “justa”? = What do you mean by "fair"? ~ One word taken out and held to the light. / Isso é mentira! ~ Maybe. But now he can be offended instead of answering. / O que queres dizer com “justa”? ~ "Queres" is "tu". You aren't friends.
+X(Teles): Acima do valor de mercado. = Above the market value.
+> (How much above?) Quanto acima? = How much above? ~ Two words, and he looks at his phone. / Porque acima? ~ That asks why. You want the figure. / Muito acima? ~ He'll say "muito". Ask for a number.
+X(Teles): Os pormenores discutem-se em privado. = The details are discussed in private.
+> (Point out that he hasn't answered your question) Com todo o respeito, não respondeu à minha pergunta. = With respect, you haven't answered my question. ~ Friendly as butter, sharp as the knife. / Não respondeste. ~ Too short, and too familiar. / Ah, está bem. ~ That's what he hoped for.
+X(Teles): … Três por cento. = … Three per cent.
+> (In other words: almost nothing) Ou seja, quase nada. = In other words, next to nothing. ~ At the next table a newspaper is shaking with laughter. / Ou seja, muito. ~ Is it? / Ou então quase nada. ~ "Ou então" is "or else". "Ou seja."
+X(Teles): O senhor devia ter sido advogado. = You should have been a lawyer.
+t You are Vasco Teles, 41, from a hotel company in Lisbon: smooth, friendly, evasive. You speak of "experiências", "oportunidades" and "soluções". Only give real figures and facts when the learner follows up precisely. Use polite third-person forms. | Ask what he means by a word / Ask for an example or a number / Say calmly that he hasn't answered
+
+# b2-08 | Aqui digo não | Set a limit without burning a bridge | llave
+can Say no firmly, explain briefly and stay friendly
+scene Sunday, eight in the morning. Alberto from Coimbra is at the door with a drone, a megaphone and an idea for the campaign. It's his fifth idea this week. He needs you, he says, right now.
+X(Alberto): Alex! Vista-se! Vamos filmar o telhado! = Alex! Get dressed! We're going to film the roof!
+^T: Senhor Alberto, hoje não. = Senhor Alberto, not today.
+X(Alberto): É só meia horinha! = Just half an hour!
+T: Foi o que disse na quinta-feira. Foram seis horas. = That's what you said on Thursday. It was six hours.
+X(Alberto): Mas é pela casa! = But it's for the house!
+^T: Eu sei, e gosto do seu entusiasmo. Mas preciso do meu domingo. = I know, and I like your enthusiasm. But I need my Sunday.
+X(Alberto): A revolução não tem domingos! = The revolution doesn't have Sundays!
+T: Tem, sim. E começam às dez. = It does. And they start at ten.
+X(Alberto): Então às dez? = Ten o'clock, then?
+T: Não. Amanhã às seis da tarde, uma hora. = No. Tomorrow at six in the evening, for one hour.
+X(Alberto): O Alex está a ficar rijo. = You're getting tough.
+T: Estou a ficar português. Bom domingo! = I'm getting Portuguese. Have a good Sunday!
+? What does Alberto want to do? = Film the roof / Repair the roof / Go to church
+? What does Alex offer? = One hour tomorrow evening / Half an hour now / Next weekend
++ Hoje não. = Not today. | Two words, no apology. Friendly face.
++ Preciso do meu domingo. = I need my Sunday. | A need, not an accusation.
++ Aqui digo não. = This is where I say no. | When the friendly version hasn't worked.
++ Isso para mim não dá. = That doesn't work for me. | Useful for hours, prices and proposals.
++ Fica combinado assim? = Shall we leave it at that? | Closes the subject with both of you inside.
+! No, reason, door | One "não", one reason, one open door: "hoje não, preciso de dormir. Amanhã às seis?". The more reasons you give, the more there is to argue with. People respect one. They'll negotiate with four.
+g Isso para mim não {dá|dou|dás}. = That doesn't work for me. | "That" is the one doing it: dá.
+g Prefiro que {avise|avisa|avisar} antes de vir. = I'd rather you let me know before coming. | After "prefiro que": avise.
+g {Por muito que|Por muito|Embora que} goste de si, hoje não. = As much as I like you, not today. | "However much": por muito que.
+s Say no: not today, you need to rest. = Hoje não, preciso de descansar / Hoje não. Preciso de descansar / Hoje não posso, preciso de descansar / Hoje não, tenho de descansar
+s Say calmly that it doesn't work for you. = Isso para mim não dá / Para mim não dá / Isso não dá para mim / Assim não dá para mim
+I: Posso ensaiar no teu quarto? A acústica é divinal. = Can I rehearse in your room? The acoustics are divine.
+> (Not today, you're working) Hoje não, estou a trabalhar. = Not today, I'm working. ~ Clear and light. / Sim… se tiver de ser… ~ She'll take that as a yes. She'd take a cough as a yes. / Hoje não, estou trabalho. ~ "Estou a trabalhar."
+I: Só uma canção! Pequenina! = Just one song! A tiny one!
+> (You love her voice, but you need quiet) Adoro a tua voz, mas preciso de silêncio. = I love your voice, but I need quiet. ~ Affection and limit in one breath. / A tua voz irrita-me. ~ That's a lie, and she'd remember it for thirty years. / Adoro a tua voz, mas preciso silêncio. ~ "Precisar DE silêncio".
+I: E se eu cantar baixinho? = And if I sing quietly?
+> (No, Leonor. This is where you say no) Não, Leonor. Aqui digo não. = No, Leonor. This is where I say no. ~ You used her name and your spine. / Não, Leonor. Aqui dizes não. ~ "Dizes" is what SHE says. / Está bem, baixinho. ~ There's no such thing. You know that.
+I: Pronto, pronto. E amanhã? = All right, all right. And tomorrow?
+> (Tomorrow from five. Shall we leave it at that?) Amanhã a partir das cinco. Fica combinado assim? = Tomorrow from five. Shall we leave it at that? ~ A limit with a door in it. / Amanhã até às cinco. ~ That says UNTIL five. She'll be there at seven. / Nunca. ~ Then why did you say you adored it?
+I: Combinado. Trago bolachas. = Deal. I'll bring biscuits.
+t You are Alberto, 60, from Coimbra: wildly enthusiastic about saving your cousin's house. You need the learner's help now, today, for hours. Push with charm, guilt and "só meia horinha". Accept a clear, friendly limit. Use "o Alex" and third-person verbs. | Say no clearly / Give one reason / Offer something you can live with
+
+# b2-09 | Estamos em direto | Speak live on the radio | mikrofon
+can Get a message across in a short time and recover when you slip
+scene The red light goes on. You have three minutes on the morning programme, between the traffic and the weather. Somebody in the house has put the radio on in the stairwell at full volume.
+Y(Locutora): Estamos em direto com Alex Martin. Bom dia! = We're live with Alex Martin. Good morning!
+^T: Bom dia, e obrigado pelo convite. = Good morning, and thank you for inviting me.
+Y(Locutora): “Falta um azulejo”. Que campanha é esta? = "One tile missing". What's this campaign?
+^T: Queremos salvar uma casa na Graça, azulejo a azulejo. = We want to save a house in Graça, tile by tile.
+Y(Locutora): E como é que se ajuda? = And how can people help?
+T: Pinta-se um azulejo. Custa vinte euros, e fica na… na… = You paint a tile. It costs twenty euros, and it goes on the… the…
+Y(Locutora): Na fachada? = On the front of the house?
+T: Isso, obrigado! Na fachada, com o nome de quem o pintou. = That's it, thank you! On the front, with the name of whoever painted it.
+Y(Locutora): Quantos já têm? = How many do you have so far?
+T: Trezentos e doze. Precisamos de quatro mil. = Three hundred and twelve. We need four thousand.
+Y(Locutora): É muito azulejo. = That's a lot of tiles.
+T: É uma casa grande. E uma cidade maior. = It's a big house. And a bigger city.
+? How can listeners help? = By painting a tile for twenty euros / By signing a letter / By calling the mayor
+? What did Alex forget for a moment? = The word for the front of the house / The price / The presenter's name
++ Estamos em direto. = We're live. | Then everyone's voice goes up a little.
++ Obrigado pelo convite. = Thank you for inviting me. | Buys you two seconds.
++ Como é que se diz…? = How do you say …? | Even live on air. Listeners like you for it.
++ O mais importante é… = The most important thing is … | If you only manage one sentence, begin with this.
++ Deixe-me reformular. = Let me rephrase that. | Rescues any sentence that has lost its way.
+! One message, three times | On the radio nobody can turn back the page. Choose one sentence and say it at the start, in the middle and at the end, in different words. When you lose a word, describe it. "A parte da frente da casa" is Portuguese too.
+g Obrigado {pelo|para o|do} convite. = Thank you for the invitation. | Obrigado por + o = pelo.
+g {Precisamos de|Precisamos|Precisamos a} quatro mil azulejos. = We need four thousand tiles. | Precisar de.
+g Fica com o nome de {quem|que|qual} o pintou. = It has the name of whoever painted it. | "Whoever": quem.
+s Say what matters most: every tile counts. = O mais importante é que cada azulejo conta / O mais importante é isto: cada azulejo conta / O importante é que cada azulejo conta
+s You've got tangled up on air. Buy yourself a second try. = Deixe-me reformular / Desculpe, deixe-me reformular / Deixe-me dizer de outra maneira / Deixe-me explicar melhor
+X(Locutor): E agora, a casa a que falta um azulejo. Alex, em dez segundos? = And now, the house with one tile missing. Alex, in ten seconds?
+> (You're saving an old house, tile by tile) Estamos a salvar uma casa antiga, azulejo a azulejo. = We're saving an old house, tile by tile. ~ Nine seconds. / Bem, tudo começou em 1958, quando… ~ There go your ten seconds. / Estamos a salvar um azulejo, casa a casa. ~ Nice, but it's the other way round.
+X(Locutor): E se eu não souber desenhar? = And if I can't draw?
+> (Then paint a leaf. Almost anything can be a leaf) Então pinte uma folha. Quase tudo pode ser uma folha. = Then paint a leaf. Almost anything can be a leaf. ~ In the stairwell, somebody shouts "é minha, essa!". / Então não venha. ~ Three hundred listeners have just put down their brushes. / Então pinto uma folha. ~ That's you painting. "Pinte."
+X(Locutor): E os donos do hotel? O que lhes diria? = And the hotel people? What would you say to them?
+> (Stay fair: that they're welcome to paint one too) Que também podem vir pintar um azulejo. = That they can come and paint a tile too. ~ The studio laughs. That line will be in tomorrow's paper. / Que são uns ladrões. ~ That'll be in the paper too, and then in court. / Que também podem vir pintar um hotel. ~ Careful what you wish for.
+X(Locutor): Última frase? = Last sentence?
+> (Every tile counts. Thursday, six o'clock, Graça) Cada azulejo conta. Quinta às seis, na Graça! = Every tile counts. Thursday at six, in Graça! ~ Message, time, place. Out. / Não sei, já disse tudo. ~ And silence, live, in the whole of Portugal. / Cada azulejos contam. ~ "Cada" goes with one: "cada azulejo conta".
+X(Locutor): E agora o tempo. Sol. Claro. = And now the weather. Sun. Of course.
+t You are the presenter of a morning radio show in Lisbon: fast, warm, curious. You have three minutes on a campaign to save an old tiled house. Ask short questions, interrupt at rambling answers and end with "uma última frase?". Use polite third-person forms. | Say your message in one sentence / Explain how people can help / End with a strong last sentence
+
+# b2-11 | Então, recapitulando | Sum up a messy meeting and share out the work | dado
+can Pull the threads together, note decisions and make sure jobs have names on them
+scene Eleven at night, Tiago's kitchen. Three hours, nine opinions, two cakes. Everyone is standing with their coats on, and nobody knows what's been decided.
+^T: Um momento, antes de irem. Então, recapitulando. = One moment, before you go. So, to recap.
+M: Mais? São onze horas! = More? It's eleven o'clock!
+T: Dois minutos. Primeiro: a festa é a doze de junho. = Two minutes. First: the party is on the twelfth of June.
+C: Dia de Santo António. E dos meus anos. = Saint Anthony's. And my birthday.
+^T: Segundo: quem é que fala com a Câmara? = Second: who's talking to the council?
+R: Alguém devia tratar disso. = Someone should see to that.
+T: “Alguém” não tem telefone. Quem, concretamente? = "Someone" hasn't got a phone. Who, exactly?
+V: Eu. Até sexta. = I will. By Friday.
+T: Ótimo. Inês, Câmara, sexta-feira. Terceiro, a música. = Great. Inês, council, Friday. Third, the music.
+I: Nem é preciso perguntar. = You don't even need to ask.
+T: O que fica em aberto? = What's still open?
+M: Quem lava a loiça. = Who's doing the dishes.
+T: Isso resolvemos já. = We'll settle that now.
+? When is the party? = On the twelfth of June / On Friday / In August
+? What does Alex insist on? = A name and a date for every job / A longer meeting / A vote on the music
++ Recapitulando… = To recap … | One word, and pens come out.
++ Quem, concretamente? = Who, exactly? | "Alguém" has never done anything in history.
++ Até sexta. = By Friday. | "Até" is until and by. The deadline word.
++ O que fica em aberto? = What's still open? | Say it before the coats are on, if you can.
++ Ficou decidido que… = It was decided that … | For the minutes, the email and the memory.
+! Who does what by when | A decision without a name and a date is a wish. After a meeting write three lines: "Inês, Câmara, sexta". It takes a minute and saves the next meeting.
+g {Ficou|Foi-se|Esteve} decidido que a festa é em junho. = It was decided that the party is in June. | Result of a decision: ficou decidido.
+g Mandas-me isso {até|para que|em até} sexta? = Will you send me that by Friday? | Deadline: até.
+g Cada um {trata|tratam|tratas} da sua parte. = Each one takes care of their own part. | "Cada um" is one: trata.
+s Say you'll quickly recap. = Vou só recapitular / Vou recapitular rapidamente / Então, recapitulando / Deixem-me só recapitular
+s Ask who's taking care of the drinks, and by when. = Quem trata das bebidas, e até quando / Quem é que trata das bebidas, e até quando / Quem trata das bebidas e até quando
+I: Então está tudo decidido, não está? Vou-me embora! = So everything's decided, isn't it? I'm off!
+> (Stop her: one moment, a quick recap) Um momento, vou só recapitular. = One moment, I'll just recap. ~ She stays. With one arm in her coat. / Um momento, vamos recomeçar. ~ That's "let's start again". She's gone. / Está tudo decidido, sim. ~ On Saturday four people will bring lemonade and nobody the wine.
+I: Está bem, mas depressa. Eu canto. = OK, but quickly. I'm singing.
+> (Good. How many songs, exactly?) Boa. Quantas canções, concretamente? = Good. How many songs, exactly? ~ Otherwise it's nine. / Boa. Quanto canções? ~ Songs can be counted: "quantas". / Boa. Muitas canções. ~ You've just signed that. It'll be nine.
+I: Três. Pronto, quatro. E as cadeiras? = Three. All right, four. And the chairs?
+> (That's still open. Can she take care of it by Thursday?) Isso ainda está em aberto. Tratas disso até quinta? = That's still open. Can you take care of it by Thursday? ~ Gap found, name on it, date on it. / Isso ainda é aberto. ~ "Está em aberto." / Alguém traz cadeiras. ~ "Alguém" again.
+I: Eu? Só trago duas! = Me? I can only carry two!
+> (Tiago will help. So: Leonor and Tiago, chairs, Thursday) O Tiago ajuda. Leonor e Tiago, cadeiras, quinta. = Tiago will help. Leonor and Tiago, chairs, Thursday. ~ That's how houses are saved. / O Tiago ajuda-se. ~ That says he's helping himself. Mostly to cake. / Então ficamos de pé. ~ With Senhor Joaquim's knees?
+I: O Alex devia ser ministro. = You should be a minister.
+t You are Tiago, 34, at the end of a chaotic planning evening in your Lisbon kitchen. You say "alguém", "um dia destes" and "logo se vê". The learner is trying to sum up and share out the jobs. Take on a job only if asked directly, with a date. Use "tu". | Recap two decisions / Give someone a job with a deadline / Ask what's still open
+
+# b2-12 | Deve haver um engano | Dispute a bill by phone and win calmly | celular
+can Point out a mistake with numbers, stay calm and get it confirmed
+scene The electricity bill for the workshop: 4,812 euros. For one month. Dona Amélia says the kiln is old, but not that old.
+Y(Assistente): Apoio ao cliente, fala a Sónia. = Customer service, Sónia speaking.
+^T: Bom dia. Recebi uma fatura e deve haver um engano. = Good morning. I've received a bill, and there must be a mistake.
+Y(Assistente): Qual é o número de cliente? = What's the customer number?
+T: Sete sete, zero três, um quatro. = Seven seven, zero three, one four.
+Y(Assistente): Quatro mil oitocentos e doze euros. Está correto. = Four thousand eight hundred and twelve euros. That's correct.
+^T: No mês passado foram cento e quarenta. = Last month it was a hundred and forty.
+Y(Assistente): Se calhar gastou mais. = Perhaps you used more.
+T: Trinta e quatro vezes mais? Com o forno avariado? = Thirty-four times more? With the kiln broken?
+Y(Assistente): Hum. Pode ler-me o contador? = Hm. Can you read me the meter?
+T: Zero zero, quatro oito, um dois. = Zero zero, four eight, one two.
+Y(Assistente): Ah. Alguém pôs a leitura no lugar do preço. = Ah. Somebody has put the reading where the price goes.
+T: Então, quanto é que devemos? = So, how much do we owe?
+Y(Assistente): Noventa e sete euros e trinta. = Ninety-seven euros thirty.
+T: Pode confirmar-me isso por escrito? = Can you confirm that in writing?
+? What went wrong with the bill? = The meter reading was entered as the price / The kiln ran all month / Someone else's bill was sent
+? What does Alex ask for at the end? = A written confirmation / A refund / A new meter
++ Deve haver um engano. = There must be a mistake. | It blames nobody, and everyone can agree.
++ Trinta e quatro vezes mais. = Thirty-four times more. | Do the sum before you call.
++ Quanto é que devemos? = How much do we owe? | Moves things from quarrel to solution.
++ Pode confirmar-me isso por escrito? = Can you confirm that in writing? | The last sentence of every such call.
++ Com quem estou a falar? = Who am I speaking to? | Write the name down. It changes the tone, politely.
+! "Deve haver um engano" | Assume a mistake, not a crime. "Isto é um roubo!" makes the other person defend the company. "Deve haver um engano, pode verificar?" makes them look for it with you.
+g Deve {haver|ter|estar} um engano. = There must be a mistake. | "There is" with "deve": haver.
+g Paguei {o dobro|a dobra|duas vez} do que devia. = I paid twice what I should have. | Double: o dobro.
+g Pode {verificar|verifica|verifique} o valor, por favor? = Can you check the amount, please? | After "pode": verificar.
+s Say there must be a mistake on the bill. = Deve haver um engano na fatura / Acho que há um engano na fatura / Deve haver um erro na fatura / Acho que há um erro na fatura
+s Ask for a written confirmation. = Pode confirmar-me isso por escrito / Pode confirmar isso por escrito / Pode mandar-me a confirmação por escrito / Pode enviar-me a confirmação por escrito
+X(Hotel): Bom dia, a sua fatura: três noites, quatrocentos e vinte euros. = Good morning, your bill: three nights, four hundred and twenty euros.
+> (Say there must be a mistake: you only stayed two nights) Deve haver um engano. Só fiquei duas noites. = There must be a mistake. I only stayed two nights. ~ Mistake, fact. Perfect. / Isto é um roubo! ~ He's twenty-one and it's his first week. / Deve ter um engano. Só estive dois noites. ~ "Deve haver", and "duas noites".
+X(Hotel): Aqui diz de quinta a domingo. = It says here from Thursday to Sunday.
+> (You arrived on Friday. Here's the confirmation) Cheguei na sexta. Tenho aqui a confirmação. = I arrived on Friday. I've got the confirmation here. ~ Paper beats screen. / Chego na sexta. ~ That's in the future. "Cheguei." / Pois, mas não. ~ That's a mood, not an argument.
+X(Hotel): Tem razão. São duzentos e oitenta, então. = You're right. That's two hundred and eighty, then.
+> (Ask whether breakfast is included in that) Com o pequeno-almoço incluído? = With breakfast included? ~ You're on a roll. / Com o café da manhã incluído? ~ That's Brazilian. Here: "pequeno-almoço". / Então quero três noites. ~ Weren't you leaving?
+X(Hotel): Incluído, sim. Peço desculpa pelo engano. = Included, yes. I apologise for the mistake.
+> (No problem. Ask for a corrected bill) Não faz mal. Pode dar-me a fatura corrigida? = No problem. Could you give me the corrected bill? ~ Kind to the end, and with the right paper in your hand. / Não faz mal. Pode dar-me a fartura corrigida? ~ A "fartura" is a long doughnut from the fair. Tempting. / Quero falar com o diretor! ~ You've already won.
+X(Hotel): Claro. E boa viagem! = Of course. And have a good trip!
+t You are Sónia, a call-centre agent for an electricity company in Lisbon. You trust the computer. Defend the amount at first, then check when the learner gives calm facts and numbers. Offer the correction, but put it in writing only if asked. Use polite third-person forms. | Say what's wrong with the bill / Back it up with numbers / Get it confirmed in writing
+
+# b2-10 | Com o devido respeito | Argue hard and stay civil | balanza
+can Contradict clearly, take arguments apart and never get personal
+scene A debate in the parish hall. On stage: Vasco Teles with slides, you with a tile in your pocket. The room is full. Senhor Joaquim is in the front row with his arms folded.
+X(Teles): Sem investimento, a cidade morre. = Without investment, the city dies.
+^T: Com o devido respeito, isso é só metade da verdade. = With all due respect, that's only half the truth.
+X(Teles): E qual é a outra metade? = And what's the other half?
+T: Uma cidade sem moradores também morre. Só que mais limpa. = A city without residents dies too. Only cleaner.
+X(Teles): Isso é nostalgia. = That's nostalgia.
+^T: Não, são números. Nesta rua viviam quatrocentas pessoas. Hoje são noventa. = No, it's numbers. Four hundred people used to live in this street. Today it's ninety.
+X(Teles): Nós criamos trinta empregos! = We're creating thirty jobs!
+T: Admito que é um argumento. Mas onde vão morar os trinta? = I admit that's an argument. But where will the thirty live?
+X(Teles): … Há bons transportes. = … There's good transport.
+R: Conduzi-os quarenta anos! Não há! = I drove it for forty years! There isn't!
+T: Obrigado, Senhor Joaquim. Está a ver, senhor Teles? = Thank you, Senhor Joaquim. You see, Mr Teles?
+X(Teles): Pelo menos o senhor é bem-educado. = At least you're polite.
+T: Tenho bons professores. = I have good teachers.
+? What numbers does Alex use? = Residents then and now / Hotel prices / The number of tiles
+? Which argument does Alex admit is a good one? = The thirty jobs / The clean streets / The good transport
++ Com o devido respeito… = With all due respect … | Everybody knows a "mas" is coming. Do it anyway.
++ Isso é só metade da verdade. = That's only half the truth. | Contradicts without calling anyone a liar.
++ Admito que é um argumento. = I admit that's an argument. | Costs little, earns a lot.
++ Os números dizem outra coisa. = The numbers say something else. | Only if you have them in your pocket.
++ Vamos cingir-nos aos factos. = Let's stick to the facts. | When it's getting personal.
+! Hard on the matter, soft on the person | "Isso não está certo" is an argument. "O senhor não percebe nada" is a gift to the other side. Attack the sentence, never the person who said it. The audience isn't only listening for who's right. It's watching who they'd like to sit next to.
+g Com o {devido|devedor|dever} respeito, não concordo. = With all due respect, I don't agree. | Fixed: devido respeito.
+g {Embora|Apesar|Mesmo} seja caro, vale a pena. = Although it's expensive, it's worth it. | "Although" with "seja": embora.
+g Isso é {verdade|verdadeira|a verdadeiro}, mas não chega. = That's true, but it isn't enough. | "É verdade."
+s Contradict politely: that's only half the truth. = Com o devido respeito, isso é só metade da verdade / Isso é só metade da verdade / Com todo o respeito, isso é só metade da verdade / Desculpe, mas isso é só metade da verdade
+s Admit an argument, but say the numbers say something else. = Admito que é um argumento, mas os números dizem outra coisa / É um bom argumento, mas os números dizem outra coisa / É um argumento, mas os números dizem outra coisa
+X(Teles): Os senhores são contra o progresso. = You people are against progress.
+> (That isn't right: you're against losing the residents) Isso não está certo. Somos contra perder os moradores. = That isn't right. We're against losing the residents. ~ Correct the label, then say what you really stand for. / O senhor não percebe nada! ~ Applause from three people, and the other eighty look at their shoes. / Sim, somos contra o progresso. ~ He'll put that on a slide.
+X(Teles): Mas a casa está a cair! = But the house is falling down!
+> (Admit it, but say it can be repaired) Admito, mas pode ser reparada. = I admit it, but it can be repaired. ~ Give, then turn. / Não está nada! ~ A bit of plaster is falling at this very moment. / Admito, mas pode reparar. ~ Someone has to do it: "pode SER reparada".
+X(Teles): Com que dinheiro? Com azulejos? = With what money? With tiles?
+> (Yes. Two thousand people have paid already. The numbers speak) Com azulejos, sim. Já pagaram duas mil pessoas. = With tiles, yes. Two thousand people have already paid. ~ You take the tile out of your pocket. Silence. / Com o devido respeito, cale-se. ~ The first half was good. / Já pagou duas mil pessoas. ~ Two thousand people "pagaram".
+X(Teles): É comovente. Mas não é um plano. = It's touching. But it isn't a plan.
+> (Offer to show him the plan, any time) Tenho todo o gosto em mostrar-lhe o plano. Quando quiser. = I'd be delighted to show you the plan. Whenever you like. ~ Hard as stone, polite as a pastry shop. / Tenho todo o gosto em mostrar-te o plano. ~ To him: "mostrar-lhe". / O senhor é que não tem plano! ~ He has forty-two slides.
+X(Teles): Na segunda? = On Monday?
+t You are Vasco Teles, 41, in a public debate in Lisbon: eloquent, with good arguments (jobs, investment, a crumbling façade). You provoke a little. If the learner stays factual and polite, you concede a point. If it gets personal, you win the room. Use formal third-person forms. | Contradict without insulting / Admit one of his points / Use a number or an example
+
+# b2-cp | A assembleia | Forty neighbours, one vote | megafono
+can Explain a problem / Hold the floor / Negotiate / Convince / Stay calm under pressure
+scene The last Friday in February, half past eight, the school gym. There are forty households in the street and all of them have come. If more than half vote to put the whole street under protection, the council has to pay part of the repairs. Vasco Teles is standing at the back, smiling. No translations this time.
+Y(Presidente): Silêncio, por favor. Tem a palavra Alex Martin. = Silence, please. Alex Martin has the floor.
+X(Pacheco): Antes disso, o estacionamento… = Before that, the parking…
+Y(Presidente): Depois, doutor. Está na ordem de trabalhos. = Later, Doctor. It's on the agenda.
+T: Boa noite. Trata-se da nossa rua. Não só do número nove. = Good evening. It's about our street. Not only number nine.
+X(Teles): Com proteção, cada janela nova precisa de autorização! = With protection, every new window needs a permit!
+T: É verdade. E em troca a Câmara paga quarenta por cento. = That's true. And in return the council pays forty per cent.
+X(Pacheco): Quarenta? De tudo? = Forty? Of everything?
+T: Da fachada, do telhado e das janelas. Mas não do estacionamento. = Of the front, the roof and the windows. But not of the parking.
+? What does protection bring with it? = Permits, and forty per cent of the cost / A parking area / A new school gym
+? What is Doutor Pacheco suddenly interested in? = The forty per cent / The panel / The coffee
+? Who is against it? = Vasco Teles / The chairwoman / Mestre Zé
+Y(Moradora): E quem é que nos garante que a Câmara paga mesmo? = And who guarantees that the council will really pay?
+> (A fair question. You have it in writing) É uma boa pergunta. Temos isso por escrito. = That's a good question. We have it in writing. ~ You hold it up. Engenheiro Falcão, in the third row, nods. / Confie em mim. ~ She did that once, in 1987. / É uma boa pergunta. Tens isso por escrito. ~ "Tens" is "you have". We: "temos".
+X(Teles): Com a nossa oferta tinham dinheiro já amanhã! = With our offer you'd have money tomorrow!
+> (Calmly: and where would you all live the day after?) E depois de amanhã, onde é que morávamos? = And the day after tomorrow, where would we live? ~ One question, forty households, no volume. / O senhor é um mentiroso! ~ Now everyone is looking at you, not at the question. / E depois de amanhã, onde é que moramos? ~ Right idea. Imagined: "morávamos".
+X(Pacheco): Em 1998, por exemplo, tive uma ideia para… = In 1998, for example, I had an idea for…
+> (Politely keep the floor) Deixe-me só acabar, doutor. Já lá vamos. = Let me just finish, Doctor. We'll get to that. ~ He sits down. For the first time since 1998. / Deixa-me só acabar. ~ With a "doutor": "deixe-me". / Outra vez! ~ Everybody thought it. Nobody should say it.
+R: Posso fazer uma pergunta? O azulejo do meio. O que é que lhe acontece? = May I ask a question? The middle tile. What happens to it?
+> (The gap stays. It's in the plan) O vazio fica. Está no plano, Senhor Joaquim. = The gap stays. It's in the plan, Senhor Joaquim. ~ He looks at you for a long time. Then he raises his hand, before anyone has called a vote. / Vamos pôr um novo. ~ You'd promised him. In writing. / Qual azulejo? ~ Oh no.
+Y(Presidente): Uma última frase, antes de votarmos? = One last sentence, before we vote?
+> (If every one of you gives one yes, the street stays yours) Se cada um der um sim, a rua continua a ser nossa. = If each of us gives one yes, the street stays ours. ~ "Der" and "nossa". You said "ours", and nobody noticed that it was new. / Se cada um dá um sim, a rua é vossa. ~ "Der", and why "vossa"? You live here. / Votem depressa, a sopa arrefece. ~ Tiago is touched. The rest is confused.
+Y(Presidente): Vinte e nove a favor. Oito contra. Três abstenções. Aprovado! = Twenty-nine in favour. Eight against. Three abstentions. Carried!
+M: A sopa! Vinte e nove tigelas! Pronto, quarenta! = Soup! Twenty-nine bowls! All right, forty!
+t You are the chairwoman of a stormy neighbourhood meeting in a Lisbon school gym. Take the roles of sceptical neighbours in turn: the one who trusts nobody, the one who wants parking, the man from the hotel. The learner has to win the vote. Use formal third-person forms. | Explain what it's about / Answer an objection / Keep the floor / End with a sentence that wins the vote
