@@ -1,0 +1,29 @@
+% catch | You didn’t catch it | Ask again without stopping the conversation
+Простите, что? = Sorry, what? | “Что?” alone can sound sharp. “Простите” softens it. | Someone says something and you miss all of it. Give the shortest polite answer.
+Повторите, пожалуйста. = Could you say that again, please? | With a friend: Повтори, пожалуйста. | You need the whole thing again, and you’re speaking to a stranger.
+Помедленнее, пожалуйста. = A bit more slowly, please. | Asks for speed only, so they won’t switch to English. | You know the words. They just go by too fast.
+В смысле, завтра? = What do you mean, tomorrow? | Casual. Swap in the bit that surprised you: В смысле, закрыто? | A friend says “завтра” and that can’t be right.
+
+% word | You don’t know the word | Keep talking anyway
+Как по-русски “scarf”? = What’s the Russian for “scarf”? | The word at the end can be in any language. | You want the Russian for “scarf”, so you simply ask.
+Это такая штука для… = It’s a sort of thing for… | Then the -а, -я form: …для чая. | You’ve forgotten the word, but you know what the thing is for. How do you begin?
+Это как чашка, только больше. = It’s like a cup, only bigger. | Start from something close and say what’s different. | You can’t find the word for a mug. Compare it with a cup.
+Забыл слово. Забыла слово. = I’ve forgotten the word. | A man says забыл, a woman забыла. Usually somebody helps. | You knew the word this morning. Now it’s gone. Say it both ways.
+
+% time | You need a moment | Sound like you’re thinking, not lost
+Ну, как сказать… = Well, how shall I put it… | “Ну” is the Russian “well”. On its own it buys a second too. | Someone asks how your date went. Start with “well” and look for the words.
+Дайте подумать. = Let me think. | To a friend: Дай подумать. | The waiter asks what you’ll have, and you need a second.
+Хороший вопрос. = Good question. | True or not, it gives you three seconds. | You have no idea yet, and you’d like to be nice about the question.
+Дело в том, что… = The thing is… | Opens an explanation. Then a whole sentence follows. | You’re about to explain why you were late. How do you start?
+
+% check | You think you’ve understood | Find out before it matters
+То есть это бесплатно? = So it’s free, then? | “То есть” plus your version of what they said. | They’ve explained the ticket at length. You think it means free.
+Ты хочешь сказать, что он не придёт? = Do you mean he’s not coming? | For guessing at what’s behind the words. | Your friend hints that Kostya has other plans. Check what they mean.
+Если я правильно понимаю… = If I understand correctly… | Then repeat it in your own words. | You’ve just been given long directions. How do you begin repeating them?
+Понятно, что я имею в виду? = Is it clear what I mean? | Puts the blame on your Russian and not on them. | You’ve explained something badly and want to check they followed.
+
+% going | You want them to go on | Half of conversation is this
+Правда? = Really? | The all-purpose reaction. Your tone does the rest. | Your neighbour says he once met the president.
+И что было дальше? = And what happened next? | Hands the story back to them. | They stop halfway through a good story.
+Да ты что! = No way! | For news and gossip, with friends. | A friend tells you a juicy piece of gossip.
+А у тебя? = And you? | After у меня. After я it’s “А ты?”, after мне it’s “А тебе?”. | You’ve just told a friend “у меня всё хорошо”. Ask them back.

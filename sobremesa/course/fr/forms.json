@@ -1,0 +1,2034 @@
+{
+"verbs": [
+{
+"w": "être",
+"en": [
+"be",
+"was",
+"been"
+],
+"f": {
+"pres": [
+"suis",
+"es",
+"est",
+"sommes",
+"êtes",
+"sont"
+],
+"perf": [
+"ai été",
+"as été",
+"a été",
+"avons été",
+"avez été",
+"ont été"
+],
+"imp": [
+"étais",
+"étais",
+"était",
+"étions",
+"étiez",
+"étaient"
+],
+"fut": [
+"serai",
+"seras",
+"sera",
+"serons",
+"serez",
+"seront"
+],
+"cond": [
+"serais",
+"serais",
+"serait",
+"serions",
+"seriez",
+"seraient"
+],
+"subj": [
+"sois",
+"sois",
+"soit",
+"soyons",
+"soyez",
+"soient"
+]
+}
+},
+{
+"w": "avoir",
+"en": [
+"have",
+"had",
+"had"
+],
+"f": {
+"pres": [
+"ai",
+"as",
+"a",
+"avons",
+"avez",
+"ont"
+],
+"perf": [
+"ai eu",
+"as eu",
+"a eu",
+"avons eu",
+"avez eu",
+"ont eu"
+],
+"imp": [
+"avais",
+"avais",
+"avait",
+"avions",
+"aviez",
+"avaient"
+],
+"fut": [
+"aurai",
+"auras",
+"aura",
+"aurons",
+"aurez",
+"auront"
+],
+"cond": [
+"aurais",
+"aurais",
+"aurait",
+"aurions",
+"auriez",
+"auraient"
+],
+"subj": [
+"aie",
+"aies",
+"ait",
+"ayons",
+"ayez",
+"aient"
+]
+}
+},
+{
+"w": "aller",
+"en": [
+"go",
+"went",
+"gone"
+],
+"f": {
+"pres": [
+"vais",
+"vas",
+"va",
+"allons",
+"allez",
+"vont"
+],
+"perf": [
+"suis allé",
+"es allé",
+"est allé",
+"sommes allés",
+"êtes allés",
+"sont allés"
+],
+"imp": [
+"allais",
+"allais",
+"allait",
+"allions",
+"alliez",
+"allaient"
+],
+"fut": [
+"irai",
+"iras",
+"ira",
+"irons",
+"irez",
+"iront"
+],
+"cond": [
+"irais",
+"irais",
+"irait",
+"irions",
+"iriez",
+"iraient"
+],
+"subj": [
+"aille",
+"ailles",
+"aille",
+"allions",
+"alliez",
+"aillent"
+]
+}
+},
+{
+"w": "faire",
+"en": [
+"do",
+"did",
+"done"
+],
+"f": {
+"pres": [
+"fais",
+"fais",
+"fait",
+"faisons",
+"faites",
+"font"
+],
+"perf": [
+"ai fait",
+"as fait",
+"a fait",
+"avons fait",
+"avez fait",
+"ont fait"
+],
+"imp": [
+"faisais",
+"faisais",
+"faisait",
+"faisions",
+"faisiez",
+"faisaient"
+],
+"fut": [
+"ferai",
+"feras",
+"fera",
+"ferons",
+"ferez",
+"feront"
+],
+"cond": [
+"ferais",
+"ferais",
+"ferait",
+"ferions",
+"feriez",
+"feraient"
+],
+"subj": [
+"fasse",
+"fasses",
+"fasse",
+"fassions",
+"fassiez",
+"fassent"
+]
+}
+},
+{
+"w": "parler",
+"en": [
+"speak",
+"spoke",
+"spoken"
+],
+"f": {
+"pres": [
+"parle",
+"parles",
+"parle",
+"parlons",
+"parlez",
+"parlent"
+],
+"perf": [
+"ai parlé",
+"as parlé",
+"a parlé",
+"avons parlé",
+"avez parlé",
+"ont parlé"
+],
+"imp": [
+"parlais",
+"parlais",
+"parlait",
+"parlions",
+"parliez",
+"parlaient"
+],
+"fut": [
+"parlerai",
+"parleras",
+"parlera",
+"parlerons",
+"parlerez",
+"parleront"
+],
+"cond": [
+"parlerais",
+"parlerais",
+"parlerait",
+"parlerions",
+"parleriez",
+"parleraient"
+],
+"subj": [
+"parle",
+"parles",
+"parle",
+"parlions",
+"parliez",
+"parlent"
+]
+}
+},
+{
+"w": "manger",
+"en": [
+"eat",
+"ate",
+"eaten"
+],
+"f": {
+"pres": [
+"mange",
+"manges",
+"mange",
+"mangeons",
+"mangez",
+"mangent"
+],
+"perf": [
+"ai mangé",
+"as mangé",
+"a mangé",
+"avons mangé",
+"avez mangé",
+"ont mangé"
+],
+"imp": [
+"mangeais",
+"mangeais",
+"mangeait",
+"mangions",
+"mangiez",
+"mangeaient"
+],
+"fut": [
+"mangerai",
+"mangeras",
+"mangera",
+"mangerons",
+"mangerez",
+"mangeront"
+],
+"cond": [
+"mangerais",
+"mangerais",
+"mangerait",
+"mangerions",
+"mangeriez",
+"mangeraient"
+],
+"subj": [
+"mange",
+"manges",
+"mange",
+"mangions",
+"mangiez",
+"mangent"
+]
+}
+},
+{
+"w": "habiter",
+"en": [
+"live",
+"lived",
+"lived"
+],
+"f": {
+"pres": [
+"habite",
+"habites",
+"habite",
+"habitons",
+"habitez",
+"habitent"
+],
+"perf": [
+"ai habité",
+"as habité",
+"a habité",
+"avons habité",
+"avez habité",
+"ont habité"
+],
+"imp": [
+"habitais",
+"habitais",
+"habitait",
+"habitions",
+"habitiez",
+"habitaient"
+],
+"fut": [
+"habiterai",
+"habiteras",
+"habitera",
+"habiterons",
+"habiterez",
+"habiteront"
+],
+"cond": [
+"habiterais",
+"habiterais",
+"habiterait",
+"habiterions",
+"habiteriez",
+"habiteraient"
+],
+"subj": [
+"habite",
+"habites",
+"habite",
+"habitions",
+"habitiez",
+"habitent"
+]
+}
+},
+{
+"w": "vouloir",
+"en": [
+"want",
+"wanted",
+"wanted"
+],
+"f": {
+"pres": [
+"veux",
+"veux",
+"veut",
+"voulons",
+"voulez",
+"veulent"
+],
+"perf": [
+"ai voulu",
+"as voulu",
+"a voulu",
+"avons voulu",
+"avez voulu",
+"ont voulu"
+],
+"imp": [
+"voulais",
+"voulais",
+"voulait",
+"voulions",
+"vouliez",
+"voulaient"
+],
+"fut": [
+"voudrai",
+"voudras",
+"voudra",
+"voudrons",
+"voudrez",
+"voudront"
+],
+"cond": [
+"voudrais",
+"voudrais",
+"voudrait",
+"voudrions",
+"voudriez",
+"voudraient"
+],
+"subj": [
+"veuille",
+"veuilles",
+"veuille",
+"voulions",
+"vouliez",
+"veuillent"
+]
+}
+},
+{
+"w": "pouvoir",
+"en": [
+"be able to",
+"was able to",
+"been able to"
+],
+"f": {
+"pres": [
+"peux",
+"peux",
+"peut",
+"pouvons",
+"pouvez",
+"peuvent"
+],
+"perf": [
+"ai pu",
+"as pu",
+"a pu",
+"avons pu",
+"avez pu",
+"ont pu"
+],
+"imp": [
+"pouvais",
+"pouvais",
+"pouvait",
+"pouvions",
+"pouviez",
+"pouvaient"
+],
+"fut": [
+"pourrai",
+"pourras",
+"pourra",
+"pourrons",
+"pourrez",
+"pourront"
+],
+"cond": [
+"pourrais",
+"pourrais",
+"pourrait",
+"pourrions",
+"pourriez",
+"pourraient"
+],
+"subj": [
+"puisse",
+"puisses",
+"puisse",
+"puissions",
+"puissiez",
+"puissent"
+]
+}
+},
+{
+"w": "devoir",
+"en": [
+"have to",
+"had to",
+"had to"
+],
+"f": {
+"pres": [
+"dois",
+"dois",
+"doit",
+"devons",
+"devez",
+"doivent"
+],
+"perf": [
+"ai dû",
+"as dû",
+"a dû",
+"avons dû",
+"avez dû",
+"ont dû"
+],
+"imp": [
+"devais",
+"devais",
+"devait",
+"devions",
+"deviez",
+"devaient"
+],
+"fut": [
+"devrai",
+"devras",
+"devra",
+"devrons",
+"devrez",
+"devront"
+],
+"cond": [
+"devrais",
+"devrais",
+"devrait",
+"devrions",
+"devriez",
+"devraient"
+],
+"subj": [
+"doive",
+"doives",
+"doive",
+"devions",
+"deviez",
+"doivent"
+]
+}
+},
+{
+"w": "dire",
+"en": [
+"say",
+"said",
+"said"
+],
+"f": {
+"pres": [
+"dis",
+"dis",
+"dit",
+"disons",
+"dites",
+"disent"
+],
+"perf": [
+"ai dit",
+"as dit",
+"a dit",
+"avons dit",
+"avez dit",
+"ont dit"
+],
+"imp": [
+"disais",
+"disais",
+"disait",
+"disions",
+"disiez",
+"disaient"
+],
+"fut": [
+"dirai",
+"diras",
+"dira",
+"dirons",
+"direz",
+"diront"
+],
+"cond": [
+"dirais",
+"dirais",
+"dirait",
+"dirions",
+"diriez",
+"diraient"
+],
+"subj": [
+"dise",
+"dises",
+"dise",
+"disions",
+"disiez",
+"disent"
+]
+}
+},
+{
+"w": "venir",
+"en": [
+"come",
+"came",
+"come"
+],
+"f": {
+"pres": [
+"viens",
+"viens",
+"vient",
+"venons",
+"venez",
+"viennent"
+],
+"perf": [
+"suis venu",
+"es venu",
+"est venu",
+"sommes venus",
+"êtes venus",
+"sont venus"
+],
+"imp": [
+"venais",
+"venais",
+"venait",
+"venions",
+"veniez",
+"venaient"
+],
+"fut": [
+"viendrai",
+"viendras",
+"viendra",
+"viendrons",
+"viendrez",
+"viendront"
+],
+"cond": [
+"viendrais",
+"viendrais",
+"viendrait",
+"viendrions",
+"viendriez",
+"viendraient"
+],
+"subj": [
+"vienne",
+"viennes",
+"vienne",
+"venions",
+"veniez",
+"viennent"
+]
+}
+},
+{
+"w": "savoir",
+"en": [
+"know",
+"knew",
+"known"
+],
+"f": {
+"pres": [
+"sais",
+"sais",
+"sait",
+"savons",
+"savez",
+"savent"
+],
+"perf": [
+"ai su",
+"as su",
+"a su",
+"avons su",
+"avez su",
+"ont su"
+],
+"imp": [
+"savais",
+"savais",
+"savait",
+"savions",
+"saviez",
+"savaient"
+],
+"fut": [
+"saurai",
+"sauras",
+"saura",
+"saurons",
+"saurez",
+"sauront"
+],
+"cond": [
+"saurais",
+"saurais",
+"saurait",
+"saurions",
+"sauriez",
+"sauraient"
+],
+"subj": [
+"sache",
+"saches",
+"sache",
+"sachions",
+"sachiez",
+"sachent"
+]
+}
+},
+{
+"w": "voir",
+"en": [
+"see",
+"saw",
+"seen"
+],
+"f": {
+"pres": [
+"vois",
+"vois",
+"voit",
+"voyons",
+"voyez",
+"voient"
+],
+"perf": [
+"ai vu",
+"as vu",
+"a vu",
+"avons vu",
+"avez vu",
+"ont vu"
+],
+"imp": [
+"voyais",
+"voyais",
+"voyait",
+"voyions",
+"voyiez",
+"voyaient"
+],
+"fut": [
+"verrai",
+"verras",
+"verra",
+"verrons",
+"verrez",
+"verront"
+],
+"cond": [
+"verrais",
+"verrais",
+"verrait",
+"verrions",
+"verriez",
+"verraient"
+],
+"subj": [
+"voie",
+"voies",
+"voie",
+"voyions",
+"voyiez",
+"voient"
+]
+}
+},
+{
+"w": "donner",
+"en": [
+"give",
+"gave",
+"given"
+],
+"f": {
+"pres": [
+"donne",
+"donnes",
+"donne",
+"donnons",
+"donnez",
+"donnent"
+],
+"perf": [
+"ai donné",
+"as donné",
+"a donné",
+"avons donné",
+"avez donné",
+"ont donné"
+],
+"imp": [
+"donnais",
+"donnais",
+"donnait",
+"donnions",
+"donniez",
+"donnaient"
+],
+"fut": [
+"donnerai",
+"donneras",
+"donnera",
+"donnerons",
+"donnerez",
+"donneront"
+],
+"cond": [
+"donnerais",
+"donnerais",
+"donnerait",
+"donnerions",
+"donneriez",
+"donneraient"
+],
+"subj": [
+"donne",
+"donnes",
+"donne",
+"donnions",
+"donniez",
+"donnent"
+]
+}
+},
+{
+"w": "sortir",
+"en": [
+"go out",
+"went out",
+"gone out"
+],
+"f": {
+"pres": [
+"sors",
+"sors",
+"sort",
+"sortons",
+"sortez",
+"sortent"
+],
+"perf": [
+"suis sorti",
+"es sorti",
+"est sorti",
+"sommes sortis",
+"êtes sortis",
+"sont sortis"
+],
+"imp": [
+"sortais",
+"sortais",
+"sortait",
+"sortions",
+"sortiez",
+"sortaient"
+],
+"fut": [
+"sortirai",
+"sortiras",
+"sortira",
+"sortirons",
+"sortirez",
+"sortiront"
+],
+"cond": [
+"sortirais",
+"sortirais",
+"sortirait",
+"sortirions",
+"sortiriez",
+"sortiraient"
+],
+"subj": [
+"sorte",
+"sortes",
+"sorte",
+"sortions",
+"sortiez",
+"sortent"
+]
+}
+},
+{
+"w": "mettre",
+"en": [
+"put",
+"put",
+"put"
+],
+"f": {
+"pres": [
+"mets",
+"mets",
+"met",
+"mettons",
+"mettez",
+"mettent"
+],
+"perf": [
+"ai mis",
+"as mis",
+"a mis",
+"avons mis",
+"avez mis",
+"ont mis"
+],
+"imp": [
+"mettais",
+"mettais",
+"mettait",
+"mettions",
+"mettiez",
+"mettaient"
+],
+"fut": [
+"mettrai",
+"mettras",
+"mettra",
+"mettrons",
+"mettrez",
+"mettront"
+],
+"cond": [
+"mettrais",
+"mettrais",
+"mettrait",
+"mettrions",
+"mettriez",
+"mettraient"
+],
+"subj": [
+"mette",
+"mettes",
+"mette",
+"mettions",
+"mettiez",
+"mettent"
+]
+}
+},
+{
+"w": "prendre",
+"en": [
+"take",
+"took",
+"taken"
+],
+"f": {
+"pres": [
+"prends",
+"prends",
+"prend",
+"prenons",
+"prenez",
+"prennent"
+],
+"perf": [
+"ai pris",
+"as pris",
+"a pris",
+"avons pris",
+"avez pris",
+"ont pris"
+],
+"imp": [
+"prenais",
+"prenais",
+"prenait",
+"prenions",
+"preniez",
+"prenaient"
+],
+"fut": [
+"prendrai",
+"prendras",
+"prendra",
+"prendrons",
+"prendrez",
+"prendront"
+],
+"cond": [
+"prendrais",
+"prendrais",
+"prendrait",
+"prendrions",
+"prendriez",
+"prendraient"
+],
+"subj": [
+"prenne",
+"prennes",
+"prenne",
+"prenions",
+"preniez",
+"prennent"
+]
+}
+},
+{
+"w": "demander",
+"en": [
+"ask for",
+"asked for",
+"asked for"
+],
+"f": {
+"pres": [
+"demande",
+"demandes",
+"demande",
+"demandons",
+"demandez",
+"demandent"
+],
+"perf": [
+"ai demandé",
+"as demandé",
+"a demandé",
+"avons demandé",
+"avez demandé",
+"ont demandé"
+],
+"imp": [
+"demandais",
+"demandais",
+"demandait",
+"demandions",
+"demandiez",
+"demandaient"
+],
+"fut": [
+"demanderai",
+"demanderas",
+"demandera",
+"demanderons",
+"demanderez",
+"demanderont"
+],
+"cond": [
+"demanderais",
+"demanderais",
+"demanderait",
+"demanderions",
+"demanderiez",
+"demanderaient"
+],
+"subj": [
+"demande",
+"demandes",
+"demande",
+"demandions",
+"demandiez",
+"demandent"
+]
+}
+},
+{
+"w": "dormir",
+"en": [
+"sleep",
+"slept",
+"slept"
+],
+"f": {
+"pres": [
+"dors",
+"dors",
+"dort",
+"dormons",
+"dormez",
+"dorment"
+],
+"perf": [
+"ai dormi",
+"as dormi",
+"a dormi",
+"avons dormi",
+"avez dormi",
+"ont dormi"
+],
+"imp": [
+"dormais",
+"dormais",
+"dormait",
+"dormions",
+"dormiez",
+"dormaient"
+],
+"fut": [
+"dormirai",
+"dormiras",
+"dormira",
+"dormirons",
+"dormirez",
+"dormiront"
+],
+"cond": [
+"dormirais",
+"dormirais",
+"dormirait",
+"dormirions",
+"dormiriez",
+"dormiraient"
+],
+"subj": [
+"dorme",
+"dormes",
+"dorme",
+"dormions",
+"dormiez",
+"dorment"
+]
+}
+},
+{
+"w": "sentir",
+"en": [
+"feel",
+"felt",
+"felt"
+],
+"f": {
+"pres": [
+"sens",
+"sens",
+"sent",
+"sentons",
+"sentez",
+"sentent"
+],
+"perf": [
+"ai senti",
+"as senti",
+"a senti",
+"avons senti",
+"avez senti",
+"ont senti"
+],
+"imp": [
+"sentais",
+"sentais",
+"sentait",
+"sentions",
+"sentiez",
+"sentaient"
+],
+"fut": [
+"sentirai",
+"sentiras",
+"sentira",
+"sentirons",
+"sentirez",
+"sentiront"
+],
+"cond": [
+"sentirais",
+"sentirais",
+"sentirait",
+"sentirions",
+"sentiriez",
+"sentiraient"
+],
+"subj": [
+"sente",
+"sentes",
+"sente",
+"sentions",
+"sentiez",
+"sentent"
+]
+}
+},
+{
+"w": "penser",
+"en": [
+"think",
+"thought",
+"thought"
+],
+"f": {
+"pres": [
+"pense",
+"penses",
+"pense",
+"pensons",
+"pensez",
+"pensent"
+],
+"perf": [
+"ai pensé",
+"as pensé",
+"a pensé",
+"avons pensé",
+"avez pensé",
+"ont pensé"
+],
+"imp": [
+"pensais",
+"pensais",
+"pensait",
+"pensions",
+"pensiez",
+"pensaient"
+],
+"fut": [
+"penserai",
+"penseras",
+"pensera",
+"penserons",
+"penserez",
+"penseront"
+],
+"cond": [
+"penserais",
+"penserais",
+"penserait",
+"penserions",
+"penseriez",
+"penseraient"
+],
+"subj": [
+"pense",
+"penses",
+"pense",
+"pensions",
+"pensiez",
+"pensent"
+]
+}
+},
+{
+"w": "croire",
+"en": [
+"believe",
+"believed",
+"believed"
+],
+"f": {
+"pres": [
+"crois",
+"crois",
+"croit",
+"croyons",
+"croyez",
+"croient"
+],
+"perf": [
+"ai cru",
+"as cru",
+"a cru",
+"avons cru",
+"avez cru",
+"ont cru"
+],
+"imp": [
+"croyais",
+"croyais",
+"croyait",
+"croyions",
+"croyiez",
+"croyaient"
+],
+"fut": [
+"croirai",
+"croiras",
+"croira",
+"croirons",
+"croirez",
+"croiront"
+],
+"cond": [
+"croirais",
+"croirais",
+"croirait",
+"croirions",
+"croiriez",
+"croiraient"
+],
+"subj": [
+"croie",
+"croies",
+"croie",
+"croyions",
+"croyiez",
+"croient"
+]
+}
+},
+{
+"w": "commencer",
+"en": [
+"start",
+"started",
+"started"
+],
+"f": {
+"pres": [
+"commence",
+"commences",
+"commence",
+"commençons",
+"commencez",
+"commencent"
+],
+"perf": [
+"ai commencé",
+"as commencé",
+"a commencé",
+"avons commencé",
+"avez commencé",
+"ont commencé"
+],
+"imp": [
+"commençais",
+"commençais",
+"commençait",
+"commencions",
+"commenciez",
+"commençaient"
+],
+"fut": [
+"commencerai",
+"commenceras",
+"commencera",
+"commencerons",
+"commencerez",
+"commenceront"
+],
+"cond": [
+"commencerais",
+"commencerais",
+"commencerait",
+"commencerions",
+"commenceriez",
+"commenceraient"
+],
+"subj": [
+"commence",
+"commences",
+"commence",
+"commencions",
+"commenciez",
+"commencent"
+]
+}
+},
+{
+"w": "trouver",
+"en": [
+"find",
+"found",
+"found"
+],
+"f": {
+"pres": [
+"trouve",
+"trouves",
+"trouve",
+"trouvons",
+"trouvez",
+"trouvent"
+],
+"perf": [
+"ai trouvé",
+"as trouvé",
+"a trouvé",
+"avons trouvé",
+"avez trouvé",
+"ont trouvé"
+],
+"imp": [
+"trouvais",
+"trouvais",
+"trouvait",
+"trouvions",
+"trouviez",
+"trouvaient"
+],
+"fut": [
+"trouverai",
+"trouveras",
+"trouvera",
+"trouverons",
+"trouverez",
+"trouveront"
+],
+"cond": [
+"trouverais",
+"trouverais",
+"trouverait",
+"trouverions",
+"trouveriez",
+"trouveraient"
+],
+"subj": [
+"trouve",
+"trouves",
+"trouve",
+"trouvions",
+"trouviez",
+"trouvent"
+]
+}
+},
+{
+"w": "connaître",
+"en": [
+"be familiar with",
+"was familiar with",
+"been familiar with"
+],
+"f": {
+"pres": [
+"connais",
+"connais",
+"connaît",
+"connaissons",
+"connaissez",
+"connaissent"
+],
+"perf": [
+"ai connu",
+"as connu",
+"a connu",
+"avons connu",
+"avez connu",
+"ont connu"
+],
+"imp": [
+"connaissais",
+"connaissais",
+"connaissait",
+"connaissions",
+"connaissiez",
+"connaissaient"
+],
+"fut": [
+"connaîtrai",
+"connaîtras",
+"connaîtra",
+"connaîtrons",
+"connaîtrez",
+"connaîtront"
+],
+"cond": [
+"connaîtrais",
+"connaîtrais",
+"connaîtrait",
+"connaîtrions",
+"connaîtriez",
+"connaîtraient"
+],
+"subj": [
+"connaisse",
+"connaisses",
+"connaisse",
+"connaissions",
+"connaissiez",
+"connaissent"
+]
+}
+},
+{
+"w": "entendre",
+"en": [
+"hear",
+"heard",
+"heard"
+],
+"f": {
+"pres": [
+"entends",
+"entends",
+"entend",
+"entendons",
+"entendez",
+"entendent"
+],
+"perf": [
+"ai entendu",
+"as entendu",
+"a entendu",
+"avons entendu",
+"avez entendu",
+"ont entendu"
+],
+"imp": [
+"entendais",
+"entendais",
+"entendait",
+"entendions",
+"entendiez",
+"entendaient"
+],
+"fut": [
+"entendrai",
+"entendras",
+"entendra",
+"entendrons",
+"entendrez",
+"entendront"
+],
+"cond": [
+"entendrais",
+"entendrais",
+"entendrait",
+"entendrions",
+"entendriez",
+"entendraient"
+],
+"subj": [
+"entende",
+"entendes",
+"entende",
+"entendions",
+"entendiez",
+"entendent"
+]
+}
+},
+{
+"w": "lire",
+"en": [
+"read",
+"read",
+"read"
+],
+"f": {
+"pres": [
+"lis",
+"lis",
+"lit",
+"lisons",
+"lisez",
+"lisent"
+],
+"perf": [
+"ai lu",
+"as lu",
+"a lu",
+"avons lu",
+"avez lu",
+"ont lu"
+],
+"imp": [
+"lisais",
+"lisais",
+"lisait",
+"lisions",
+"lisiez",
+"lisaient"
+],
+"fut": [
+"lirai",
+"liras",
+"lira",
+"lirons",
+"lirez",
+"liront"
+],
+"cond": [
+"lirais",
+"lirais",
+"lirait",
+"lirions",
+"liriez",
+"liraient"
+],
+"subj": [
+"lise",
+"lises",
+"lise",
+"lisions",
+"lisiez",
+"lisent"
+]
+}
+},
+{
+"w": "écrire",
+"en": [
+"write",
+"wrote",
+"written"
+],
+"f": {
+"pres": [
+"écris",
+"écris",
+"écrit",
+"écrivons",
+"écrivez",
+"écrivent"
+],
+"perf": [
+"ai écrit",
+"as écrit",
+"a écrit",
+"avons écrit",
+"avez écrit",
+"ont écrit"
+],
+"imp": [
+"écrivais",
+"écrivais",
+"écrivait",
+"écrivions",
+"écriviez",
+"écrivaient"
+],
+"fut": [
+"écrirai",
+"écriras",
+"écrira",
+"écrirons",
+"écrirez",
+"écriront"
+],
+"cond": [
+"écrirais",
+"écrirais",
+"écrirait",
+"écririons",
+"écririez",
+"écriraient"
+],
+"subj": [
+"écrive",
+"écrives",
+"écrive",
+"écrivions",
+"écriviez",
+"écrivent"
+]
+}
+},
+{
+"w": "ouvrir",
+"en": [
+"open",
+"opened",
+"opened"
+],
+"f": {
+"pres": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrons",
+"ouvrez",
+"ouvrent"
+],
+"perf": [
+"ai ouvert",
+"as ouvert",
+"a ouvert",
+"avons ouvert",
+"avez ouvert",
+"ont ouvert"
+],
+"imp": [
+"ouvrais",
+"ouvrais",
+"ouvrait",
+"ouvrions",
+"ouvriez",
+"ouvraient"
+],
+"fut": [
+"ouvrirai",
+"ouvriras",
+"ouvrira",
+"ouvrirons",
+"ouvrirez",
+"ouvriront"
+],
+"cond": [
+"ouvrirais",
+"ouvrirais",
+"ouvrirait",
+"ouvririons",
+"ouvririez",
+"ouvriraient"
+],
+"subj": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrions",
+"ouvriez",
+"ouvrent"
+]
+}
+},
+{
+"w": "arriver",
+"en": [
+"arrive",
+"arrived",
+"arrived"
+],
+"f": {
+"pres": [
+"arrive",
+"arrives",
+"arrive",
+"arrivons",
+"arrivez",
+"arrivent"
+],
+"perf": [
+"suis arrivé",
+"es arrivé",
+"est arrivé",
+"sommes arrivés",
+"êtes arrivés",
+"sont arrivés"
+],
+"imp": [
+"arrivais",
+"arrivais",
+"arrivait",
+"arrivions",
+"arriviez",
+"arrivaient"
+],
+"fut": [
+"arriverai",
+"arriveras",
+"arrivera",
+"arriverons",
+"arriverez",
+"arriveront"
+],
+"cond": [
+"arriverais",
+"arriverais",
+"arriverait",
+"arriverions",
+"arriveriez",
+"arriveraient"
+],
+"subj": [
+"arrive",
+"arrives",
+"arrive",
+"arrivions",
+"arriviez",
+"arrivent"
+]
+}
+},
+{
+"w": "attendre",
+"en": [
+"wait for",
+"waited for",
+"waited for"
+],
+"f": {
+"pres": [
+"attends",
+"attends",
+"attend",
+"attendons",
+"attendez",
+"attendent"
+],
+"perf": [
+"ai attendu",
+"as attendu",
+"a attendu",
+"avons attendu",
+"avez attendu",
+"ont attendu"
+],
+"imp": [
+"attendais",
+"attendais",
+"attendait",
+"attendions",
+"attendiez",
+"attendaient"
+],
+"fut": [
+"attendrai",
+"attendras",
+"attendra",
+"attendrons",
+"attendrez",
+"attendront"
+],
+"cond": [
+"attendrais",
+"attendrais",
+"attendrait",
+"attendrions",
+"attendriez",
+"attendraient"
+],
+"subj": [
+"attende",
+"attendes",
+"attende",
+"attendions",
+"attendiez",
+"attendent"
+]
+}
+},
+{
+"w": "partir",
+"en": [
+"leave",
+"left",
+"left"
+],
+"f": {
+"pres": [
+"pars",
+"pars",
+"part",
+"partons",
+"partez",
+"partent"
+],
+"perf": [
+"suis parti",
+"es parti",
+"est parti",
+"sommes partis",
+"êtes partis",
+"sont partis"
+],
+"imp": [
+"partais",
+"partais",
+"partait",
+"partions",
+"partiez",
+"partaient"
+],
+"fut": [
+"partirai",
+"partiras",
+"partira",
+"partirons",
+"partirez",
+"partiront"
+],
+"cond": [
+"partirais",
+"partirais",
+"partirait",
+"partirions",
+"partiriez",
+"partiraient"
+],
+"subj": [
+"parte",
+"partes",
+"parte",
+"partions",
+"partiez",
+"partent"
+]
+}
+},
+{
+"w": "payer",
+"en": [
+"pay",
+"paid",
+"paid"
+],
+"f": {
+"pres": [
+"paie",
+"paies",
+"paie",
+"payons",
+"payez",
+"paient"
+],
+"perf": [
+"ai payé",
+"as payé",
+"a payé",
+"avons payé",
+"avez payé",
+"ont payé"
+],
+"imp": [
+"payais",
+"payais",
+"payait",
+"payions",
+"payiez",
+"payaient"
+],
+"fut": [
+"paierai",
+"paieras",
+"paiera",
+"paierons",
+"paierez",
+"paieront"
+],
+"cond": [
+"paierais",
+"paierais",
+"paierait",
+"paierions",
+"paieriez",
+"paieraient"
+],
+"subj": [
+"paie",
+"paies",
+"paie",
+"payions",
+"payiez",
+"paient"
+]
+}
+},
+{
+"w": "apprendre",
+"en": [
+"learn",
+"learnt",
+"learnt"
+],
+"f": {
+"pres": [
+"apprends",
+"apprends",
+"apprend",
+"apprenons",
+"apprenez",
+"apprennent"
+],
+"perf": [
+"ai appris",
+"as appris",
+"a appris",
+"avons appris",
+"avez appris",
+"ont appris"
+],
+"imp": [
+"apprenais",
+"apprenais",
+"apprenait",
+"apprenions",
+"appreniez",
+"apprenaient"
+],
+"fut": [
+"apprendrai",
+"apprendras",
+"apprendra",
+"apprendrons",
+"apprendrez",
+"apprendront"
+],
+"cond": [
+"apprendrais",
+"apprendrais",
+"apprendrait",
+"apprendrions",
+"apprendriez",
+"apprendraient"
+],
+"subj": [
+"apprenne",
+"apprennes",
+"apprenne",
+"apprenions",
+"appreniez",
+"apprennent"
+]
+}
+}
+]
+}

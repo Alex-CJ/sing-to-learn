@@ -1,0 +1,334 @@
+% present | I, you, she | Habits and right now | A1
+~ The front of the verb says who’s talking: a- for I, ta- for you and she, ya- for he, na- for we. Because the verb already says it, you usually leave out “I” and “you”. To a woman you add -īna, and for several people -ūna.
+| | كَتَبَ (to write) | عَمِلَ (to work) | سَكَنَ (to live)
+| أَنا | أَكْتُبُ | أَعْمَلُ | أَسْكُنُ
+| أَنْتَ | تَكْتُبُ | تَعْمَلُ | تَسْكُنُ
+| أَنْتِ | تَكْتُبينَ | تَعْمَلينَ | تَسْكُنينَ
+| هُوَ | يَكْتُبُ | يَعْمَلُ | يَسْكُنُ
+| هِيَ | تَكْتُبُ | تَعْمَلُ | تَسْكُنُ
+| نَحْنُ | نَكْتُبُ | نَعْمَلُ | نَسْكُنُ
+| هُمْ | يَكْتُبونَ | يَعْمَلونَ | يَسْكُنونَ
+سَكَنَ | أَنا {أَسْكُنُ} في عَمّان. = I live in Amman. | “I” is a- at the front.
+عَمِلَ | أَيْنَ {تَعْمَلينَ} يا مَرْيَم؟ = Where do you work, Maryam? | To a woman: ta- at the front and -īna at the end.
+شَرِبَ | هُوَ {يَشْرَبُ} القَهْوَةَ صَباحاً. = He drinks coffee in the morning. | “He” is ya-.
+دَرَسَ | هِيَ {تَدْرُسُ} الطِّبّ. = She’s studying medicine. | “She” takes ta-, the same as “you” to a man.
+أَكَلَ | نَحْنُ {نَأْكُلُ} في الواحِدَة. = We eat at one. | “We” is na-.
+كَتَبَ | هُمْ {يَكْتُبونَ} رِسالَة. = They’re writing a letter. | “They” wraps the verb: ya- and -ūna.
+عَرَفَ | هَلْ {تَعْرِفُ} هٰذا الشّارِعَ يا يوسُف؟ = Do you know this street, Yusuf? | To one man: ta- and no ending.
+فَهِمَ | أَنا لا {أَفْهَمُ} هٰذِهِ الكَلِمَة. = I don’t understand this word. | “Lā” in front makes it negative. The verb stays the same.
+ذَهَبَ | سَلْمى {تَذْهَبُ} إِلى السّوق. = Salma goes to the market. | One woman: ta-.
+سَمِعَ | هُمْ {يَسْمَعونَ} الرّاديو. = They’re listening to the radio. | Several people: ya- and -ūna.
+
+% gender | He-words and she-words | كَبير، كَبيرَة | A1
+~ Every noun is a “he” or a “she”. Most she-words end in ة, which you say as a short -a. The adjective comes after the noun and matches it, and so does “this”: hādhā for he, hādhihi for she.
+| | he | she
+| this | هٰذا | هٰذِهِ
+| big | كَبيرٌ | كَبيرَةٌ
+| new | جَديدٌ | جَديدَةٌ
+| red | أَحْمَرُ | حَمْراءُ
+| tired | تَعْبانُ | تَعْبانَةٌ
+كَبير | هٰذِهِ غُرْفَةٌ {كَبيرَةٌ} جِدّاً. = This is a very big room. | “Ghurfa” ends in ة, so the adjective does too.
+هٰذا، هٰذِهِ | {هٰذا} كِتابٌ جَديد. = This is a new book. | “Kitāb” has no ة, so it’s “hādhā”.
+هٰذا، هٰذِهِ | {هٰذِهِ} قَهْوَةٌ لَذيذَة. = This is a delicious coffee. | “Qahwa” is a she-word.
+جَديد | عِنْدي سَيّارَةٌ {جَديدَةٌ} الآن. = I have a new car now. | “Sayyāra” ends in ة.
+بارِد | هٰذا الحَساءُ {بارِدٌ} جِدّاً! = This soup is very cold! | “Ḥasāʾ” is a he-word, so no ة.
+أَحْمَر | عِنْدَها قُبَّعَةٌ {حَمْراءُ} جَميلَة. = She has a beautiful red hat. | Colours change shape instead of adding ة: aḥmar, ḥamrāʾ.
+طَويل | هٰذا شارِعٌ {طَويلٌ} جِدّاً. = This is a very long street. | “Shāriʿ” is a he-word.
+صَغير | لَيْلى عِنْدَها قِطَّةٌ {صَغيرَةٌ} وَجائِعَة. = Layla has a small, hungry cat. | The two adjectives both match “qiṭṭa”.
+جَميل | الشَّمْسُ {جَميلَةٌ} اليَوْم. = The sun is lovely today. | A few she-words have no ة: the sun, and most things you have two of, like hands.
+
+% my | My, your, her | كِتابي، كِتابُكَ، كِتابُها | A1
+~ “My”, “your” and “her” are little endings stuck onto the noun. A noun ending in ة turns it into a t first: ghurfa, ghurfatī. The same endings on ʿinda mean “to have”: ʿindī is “I have”.
+| | كِتاب | غُرْفَة | عِنْدَ
+| my, I have | كِتابي | غُرْفَتي | عِنْدي
+| your (a man) | كِتابُكَ | غُرْفَتُكَ | عِنْدَكَ
+| your (a woman) | كِتابُكِ | غُرْفَتُكِ | عِنْدَكِ
+| his | كِتابُهُ | غُرْفَتُهُ | عِنْدَهُ
+| her | كِتابُها | غُرْفَتُها | عِنْدَها
+| our | كِتابُنا | غُرْفَتُنا | عِنْدَنا
+| their | كِتابُهُمْ | غُرْفَتُهُمْ | عِنْدَهُمْ
+كِتاب | هٰذا {كِتابي} أَنا. = This is my book. | “My” is a plain -ī.
+غُرْفَة | {غُرْفَتي} صَغيرَة، لٰكِنَّها جَميلَة. = My room is small, but it’s lovely. | The ة opens into a t before the ending.
+اِسْم | ما {اسْمُكَ} يا سَيِّدي؟ = What’s your name, sir? | To a man the ending is -ka.
+عِنْدَ | مَرْيَمُ {عِنْدَها} عودٌ قَديم. = Maryam has an old oud. | “With her there is…”: that’s how you say “she has”.
+بَيْت | نَحْنُ في {بَيْتِنا} الآن. = We’re at our house now. | “Our” is -nā. After “fī” the vowel before it is i.
+أُمّ | يوسُفُ يُحِبُّ {أُمَّهُ} كَثيراً. = Yusuf loves his mother a lot. | “His” is -hu.
+عِنْدَ | هَلْ {عِنْدَكِ} وَقْتٌ يا لَيْلى؟ = Do you have time, Layla? | To a woman the ending is -ki.
+أَخ | {أَخي} يَسْكُنُ في لُنْدُن. = My brother lives in London. | “Akh” simply adds -ī: akhī.
+سَيّارَة | الجيرانُ يَغْسِلونَ {سَيّارَتَهُمْ} اليَوْم. = The neighbours are washing their car today. | “Their” is -hum, after the t.
+
+% past | What happened | كَتَبْتُ، كَتَبَتْ، كَتَبوا | A2
+~ In the past the ending does the work. The “he” form is the bare verb, the one you find in a dictionary. Add -tu for I, -ta for you (a man), -ti for you (a woman), -at for she, -nā for we and -ū for they.
+| | كَتَبَ | ذَهَبَ | شَرِبَ
+| أَنا | كَتَبْتُ | ذَهَبْتُ | شَرِبْتُ
+| أَنْتَ | كَتَبْتَ | ذَهَبْتَ | شَرِبْتَ
+| أَنْتِ | كَتَبْتِ | ذَهَبْتِ | شَرِبْتِ
+| هُوَ | كَتَبَ | ذَهَبَ | شَرِبَ
+| هِيَ | كَتَبَتْ | ذَهَبَتْ | شَرِبَتْ
+| نَحْنُ | كَتَبْنا | ذَهَبْنا | شَرِبْنا
+| هُمْ | كَتَبوا | ذَهَبوا | شَرِبوا
+ذَهَبَ | أَنا {ذَهَبْتُ} إِلى السّوقِ أَمْس. = I went to the market yesterday. | “I” is -tu at the end.
+كَتَبَ | مَرْيَمُ {كَتَبَتْ} أُغْنِيَةً جَديدَة. = Maryam wrote a new song. | “She” is -at.
+شَرِبَ | نَحْنُ {شَرِبْنا} الشّايَ عَلى السَّطْح. = We drank tea on the roof. | “We” is -nā.
+وَصَلَ | مَتى {وَصَلْتَ} يا أُسْتاذ؟ = When did you arrive, sir? | To a man: -ta.
+أَكَلَ | الأَوْلادُ {أَكَلوا} كُلَّ الكَعْك! = The children ate all the cake! | “They” is a long -ū. The alif after it is silent.
+فَتَحَ | يوسُفُ {فَتَحَ} المَطْعَمَ في السّابِعَة. = Yusuf opened the restaurant at seven. | “He” is the bare verb.
+سَمِعَ | هَلْ {سَمِعْتِ} الخَبَرَ يا سَلْمى؟ = Did you hear the news, Salma? | To a woman: -ti.
+خَرَجَ | أَنا {خَرَجْتُ} مِنَ البَيْتِ مُتَأَخِّراً. = I left the house late. (a man speaking) | “I” again: -tu.
+جَلَسَ | الضُّيوفُ {جَلَسوا} في المَطْبَخ. = The guests sat in the kitchen. | Several people, so -ū.
+
+% weak | Verbs with a soft middle | كُنْتُ، قُلْتُ، نِمْتُ | A2
+~ Some of the busiest verbs have a long ā in the middle: kāna, qāla, nāma. Before the endings that start with a consonant, the long vowel shrinks to a short u or i: kuntu, qultu, nimtu. With “he”, “she” and “they” it stays long.
+| | كانَ (to be) | قالَ (to say) | نامَ (to sleep)
+| أَنا | كُنْتُ | قُلْتُ | نِمْتُ
+| أَنْتَ | كُنْتَ | قُلْتَ | نِمْتَ
+| هُوَ | كانَ | قالَ | نامَ
+| هِيَ | كانَتْ | قالَتْ | نامَتْ
+| نَحْنُ | كُنّا | قُلْنا | نِمْنا
+| هُمْ | كانوا | قالوا | ناموا
+| now | يَكونُ | يَقولُ | يَنامُ
+كانَ | أَنا {كُنْتُ} في البَيْتِ أَمْس. = I was at home yesterday. | The ā shrinks to u before -tu.
+قالَ | ماذا {قالَتْ} سَلْمى؟ = What did Salma say? | With “she” the long ā stays.
+نامَ | نَحْنُ {نِمْنا} جَيِّداً. = We slept well. | “Nāma” shrinks to an i: nimnā.
+كانَ | الشَّوارِعُ {كانَتْ} فارِغَة. = The streets were empty. | Things in the plural count as “she”.
+قالَ | أَنا {قُلْتُ} لَكَ ذٰلِكَ مِنْ قَبْل. = I told you that before. | Qāla, qultu.
+كانَ | الجيرانُ {كانوا} عَلى السَّطْح. = The neighbours were on the roof. | People in the plural: -ū, and the ā stays long.
+زارَ | أَنا {زُرْتُ} مُتْحَفاً صَغيراً. = I visited a small museum. | “Zāra” works like “qāla”: zurtu.
+نامَ | القِطَّةُ {نامَتْ} عَلى الصُّنْدوق. = The cat slept on the box. | “She”, so the ā stays.
+كانَ | أَيْنَ {كُنْتِ} يا زَيْنَة؟ = Where were you, Zayna? | To a girl: kunti.
+
+% not | Four ways to say no | لا، لَمْ، لَنْ، لَيْسَ | A2
+~ “Lā” is for now, “lam” for the past, “lan” for the future, and “laysa” for “is not”. After “lam” the verb looks like the present but loses its last vowel. After “lan” the last vowel becomes a.
+| | example | meaning
+| لا | لا أَعْرِفُ | I don’t know
+| لَمْ | لَمْ أَعْرِفْ | I didn’t know
+| لَنْ | لَنْ أَعْرِفَ | I won’t know
+| لَيْسَ | لَيْسَ هُنا | he isn’t here
+| لَيْسَتْ | لَيْسَتْ هُنا | she isn’t here
+| لَسْتُ | لَسْتُ هُنا | I’m not here
+لا، لَمْ، لَنْ | أَنا {لَمْ} أَنَمْ لَيْلَةَ أَمْس. = I didn’t sleep last night. | The past: “lam”, with a present-looking verb.
+لا، لَمْ، لَنْ | {لَنْ} أَنْسى هٰذا اليَوْمَ أَبَداً. = I’ll never forget this day. | The future: “lan”.
+لا، لَمْ، لَنْ | أَنا {لا} آكُلُ اللَّحْم. = I don’t eat meat. | A habit: “lā”.
+لَيْسَ | القَهْوَةُ {لَيْسَتْ} ساخِنَة. = The coffee isn’t hot. | “Is not” for a she-word: laysat.
+لَيْسَ | يوسُفُ {لَيْسَ} في المَطْعَمِ الآن. = Yusuf isn’t in the restaurant now. | “Is not” for a man: laysa.
+لَيْسَ | أَنا {لَسْتُ} مِنْ هُنا. = I’m not from here. | “I am not” is one word: lastu.
+لا، لَمْ، لَنْ | لِماذا {لَمْ} تَفْتَحِ البابَ أَمْس؟ = Why didn’t you open the door yesterday? | Yesterday, so “lam”.
+لا، لَمْ، لَنْ | غَداً عُطْلَة، {لَنْ} أَعْمَلَ. = Tomorrow’s a holiday, I won’t work. | Tomorrow, so “lan”.
+أَرادَ | لَمْ {أُرِدْ} أَنْ أُزْعِجَكَ. = I didn’t want to disturb you. | After “lam” the long vowel in the middle shrinks: urīdu, lam urid.
+
+% usedto | How things were | كانَ يَعْمَلُ | A2
+~ For habits and scenes in the past, put kāna in front of a present verb: “kāna yaʿmalu” is “he used to work” or “he was working”. Both parts change with the person.
+| | was | working
+| أَنا | كُنْتُ | أَعْمَلُ
+| أَنْتَ | كُنْتَ | تَعْمَلُ
+| هُوَ | كانَ | يَعْمَلُ
+| هِيَ | كانَتْ | تَعْمَلُ
+| نَحْنُ | كُنّا | نَعْمَلُ
+| هُمْ | كانوا | يَعْمَلونَ
+سَكَنَ | كُنْتُ {أَسْكُنُ} قُرْبَ البَحْر. = I used to live near the sea. | “Kuntu” and then the present for “I”.
+كانَ | جَدَّتي {كانَتْ} تَخْبِزُ كُلَّ يَوْم. = My grandmother used to bake every day. | One woman: kānat.
+لَعِبَ | كُنّا {نَلْعَبُ} في الشّارِع. = We used to play in the street. | “Kunnā” and na-.
+كانَ | الجيرانُ {كانوا} يَجْلِسونَ هُنا مَساءً. = The neighbours used to sit here in the evening. | Several people: kānū.
+قَرَأَ | كانَ {يَقْرَأُ} الجَريدَةَ عِنْدَما اتَّصَلْتُ. = He was reading the paper when I called. | A scene in progress: kāna and ya-.
+كانَ | ماذا {كُنْتَ} تَفْعَلُ يا يوسُف؟ = What were you doing, Yusuf? | To a man: kunta.
+شَرِبَ | كانَتْ {تَشْرَبُ} الشّايَ وَحْدَها. = She used to drink her tea alone. | “She” twice: kānat, ta-.
+أَحَبَّ | عِنْدَما كُنْتُ صَغيراً، كُنْتُ {أُحِبُّ} الثَّلْج. = When I was little, I used to love snow. (a man speaking) | “I” is u- in this verb: uḥibbu.
+
+% plural | One, two, many | كِتاب، كِتابانِ، كُتُب | A2
+~ Arabic has a special form for exactly two: -āni, or -ayni after a preposition and for the object. Many plurals change the inside of the word, so learn them with the noun. After 3 to 10 comes the plural, after 11 and up the singular. A plural of things is treated as one “she”.
+| one | two | many
+| كِتاب | كِتابانِ | كُتُب
+| بَيْت | بَيْتانِ | بُيوت
+| وَلَد | وَلَدانِ | أَوْلاد
+| سَيّارَة | سَيّارَتانِ | سَيّارات
+| مُعَلِّم | مُعَلِّمانِ | مُعَلِّمونَ
+كِتاب | عِنْدي خَمْسَةُ {كُتُبٍ} جَديدَة. = I have five new books. | From 3 to 10 the plural follows.
+كِتاب | اِشْتَرَيْتُ {كِتابَيْنِ} مِنَ السّوق. = I bought two books at the market. | Exactly two, and it’s the object: -ayni.
+كِتاب | قَرَأْتُ عِشْرينَ {كِتاباً} هٰذا العام. = I’ve read twenty books this year. | From 11 up the noun goes back to the singular, with -an.
+بَيْت | {البُيوتُ} هُنا جَميلَة. = The houses here are beautiful. | A broken plural, and the adjective is a “she”: jamīla.
+سَيّارَة | في الشّارِعِ {سَيّاراتٌ} كَثيرَة. = There are a lot of cars in the street. | She-words often swap ة for -āt.
+وَلَد | عِنْدَها ثَلاثَةُ {أَوْلادٍ} وَبِنْت. = She has three boys and a girl. | Awlād is the plural of walad.
+يَوْم | سَأَبْقى هُنا {يَوْمَيْنِ} فَقَط. = I’ll stay here just two days. | No number needed: the ending says two.
+قَديم | هٰذِهِ شَوارِعُ {قَديمَةٌ} جِدّاً. = These are very old streets. | Things in the plural take the “she” adjective.
+يَوْم | السَّنَةُ فيها ثَلاثُمِئَةٍ وَخَمْسَةٌ وَسِتّونَ {يَوْماً} تَقْريباً. = A year has roughly three hundred and sixty-five days. | After a big number: singular, with -an.
+
+% of | The brother of the neighbour | بابُ البَيْتِ | A2
+~ To say “the door of the house”, put the two nouns side by side: bāb al-bayt. The first never takes “al-”, even when you mean “the door”. If it ends in ة, you say the t. The second takes an i at the end.
+| | Arabic | meaning
+| owner | بابُ البَيْتِ | the door of the house
+| with ة | غُرْفَةُ النَّوْمِ | the bedroom
+| a name | كِتابُ سَلْمى | Salma’s book
+| indefinite | فِنْجانُ قَهْوَةٍ | a cup of coffee
+الباب، باب | {بابُ} المَطْعَمِ مَفْتوح. = The door of the restaurant is open. | The first noun drops “al-”.
+الغُرْفَة، غُرْفَة | {غُرْفَةُ} مَرْيَمَ في الطّابِقِ الثّاني. = Maryam’s room is on the second floor. | No “al-”, and the ة is said as a t.
+فِنْجان | أُريدُ {فِنْجانَ} قَهْوَة، مِنْ فَضْلِك. = I’d like a cup of coffee, please. | “A cup of coffee”: two nouns, neither with “al-”.
+البَيْت، بَيْت | هٰذا {بَيْتُ} الأُسْتاذِ حَمْدان. = This is Mr Hamdan’s house. | His name already makes it definite.
+بَيْت، البَيْت | أَيْنَ مِفْتاحُ {البَيْتِ} مِنْ فَضْلِك؟ = Where’s the key of the house, please? | “The key of the house”: only the second noun has “al-”.
+صَوْت | أُحِبُّ {صَوْتَ} العودِ مَساءً. = I love the sound of the oud in the evening. | First noun, no “al-”.
+صورَة | هٰذِهِ {صورَةُ} جَدَّتي. = This is a picture of my grandmother. | The second noun can have “my” instead of “al-”.
+السّاعَة، ساعَة | {ساعَةُ} الحائِطِ مُتَوَقِّفَة. = The wall clock has stopped. | Clock of the wall. The adjective matches the first noun.
+
+% ahead | What’s going to happen | سَأُسافِرُ، سَوْفَ نَرى | B1
+~ For the future, stick sa- on the front of a present verb, or put “sawfa” before it. They mean the same. “Sawfa” sounds a little weightier. To say you won’t, use “lan”.
+| | travel | see
+| أَنا | سَأُسافِرُ | سَأَرى
+| أَنْتَ | سَتُسافِرُ | سَتَرى
+| هُوَ | سَيُسافِرُ | سَيَرى
+| هِيَ | سَتُسافِرُ | سَتَرى
+| نَحْنُ | سَنُسافِرُ | سَنَرى
+| هُمْ | سَيُسافِرونَ | سَيَرَوْنَ
+سافَرَ | غَداً {سَأُسافِرُ} إِلى العَقَبَة. = Tomorrow I’ll travel to Aqaba. | Sa- before the “I” form.
+وَصَلَ | القِطارُ {سَيَصِلُ} بَعْدَ قَليل. = The train will arrive in a little while. | “Qiṭār” is a “he”. Verbs that start with w lose it: yaṣilu.
+رَأى | هَيّا نَنْتَظِر، {سَنَرى} ماذا يَحْدُث. = Let’s wait, we’ll see what happens. | “We”: sa-na-.
+اِتَّصَلَ | مَتى {سَتَتَّصِلينَ} بي يا أُمّي؟ = When will you call me, Mum? | To a woman: sa-ta-…-īna.
+عادَ | الجيرانُ {سَيَعودونَ} يَوْمَ الأَحَد. = The neighbours will come back on Sunday. | “They”: sa-ya-…-ūna.
+سَ، لَنْ | لا تَقْلَق، {لَنْ} أَتَأَخَّرَ. = Don’t worry, I won’t be late. | “Sa-” has no negative of its own. “Lan” does that job.
+طَبَخَ | يوسُفُ {سَيَطْبُخُ} لَنا اللَّيْلَة. = Yusuf will cook for us tonight. | “He”: sa-ya-.
+نَجَحَ | أَنا مُتَأَكِّدٌ أَنَّها {سَتَنْجَحُ} في الاِمْتِحان. = I’m sure she’ll pass the exam. (a man speaking) | “She”: sa-ta-.
+
+% an | Wanting, being able, having to | أُريدُ أَنْ أَنامَ | B1
+~ Two verbs in a row need “an” between them, and both show the person: “I want that I sleep”. After “an” the last vowel turns to a, and the endings -ūna and -īna lose their n. If someone else is to do it, just change the person.
+| | after أَنْ | meaning
+| أُريدُ | أَنْ أَنامَ | I want to sleep
+| أُريدُكَ | أَنْ تَنامَ | I want you to sleep
+| يَجِبُ | أَنْ نَذْهَبَ | we must go
+| يُمْكِنُ | أَنْ يَأْتوا | they may come
+| تَسْتَطيعينَ | أَنْ تَجْلِسي | you can sit (a woman)
+نامَ | أُريدُ أَنْ {أَنامَ} الآن. = I want to sleep now. | “I want that I sleep”: both verbs say “I”.
+ذَهَبَ | يَجِبُ أَنْ {نَذْهَبَ} يا أَصْدِقاء. = We must go, friends. | “Yajibu an”, then the person who has to.
+اِنْتَظَرَ | هَلْ يُمْكِنُكِ أَنْ {تَنْتَظِري} قَليلاً يا لَيْلى؟ = Could you wait a little, Layla? | -īna loses its n after “an”.
+جاءَ | أُريدُ أَنْ {يَأْتِيَ} يوسُفُ مَعَنا. = I want Yusuf to come with us. | Somebody else does it, so the second verb says “he”.
+تَعَلَّمَ | تُحِبُّ مَرْيَمُ أَنْ {تَتَعَلَّمَ} أَغانِيَ قَديمَة. = Maryam likes to learn old songs. | Both verbs are “she”.
+دَخَلَ | هَلْ يُمْكِنُني أَنْ {أَدْخُلَ} مِنْ فَضْلِك؟ = May I come in, please? | “Is it possible for me that I enter?”
+عَرَفَ | يُريدونَ أَنْ {يَعْرِفوا} الحَقيقَة. = They want to know the truth. | -ūna loses its n and gains a silent alif.
+تَأَخَّرَ | لا أُريدُ أَنْ {أَتَأَخَّرَ} عَنِ العَمَل. = I don’t want to be late for work. | After “an” the verb ends in a.
+
+% orders | Telling people what to do | اُنْظُرْ، اِجْلِسي، لا تَذْهَبْ | B1
+~ Take the “you” form, drop the ta- and the last vowel. If two consonants are left at the front, add a helping vowel: ijlis, uktub. To a woman add -ī, to several people -ū. For “don’t”, use “lā” with the ta- form, cut short.
+| | to a man | to a woman | to several
+| sit | اِجْلِسْ | اِجْلِسي | اِجْلِسوا
+| write | اُكْتُبْ | اُكْتُبي | اُكْتُبوا
+| say | قُلْ | قولي | قولوا
+| come | تَعالَ | تَعالَيْ | تَعالَوْا
+| don’t go | لا تَذْهَبْ | لا تَذْهَبي | لا تَذْهَبوا
+جَلَسَ | {اِجْلِسي} هُنا يا سَلْمى، مِنْ فَضْلِكِ. = Sit here, Salma, please. | To a woman: -ī.
+كَتَبَ | {اُكْتُبْ} اسْمَكَ هُنا يا سَيِّدي. = Write your name here, sir. | The helping vowel is u when the verb has a u inside.
+ذَهَبَ | لا {تَذْهَبْ} الآنَ يا يوسُف! = Don’t go now, Yusuf! | “Lā” and the ta- form without its last vowel.
+تَعالَ | {تَعالَوْا} يا أَصْدِقاء، الطَّعامُ جاهِز! = Come, friends, the food’s ready! | To several people: taʿālaw.
+قالَ | {قُلْ} لي الحَقيقَةَ يا أَخي. = Tell me the truth, my brother. | The long vowel shrinks: qul.
+نَسِيَ | لا {تَنْسَ} المِفْتاحَ يا أَلِيكْس! = Don’t forget the key, Alex! | The long ā at the end is cut short.
+اِسْتَمَعَ | {اِسْتَمِعوا} إِلى هٰذا يا أَوْلاد. = Listen to this, children. | To several: -ū and a silent alif.
+قَلِقَ | لا {تَقْلَقي} يا أُمّي، أَنا بِخَيْر. = Don’t worry, Mum, I’m fine. | To a woman: “lā” and -ī.
+أَخَذَ | {خُذْ} هٰذا الكِتابَ يا أُسْتاذ. = Take this book, sir. | Three common verbs lose their first letter: khudh, kul, and mur for “order”.
+
+% it | Him, her, it, them | أُحِبُّهُ، رَأَيْتُها، أَعْطِني | B1
+~ The object is an ending on the verb, the same endings as for “my” and “your”. Only “me” is different: -nī. After a preposition the endings go on the preposition: lī, laka, maʿahu.
+| | see | to, for | with
+| me | يَراني | لي | مَعي
+| you (a man) | يَراكَ | لَكَ | مَعَكَ
+| him, it | يَراهُ | لَهُ | مَعَهُ
+| her, it, those things | يَراها | لَها | مَعَها
+| us | يَرانا | لَنا | مَعَنا
+| them (people) | يَراهُمْ | لَهُمْ | مَعَهُمْ
+هُ، ها | أَيْنَ الكِتاب؟ هَلْ {رَأَيْتَهُ} يا يوسُف؟ = Where’s the book? Have you seen it, Yusuf? | “Kitāb” is a “he”, so -hu.
+هُ، ها | هٰذِهِ أُغْنِيَةٌ جَميلَة. {أُحِبُّها} كَثيراً. = This is a beautiful song. I love it a lot. | “Ughniya” is a “she”, so -hā.
+ني | هَلْ {تَسْمَعُني} يا أُسْتاذ؟ = Can you hear me, sir? | “Me” on a verb is -nī.
+لِ | هٰذِهِ الهَدِيَّةُ {لَكِ} يا مَرْيَم. = This present is for you, Maryam. | “Li” and “you” to a woman: laki.
+مَعَ | ذَهَبَ الأَوْلادُ وَذَهَبْتُ {مَعَهُمْ} إِلى البَحْر. = The children went, and I went with them to the sea. | People in the plural: -hum.
+هُمْ، ها | الرَّسائِلُ هُنا. {قَرَأْتُها} أَمْس. = The letters are here. I read them yesterday. | Things in the plural count as one “she”: -hā.
+نا | سَلْمى {دَعَتْنا} إِلى العَشاء. = Salma invited us to dinner. | “Us” is -nā.
+لِ | قُلْ {لي} ماذا حَدَث. = Tell me what happened. | “Say to me”: lī.
+عَنْ | السَّيِّدُ نَبيلٌ مَريض. هَلْ سَأَلْتَ {عَنْهُ} اليَوْم؟ = Mr Nabil is ill. Did you ask after him today? | The ending goes onto “ʿan”.
+
+% which | The one who, the one that | الَّذي، الَّتي، الَّذينَ | B1
+~ “Who” and “which” match the noun: alladhī, allatī, alladhīna. Things in the plural take allatī. If you’d say “that I bought it” in your head, Arabic says the “it” out loud: al-kitāb alladhī ishtaraytuhu. After a noun without “al-”, leave the word out.
+| | who, which | example
+| he | الَّذي | الرَّجُلُ الَّذي يَنْتَظِرُ
+| she | الَّتي | المَرْأَةُ الَّتي تَنْتَظِرُ
+| people | الَّذينَ | الجيرانُ الَّذينَ يَنْتَظِرونَ
+| things | الَّتي | الكُتُبُ الَّتي قَرَأْتُها
+| no “al-” | nothing | رَجُلٌ يَنْتَظِرُ
+الَّذي، الَّتي | الرَّجُلُ {الَّذي} يَجْلِسُ هُناكَ خَطّاط. = The man who’s sitting there is a calligrapher. | One man: alladhī.
+الَّذي، الَّتي | المَرْأَةُ {الَّتي} اتَّصَلَتْ اسْمُها سَميرَة. = The woman who called is named Samira. | One woman: allatī.
+الَّذي، الَّتي، الَّذينَ | الجيرانُ {الَّذينَ} يَسْكُنونَ فَوْقَنا لَطيفون. = The neighbours who live above us are kind. | People in the plural: alladhīna.
+الَّذي، الَّتي، الَّذينَ | الرَّسائِلُ {الَّتي} وَصَلَتْ أَمْسِ قَديمَة. = The letters that came yesterday are old. | Things in the plural count as “she”.
+اِشْتَرى | الكِتابُ الَّذي {اشْتَرَيْتُهُ} أَمْسِ مُمِلّ. = The book I bought yesterday is boring. | “Which I bought it”: Arabic keeps the “it”.
+سَكَنَ | هٰذا هُوَ البَيْتُ الَّذي سَكَنْتُ {فيهِ} سَنَة. = This is the house I lived in for a year. | “Which I lived in it”: the preposition needs its ending.
+قابَلَ | لَيْلى طَبيبَةٌ {قابَلْتُها} في القِطار. = Layla is a doctor I met on the train. | “A doctor” has no “al-”, so there’s no word for “whom”, only -hā.
+
+% more | Bigger, better, the best | أَكْبَرُ مِنْ، أَجْمَلُ شَيْءٍ | B1
+~ Put the three root letters into the pattern aCCaC: kabīr, akbar. Then “min” for “than”. It doesn’t change for men or women. For “the most”, put it before a noun without “al-”: ajmalu bayt, the most beautiful house.
+| | more | the most
+| كَبير | أَكْبَرُ مِنْ | أَكْبَرُ بَيْتٍ
+| جَميل | أَجْمَلُ مِنْ | أَجْمَلُ يَوْمٍ
+| جَيِّد | أَفْضَلُ مِنْ | أَفْضَلُ صَديقٍ
+| قَليل | أَقَلُّ مِنْ | أَقَلُّ شَيْءٍ
+| long words | أَكْثَرُ ازْدِحاماً | الأَكْثَرُ ازْدِحاماً
+كَبير | القاهِرَةُ {أَكْبَرُ} مِنْ عَمّان. = Cairo is bigger than Amman. | Kabīr, akbar. It stays the same for a she-word.
+جَميل | هٰذا {أَجْمَلُ} مَكانٍ في المَدينَة. = This is the most beautiful place in the city. | In front of a bare noun it means “the most”.
+جَيِّد | قَهْوَتُكِ {أَفْضَلُ} مِنْ قَهْوَتي. = Your coffee is better than mine. | “Better” is a word of its own: afḍal.
+رَخيص | البُرْتُقالُ {أَرْخَصُ} مِنَ التُّفّاح. = Oranges are cheaper than apples. | Rakhīṣ, arkhaṣ.
+قَصير | هٰذا الطَّريقُ {أَقْصَرُ} مِنْ ذٰلِك. = This way is shorter than that one. | Qaṣīr, aqṣar.
+طَويل | كانَتْ تِلْكَ {أَطْوَلَ} لَيْلَةٍ في حَياتي. = That was the longest night of my life. | Before a bare noun: the longest.
+قَريب | ما هِيَ {أَقْرَبُ} صَيْدَلِيَّةٍ مِنْ هُنا؟ = Which is the nearest chemist’s from here? | Qarīb, aqrab, then the noun without “al-”.
+سَهْل | القِراءَةُ {أَسْهَلُ} مِنَ الكِتابَة. = Reading is easier than writing. | Sahl, ashal.
+
+% inna | Is, but with weight | إِنَّ، لٰكِنَّ، لِأَنَّ | B1
+~ Inna, anna, lākinna and liʾanna want a noun or a pronoun straight after them, never a verb. The pronoun is stuck on: innahu, liʾannī. After “said” use inna, after other verbs such as “I know” use anna.
+| | I | he, it | she, it
+| that (after “say”) | إِنَّني | إِنَّهُ | إِنَّها
+| that | أَنَّني | أَنَّهُ | أَنَّها
+| but | لٰكِنَّني | لٰكِنَّهُ | لٰكِنَّها
+| because | لِأَنَّني | لِأَنَّهُ | لِأَنَّها
+لِأَنَّ | لَمْ آتِ {لِأَنَّني} كُنْتُ مَريضاً. = I didn’t come because I was ill. (a man speaking) | “Because I”: the “I” is stuck on.
+لٰكِنَّ | الشَّقَّةُ صَغيرَة، {لٰكِنَّها} جَميلَة. = The flat is small, but it’s beautiful. | “Shaqqa” is a “she”: lākinnahā.
+إِنَّ، أَنَّ | أَعْرِفُ {أَنَّ} المَطْعَمَ مُغْلَق. = I know that the restaurant is closed. | After “know”: anna.
+إِنَّ، أَنَّ | قالَتْ سَلْمى {إِنَّها} تَعْبانَة. = Salma said that she was tired. | After “said”: inna, with the pronoun on it.
+لِأَنَّ | أُحِبُّ يوسُفَ {لِأَنَّهُ} صَريح. = I like Yusuf because he’s frank. | “Because he”: liʾannahu.
+أَنَّ | أَظُنُّ {أَنَّكَ} مُحِقٌّ يا أُسْتاذ. = I think you’re right, sir. | “That you”, to a man: annaka.
+لٰكِنَّ | أُريدُ أَنْ آتي، {لٰكِنَّني} مَشْغولٌ اليَوْم. = I want to come, but I’m busy today. (a man speaking) | “But I”: lākinnanī.
+
+% if | If I were you | إِذا، لَوْ | B2
+~ For things that may well happen, use “idhā” with a past verb, and “fa-” before the second half if it’s a future or an order. For what isn’t so, use “law” with a past verb and “la-” before the second half.
+| | if | then
+| real | إِذا جاءَ | فَسَأُخْبِرُهُ
+| unreal now | لَوْ كُنْتُ مَكانَكَ | لَذَهَبْتُ
+| unreal, not | لَوْ عَرَفْتُ | لَما جِئْتُ
+| too late | لَوْ كُنْتُ قَدْ عَرَفْتُ | لَكُنْتُ أَخْبَرْتُكَ
+إِذا، لَوْ | {لَوْ} كُنْتُ مَكانَكَ لَقُلْتُ الحَقيقَة. = If I were in your place, I’d tell the truth. | I’m not in your place, so “law”.
+إِذا، لَوْ | {إِذا} وَصَلْتَ مُتَأَخِّراً فَاتَّصِلْ بي. = If you arrive late, call me. | It may happen, so “idhā”.
+سافَرَ | لَوْ كانَ عِنْدي وَقْتٌ {لَسافَرْتُ} مَعَكُم. = If I had time, I’d travel with you. | “La-” opens the second half, with a past verb.
+كانَ | إِذا {كانَ} الجَوُّ جَميلاً فَسَنَأْكُلُ عَلى السَّطْح. = If the weather’s nice, we’ll eat on the roof. | After “idhā” the verb is past, though you mean the future.
+سَ، فَ | إِذا سَأَلَتْني {فَسَأُخْبِرُها} بِكُلِّ شَيْء. = If she asks me, I’ll tell her everything. | Before a future, “fa-” links the halves.
+جاءَ | لَوْ عَرَفْتُ أَنَّكَ مَشْغولٌ {لَما} جِئْت. = If I’d known you were busy, I wouldn’t have come. | The negative of “la-” is “lamā”.
+كانَ | لَوْ {كُنْتَ} مَكاني يا يوسُف، فَماذا كُنْتَ سَتَفْعَل؟ = If you were in my place, Yusuf, what would you do? | “Law” and the past for “you”.
+
+% done | It was opened, it was said | كُتِبَ، يُقالُ | B2
+~ When you don’t say who did it, only the vowels change. In the past: u, then i: kataba, kutiba. In the present: u at the front and a inside: yaktubu, yuktabu. Newspapers love it. So does anyone who’d rather not name names.
+| | he did it | it was done
+| wrote | كَتَبَ | كُتِبَ
+| opened | فَتَحَ | فُتِحَ
+| said | قالَ | قيلَ
+| says | يَقولُ | يُقالُ
+| finds | يَجِدُ | يوجَدُ
+كَتَبَ | {كُتِبَتْ} هٰذِهِ الرِّسالَةُ قَبْلَ خَمْسينَ سَنَة. = This letter was written fifty years ago. | Risāla is a “she”: kutibat.
+فَتَحَ | {فُتِحَ} المَتْحَفُ مِنْ جَديد. = The museum has been reopened. | u, i: futiḥa.
+قالَ | {يُقالُ} إِنَّ الحُبَّ أَعْمى. = It’s said that love is blind. | Yaqūlu becomes yuqālu.
+قالَ | {قيلَ} لي إِنَّ الشَّقَّةَ فارِغَة. = I was told that the flat’s empty. | Qāla becomes qīla.
+سَرَقَ | {سُرِقَتْ} مِحْفَظَتي في السّوق. = My wallet was stolen at the market. | Miḥfaẓa is a “she”: suriqat.
+مَنَعَ | {يُمْنَعُ} التَّدْخينُ هُنا. = Smoking is forbidden here. | On signs all over the Arab world: yumnaʿu.
+باعَ | هُنا {تُباعُ} أَفْضَلُ الحَلَوِيّات. = The best sweets are sold here. | Yabīʿu becomes yubāʿu, and sweets count as a “she”.
+
+% hal | While, as, looking tired | راكِضاً، وَهُوَ يَضْحَك | C1
+~ To say how someone was while doing something, use an adjective or participle ending in -an: “he came running”. Or start with “wa-” and a pronoun: “and he laughing”. The word matches the person, but never takes “al-”.
+| | one word | wa- and a pronoun
+| he | خَرَجَ راكِضاً | خَرَجَ وَهُوَ يَرْكُضُ
+| she | خَرَجَتْ راكِضَةً | خَرَجَتْ وَهِيَ تَرْكُضُ
+| they | خَرَجوا راكِضينَ | خَرَجوا وَهُمْ يَرْكُضونَ
+راكِض | خَرَجَ يوسُفُ مِنَ المَطْبَخِ {راكِضاً} وَمَعَهُ القِدْر. = Yusuf ran out of the kitchen with the pot. | “Went out running”: one man, -an.
+ضاحِك | أَجابَتْ سَلْمى {ضاحِكَةً} أَنَّها لا تَعْرِف. = Salma answered, laughing, that she didn’t know. | One woman: -atan.
+هُوَ، هِيَ | دَخَلَتْ لَيْلى {وَهِيَ} تَتَكَلَّمُ عَلى الهاتِف. = Layla came in talking on the phone. | “Wa-hiya” for a woman.
+صامِت | جَلَسَ الجيرانُ {صامِتينَ} حَتّى انْتَهى الخَبَر. = The neighbours sat in silence until the news ended. | Several people: -īna.
+هُوَ، هِيَ | لا تَتَكَلَّمْ {وَأَنْتَ} تَأْكُلُ يا سامي. = Don’t talk while you’re eating, Sami. | “Wa-anta”: and you eating.
+وَحيد | لا أُحِبُّ أَنْ أَراكِ {وَحيدَةً} يا أُمّي. = I don’t like to see you lonely, Mum. | It matches “you”, a woman.
+مُتْعَب | عادَ أَبي مِنَ العَمَلِ {مُتْعَباً} جِدّاً. = My father came back from work very tired. | How he was when he came: -an.

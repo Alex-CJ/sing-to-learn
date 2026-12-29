@@ -1,0 +1,319 @@
+% The format is described at the top of es.txt.
+
+# cake | A1 | Кто съел торт? = Who ate the cake?
+where: Grandma Tamara’s dacha, near Pskov
+crime: Grandma Tamara made a strawberry cake for Sunday lunch. Now there’s only an empty plate, and next to it a cup of black coffee with no sugar.
+ask: Somebody in the family ate it. Who?
+col drink | Что пьёт? = What do they say they drink? | сок = juice / кофе с молоком = coffee with milk / чёрный кофе = black coffee / чай = tea
+col like | Ест клубнику? = Do they eat strawberries? | да = yes / нет = no
+@ lucia Люся | внучка = the granddaughter | F3 .9 | girl | 1 1
+- Привет! Меня зовут Люся. Мне девять лет. = Hi! My name is Lyusya. I’m nine years old.
+- Я пью [сок]. Яблочный сок. = I drink juice. Apple juice.
+? Ты любишь клубнику? = Do you like strawberries?
+> Да! Я очень люблю клубнику! = Yes! I really love strawberries!
+? Что пьёт дядя Боря? = What does Uncle Borya drink?
+>{lucia} Дядя Боря пьёт чёрный кофе, без [сахара]. Каждый день. = Uncle Borya drinks black coffee, no sugar. Every day.
+@ pablo Павел | папа Люси = Lyusya’s dad | M1 .9 | dad | 2 1
+- Добрый день. Я Павел, папа Лю́си. = Good afternoon. I’m Pavel, Lyusya’s dad.
+- Я пью кофе, но всегда с [молоком]. = I drink coffee, but always with milk.
+? Вы любите клубнику? = Do you like strawberries?
+> Да, очень люблю. = Yes, I love them.
+? Где ваша жена? = Where’s your wife?
+> Рита в саду. Там её цветы. = Rita is in the garden. Her flowers are there.
+@ rosa Рита | мама Люси = Lyusya’s mum | F1 .9 | mum | 3 2
+- Здравствуйте, я Рита. Я врач. = Hello, I’m Rita. I’m a doctor.
+- Я пью чёрный кофе, без сахара. = I drink black coffee, no sugar.
+? Вы едите клубнику? = Do you eat strawberries?
+>{rosa} Нет, я не ем клубнику. У меня [аллергия]. = No, I don’t eat strawberries. I have an allergy.
+? Где тарелки? = Where are the plates?
+> Тарелки на кухне, справа. = The plates are in the kitchen, on the right.
+@ beto Борис | дядя Боря = Uncle Borya | M4 .9 | uncle | 4 1
+- Привет, как дела? Я Борис, брат Павла. = Hi, how are you? I’m Boris, Pavel’s brother.
+-{beto} Я не пью кофе. Я пью только [чай]. = I don’t drink coffee. I only drink tea.
+? Вы любите клубнику? = Do you like strawberries?
+> Клубнику? Да, конечно. А что? = Strawberries? Yes, of course. Why?
+? Где торт? = Where’s the cake?
+> Торт? Не знаю. Я ничего не знаю. = The cake? I don’t know. I don’t know anything.
+culprit: beto
+proof: beto+lucia
+near: beto+rosa | Rita drinks black coffee too, but that doesn’t catch anyone lying. And she can’t eat strawberries.
+why: Boris says he only drinks tea. Lyusya sees him every day, and he drinks black coffee without sugar, just like the cup beside the plate. Rita drinks it that way too, but strawberries make her ill.
+end: Ну хорошо, хорошо. Это я. Но торт очень вкусный! = All right, all right. It was me. But the cake is delicious!
+
+# suitcase | A1 | Красный чемодан = The red suitcase
+where: Hotel Volna, Sochi
+crime: It’s Monday, eight in the morning. A guest called Vera Lvovna puts her red suitcase down by the lift and goes to look for her glasses. A minute later the suitcase is gone.
+ask: One of these four took it. Whose story is impossible?
+col up | Когда встаёт? = What time do they get up? | 5:30 = half past five / 6:15 = quarter past six / 7:00 = seven / 7:45 = quarter to eight
+col at | Где в восемь часов? = Where are they at eight? | дома = at home / на ресепшен = at the front desk / в кафе = at the café / в бассейне = in the pool
+@ julian Юрий | администратор = the receptionist | M2 .9 | clerk | 1 2
+- Доброе утро. Я Юрий, администратор. = Good morning. I’m Yuri, the receptionist.
+- Я встаю очень рано, в пять [тридцать]. = I get up very early, at five thirty.
+? Где вы в восемь часов? = Where are you at eight o’clock?
+> В восемь часов я здесь, на ресепшен. Я говорю по телефону. = At eight o’clock I’m here, at the front desk. I’m on the phone.
+? Чей это красный чемодан? = Whose red suitcase is it?
+> Это чемодан Веры Львовны, из двадцать второго номера. = It’s Vera Lvovna’s suitcase, from room twenty-two.
+@ marta Марта | туристка = a tourist | F4 .9 | tourist | 3 4
+- Привет! Я Марта, из Риги. Я в отпуске. = Hi! I’m Marta, from Riga. I’m on holiday.
+- Здесь я [встаю] в семь часов. = Here I get up at seven o’clock.
+? Где вы в восемь часов? = Where are you at eight o’clock?
+> Я в бассейне. Вода очень [холодная]. = I’m in the pool. The water is very cold.
+? Какой сегодня день? = What day is it today?
+> Сегодня понедельник. Мой первый день на море! = Today is Monday. My first day at the seaside!
+@ ivan Иван | музыкант = a musician | M4 .9 | musician | 4 3
+- Здравствуйте. Меня зовут Иван. Я музыкант. = Hello. My name is Ivan. I’m a musician.
+- Я встаю поздно, в семь сорок пять. = I get up late, at seven forty-five.
+? Где вы в восемь часов? = Where are you at eight o’clock?
+>{ivan} Я в кафе, здесь рядом. Я пью кофе и читаю газету. = I’m in the café, right next door. I drink coffee and read the paper.
+? Какой у вас чемодан? = What’s your suitcase like?
+> Мой чемодан чёрный. Чёрный и очень [маленький]. = My suitcase is black. Black and very small.
+@ ortiz Ольга Ильинична | хозяйка кафе = the owner of the café | F1 .9 | owner | 2 1
+- Доброе утро. Я Ольга Ильинична. Кафе рядом — это моё кафе. = Good morning. I’m Olga Ilyinichna. The café next door is my café.
+- Я встаю в шесть пятнадцать. = I get up at six fifteen.
+? Где вы сегодня в восемь часов? = Where are you at eight o’clock today?
+> Сегодня я дома. У меня дети. = Today I’m at home. I have children.
+? Когда работает кафе? = When is the café open?
+>{ortiz} Со вторника по воскресенье, с семи часов. В понедельник кафе [закрыто]. = Tuesday to Sunday, from seven o’clock. On Monday the café is closed.
+culprit: ivan
+proof: ivan+ortiz
+why: Ivan says he’s in the café next door at eight. But today is Monday, and on Mondays the café is closed.
+end: Простите. Мой чемодан старый, а красный такой красивый. = I’m sorry. My suitcase is old, and the red one is so beautiful.
+
+# rain | A2 | Серебряный кубок = The silver cup
+where: Chess club, Kazan
+crime: On Tuesday at four somebody broke a window at the chess club and took the silver cup. At five the members arrived for their meeting and found the glass on the floor.
+ask: Only someone who knew the club could do it. Who’s inventing their afternoon?
+col at | Где в четыре часа? = Where were they at four? | в кино = at the cinema / дома = at home / у зубного врача = at the dentist / в парке = in the park
+col by | Как добирались до клуба? = How did they get to the club? | пешком = on foot / на велосипеде = by bike / на метро = by metro / на такси = by taxi
+@ ines Инна Сергеевна | президент клуба = the president | F2 .95 | president | 3 4
+- Я Инна Сергеевна, президент клуба. В четыре часа я была у зубного врача. Зуб до сих пор [болит]. = I’m Inna Sergeevna, the president of the club. At four I was at the dentist. My tooth still hurts.
+- Приехала на такси, потому что забыла зонт. = I came by taxi, because I’d forgotten my umbrella.
+? Какая погода была во вторник? = What was the weather like on Tuesday?
+>{ines} Ужасная. С двух до шести без остановки шёл [дождь]. = Terrible. It rained non-stop from two until six.
+? Кто выиграл кубок в прошлом году? = Who won the cup last year?
+> В прошлом году выиграла Надя. Геннадию это совсем не понравилось. = Last year Nadya won. Gennady didn’t like it at all.
+@ tomas Тимофей Ильич | учитель на пенсии = a retired teacher | M2 .93 | teacher | 1 3
+- Меня зовут Тимофей Ильич. В четыре часа мы с внучкой были в кино. = My name is Timofei Ilyich. At four my granddaughter and I were at the cinema.
+- Потом я приехал сюда на метро. Было очень много народу. = Then I came here by metro. It was really crowded.
+? Какой фильм вы смотрели? = What film did you see?
+> Про динозавров. Я [уснул] в середине. = One about dinosaurs. I fell asleep in the middle.
+? Кто пришёл в клуб первым? = Who got to the club first?
+> По-моему, Геннадий. Он уже стоял у двери, когда я пришёл. = Gennady, I think. He was already standing at the door when I came.
+@ nadia Надя | чемпионка = the champion | F3 .97 | student | 2 2
+- Я Надя. Весь день я была дома и готовилась к экзамену по химии. = I’m Nadya. I was at home all day studying for a chemistry exam.
+- Приехала на велосипеде, как всегда. = I came by bike, as always.
+? Вы не промокли на велосипеде? = Didn’t you get wet on the bike?
+>{nadia} Конечно, промокла! Посмотрите на мои [ботинки]. = Of course I got wet! Look at my boots.
+? Где стоял кубок? = Where was the cup?
+> В шкафу со стеклом, рядом с окном. Я мыла его в понедельник. = In the glass cabinet, next to the window. I washed it on Monday.
+@ gabriel Геннадий | бывший чемпион = the former champion | M3 .95 | champion | 4 1
+-{gabriel} Я Геннадий. В четыре часа я был в парке. Сидел на траве и целый час читал газету. = I’m Gennady. At four I was in the park. I sat on the grass and read the paper for a whole hour.
+- Потом пришёл сюда пешком. Парк совсем рядом. = Then I came here on foot. The park is very close.
+? Вам нравится этот кубок? = Do you like this cup?
+> Я выиграл его три раза. Он почти мой, правда? = I won it three times. It’s nearly mine, isn’t it?
+? Вы видели кого-нибудь в парке? = Did you see anyone in the park?
+> Нет, никого. День был очень [спокойный]. = No, nobody. It was a very quiet day.
+culprit: gabriel
+proof: gabriel+ines, gabriel+nadia
+why: Gennady says he sat on the grass and read a newspaper for an hour. But it rained without a break from two to six, and Nadya arrived soaked. Nobody reads a paper on wet grass in the rain.
+end: Я выигрывал этот кубок три года подряд. Я просто хотел ещё раз увидеть его дома. = I won that cup three years in a row. I just wanted to see it at home once more.
+
+# violin | A2 | Полуночная скрипка = The midnight violin
+where: Night train from Moscow to St Petersburg
+crime: A young musician got on the night train with his grandfather’s violin. At about two in the morning, while he slept, the violin disappeared. The train was still moving when he woke up.
+ask: Four people were near him that night. Who’s lying?
+col seat | Какое место? = Which is their place? | купе проводницы = the attendant’s compartment / четвёртое = four / одиннадцатое = eleven / семнадцатое = seventeen
+col at | Что было в два часа ночи? = What do they say they did at two? | сон = slept / работа = worked / сериал = watched a series / вода на станции = bought water at a station
+@ ramiro Галина Петровна | проводница = the train attendant | F1 .95 | attendant | 1 2
+- Я Галина Петровна. Работаю в этом поезде уже двенадцать лет. Моё купе первое. = I’m Galina Petrovna. I’ve been working on this train for twelve years. My compartment is the first one.
+- В два часа я работала: мыла стаканы и считала [бельё]. = At two I was working: I was washing glasses and counting the bed linen.
+? Поезд останавливался в Бологом? = Did the train stop in Bologoye?
+>{ramiro} Обычно мы там [стоим] десять минут, но в эту ночь нет. Мы опаздывали и ехали без остановки. = Normally we stop there for ten minutes, but not that night. We were running late and went without stopping.
+? Сколько было пассажиров? = How many passengers were there?
+> Мало. Была среда, и было очень холодно. = Not many. It was Wednesday and it was very cold.
+@ paula Полина | студентка = a student | F3 .97 | student2 | 3 3
+- Меня зовут Полина. У меня было одиннадцатое место, у окна. = My name is Polina. I had place eleven, by the window.
+- Я не могла уснуть. В два часа я [смотрела] сериал на телефоне. = I couldn’t get to sleep. At two I was watching a series on my phone.
+? Вы видели что-нибудь странное? = Did you see anything strange?
+>{paula} Да, по коридору шёл мужчина. Было темно, и я не видела его лица. = Yes, a man was walking along the corridor. It was dark and I didn’t see his face.
+? Он что-нибудь нёс? = Was he carrying anything?
+> Да, что-то длинное. Я подумала, что это зонт. = Yes, something long. I thought it was an umbrella.
+@ silvia Света | повар = a cook | F4 .95 | cook | 2 1
+- Я Света. У меня было четвёртое место, рядом с дверью. = I’m Sveta. I had place four, next to the door.
+- Я спала. Я приняла [таблетку], потому что в поезде мне всегда плохо. = I was asleep. I’d taken a pill, because I always feel ill on trains.
+? Где была скрипка? = Where was the violin?
+> Наверху, над моим местом, в чёрном футляре. Когда я проснулась, её уже не было. = Up above my place, in a black case. When I woke up, it wasn’t there any more.
+? Вы говорили с музыкантом? = Did you talk to the musician?
+> Да, он очень милый. Подарил мне мандарин. = Yes, he’s very sweet. He gave me a tangerine.
+@ ernesto Эдуард | продавец = a salesman | M5 .97 | salesman | 4 4
+- Эдуард, очень приятно. Продаю обувь. Моё место — семнадцатое. = Eduard, nice to meet you. I sell shoes. My place is seventeen.
+-{ernesto} В два часа я вышел в Бологом и купил бутылку [воды]. = At two I got off in Bologoye and bought a bottle of water.
+? Вы говорили с музыкантом? = Did you talk to the musician?
+> Немного. Это скрипка его деда. Такие вещи стоят дорого, правда? = A little. It’s his grandfather’s violin. Things like that are expensive, aren’t they?
+? Что у вас в сумке? = What’s in your bag?
+> В этой? Обувь. Много обуви. = In this one? Shoes. Lots of shoes.
+culprit: ernesto
+proof: ernesto+ramiro
+near: ernesto+paula | Polina saw a man with something long, but she didn’t see his face. Look for something that makes Eduard’s own story impossible.
+why: Eduard says he got off in Bologoye at two to buy water. But that night the train was late and didn’t stop there. He was the man in the corridor, and what he carried wasn’t an umbrella.
+end: Она в сумке, под ботинками. С ней всё в порядке, честное слово. = It’s in the bag, under the boots. It’s fine, word of honour.
+
+# recipe | B1 | Секретный рецепт = The secret recipe
+where: A café in Suzdal
+crime: Alla Markovna’s honey cake is famous, and nobody else has the recipe. Today it was stolen from her office. You’ve told the others only one thing: “a document” is missing.
+ask: Who knows more than you’ve told them?
+col office | Когда в последний раз в кабинете? = When were they last in the office? | сегодня утром = this morning / вчера = yesterday / в понедельник = on Monday / месяц назад = a month ago
+col wish | О чём мечтает? = What would they like to do? | уйти на пенсию = retire / путешествовать = travel / больше зарабатывать = earn more / открыть кафе = open a café
+@ amparo Алла Марковна | хозяйка кафе = the owner | F1 .97 | amparo | 1 1
+-{amparo} Сегодня утром я купила синюю папку и положила туда рецепт. В час дня ящик был [пустой]. = This morning I bought a blue folder and put the recipe in it. At one in the afternoon the drawer was empty.
+- В следующем году я ухожу на пенсию, и рецепт достанется дочери. = Next year I’m retiring, and my daughter will get the recipe.
+? Кто знал про папку? = Who knew about the folder?
+>{nadie} Никто. Я никому не [рассказывала], даже мужу. = Nobody. I didn’t tell anyone, not even my husband.
+? Вы кого-нибудь подозреваете? = Do you suspect anyone?
+> Не хочу никого обвинять, но мой медовик нужен всем. = I don’t want to accuse anyone, but everybody wants my honey cake.
+@ rodrigo Роман | кондитер = the pastry chef | M1 1 | chef | 2 2
+- Я работаю на этой кухне восемь лет и ни разу не взял чужого. = I’ve worked in this kitchen for eight years and I’ve never once taken what wasn’t mine.
+- В кабинете я последний раз был вчера: просил отпуск. = I was last in the office yesterday: I was asking for time off.
+? Вы умеете печь этот медовик? = Can you bake this honey cake?
+> Почти. Мне всегда чего-то не [хватает], а она только смеётся, когда я спрашиваю, чего именно. = Almost. I’m always missing something, and she just laughs when I ask what exactly.
+? Что бы вы делали, если бы было больше времени? = What would you do if you had more time?
+> Если бы я мог, я бы целый год путешествовал по Азии. = If I could, I’d travel around Asia for a whole year.
+@ nico Никита | официант = the waiter | M4 1 | waiter | 3 3
+- Я заходил в кабинет в понедельник, за зарплатой. С тех пор ни разу. = I went into the office on Monday, for my wages. Not once since then.
+- Послушайте, я хочу только одного: чтобы мне [повысили] зарплату. = Listen, I only want one thing: for them to raise my pay.
+? Вы видели кого-нибудь у кабинета? = Did you see anyone near the office?
+>{nico} Днём в коридоре я видел Дину. Она сказала, что ищет туалет. = I saw Dina in the corridor in the middle of the day. She said she was looking for the toilet.
+? Вы ладите с Аллой Марковной? = Do you get on with Alla Markovna?
+> Да, хотя она много кричит. Покричит, а потом накормит. = Yes, although she shouts a lot. She shouts for a bit, and then she feeds you.
+@ delia Дина | поставщица мёда = the honey supplier | F2 1 | supplier | 4 4
+-{delia1} Я привожу мёд каждый четверг, но в кабинете не была уже месяц. = I bring honey every Thursday, but I haven’t been in the office for a month.
+- Если всё получится, в этом году я открою собственное кафе. = If everything works out, I’ll open my own café this year.
+? Что вы знаете о пропавшем документе? = What do you know about the missing document?
+>{delia} Ничего. Зачем мне чужая синяя [папка]? Я продаю мёд. = Nothing. What would I want with someone else’s blue folder? I sell honey.
+? Как дела с вашим кафе? = How are things with your café?
+> Помещение и столы уже есть. Не хватает только блюда, которое все запомнят. = I’ve already got the premises and the tables. All that’s missing is a dish everyone will remember.
+culprit: delia
+proof: delia+nadie, delia+amparo
+near: delia1+nico | Good eye, but a corridor isn’t an office. Dina could explain that away. Look for something she couldn’t possibly know.
+why: You only spoke of “a document”. Dina talks about a blue folder. Alla Markovna bought it that same morning and told nobody, so the only way to know its colour is to have held it.
+end: Я сделала всё точно по рецепту, и всё равно получилось не так, как у неё. = I did everything exactly by the recipe, and it still didn’t turn out like hers.
+
+# blackout | B1 | Без света = Lights out
+where: A nine-storey block in Yekaterinburg
+crime: Last night the lights went out in the whole building. When they came back, a brand-new bicycle had disappeared from the ground-floor hallway. The front door was locked the whole time.
+ask: It was one of the neighbours. Whose evening can’t have happened?
+col floor | На каком этаже живёт? = Which floor do they live on? | на первом = first (ground) / на втором = second / на четвёртом = fourth / на пятом = fifth
+col at | Что было в полдесятого? = What do they say they did at half past nine? | поиск свечей = looked for candles / футбол = watched the football / лифт = stuck in the lift / разговор на лестнице = talked on the stairs
+@ lupita Любовь Андреевна | консьержка = the caretaker | F1 1 | caretaker | 1 1
+-{lupita} Я живу на первом этаже. Свет погас ровно в девять, и [включили] его только в десять. = I live on the first floor. The lights went out at nine exactly, and they only came back on at ten.
+- В полдесятого я всё ещё искала свечи. Их никогда нет там, где я их оставляю. = At half past nine I was still looking for candles. They’re never where I leave them.
+? У кого есть ключ от подъезда? = Who has a key to the front door?
+> У всех соседей. Поэтому я и говорю: это кто-то из своих. = All the neighbours. That’s why I say it was one of our own.
+? Света не было во всём доме? = Was the power out in the whole building?
+>{lupita2} Во всём доме и на всей улице. Ничего не было видно. = In the whole building and the whole street. You couldn’t see a thing.
+@ irene Ирина | соседка со второго этажа = the neighbour from the second floor | F4 1 | neighbour | 2 3
+-{irene} Я живу на втором, но домой вчера не попала. [Застряла] в лифте с продуктами. = I live on the second floor, but I didn’t make it home yesterday. I got stuck in the lift with my shopping.
+- Я начала петь, чтобы не нервничать. = I started singing so I wouldn’t get nervous.
+? Вы всё время были одна? = Were you alone the whole time?
+> В лифте — да, но со мной через дверь разговаривал Семён Львович. Он мне очень помог. = In the lift, yes, but Semyon Lvovich was talking to me through the door. He helped me a lot.
+? Когда вы вышли? = When did you get out?
+> В десять, как только включили свет. Мороженое уже превратилось в суп. = At ten, as soon as the power came back on. The ice cream had already turned into soup.
+@ samuel Семён Львович | сосед с пятого этажа = the neighbour from the fifth floor | M2 1 | oldman | 4 4
+- Я живу на пятом и поднимался пешком. Услышал Ирину в лифте и сел на лестнице, чтобы ей не было [страшно]. = I live on the fifth floor and I was walking up. I heard Irina in the lift and sat down on the stairs so she wouldn’t be scared.
+- Мы говорили обо всём на свете. Я уже много лет так не разговаривал с соседями. = We talked about everything under the sun. I hadn’t talked to the neighbours like that in years.
+? Кто-нибудь проходил мимо? = Did anyone go past?
+> Да, кто-то очень быстро спустился вниз. Даже не поздоровался. = Yes, someone went down very quickly. They didn’t even say hello.
+? Вы узнали голос? = Did you recognise the voice?
+> Он молчал. Но от него пахло попкорном, в этом я [уверен]. = He said nothing. But he smelled of popcorn, I’m sure of that.
+@ oscar Олег | сосед с четвёртого этажа = the neighbour from the fourth floor | M4 1.02 | fan | 3 2
+- Я живу на четвёртом. Вчера вечером я вообще не выходил из квартиры. = I live on the fourth floor. I didn’t leave my flat at all last night.
+-{oscar} В полдесятого я смотрел футбол по телевизору и ел попкорн. Какой был гол! = At half past nine I was watching the football on TV and eating popcorn. What a goal it was!
+? Вы раньше видели этот велосипед? = Had you seen this bicycle before?
+> Конечно. Красавец! Если бы у меня были лишние деньги, я бы [купил] такой же. = Of course. A beauty! If I had money to spare, I’d buy one just like it.
+? Вы слышали что-нибудь странное? = Did you hear anything strange?
+> Какая-то женщина пела. Я думал, что это радио. = Some woman was singing. I thought it was the radio.
+culprit: oscar
+proof: oscar+lupita, oscar+lupita2
+near: oscar+irene | The lift stopped because the power was out, so you’re close. Find the person who says exactly when it went.
+why: Oleg says he was watching the football on TV at half past nine. From nine to ten there was no electricity in the whole building. And the person on the stairs smelled of popcorn.
+end: Футбол я слушал по радио в машине, а велосипед лежал на заднем сиденье. = I listened to the football on the car radio, and the bike was on the back seat.
+
+# letter | B2 | Письмо 1987 года = The letter from 1987
+where: A family house in Tver
+crime: Old Arkady Fomich has died, and his nephew Bogdan has turned up with a letter. It begins: «Покровская улица, 14. Третье мая 1987 года. Мой дом я оставляю племяннику Богдану.» (14 Pokrovskaya Street. I leave my house to my nephew Bogdan.)
+ask: Is the letter real? Find the detail that gives it away.
+col who | Кто это? = Who are they? | дочь = the daughter / племянник = the nephew / сосед = the neighbour / нотариус = the notary
+col want | Чего хочет? = What do they want? | дом = the house / часы = the watch / книги = the books / ничего = nothing
+@ bruno Богдан | очень элегантный мужчина = a very elegant man | M3 1.02 | nephew | 2 1
+-{bruno} Дядя написал это письмо при мне, в мае восемьдесят седьмого, от первого до [последнего] слова. = My uncle wrote this letter in front of me, in May ’87, from the first word to the last.
+- Дело не в деньгах, поверьте. Но обещание есть обещание, и дом по праву мой. = It’s not about the money, believe me. But a promise is a promise, and the house is rightfully mine.
+? Почему вы не показали письмо раньше? = Why didn’t you show the letter earlier?
+> Из уважения. Пока дядя был жив, мне было [неловко] об этом заговаривать. = Out of respect. While my uncle was alive, I felt awkward bringing it up.
+? Вы часто виделись с дядей? = Did you see your uncle often?
+> Реже, чем хотелось бы. Сами знаете, какая сейчас жизнь. = Less often than I’d have liked. You know what life is like now.
+@ teresa Тамара Аркадьевна | женщина в чёрном = a woman in black | F2 1 | daughter | 1 2
+- Это был мой отец. С Богданом они почти не разговаривали, так что странно, если он оставил ему хотя бы ложку. = He was my father. He and Bogdan hardly spoke, so it would be strange if he’d left him so much as a spoon.
+- Дом мне не так важен. Единственное, что я хотела бы [сохранить], — его часы. = The house isn’t so important to me. The only thing I’d like to keep is his watch.
+? Вы узнаёте почерк? = Do you recognise the handwriting?
+> Очень похож на папин. Если это подделка, то сделал её человек талантливый. = It looks a lot like Dad’s. If it’s a forgery, whoever made it was talented.
+? Отец говорил вам об этом письме? = Did your father tell you about this letter?
+> Никогда. А ведь папа совершенно не умел хранить секреты. = Never. And Dad was completely unable to keep a secret.
+@ fermin Фёдор Кузьмич | мужчина восьмидесяти трёх лет = an 83-year-old man | M2 .97 | elder | 3 3
+- Я живу напротив с самого рождения. Аркадий обещал мне свои книги по шахматам, а больше мне ничего и не надо. = I’ve lived across the street since I was born. Arkady promised me his chess books, and I don’t need anything else.
+- Здесь всё [изменилось]: магазины, люди и даже названия. = Everything here has changed: the shops, the people and even the names.
+? Какие названия изменились? = Which names have changed?
+>{fermin} Да хотя бы нашей улицы. Покровской она стала только в девяносто втором году, а раньше была Комсомольской. = Our street’s, for one. It only became Pokrovskaya in ’92, and before that it was Komsomolskaya.
+? Богдан сюда приезжал? = Did Bogdan use to come here?
+> В восьмидесятые — изредка, просить денег. А потом перестал. = In the eighties, now and then, to ask for money. And then he stopped.
+@ robles Роза Эдуардовна | женщина с портфелем = a woman with a briefcase | F5 1 | notary | 4 4
+- Я нотариус. Личного интереса в этом деле у меня нет, мне ничего не нужно. = I’m a notary. I have no personal interest in this matter; I don’t need anything.
+- Бумага на вид старая, но это ничего не [доказывает]. Старую бумагу можно купить на любой барахолке. = The paper looks old, but that proves nothing. You can buy old paper at any flea market.
+? Есть ли другое завещание? = Is there another will?
+>{robles} Есть, от две тысячи десятого года. Его подписали при мне, и по нему всё достаётся дочери. = There is, from 2010. It was signed in front of me, and under it everything goes to the daughter.
+? Какую силу имело бы это письмо? = What force would this letter have?
+> Почти никакой. Даже если бы оно было настоящим, действует самый поздний документ. = Hardly any. Even if it were genuine, the latest document is the one that counts.
+culprit: bruno
+proof: bruno+fermin
+near: bruno+robles | The 2010 will decides who gets the house. It doesn’t show that Bogdan is lying about 1987. Look at the letter’s first line again.
+why: Bogdan says he watched his uncle write the letter in May 1987. Its first line says “Pokrovskaya Street”, and the street has only had that name since 1992. In 1987 it was Komsomolskaya.
+end: Тридцать лет я учился подделывать его почерк, а выдало меня название улицы. = For thirty years I practised his handwriting, and the name of a street gave me away.
+
+# leak | C1 | Утечка = The leak
+where: Metro headquarters, Novosibirsk
+crime: This morning a newspaper printed what nobody was meant to know: the new metro line will be “eleven weeks” late. Only four people were in the meeting where the report was handed out, on paper, one copy each.
+ask: Someone passed it on. Listen to how they say things, not only to what they say.
+col copy | Какой срок был в отчёте? = What delay did their copy give? | двенадцать недель = twelve weeks / десять недель = ten weeks / два месяца = two months / три месяца = three months
+col seat | Где было место? = Where did they sit? | во главе стола = at the head of the table / у двери = by the door / спиной к часам = with their back to the clock / в середине = in the middle
+@ valdes Вероника Павловна | директор = the director | F1 1.03 | director | 1 1
+- Я вела совещание и сидела во главе стола. Настоящая цифра, та, что в моём экземпляре, — двенадцать недель. = I was running the meeting and sitting at the head of the table. The real figure, the one in my copy, is twelve weeks.
+- Я давно кое-кого подозревала и потому приняла [меры]. = I’d suspected someone for a long time, so I took measures.
+? Какие меры вы приняли? = What measures did you take?
+>{valdes} В каждом экземпляре я указала свою цифру. Одиннадцать недель стояло у того, кто сидел у окна. = I put a different figure in each copy. The person sitting by the window had eleven weeks.
+? Почему вы не скажете об этом прямо? = Why don’t you say so openly?
+> Потому что одно дело знать, и совсем другое — суметь [доказать]. = Because knowing is one thing, and managing to prove it is quite another.
+@ maite Майя | руководитель пресс-службы = the head of press | F4 1.05 | press | 3 3
+- По работе я каждый день общаюсь с журналистами, так что понимаю, почему все смотрят на меня. = I deal with journalists every day at work, so I understand why everyone is looking at me.
+- У меня было написано: два месяца. Сидела я спиной к часам, и совещание показалось мне бесконечным. = Mine said two months. I was sitting with my back to the clock, and the meeting seemed endless.
+? Кто сидел напротив вас? = Who was sitting opposite you?
+>{maite} Игнат Олегович. Он, как водится, [занял] место у окна. = Ignat Olegovich. As usual, he’d taken the seat by the window.
+? Может быть, это случайность? = Could it have been an accident?
+> Случайно забывают зонт. А это сделали вполне сознательно. = You leave an umbrella behind by accident. This was done quite deliberately.
+@ ruben Руслан | главный инженер = the chief engineer | M1 1.03 | engineer | 4 2
+-{ruben} Я, как обычно, опоздал, и мне достался единственный свободный стул — у самой двери. = I was late, as usual, and got the only free chair, right by the door.
+- В моём отчёте стояло три месяца. Если бы! Такими темпами и за год не управимся. = My report said three months. If only! At this rate we won’t manage it in a year.
+? Кому навредила эта статья? = Who did this article hurt?
+> Моей бригаде. Люди месяцами [работают] по ночам, а их выставляют бездельниками. = My team. People have been working nights for months, and they’re made out to be idlers.
+? Вы с кем-нибудь говорили после совещания? = Did you talk to anyone after the meeting?
+> С Игнатом Олеговичем, буквально минуту. Он подозрительно спешил кому-то позвонить. = With Ignat Olegovich, for literally a minute. He was in a suspicious hurry to phone someone.
+@ ignacio Игнат Олегович | финансовый директор = the finance director | M5 1.03 | finance | 2 4
+-{copy} В моём экземпляре, если память мне не изменяет, было десять недель. Впрочем, под лупой я его не изучал. = In my copy, if my memory doesn’t fail me, it was ten weeks. Then again, I didn’t study it under a magnifying glass.
+-{seat} Сел я где придётся, кажется, в середине. Не [обратил] особого внимания. = I sat wherever I could, in the middle, I think. I didn’t pay particular attention.
+? Вы общались с прессой? = Have you been in touch with the press?
+> При всём уважении, у меня есть дела поважнее. Хотя, согласитесь, люди имели право знать. = With all due respect, I have more important things to do. Although, you must agree, people had a right to know.
+? Кому вы звонили после совещания? = Who did you phone after the meeting?
+> Жене, предупредить, что задержусь. Надеюсь, это ещё не [преступление]. = My wife, to warn her I’d be late. I hope that’s not a crime yet.
+culprit: ignacio
+proof: seat+maite, copy+valdes
+near: seat+valdes | You’re holding half of it. The director says what the person by the window was given. Now find who puts Ignat Olegovich there.
+why: The figure in the paper, eleven weeks, was only in the copy given to the person by the window. Maya sat opposite Ignat Olegovich and places him exactly there. He says he sat in the middle and read “ten weeks”.
+end: Скажем так: мне это показалось справедливым. Но столь изящной ловушки я, признаться, не ожидал. = Let’s say it seemed fair to me. But such an elegant trap, I must admit, I wasn’t expecting.

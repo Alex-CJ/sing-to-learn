@@ -1,0 +1,441 @@
+% family | Family | The people everyone asks about | A1
+الأُمّ = mum | {أُمّي} تَسْكُنُ في إِرْبِد. = My mum lives in Irbid.
+الأَب = dad | {أَبي} يَعْمَلُ في مُسْتَشْفى. = My dad works in a hospital.
+الوالِدان = parents | يَصِلُ {والِدايَ} يَوْمَ السَّبْت. = My parents are coming on Saturday.
+الأَخ = brother | عِنْدي {أَخٌ} صَغير. = I have a younger brother.
+الأُخْت = sister | {أُخْتي} تَدْرُسُ الطِّبّ. = My sister studies medicine.
+الاِبْن = son | عُمْرُ {ابْنِهِما} ثَلاثُ سَنَوات. = Their son is three.
+البِنْت = daughter | {بِنْتي} تَتَكَلَّمُ ثَلاثَ لُغات. = My daughter speaks three languages.
+الجَدّ وَالجَدَّة = grandparents | {جَدّي وَجَدَّتي} مُتَزَوِّجانِ مُنْذُ خَمْسينَ سَنَة. = My grandparents have been married for fifty years.
+العَمّ = uncle (father's brother) | {عَمّي} يَحْكي النُّكَتَ نَفْسَها دائِماً. = My uncle always tells the same jokes.
+بِنْتُ العَمّ = cousin (father's brother's daughter) | سَتَتَزَوَّجُ {بِنْتُ عَمّي} في أَيّار. = My cousin is getting married in May.
+اِبْنُ الأَخ = nephew | سَأَبْقى مَعَ {ابْنِ أَخي} اللَّيْلَة. = I'm staying with my nephew tonight.
+الخَطيب = fiancé | أُقَدِّمُ لَكُمْ {خَطيبي}. = Let me introduce my fiancé.
+الزَّوْجَة = wife | هٰذِهِ {زَوْجَتي}. = This is my wife.
+الصَّديقَة = friend (a woman) | هَلْ {صَديقَتُكَ} مِنْ هُنا أَيْضاً؟ = Is your friend from here too?
+الحَماة = mother-in-law | {حَماتي} تَطْبُخُ أَفْضَلَ مِنّي. = My mother-in-law cooks better than me.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+البَيْت = house, home | سَأَبْقى اليَوْمَ في {البَيْت}. = I’m staying at home today.
+الغُرْفَة = room, bedroom | {غُرْفَتي} تُطِلُّ عَلى الشّارِع. = My room looks onto the street.
+المَطْبَخ = kitchen | كُلُّنا نَطْبُخُ في {المَطْبَخ}. = We're all cooking in the kitchen.
+الحَمّام = bathroom | أَيْنَ {الحَمّام}؟ أُريدُ أَنْ أَغْسِلَ يَدَيّ. = Where's the bathroom? I want to wash my hands.
+غُرْفَةُ الجُلوس = living room | نُشاهِدُ التِّلْفازَ في {غُرْفَةِ الجُلوس}. = We watch TV in the living room.
+السَّرير = bed | أَخي ما زالَ نائِماً في {السَّرير}. = My brother is still in bed.
+الطّاوِلَة = table | ضَعِ الصُّحونَ عَلى {الطّاوِلَة}. = Put the plates on the table.
+الكُرْسِيّ = chair | يَنْقُصُنا {كُرْسِيّ}، اِجْلِسْ أَنْت. = We're a chair short, you sit down.
+الباب = door | أَغْلِقِ {البابَ} بِالمِفْتاح، مِنْ فَضْلِك. = Lock the door with the key, please.
+النّافِذَة = window | اِفْتَحِ {النّافِذَة}، الجَوُّ حارّ. = Open the window, it’s hot.
+المِفْتاح = key | لا أَجِدُ {مِفْتاحي}. = I can’t find my key.
+الكَهْرَباء = electricity, power | اِنْقَطَعَتِ {الكَهْرَباء}. = The power’s gone again.
+الأَرْض = floor; ground | {الأَرْضُ} مُبَلَّلَة، اِنْتَبِه! = The floor’s wet, careful.
+السَّقْف = ceiling, roof | يَنْزِلُ الماءُ مِنَ {السَّقْف}. = Water’s dripping from the ceiling.
+القُمامَة = rubbish | مَنْ سَيُخْرِجُ {القُمامَةَ} اليَوْم؟ = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+الصَّحْن = plate, dish | أَعْطِني {صَحْناً} لِلسَّلَطَة. = Give me a plate for the salad.
+الكَأْس = glass | {كَأْسَ} ماء، مِنْ فَضْلِك. = A glass of water, please.
+الفِنْجان = small cup | هٰذا {فِنْجانُ} قَهْوَةِ جَدَّتي. = This is my grandmother's coffee cup.
+المِلْعَقَة = spoon | أَحْتاجُ إِلى {مِلْعَقَةٍ} لِلْحَساء. = I need a spoon for the soup.
+الشَّوْكَة = fork | لا نَأْكُلُ الفَلافِلَ {بِالشَّوْكَة}. = We don't eat falafel with a fork.
+السِّكّين = knife | هٰذا {السِّكّينُ} لا يَقْطَعُ شَيْئاً. = This knife doesn’t cut anything.
+المِنْديل = napkin, tissue | هَلْ تُعْطيني {مِنْديلاً}؟ يَدي مُتَّسِخَة. = Can you give me a napkin? My hand's dirty.
+المِلْح = salt | الحَساءُ يَحْتاجُ إِلى {مِلْح}. = It needs salt.
+الفِلْفِل = pepper | هَلْ تُريدُ {فِلْفِلاً} أَسْوَد؟ = Do you want black pepper?
+السُّكَّر = sugar | القَهْوَةُ بِدونِ {سُكَّر}، مِنْ فَضْلِك. = The coffee without sugar.
+الحِساب = bill | هَلْ يُمْكِنُكَ أَنْ تُحْضِرَ لَنا {الحِساب}؟ = Could you bring us the bill, please?
+البَقْشيش = tip | {البَقْشيشُ} لَيْسَ ضِمْنَ السِّعْر. = The tip isn't included in the price.
+لَذيذ = tasty | كانَ كُلُّ شَيْءٍ {لَذيذاً}. = It was all delicious.
+حارّ = spicy; hot | هَلْ هٰذا الفِلْفِلُ {حارّ}؟ = Is this pepper hot?
+شَبِعَ = to be full | شُكْراً، لَقَدْ {شَبِعْت}. = Thanks, I'm full.
+
+% market | At the market | Fruit, vegetables and how much | A1
+الفاكِهَة = fruit | أَشْتَري {الفاكِهَةَ} مِنَ السّوق. = I buy fruit at the market.
+الخُضار = vegetables | هٰذِهِ {الخُضارُ} طازَجَةٌ جِدّاً. = These vegetables are very fresh.
+الطَّماطِم = tomato | نِصْفُ كيلو مِنَ {الطَّماطِمِ} الحَمْراء، مِنْ فَضْلِك. = Half a kilo of red tomatoes, please.
+البَصَل = onion | أَبْكي عِنْدَما أَقْطَعُ {البَصَل}. = I cry when I cut onions.
+البَطاطا = potato | أُحِبُّ {البَطاطا} المَقْلِيَّة. = I love fried potatoes.
+الخَوْخ = peach | هٰذا {الخَوْخُ} ناضِجٌ لِليَوْم؟ = Is this peach ripe for today?
+اللَّيْمون = lemon | اِعْصُرْ قَليلاً مِنَ {اللَّيْمونِ} عَلى السَّمَك. = Squeeze some lemon on the fish.
+التُّفّاح = apple | آكُلُ {تُفّاحَةً} كُلَّ صَباح. = I eat an apple in the morning.
+المَوْز = banana | هٰذا {المَوْزُ} ما زالَ أَخْضَر. = These bananas are still green.
+البُرْتُقال = orange | عَصيرُ {بُرْتُقال}، مِنْ فَضْلِك. = An orange juice, please.
+البَيْض = egg | أُريدُ {بَيْضَةً} مَعَ الخُبْز. = I want an egg with bread.
+الجُبْن = cheese | أَيَّ {جُبْنٍ} تَنْصَحُني بِهِ؟ = Which cheese do you recommend?
+اللَّحْم = meat | أَنا نَباتِيّ، لا آكُلُ {اللَّحْم}. = I'm vegetarian, I don't eat meat.
+الكيس = bag | لا أَحْتاجُ إِلى {كيس}، شُكْراً. = I don’t need a bag, thanks.
+أَرْخَص = cheaper | كُلُّ شَيْءٍ {أَرْخَصُ} هُنا. = Everything’s cheaper here.
+
+% day | A normal day | The verbs you use before noon | A1
+اِسْتَيْقَظَ = to wake up | {أَسْتَيْقِظُ} في السّابِعَةِ دونَ مُنَبِّه. = I wake up at seven without an alarm.
+نَهَضَ = to get up | يَوْمَ الجُمُعَةِ {أَنْهَضُ} مِنَ السَّريرِ مُتَأَخِّراً. = On Fridays I get out of bed late.
+اِسْتَحَمَّ = to have a shower or bath | {أَسْتَحِمُّ} بِالماءِ السّاخِن. = I shower with hot water.
+لَبِسَ = to get dressed | {أَلْبَسُ} مَلابِسي في خَمْسِ دَقائِق. = I get dressed in five minutes.
+الفَطور = to have breakfast | ماذا تَأْكُلُ في {الفَطور}؟ = What do you usually have for breakfast?
+خَرَجَ = to go out, to leave | {أَخْرُجُ} مِنَ البَيْتِ في الثّامِنَة. = I leave home at eight.
+وَصَلَ = to arrive | {أَصِلُ} إِلى العَمَلِ مُبَكِّراً دائِماً. = I always get to work early.
+عَمِلَ = to work | {أَعْمَلُ} في مَكْتَبٍ مِنَ الأَحَدِ إِلى الخَميس. = I work in an office from Sunday to Thursday.
+الغَداء = lunch | نَأْكُلُ {الغَداءَ} في الواحِدَةِ ظُهْراً. = We have lunch at one in the afternoon.
+عادَ = to come back | {أَعودُ} إِلى البَيْتِ بِالحافِلَة. = I go back home by bus.
+اِرْتاحَ = to rest | اليَوْمَ عُطْلَة، {أَرْتاحُ} وَلا أَفْعَلُ شَيْئاً. = Today's a day off, I rest and do nothing.
+طَبَخَ = to cook | أَبي {يَطْبُخُ} الأَرُزَّ يَوْمَ الجُمُعَة. = My dad cooks rice on Fridays.
+غَسَلَ = to wash | {أَغْسِلُ} الصُّحون. = I wash the dishes.
+السَّهَر = staying up late | {أَسْهَرُ} مَعَ أَصْدِقائي حَتّى مُنْتَصَفِ اللَّيْل. = I stay up with my friends until midnight.
+نامَ = to sleep | {أَنامُ} سِتَّ ساعاتٍ في اللَّيْل. = I sleep six hours a night.
+
+% time | Days and times | When, how often, how long | A1
+اليَوْم = today | لا أَسْتَطيعُ {اليَوْم}، أَنا مَشْغولٌ الآن. = I can't today, I'm busy now.
+أَمْس = yesterday | نَزَلَ المَطَرُ طَوالَ النَّهارِ {أَمْس}. = It rained all day yesterday.
+غَداً = tomorrow | أَراكَ {غَداً}! = See you tomorrow.
+الأُسْبوع = week | لَنْ أَعْمَلَ في {الأُسْبوعِ} القادِم. = I’m not working next week.
+الشَّهْر = month | أَدْفَعُ الإيجارَ في أَوَّلِ كُلِّ {شَهْر}. = I pay the rent on the first of every month.
+عُطْلَةُ الأُسْبوع = weekend | ماذا سَتَفْعَلُ في {عُطْلَةِ الأُسْبوع}؟ = What are you doing at the weekend?
+الاِثْنَيْن = Monday | يَأْتي {الاِثْنَيْنُ} بَعْدَ الأَحَد. = Monday comes after Sunday.
+الخَميس = Thursday | يَأْتي {الخَميسُ} قَبْلَ الجُمُعَة. = Thursday comes before Friday.
+مُبَكِّر = early | ما زالَ الوَقْتُ {مُبَكِّراً}، نَمْ قَليلاً. = It's still early, sleep a little.
+التَّأْخير = lateness, delay | آسِفٌ عَلى {التَّأْخير}! = Sorry I'm late!
+دائِماً = always | تَطْلُبُ الشَّيْءَ نَفْسَهُ {دائِماً}. = You always order the same thing.
+أَحْياناً = sometimes | {أَحْياناً} أَمْشي إِلى العَمَل، وَأَحْياناً آخُذُ الحافِلَة. = Sometimes I walk to work and sometimes I take the bus.
+أَبَداً = never | لا أَشْرَبُ القَهْوَةَ لَيْلاً {أَبَداً}. = I never drink coffee at night.
+بَعْدُ = yet, still | لَمْ أَنْتَهِ {بَعْد}. = I'm not finished yet.
+قَريباً = soon | نَراكُمْ {قَريباً}، إِنْ شاءَ الله. = See you all soon, God willing.
+
+% city | Around town | Finding places and asking the way | A1
+الشّارِع = street | ما اسْمُ هٰذا {الشّارِع}؟ = What’s this street called?
+الزّاوِيَة = corner | الصَّيْدَلِيَّةُ عِنْدَ {الزّاوِيَة}. = There’s a pharmacy on the corner.
+الحَيّ = neighbourhood | نَسْكُنُ في {حَيٍّ} قَديم. = We live in an old neighbourhood.
+الحَديقَة = park | أَرْكُضُ في {الحَديقَةِ} يَوْمَ الجُمُعَة. = On Sundays I run in the park.
+المَحَلّ = shop | يَبيعُ هٰذا {المَحَلُّ} الأَحْذِيَة. = This shop sells shoes.
+السّوق = market | {السّوقُ} مُغْلَقَةٌ اليَوْم. = The market's closed today.
+البَنْك = bank | عَلَيَّ أَنْ أَذْهَبَ إِلى {البَنْكِ} لِأَسْحَبَ المال. = I have to go to the bank to take out money.
+الصَّيْدَلِيَّة = pharmacy | أَحْتاجُ إِلى دَواء. هَلْ توجَدُ {صَيْدَلِيَّةٌ} قَريبَة؟ = I need medicine. Is there a pharmacy near?
+المَسْجِد = mosque | هٰذا {المَسْجِدُ} مِنَ القَرْنِ السّابِعَ عَشَر. = This mosque is from the 17th century.
+المَوْقِف = stop; car park | أَيْنَ {مَوْقِفُ} الحافِلَة؟ = Where’s the bus stop?
+مُباشَرَةً = straight, directly | اِمْشِ إِلى الأَمامِ {مُباشَرَة}. = Walk straight ahead.
+اليَمين = right | لَيْسَ عَلى اليَسار، بَلْ عَلى {اليَمين}. = Not on the left but on the right.
+اليَسار = left | لَيْسَ عَلى اليَمين، بَلْ عَلى {اليَسار}. = Not on the right but on the left.
+قَريب = near | هَلِ المَحَطَّةُ {قَريبَة}؟ لا أُريدُ أَنْ أَمْشِيَ كَثيراً. = Is the station near? I don't want to walk much.
+بَعيد = far | لَيْسَ {بَعيداً}، عَشْرُ دَقائِقَ فَقَط. = It’s not far, ten minutes.
+
+% clothes | Clothes | What to wear and whether it fits | A2
+القَميص = shirt | هٰذا {القَميصُ} يُناسِبُ رَبْطَةَ العُنُق. = This shirt goes with the tie.
+التِّيشِرْت = T-shirt | اِشْتَرَيْتُ {تِيشِرْت} مِنَ الحَفْلَة. = I bought a T-shirt at the concert.
+البَنْطَلون = trousers | هٰذا {البَنْطَلونُ} أَطْوَلُ مِنْ ساقَيّ. = These trousers are longer than my legs.
+التَّنّورَة = skirt | هَلْ عِنْدَكُمْ هٰذِهِ {التَّنّورَةُ} بِالأَزْرَق؟ = Do you have this skirt in blue?
+الفُسْتان = dress | لَبِسَتِ العَروسُ {فُسْتاناً} أَبْيَض. = The bride wore a white dress.
+الحِذاء = shoes | قَدَمي تُؤْلِمُني مِنْ هٰذا {الحِذاء}. = My feet hurt in these shoes.
+الجَوارِب = socks | قَدَمايَ بارِدَتان، أَيْنَ {جَوارِبي}؟ = My feet are cold, where are my socks?
+السُّتْرَة = pullover; jacket | اِلْبَسْ {سُتْرَة}، الجَوُّ بارِد. = Take a jumper, it’s cold.
+المِعْطَف = coat | نَسيتُ {مِعْطَفي} الثَّقيلَ في السَّيّارَة. = I left my heavy coat in the car.
+النَّظّارَة = glasses | لا أَرى شَيْئاً بِدونِ {نَظّارَتي}. = I can’t see a thing without my glasses.
+الجَيْب = pocket | المِفْتاحُ في {جَيْبي}. = The key's in my pocket.
+المَقاس = size | ما {مَقاسُك}؟ كَبيرٌ أَمْ صَغير؟ = What's your size? Large or small?
+جَرَّبَ = to try on | هَلْ يُمْكِنُني أَنْ {أُجَرِّبَهُ}؟ = Can I try it on?
+ناسَبَ = to suit | هٰذا اللَّوْنُ {يُناسِبُك}. = This colour suits you.
+لَبِسَ = to put on, to wear | لا أَعْرِفُ ماذا {أَلْبَسُ} لِلْعُرْس. = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+الرَّأْس = head | عِنْدي صُداع، {رَأْسي} يُؤْلِمُني. = I've got a headache, my head hurts.
+البَطْن = stomach | أَكَلْتُ كَثيراً، {بَطْني} يُؤْلِمُني. = I ate a lot, my stomach hurts.
+الحَلْق = throat | {حَلْقي} يُؤْلِمُني عِنْدَما أَتَكَلَّم. = My throat hurts when I talk.
+الظَّهْر = back | حَمَلْتُ الصَّناديقَ فَأَلَمَني {ظَهْري}. = I carried the boxes and my back hurt.
+اليَد = hand | اِغْسِلْ {يَدَيْكَ} قَبْلَ الأَكْل. = Wash your hands before eating.
+الذِّراع = arm | كَسَرَ {ذِراعَهُ} وَهُوَ يَلْعَبُ التِّنِس. = He broke his arm playing tennis.
+السّاق = leg | لِلطّاوِلَةِ أَرْبَع، وَلي {ساقان}. = The table has four, and I have two legs.
+القَدَم = foot | نَذْهَبُ سَيْراً عَلى {الأَقْدام}؟ = Shall we go on foot?
+الحُمّى = fever | كانَتْ عِنْدي {حُمّى} أَمْس: تِسْعٌ وَثَلاثونَ دَرَجَة. = I had a fever yesterday: thirty-nine degrees.
+الزُّكام = cold, flu | نِصْفُ المَكْتَبِ عِنْدَهُ {زُكام}. = Half the office has a cold.
+السُّعال = cough | هٰذا {السُّعالُ} لا يَتْرُكُني أَنامُ مُنْذُ أُسْبوع. = This cough hasn't let me sleep for a week.
+الوَصْفَة = prescription; recipe | تَحْتاجُ إِلى {وَصْفَةٍ} مِنَ الطَّبيب. = You need a prescription from the doctor.
+الحَبَّة = pill | {حَبَّةٌ} كُلَّ ثَماني ساعات. = One pill every eight hours.
+الدَّوار = dizziness | أَشْعُرُ {بِالدَّوارِ} عَلى السَّفينَة. = I feel dizzy on the ship.
+شُفِيَ = to get better | أَرْجو أَنْ {تُشْفى} قَريباً. = Get well soon!
+
+% weather | Weather | The safest small talk there is | A2
+الطَّقْس = weather | ما أَغْرَبَ هٰذا {الطَّقْس}! = What strange weather!
+الشَّمْس = sun | {الشَّمْسُ} قَوِيَّةٌ ظُهْراً. = The sun's strong at noon.
+المَطَر = rain | يَبْدَأُ {المَطَرُ} في الخامِسَةِ تَماماً. = The rain starts at five on the dot.
+أَمْطَرَت = to rain | لَمْ {تُمْطِرْ} مُنْذُ شَهْر. = It hasn't rained for a month.
+الغَيْمَة = cloud | لا توجَدُ {غَيْمَةٌ} واحِدَةٌ في السَّماء. = There’s not a single cloud.
+الرّيح = wind | أَخَذَتِ {الرّيحُ} قُبَّعَتي. = The wind took my hat.
+بارِد = cold | الماءُ {بارِد}، لَنْ أَسْبَح! = The water's cold, I'm not swimming!
+الحَرّ = heat | لا أَسْتَطيعُ أَنْ أَنامَ مِنَ {الحَرّ}. = You can’t sleep in this heat.
+العاصِفَة = storm | أَسْقَطَتِ {العاصِفَةُ} شَجَرَة. = The storm knocked down a tree.
+الثَّلْج = snow | صَنَعَ الأَطْفالُ رَجُلاً مِنَ {الثَّلْج}. = The children made a snowman.
+المِظَلَّة = umbrella | نَسيتُ {مِظَلَّتي} فَتَبَلَّلَ شَعْري. = I forgot my umbrella and my hair got wet.
+الدَّرَجَة = degree | الحَرارَةُ ثَلاثونَ {دَرَجَة}. = It’s thirty degrees.
+غائِم = cloudy | الجَوُّ {غائِم}، لٰكِنَّهُ لَنْ يُمْطِر. = It’s cloudy but it isn’t raining.
+مُبَلَّل = wet, soaked | رَجَعْتُ إِلى البَيْتِ {مُبَلَّلاً}. = I came home soaked.
+الفَصْل = season | الرَّبيعُ {فَصْلي} المُفَضَّل. = Spring is my favourite season.
+
+% travel | Getting there | Metro, buses, airports | A2
+التَّذْكِرَة = ticket | بِكَم {التَّذْكِرَة}؟ = How much is the ticket?
+المَحَطَّة = station | تَقِفُ الحافِلَةُ أَمامَ {المَحَطَّة}. = The bus stops in front of the station.
+الحافِلَة = bus | سائِقُ {الحافِلَةِ} يَعْرِفُ كُلَّ الرُّكّاب. = The bus driver knows all the passengers.
+القِطار = train | {القِطارُ} يَسيرُ عَلى سِكَّةِ الحَديد. = The train runs on rails.
+الطّائِرَة = plane | تَطيرُ {الطّائِرَةُ} فَوْقَ الغُيوم. = The plane's flying above the clouds.
+الرِّحْلَة = flight; trip | تَأَخَّرَتْ {رِحْلَةُ} الطّائِرَةِ ساعَتَيْن. = The flight was two hours late.
+الحَقيبَة = suitcase | لَمْ تَصِلْ {حَقيبَتي}، وَفيها كُلُّ مَلابِسي. = My suitcase hasn't arrived, and all my clothes are in it.
+جَوازُ السَّفَر = passport | هَلْ يُمْكِنُني أَنْ أَرى {جَوازَ سَفَرِك}؟ = May I see your passport?
+المَقْعَد = seat | هَلْ هٰذا {المَقْعَدُ} مَحْجوز؟ = Is this seat taken?
+الاِزْدِحام = traffic; crowding | آسِف، كانَ هُناكَ {ازْدِحامٌ} في الشَّوارِع. = Sorry, there was traffic in the streets.
+رَكِبَ = to get on | {رَكِبْنا} الحافِلَةَ الخَطَأ. = We got on the wrong bus.
+نَزَلَ = to get off | أَيْنَ {أَنْزِلُ} لِلذَّهابِ إِلى المُتْحَف؟ = Where do I get off for the museum?
+قادَ = to drive | لا أَعْرِفُ كَيْفَ {أَقودُ} السَّيّارَة. = I don't know how to drive a car.
+تَأَخَّرَ = to be late | {تَأَخَّرَ} القِطارُ ساعَة. = The train’s an hour late.
+السَّفَر = travel | أُحِبُّ {السَّفَرَ} إِلى بِلادٍ بَعيدَة. = I love travel to faraway countries.
+
+% money | Money and shopping | Paying, changing, taking back | A2
+المال = money | لَيْسَ مَعي {مال}، نَسيتُ مَحْفَظَتي. = I don't have any money on me, I forgot my wallet.
+النَّقْد = cash | لا يَقْبَلونَ البِطاقات، {النَّقْدُ} فَقَط. = They don't take cards, only cash.
+البِطاقَة = card | هَلْ يُمْكِنُني أَنْ أَدْفَعَ {بِالبِطاقَة}؟ = Can I pay by card?
+الفَكَّة = change | هَلْ عِنْدَكَ {فَكَّةٌ} لِخَمْسينَ ديناراً؟ = Do you have change for fifty dinars?
+السِّعْر = price | هَلْ هٰذا آخِرُ {سِعْر}؟ = Is that the final price?
+الخَصْم = discount | هَلْ تُعْطيني {خَصْماً}؟ عَشَرَةً بِالمِئَة؟ = Will you give me a discount? Ten per cent?
+الإيصال = receipt | اِحْتَفِظْ {بِالإيصال}، قَدْ تَحْتاجُ إِلى إِرْجاعِهِ. = Keep the receipt, you might need to return it.
+غالٍ = expensive | خَمْسونَ ديناراً؟ هٰذا {غالٍ} جِدّاً! = Fifty dinars? That's very expensive!
+مَجّانِيّ = free | الدُّخولُ {مَجّانِيٌّ} يَوْمَ الجُمُعَة. = Entry is free on Sundays.
+أَنْفَقَ = to spend | {أَنْفَقْتُ} كُلَّ راتِبي هٰذا الشَّهْر. = I spent my whole salary this month.
+وَفَّرَ = to save | {أُوَفِّرُ} المالَ لِرِحْلَة. = I’m saving for a trip.
+أَعارَ = to lend | هَلْ {تُعيرُني} عَشَرَةَ دَنانير؟ = Can you lend me ten dinars?
+الدَّيْن = debt | عَلَيَّ لَكَ {دَيْن}: عَشاءٌ كامِل. = I owe you a debt: a whole dinner.
+أَرْجَعَ = to return, to give back | أُريدُ أَنْ {أُرْجِعَ} هٰذا الحِذاء، فَهُوَ ضَيِّق. = I'd like to return these shoes, they're tight.
+الطّابور = queue | هَلْ هٰذا {الطّابورُ} لِلدَّفْع؟ = Is this the queue to pay?
+
+% people | What people are like | Describing someone fairly, or not | A2
+لَطيف = kind | جارُنا {لَطيف}، يَحْمِلُ لي أَكْياسي. = Our neighbour's kind, he carries my bags for me.
+مَرِح = cheerful | اِبْنُ عَمّي {مَرِح}، يَضْحَكُ طَوالَ اليَوْم. = My cousin's cheerful, he laughs all day.
+جادّ = serious | يَبْدو {جادّاً}، لٰكِنَّهُ يَمْزَحُ كَثيراً. = He looks serious, but he jokes a lot.
+هادِئ = quiet, calm | هُوَ {هادِئٌ} حَتّى تَعْرِفَه. = He’s quiet until you get to know him.
+ثَرْثار = chatty | سائِقُ التّاكْسي {ثَرْثار}، لَمْ يَصْمُتْ دَقيقَة. = The taxi driver's talkative, he wasn't silent for a minute.
+كَسول = lazy | لَيْسَ {كَسولاً}، هُوَ مُتْعَبٌ فَقَط. = He’s not lazy, he’s tired.
+مُجْتَهِد = hard-working | هِيَ أَكْثَرُ الطُّلّابِ {اجْتِهاداً}. = She's the most hard-working of the students.
+عَنيد = stubborn | هُوَ {عَنيدٌ} كَالحِمار، لا يُغَيِّرُ رَأْيَه. = He's as stubborn as a mule and doesn't change his mind.
+غَيور = jealous | أَصْبَحَ {غَيوراً} لِأَنَّني رَقَصْتُ مَعَ غَيْرِه. = He became jealous because I danced with someone else.
+كَريم = generous | هُوَ {كَريم}، يَدْفَعُ عَنِ الجَميع. = He's generous, he pays for everybody.
+بَخيل = stingy | لا تَكُنْ {بَخيلاً}، اِدْفَعْ ثَمَنَ قَهْوَتي. = Don’t be stingy, buy me a coffee.
+مُضْحِك = funny | قِصَصُهُ {مُضْحِكَة}، بَكَيْتُ مِنَ الضَّحِك. = His stories are funny, I cried with laughter.
+طَويل = tall | أَخي {أَطْوَلُ} مِنّي بِعَشَرَةِ سَنْتيمِتْرات. = My brother's ten centimetres taller than me.
+شابّ = young | عُمْرُهُ عِشْرون، ما زالَ {شابّاً}. = He's twenty, he's still young.
+مَوْثوق = reliable | نَحْتاجُ إِلى شَخْصٍ {مَوْثوقٍ} لِنُعْطِيَهُ المِفْتاح. = We need a reliable person to give the key to.
+
+% feelings | How you feel | Past “أَنا بِخَيْر” | B1
+سَعيد = happy | نَجَحْتَ! أَنا {سَعيدٌ} مِنْ أَجْلِك. = You passed! I'm happy for you.
+حَزين = sad | جَعَلَني الخَبَرُ {حَزيناً}، فَبَكَيْت. = The news made me sad, and I cried.
+غاضِب = angry | هَلْ أَنْتَ {غاضِبٌ} مِنّي؟ لَمْ أَقْصِدْ ذٰلِك. = Are you angry with me? I didn't mean it.
+قَلِق = worried | هُوَ {قَلِقٌ} عَلى عَمَلِه. = He’s worried about work.
+مُتَوَتِّر = nervous, tense | أَنا {مُتَوَتِّرٌ} قَبْلَ الاِمْتِحان. = I'm nervous before the exam.
+سَئِمَ = to be fed up with | {سَئِمْتُ} الاِنْتِظار. = I'm fed up with waiting.
+المَلَل = boredom | الأَطْفالُ يَشْعُرونَ {بِالمَلَل}، لا توجَدُ أَلْعاب. = The children are bored, there are no toys.
+فَخور = proud | لَوْ رَأَتْكَ جَدَّتُكَ لَكانَتْ {فَخورَةً} بِك. = If your grandmother saw you she'd be proud.
+خافَ = fear | {أَخافُ} مِنَ الطّائِرات. = I’m scared of flying.
+الخَجَل = shyness, embarrassment | أَشْعُرُ {بِالخَجَلِ} عِنْدَما أُغَنّي أَمامَ النّاس. = I feel shy when I sing in front of people.
+الحُلْم = hope, dream | {حُلْمُها} أَنْ تَدْرُسَ الموسيقى. = Her dream is to study music.
+الرَّغْبَة = desire, feeling like it | لَيْسَتْ لَدَيَّ {رَغْبَةٌ} في الخُروج. = I don’t feel like going out.
+اِشْتاقَ = to miss | {أَشْتاقُ} إِلَيْكَ كَثيراً. = I miss you a lot.
+الشَّجاعَة = courage | تَحَلَّ {بِالشَّجاعَة}، سَيُعْجِبُك! = Have courage, you'll like it!
+نَدِمَ = to regret | لا {أَنْدَمُ} عَلى شَيْء. = I don’t regret anything.
+
+% work | Work | Offices, bosses and Fridays | B1
+الاِجْتِماع = meeting | يَبْدَأُ {الاِجْتِماعُ} في العاشِرَةِ في القاعَةِ الكَبيرَة. = The meeting starts at ten in the big room.
+المُدير = boss | {مُديري} في إِجازَة، فَالمَكْتَبُ هادِئ. = My boss is on holiday, so the office is quiet.
+الزَّميل = colleague, classmate | هُوَ {زَميلي}، نَعْمَلُ في الغُرْفَةِ نَفْسِها. = He's my colleague, we work in the same room.
+الشَّرِكَة = company | اِفْتَتَحَتِ {الشَّرِكَةُ} مَكْتَباً آخَر. = The company opened another office.
+الرّاتِب = salary | رَفَعوا {راتِبي} خَمْسينَ ديناراً. = They raised my salary by fifty dinars.
+الوَظيفَة = position, job | يَعْرِضونَ {وَظيفَةً} بِدَوامٍ جُزْئِيّ. = They’re offering a part-time position.
+الدَّوام = working hours | {دَوامي} مِنَ الثّامِنَةِ إِلى الرّابِعَة. = My working hours are eight to four.
+البَريد = post, mail | أَرْسَلْتُ لَكَ المِلَفَّ {بِالبَريدِ} الإِلِكْتْرونِيّ. = I sent you the file by email.
+المُقابَلَة = interview | عِنْدي {مُقابَلَةُ} عَمَلٍ غَداً، سَأَلْبَسُ رَبْطَةَ عُنُق. = I've got a job interview tomorrow, I'll wear a tie.
+وَظَّفَ = to hire | سَوْفَ {يُوَظِّفونَ} شَخْصَيْنِ جَديدَيْن. = They're going to hire two new people.
+اِسْتَقالَ = to resign | {اسْتَقالَ} وَتَرَكَ العَمَلَ دونَ إِنْذار. = He resigned and left work without warning.
+طَرَدَ = to fire, to throw out | {طَرَدوهُ} في كانونَ الأَوَّل، دونَ سَبَب. = They fired him in December, for no reason.
+سَلَّمَ = to hand in | يَجِبُ أَنْ {نُسَلِّمَ} التَّقْريرَ اليَوْم. = We have to hand in the report today.
+المُهِمَّة = task | عِنْدي أَلْفُ {مُهِمَّةٍ} اليَوْم. = I've a thousand tasks today.
+تَوَلّى = to take care of | لا تَقْلَق، سَأَتَوَلّى أَنا {الأَمْر}. = Don't worry, I'll take care of the matter.
+
+% phone | Phone and internet | When the wifi goes | B1
+كَلِمَةُ السِّرّ = password | نَسيتُ {كَلِمَةَ السِّرّ}، لا أَسْتَطيعُ الدُّخول. = I forgot the password, I can't get in.
+الشَّبَكَة = network, signal | لا توجَدُ {شَبَكَةٌ} في الجَبَل. = There's no signal in the mountains.
+البَطّارِيَّة = battery | {بَطّارِيَّتي} فارِغَةٌ تَقْريباً. = I’m low on battery.
+الشّاحِن = charger | هَلْ مَعَ أَحَدِكُمْ {شاحِنٌ} لِهٰذا الهاتِف؟ = Does any of you have a charger for this phone?
+الشّاشَة = screen | سَقَطَ الهاتِفُ وَانْكَسَرَتِ {الشّاشَة}. = The phone fell and the screen broke.
+الرِّسالَة = message | لَمْ أَقْرَأْ {رِسالَتَكَ} بَعْد. = I haven't read your message yet.
+المُكالَمَة = call | عِنْدي ثَلاثُ {مُكالَماتٍ} فائِتَة. = I’ve got three missed calls.
+الرّابِط = link | أَرْسِلْ لي {رابِطَ} المَوْقِع. = Send me the link to the site.
+المِلَفّ = file | لا أَسْتَطيعُ أَنْ أَفْتَحَ {المِلَفَّ} الَّذي أَرْسَلْتَه. = I can't open the file you sent.
+حَمَّلَ = to download | عَلَيْكَ أَنْ {تُحَمِّلَ} التَّطْبيق. = You have to download the app.
+حَذَفَ = to delete | {حَذَفْتُ} الصّورَةَ بِالخَطَأ، وَلَمْ تَعُدْ مَوْجودَة. = I deleted the photo by mistake and it's gone.
+حَفِظَ = to save, to keep | هَلْ {حَفِظْتَ} المِلَفَّ قَبْلَ أَنْ تُغْلِقَه؟ = Did you save the file before you closed it?
+قَطَعَ = to cut off | {قَطَعَ} الخَطَّ في وَجْهي وَأَنا أَتَكَلَّم. = He hung up on me while I was talking.
+ضَغَطَ = to press | {اضْغَطْ} عَلى الرَّقْمِ واحِدٍ لِلْعَرَبِيَّة. = Press one for Arabic.
+تَعَطَّلَ = to break down | {تَعَطَّلَ} الإِنْتَرْنِت. = The internet isn’t working.
+
+% free | Free time | What you do when nobody’s asking | B1
+الفيلْم = film | شاهَدْنا {فيلْماً} جَيِّداً في السّينِما. = We saw a good film at the cinema.
+المَسْرَحِيَّة = play (theatre) | صَفَّقَ الجُمْهورُ لِلْمُمَثِّلينَ بَعْدَ {المَسْرَحِيَّة}. = The audience applauded the actors after the play.
+الأُغْنِيَة = song | أَعِدْ هٰذِهِ {الأُغْنِيَة}، أُريدُ أَنْ أُغَنِّيَها. = Play that song again, I want to sing it.
+الحَفْلَة = concert; party | عَزَفَتْ مَرْيَمُ في {حَفْلَةٍ} مَجّانِيَّة. = Maryam played at a free concert.
+المُباراة = match | مَنْ فازَ في {المُباراة}؟ = Who won the match?
+المَلْعَب = pitch, court | نَلْتَقي في {المَلْعَب}، أَحْضِرِ الكُرَة. = We'll meet at the pitch, bring the ball.
+الفَريق = team | خَسِرَ {فَريقي} مَرَّةً أُخْرى. = My team lost again.
+اللُّعْبَة = game | الشَّطْرَنْجُ {لُعْبَةٌ} صَعْبَة. = Chess is a difficult game.
+القِراءَة = reading | أَنا في نادي {القِراءَة}، نَقْرَأُ كِتاباً كُلَّ شَهْر. = I'm in a reading club, we read a book every month.
+الرَّسْم = to draw | {الرَّسْمُ} بِالأَلْوانِ يُريحُني. = Drawing with colours relaxes me.
+عَزَفَ = to play (an instrument) | عَلى أَيِّ آلَةٍ {تَعْزِف}؟ = What instrument do you play?
+سَبَحَ = to swim | {أَسْبَحُ} في المَسْبَحِ مَرَّتَيْنِ في الأُسْبوع. = I swim in the pool twice a week.
+النُّزْهَة = walk, outing | أَخَذْنا الكَلْبَ في {نُزْهَة}. = We went out to walk the dog.
+المَوْعِد = appointment, date | عِنْدي {مَوْعِدٌ} مَعَ أَصْدِقائي في الثّامِنَة. = I'm meeting my friends at eight.
+اِسْتَمْتَعَ = to have fun | {اسْتَمْتَعْنا} كَثيراً، شُكْراً عَلى الدَّعْوَة. = We enjoyed ourselves a lot, thanks for the invitation.
+
+% nature | Out of town | Hills, sea and what bites | B1
+الرّيف = countryside | يَسْكُنُ عَمّي في {الرّيف}، بَعيداً عَنِ المَدينَة. = My uncle lives in the countryside, far from the city.
+الجَبَل = mountain | صَعِدْنا إِلى قِمَّةِ {الجَبَل}. = We climbed to the top of the mountain.
+الغابَة = forest | ضِعْنا بَيْنَ أَشْجارِ {الغابَة}. = We got lost among the trees of the forest.
+النَّهْر = river | بَنَوْا جِسْراً فَوْقَ {النَّهْر}. = They built a bridge over the river.
+البُحَيْرَة = lake | اِسْتَأْجَرْنا قارِباً في {البُحَيْرَة}. = We rented a boat on the lake.
+الشّاطِئ = beach | بَنى الأَطْفالُ قَلْعَةً عَلى {الشّاطِئ}. = The children built a castle on the beach.
+المَوْجَة = wave | كانَتْ هٰذِهِ {المَوْجَةُ} ضَخْمَة، وَأَسْقَطَتِ السَّبّاحين. = That wave was huge and knocked the swimmers over.
+الرَّمْل = sand | في حِذائي {رَمْلٌ} مِنَ الصَّحْراء. = I've got sand from the desert in my shoes.
+الشَّجَرَة = tree | أَكَلْنا في ظِلِّ {شَجَرَة}. = We ate in the shade of a tree.
+الزَّهْرَة = flower | ما أَجْمَلَ رائِحَةَ هٰذِهِ {الزَّهْرَة}! = How lovely this flower smells!
+الكَلْب = dog | هٰذا {الكَلْبُ} يَنْبَحُ لٰكِنَّهُ لا يَعَضّ. = This dog barks but doesn't bite.
+العُصْفور = bird | أَيْقَظَني {عُصْفورٌ} يُغَنّي. = A bird singing woke me up.
+البَعوضَة = mosquito | لَسَعَتْني {بَعوضَة}. = I got bitten by a mosquito.
+النَّجْمَة = star | في الصَّحْراءِ تَرى كُلَّ {نَجْمَةٍ} في السَّماء. = In the desert you see every star in the sky.
+الثَّعْلَب = fox | عَبَرَ {ثَعْلَبٌ} الحَديقَة، وَخافَ مِنْهُ الدَّجاج. = A fox crossed the garden, and the hens were scared of it.
+
+% links | Words that hold a sentence together | Because, although, so | B1
+لِأَنَّ = because | لَمْ آتِ {لِأَنَّني} كُنْتُ مَريضاً. = I didn't come because I was ill.
+لِذٰلِكَ = so | كانَتْ تُمْطِر، {لِذٰلِكَ} بَقينا في البَيْت. = It was raining, so we stayed.
+حَتّى لَوْ = although, even if | سَأَشْتَريهِ {حَتّى لَوْ} كانَ غالِياً. = I'll buy it even if it's expensive.
+مَعَ ذٰلِكَ = however | هُوَ قَديم، وَ{مَعَ ذٰلِكَ} يَعْمَلُ جَيِّداً. = It’s old; however, it works well.
+بِالإِضافَةِ إِلى = besides | {بِالإِضافَةِ إِلى} العَرَبِيَّة، تَتَكَلَّمُ التُّرْكِيَّة. = In addition to Arabic she speaks Turkish.
+بَيْنَما = while | اُطْبُخْ أَنْتَ {بَيْنَما} أُحَضِّرُ أَنا الطّاوِلَة. = Cook while I set the table.
+عِنْدَما = when, as soon as | سَأُخْبِرُكَ {عِنْدَما} أَصِل. = I'll let you know when I arrive.
+بِسَبَبِ = because of | أُلْغِيَتِ الرِّحْلَةُ {بِسَبَبِ} العاصِفَة. = The flight was cancelled because of the storm.
+أَمّا = on the other hand | أَنا أَنْهَضُ مُبَكِّراً، {أَمّا} هِيَ فَتَنامُ حَتّى العاشِرَة. = I get up early; she, on the other hand, sleeps till ten.
+رَغْمَ = despite | خَرَجْنا {رَغْمَ} المَطَر. = We went despite the rain.
+بِشَرْطِ أَنْ = as long as | سَأَذْهَبُ {بِشَرْطِ أَلّا} يُغَنّي. = I’ll go as long as he doesn’t sing.
+إِلّا إِذا = unless | لَنْ أَذْهَب، {إِلّا إِذا} ذَهَبْتَ مَعي. = I’m not going unless you come.
+أَيْ = that is | سَأَعودُ يَوْمَ الاِثْنَيْن، {أَيْ} بَعْدَ غَد. = I’ll be back on Monday, that is, the day after tomorrow.
+في الواقِعِ = actually | ظَنَنْتُهُ أَخاها، وَ{في الواقِعِ} هُوَ زَوْجُها. = I thought he was her brother, and in fact he's her husband.
+بِالمُناسَبَة = by the way | {بِالمُناسَبَة}، هَلْ أَكَلْت؟ = By the way, have you eaten?
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+وِجْهَةُ النَّظَر = point of view | أَفْهَمُ {وِجْهَةَ نَظَرِك}. = I understand your point of view.
+الحُجَّة = argument, reasoning | هٰذِهِ {الحُجَّةُ} لا تُقْنِعُني. = That argument doesn’t convince me.
+الميزَة = advantage | {الميزَةُ} أَنَّهُ قَريب. = The advantage is that it’s close.
+العَيْب = drawback, flaw | البَيْتُ جَميل، وَ{عَيْبُهُ} أَنَّهُ بارِدٌ في الشِّتاء. = The house is lovely, and its drawback is that it's cold in winter.
+الدَّليل = proof, evidence | لا يوجَدُ {دَليلٌ} عَلى أَنَّهُ سَرَقَ المال. = There's no proof that he stole the money.
+الأَحْكامُ المُسْبَقَة = prejudices | لَمْ تُقابِلْهُمْ قَطّ، هٰذِهِ {أَحْكامٌ مُسْبَقَة}. = You've never met them, those are prejudices.
+الأَغْلَبِيَّة = majority | صَوَّتَتِ {الأَغْلَبِيَّةُ} ضِدَّهُ. = The majority voted against.
+اِفْتَرَضَ = to suppose | {أَفْتَرِضُ} أَنَّكَ جائِع، فَقَدْ طَبَخْت. = I assume you're hungry, so I've cooked.
+شَكَّ = to doubt | {أَشُكُّ} في أَنَّ ذٰلِكَ سَيُغَيِّرُ شَيْئاً. = I doubt it’ll change anything.
+اِعْتَرَفَ = to admit | {أَعْتَرِفُ} بِأَنَّني كُنْتُ مُخْطِئاً. = I admit I was wrong.
+أَنْكَرَ = to deny | لا أَحَدَ {يُنْكِرُ} ذٰلِك، الكُلُّ يَعْرِفُه. = Nobody denies it, everybody knows it.
+أَثْبَتَ = to prove, to show | صورَةٌ واحِدَةٌ لا {تُثْبِتُ} شَيْئاً. = One photo proves nothing.
+أَقْنَعَ = to convince | {أَقْنَعْتَني}، غَيَّرْتُ رَأْيي. = You've convinced me, I've changed my mind.
+أَيَّدَ = to support | {أُؤَيِّدُ} الفِكْرَة، لا الخُطَّة. = I support the idea, not the plan.
+تَوَقَّفَ عَلى = to depend on | الأَمْرُ {يَتَوَقَّفُ} عَلى الطَّقْس. = It depends on the weather.
+
+% news | In the news | What people argue about at the next table | B2
+الصَّحيفَة = newspaper | جَدّي ما زالَ يَشْتَري {الصَّحيفَة}. = My grandfather still buys the newspaper.
+الخَبَر = piece of news | هَلْ سَمِعْتَ {الخَبَر}؟ = Have you heard the news?
+الحُكومَة = government | وَعَدَتِ {الحُكومَةُ} بِالمُساعَدَة. = The government promised help.
+القانون = law | وافَقَ البَرْلَمانُ عَلى {القانونِ} الجَديد. = Parliament approved the new law.
+الحَقّ = right, what you’re entitled to | لَكَ {الحَقُّ} في أَنْ تَعْرِف. = You have a right to know.
+الإِضْراب = strike | المُعَلِّمونَ في {إِضْراب}، وَالمَدارِسُ مُغْلَقَة. = The teachers are on strike, and the schools are closed.
+الضَّريبَة = tax | رَفَعوا {الضَّرائِبَ} مَرَّةً أُخْرى. = They’ve put taxes up again.
+رَئيسُ البَلَدِيَّة = mayor | لَمْ يُجِبْ {رَئيسُ البَلَدِيَّة}. = The mayor didn’t answer.
+السَّكَن = housing | {السَّكَنُ} في العاصِمَةِ غالٍ جِدّاً. = Housing in the capital is very expensive.
+الاِسْتِطْلاع = survey, poll | أَجْرَوْا {اسْتِطْلاعاً} لِلرَّأْي، وَسَأَلوا أَلْفَ شَخْص. = They did an opinion poll and asked a thousand people.
+البيئَة = the environment | البلاسْتيكُ يَضُرُّ {بِالبيئَة}. = Plastic harms the environment.
+عَدَمُ المُساواة = inequality | {عَدَمُ المُساواةِ} بَيْنَ الأَغْنِياءِ وَالفُقَراءِ يَزْداد. = Inequality between rich and poor is growing.
+صَوَّتَ = to vote | لِمَنْ {سَتُصَوِّتُ} في الاِنْتِخابات؟ = Who are you going to vote for in the elections?
+طالَبَ = to demand | الجيرانُ {يُطالِبونَ} بِجَواب. = The neighbours demand an answer.
+الشَّكْوى = complaint, report | قَدَّمْنا {شَكْوى} لِلشُّرْطَةِ بَعْدَ السَّرِقَة. = We filed a report with the police after the theft.
+
+% deal | Deals and small print | Before you sign anything | B2
+العَقْد = contract | اِقْرَأِ {العَقْدَ} جَيِّداً قَبْلَ أَنْ تُوَقِّع. = Read the contract carefully before you sign.
+وَقَّعَ = to sign | {وَقِّعْ} هُنا بِاسْمِك، مِنْ فَضْلِك. = Sign here with your name, please.
+التَّوْقيع = signature | لا يَنْقُصُ سِوى {تَوْقيعِكَ} في أَسْفَلِ الصَّفْحَة. = Only your signature is missing at the bottom of the page.
+المُهْلَة = deadline | تَنْتَهي {المُهْلَةُ} يَوْمَ الخَميس. = The deadline ends on Thursday.
+الاِتِّفاق = agreement | تَوَصَّلْنا أَخيراً إِلى {اتِّفاق}. = We finally reached an agreement.
+الغَرامَة = fine | دَفَعْتُ {غَرامَةً} لِأَنَّني قُدْتُ بِسُرْعَة. = I paid a fine because I drove too fast.
+المالِك = owner | أُريدُ أَنْ أَتَحَدَّثَ مَعَ {مالِكِ} البَيْت. = I want to speak to the owner of the house.
+القَرْض = loan | أَخَذْنا {قَرْضاً} مِنَ البَنْك، وَسَدَّدْناه. = We took a loan from the bank and paid it off.
+الضَّمان = guarantee | الثَّلّاجَةُ ما زالَتْ تَحْتَ {الضَّمان}. = The fridge is still under guarantee.
+وَفى = to keep (a promise) | هِيَ {تَفي} بِوُعودِها دائِماً. = She always keeps her promises.
+تَنازَلَ = to give in, to give up | لَمْ يُرِدْ أَحَدٌ أَنْ {يَتَنازَلَ} لِلآخَر. = Nobody wanted to give in to the other.
+رَفَضَ = to reject | {رَفَضوا} عَرْضَنا، قالوا «لا». = They turned down our offer, they said no.
+أَجَّلَ = to postpone | {أَجَّلوا} الاِجْتِماعَ إِلى الأُسْبوعِ القادِم. = They postponed the meeting to next week.
+اِشْتَكى = to complain, to claim | اِتَّصَلْتُ {لِأَشْتَكِيَ} مِنَ الضَّجيج. = I rang to complain about the noise.
+وَرِثَ = to inherit | {وَرِثَتْ} بَيْتَ جَدَّتِها. = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+غَيْرَ أَنَّ = however, except that | المَكانُ غالٍ، {غَيْرَ أَنَّني} أَنْصَحُ بِه. = The place is expensive; however, I recommend it.
+في الحَقيقَةِ = in fact | لا تَلُمْه، {في الحَقيقَةِ} أَنا مَنْ كَسَرَه. = Don't blame him, in truth I'm the one who broke it.
+مِنْ ناحِيَةٍ أُخْرى = on the other hand | هُوَ بَعيد، وَ{مِنْ ناحِيَةٍ أُخْرى} هُوَ أَرْخَص. = It's far, and on the other hand it's cheaper.
+بِالتّالي = therefore | لا مالَ لَدَيْنا، وَ{بِالتّالي} لا رِحْلَة. = There’s no money; therefore, there’s no trip.
+بَلْ = rather | لَيْسَ خَجولاً، {بَلْ} مُتَحَفِّظ. = He isn’t shy, he’s reserved, rather.
+ما دامَ = as long as | أُعيرُكَ إِيّاهُ {ما دُمْتَ} تَعْتَني بِه. = I’ll lend it to you, as long as you look after it.
+عَلى أَيِّ حالٍ = even so | كانَتْ تُمْطِر، وَخَرَجْنا {عَلى أَيِّ حال}. = It was raining; even so, we went out.
+أَمّا بِالنِّسْبَةِ إِلى = as for | {أَمّا بِالنِّسْبَةِ إِلى} المَوْعِد، فَلا داعِيَ لِلْعَجَلَة. = As for the date, there’s no hurry.
+بِاخْتِصارٍ = anyway | {بِاخْتِصار}: سافَروا، وَتَخاصَموا، وَعادوا. = In short: they travelled, quarrelled and came back.
+تَحَسُّباً لِـ = in case of | خُذْ سُتْرَةً {تَحَسُّباً} لِلْبَرْد. = Take a jumper in case of cold.
+لَعَلَّ = perhaps | لا يَرُدُّ عَلى البابِ، {لَعَلَّهُ} خَرَج. = He's not answering the door, perhaps he's gone out.
+حَتّى وَإِنْ = even if | سَأَقولُ الحَقيقَة، {حَتّى وَإِنْ} غَضِبوا. = I'll tell the truth, even if they get angry.
+في هٰذِهِ الأَثْناءِ = meanwhile | تَأَخَّرَ الضُّيوف، وَ{في هٰذِهِ الأَثْناءِ} بَرَدَ الطَّعام. = The guests were late, and in the meantime the food got cold.
+بِما أَنَّ = since, seeing that | {بِما أَنَّكَ} هُنا، ساعِدْني. = Since you’re here, help me.
+في النِّهايَةِ = in the end, after all | تَرَدَّدَتْ شَهْراً، وَ{في النِّهايَةِ} قالَتْ نَعَم. = She hesitated for a month, and in the end she said yes.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+مُتَواضِع = humble | هِيَ مَشْهورَةٌ وَ{مُتَواضِعَةٌ} مَعاً، تَغْسِلُ صُحونَها. = She's famous and humble at once, she washes her own plates.
+مُتَحَفِّظ = reserved | هُوَ {مُتَحَفِّظ}، لا يَتَكَلَّمُ عَنْ نَفْسِه. = He's reserved, he doesn't talk about himself.
+وَقِح = daring, cheeky | يا لَهُ مِنْ سُؤالٍ {وَقِح}! = What a cheeky question!
+تافِه = petty, trivial | لا نَتَخاصَمُ مِنْ أَجْلِ شَيْءٍ {تافِه}. = We don't quarrel over something petty.
+ساذَج = naive | كُنْتُ {ساذَجاً} وَصَدَّقْتُ كُلَّ شَيْء. = I was naive and believed everything.
+حَسود = envious | قالَها وَهُوَ {حَسود}، لِأَنَّهُ لا يَمْلِكُ سَيّارَةً مِثْلَها. = He said it enviously, because he doesn't have a car like it.
+مَعْقول = sensible | هٰذا أَكْثَرُ اقْتِراحٍ {مَعْقولٍ} سَمِعْتُهُ اليَوْم. = That's the most sensible suggestion I've heard today.
+حَسّاس = sensitive | بَشَرَتي {حَسّاسَة}، تَحْمَرُّ مِنَ الشَّمْس. = My skin's sensitive, it goes red in the sun.
+مَغْرور = arrogant | أَجابَ {كَمَغْرور}: «أَنا الأَفْضَل». = He answered arrogantly: “I'm the best.”
+حَذِر = cautious | كُنْ {حَذِراً}، الدَّرَجُ مُبَلَّل. = Be careful, the steps are wet.
+فُضولِيّ = nosy, curious | جاري {فُضولِيّ}، يَنْظُرُ مِنَ النّافِذَةِ طَوالَ اليَوْم. = My neighbour's nosy, he looks out of the window all day.
+مُتَطَلِّب = demanding | مُديرَتي {مُتَطَلِّبَة}، لا يُعْجِبُها شَيْء. = My boss is demanding, nothing pleases her. (a woman)
+شارِد = absent-minded | أَنا {شارِدٌ} اليَوْم، وَضَعْتُ المِلْحَ في القَهْوَة. = I'm absent-minded today, I put salt in the coffee.
+حَقود = resentful, one to hold a grudge | لَسْتُ {حَقودَة}، لٰكِنَّني لا أَنْسى. = I don't hold grudges, but I don't forget. (a woman speaking)
+خَفيفُ الظِّلّ = witty, good fun | أُخْتُكَ {خَفيفَةُ الظِّلّ}، أَضْحَكَتِ الجَميع. = Your sister's good fun, she made everybody laugh.
+
+% sayings | Things nobody means literally | Light blood, long tongues | C2
+زادَ الطّينَ بِلَّة = to make matters worse | حاوَلْتُ أَنْ أَعْتَذِرَ فَزِدْتُ {الطّينَ} بِلَّة. = I tried to apologise and made matters worse.
+ضَحِكَ عَلى ذَقْنِه = to fool somebody | السّاعَةُ مُزَوَّرَة، لَقَدْ ضَحِكوا عَلى {ذَقْنِك}. = The watch is a fake, they fooled you.
+مَدَّ يَدَ العَوْن = to lend a hand | مَدَّ لي {يَدَ} العَوْنِ عِنْدَما انْتَقَلْت. = He lent me a hand when I moved.
+أَصابَ كَبِدَ الحَقيقَة = to hit the nail on the head | أَصَبْتَ {كَبِدَ} الحَقيقَةِ بِهٰذِهِ الجُمْلَة. = You hit the nail on the head with that sentence.
+غَضَّ الطَّرْف = to turn a blind eye | المُديرُ {يَغُضُّ الطَّرْفَ} عَنِ التَّأْخير. = The boss turns a blind eye to lateness.
+وَضَعَ النِّقاطَ عَلى الحُروف = to dot the i's, to be clear | عَمَّتي تَضَعُ {النِّقاطَ} عَلى الحُروف. = My aunt says exactly what she means.
+طَفَحَ الكَيْل = to have had enough | {طَفَحَ الكَيْل}! لا أَحْتَمِلُ هٰذا الضَّجيجَ بَعْدَ اليَوْم. = I've had enough! I can't stand this noise any more.
+وَقَفَ مَكْتوفَ اليَدَيْن = to stand idly by | لَنْ أَقِفَ {مَكْتوفَ} اليَدَيْن. = I'm not going to stand idly by.
+كَلَّفَ ثَرْوَة = to cost a fortune | الفُسْتانُ كَلَّفَ {ثَرْوَة}. = The dress cost a fortune.
+عَلى قَدَمٍ وَساق = in full swing | العَمَلُ جارٍ عَلى قَدَمٍ {وَساق}. = The work's in full swing.
+رَفَعَ الرّايَةَ البَيْضاء = to give up | لا تَرْفَعِ {الرّايَةَ} البَيْضاءَ الآن. = Don't give up now.
+لَفَّ وَدار = to beat about the bush | لا {تَلُفَّ} وَتَدُر، قُلْ ما تُريد. = Don't beat about the bush, say what you want.
+بَذَلَ قُصارى جُهْدِه = to give it your all | اُبْذُلْ قُصارى {جُهْدِك}، بَقِيَ القَليل. = Give it your all, there's only a little left.
+وَقَعَ في الفَخّ = to fall into the trap | وَقَعْتُ في {الفَخّ}، هٰذا مُزَوَّر. = I fell into the trap, it's a fake.
+لَمْ يَغْمُضْ لَهُ جَفْن = not to sleep a wink | لَمْ يَغْمُضْ لي {جَفْنٌ} طَوالَ اللَّيْل. = I didn't sleep a wink all night.
+
+% exact | The exact verb | One word instead of five | C2
+تَرَدَّدَ = to hesitate | أَجابَتْ دونَ أَنْ {تَتَرَدَّد}. = She answered without hesitating.
+هَمَسَ = to whisper | {هَمَسَ} بِها في أُذُني. = He whispered it in my ear.
+وَبَّخَ = to scold | {وَبَّخَتْني} أُمّي لِأَنَّني تَأَخَّرْت. = My mum told me off for being late.
+تَباهى = to show off | يُحِبُّ أَنْ {يَتَباهى} بِسَيّارَتِه. = He loves to show off his car.
+حَنَّ = to yearn | {تَحِنُّ} إِلى بَحْرِ طُفولَتِها. = She longs for the sea of her childhood.
+فَضْفَضَ = to get it off your chest | كُنْتُ أَحْتاجُ فَقَطْ إِلى أَنْ {أُفَضْفِض}، فَشُكْراً لِأَنَّكَ سَمِعْتَني. = I just needed to get it off my chest, so thanks for listening.
+اِحْتَمَلَ = to put up with, to stand | لا {أَحْتَمِلُ} هٰذا الحَرّ. = I can’t stand this heat.
+تَهَرَّبَ = to dodge | {تَهَرَّبَ} رَئيسُ البَلَدِيَّةِ مِنَ السُّؤال. = The mayor dodged the question.
+لَمَّحَ = to hint | إِلامَ {تُلَمِّح}؟ قُلْها بِصَراحَة. = What are you hinting at? Say it openly.
+تَعَثَّرَ = to trip | {تَعَثَّرْتُ} بِالكَلْب. = I tripped over the dog.
+أَهْدَرَ = to squander | أَغْلِقِ الصُّنْبور، لا {تُهْدِرِ} الماء. = Turn off the tap, don't waste water.
+تَظاهَرَ = to pretend | {يَتَظاهَرُ} بِأَنَّهُ لا يَهْتَمّ. = He pretends he doesn’t care.
+خَمَّنَ = to guess | {خَمَّنْتَ} الجَوابَ مِنَ المَرَّةِ الأولى. = You guessed the answer first time.
+نَفَّرَ = to put off, to drive away | هٰذا الضَّجيجُ {يُنَفِّرُ} الزَّبائِن. = That noise scares the customers away.
+أَوْضَحَ = to clarify | أَوَدُّ أَنْ {أُوضِحَ} ما قُلْتُه، فَقَدْ أُسيءَ فَهْمُه. = I'd like to clarify what I said, because it was misunderstood.

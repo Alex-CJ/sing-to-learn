@@ -1,0 +1,514 @@
+% A2 | Settling in | 住下来 | The city stops being new. You can talk about yesterday, sort out problems, ask favours and turn people down without hurting them.
+
+# a2-01 | 周末过得怎么样？ | Tell someone about your weekend | paleta
+can Say what you did, ask how it was, and react to someone's story
+scene Monday morning, and the first kettle is singing. 小马 has a red nose and a very long story about West Lake.
+M: 周末 过 得 怎么样？ = How was your weekend?
+T: 很 好！ 我 去 西湖 录音 了。 = Very good! I went to West Lake to record.
+M: 我 也 在 西湖！ 怎么 没 看见 你？ = I was at West Lake too! Why didn't I see you?
+^T: 人 太 多 了！ 你 跟 谁 去 的？ = There were too many people! Who did you go with?
+M: 跟 我 女朋友。 我们 划 了 两 个 小时 的 船。 = With my girlfriend. We rowed a boat for two hours.
+T: 你 的 鼻子 怎么 这么 红？ = Why's your nose so red?
+M: 太阳 太 大 了！ 后来 我 的 帽子 掉 到 湖里 了。 = The sun was too strong! And then my hat fell in the lake.
+^T: 真 的 吗？ 后来 呢？ = Really? And then?
+M: 一 只 鸭子 坐 在 上面！ = A duck sat on it!
+T: 哈哈哈！ 你 拍照 了 吗？ = Hahaha! Did you take a photo?
+M: 拍 了！ 你 看，它 比 我 好看。 = I did! Look, it looks better in it than I do.
+T: 帽子 还 在 湖里 吗？ = Is the hat still in the lake?
+M: 对，现在 是 鸭子 的 家 了。 = Yes, it's the duck's home now.
+? What happened to Xiao Ma's hat? = A duck sat on it / Someone stole it / He sold it
+? What did Xiao Ma do for two hours? = Row a boat / Sleep in the sun / Look for Alex
++ 周末 过 得 怎么样？ = How was your weekend? | 过 is to spend time, 得怎么样 asks how it went.
++ 你 跟 谁 去 的？ = Who did you go with? | You know the going happened. 的 at the end asks for the details: who, how, when.
++ 后来 呢？ = And then what? | 后来 is for the past only. For plans, use 然后.
++ 怎么 这么 红？ = Why is it so red? | 怎么这么 plus a description: surprised, not cross.
++ 它 比 我 好看。 = It's better-looking than me. | A 比 B, then the plain word. No 很.
+! 是…的 | When everyone knows that something happened and you ask when, how or with whom, use 的 at the end: 你怎么来的？ "How did you get here?" 我坐船来的. A 是 can stand before the detail, and often drops out.
+g 你 是 怎么 来 {的|了|过}？ = How did you get here? | The coming is known. You ask for the detail: 的.
+g 今天 {比|很|跟} 昨天 热。 = Today's hotter than yesterday. | Comparing takes 比, and no 很.
+g 周末 我 {过|住|走} 得 很 开心。 = I had a very happy weekend. | Time is spent with 过.
+s Ask a friend how their weekend was. = 周末 过 得 怎么样 / 你 周末 过 得 怎么样 / 你 的 周末 过 得 怎么样 / 周末 怎么样
+s Say you went to West Lake with a friend. = 我 跟 朋友 去 西湖 了 / 我 和 朋友 去 西湖 了 / 我 跟 一 个 朋友 去 了 西湖 / 我 和 朋友 去 了 西湖 / 我 跟 朋友 一起 去 西湖 了
+M: 早！ 周末 过 得 怎么样？ = Morning! How was your weekend?
+> (Very good, you went on a boat) 很 好！ 我 去 坐 船 了。 = Very good! I went on a boat. ~ Short, happy, and he wants to know more. / 很 好！ 我 明天 坐 船 了。 ~ 明天 is tomorrow. / 过 很 好 的，坐 船 去。 ~ 过得很好, and the going comes first: 去坐船.
+M: 跟 谁 去 的？ = Who did you go with?
+> (With Lin Yue) 跟 林月 去 的。 = With Lin Yue. ~ You kept the 的. Lovely. / 去 跟 林月。 ~ The company comes before the verb: 跟林月去的. / 是 林月 的。 ~ That says that it belongs to Lin Yue. The boat does, in a way.
+M: 好玩 吗？ = Was it fun?
+> (Great fun, but the sun was too strong) 很 好玩，可是 太阳 太 大 了。 = Great fun, but the sun was too strong. ~ The sun is 大 in Chinese, not strong. / 很 好玩，太阳 比 大。 ~ 比 needs two things to compare. / 很 好吃，太阳 太 大 了。 ~ 好吃 is "tasty". Boats are 好玩.
+M: 我 的 帽子 掉 到 湖里 了！ = My hat fell in the lake!
+> (Really? And then?) 真 的 吗？ 后来 呢？ = Really? And then? ~ He's been waiting for that all morning. / 真 的 吗？ 明天 呢？ ~ His hat has no plans for tomorrow. / 真 的 好！ 后来 呢？ ~ "Really good!" He's just lost his hat.
+M: 鸭子 坐 上去 了！ = A duck sat on it!
+t You are 小马, 33, dumpling and noodle cook in Hangzhou, on Monday morning. You had a chaotic weekend at West Lake. Ask the learner about their weekend first, with follow-up questions (跟谁去的, 后来呢), then tell yours. | Say two things you did / Say who you went with / Ask 小马 what happened next
+
+# a2-02 | 我嗓子疼 | Describe symptoms at the pharmacy | limon
+can Say what hurts and since when, and understand how to take a medicine
+scene You recorded frogs until two in the morning, sitting in wet grass. The frogs are fine. The pharmacist looks at you over her mask.
+X(药剂师): 您好，哪儿 不 舒服？ = Hello, where does it hurt?
+T: 我 嗓子 疼，头 也 疼。 = I have a sore throat, and a headache too.
+X(药剂师): 发烧 吗？ = Do you have a fever?
+^T: 有 一点儿，三十七 度 八。 = A bit, 37.8.
+X(药剂师): 从 什么 时候 开始 的？ = Since when?
+T: 从 昨天 晚上 开始。 = Since last night.
+X(药剂师): 咳嗽 吗？ 对 什么 药 过敏 吗？ = Do you have a cough? Are you allergic to any medicine?
+^T: 不 咳嗽，也 不 过敏。 = No cough, and no allergies.
+X(药剂师): 这个 药 一 天 吃 三 次，一 次 两 片。 = Take this three times a day, two tablets each time.
+T: 饭 前 吃 还是 饭 后 吃？ = Before meals or after?
+X(药剂师): 饭 后。 多 喝 热水，多 休息。 = After. Drink plenty of hot water and get plenty of rest.
+T: 好的。 如果 还 疼 呢？ = OK. And if it still hurts?
+X(药剂师): 三 天 以后 还 疼，就 去 医院。 = If it still hurts after three days, go to the hospital.
+? How often should Alex take the medicine? = Three times a day, after meals / Twice a day, before meals / Once, at night
+? What should Alex do after three days if it still hurts? = Go to the hospital / Take more tablets / Come back to the shop
++ 我 嗓子 疼。 = I have a sore throat. | Person, body part, 疼. No "have" needed.
++ 从 昨天 开始。 = Since yesterday. | 从…开始, "starting from".
++ 一 天 三 次。 = Three times a day. | 次 counts times.
++ 饭 前 还是 饭 后？ = Before or after meals? | 前 before, 后 after. They follow the noun.
++ 多 喝 热水！ = Drink lots of hot water! | China's cure for everything. 多 before a verb: do more of it.
+! 有一点儿 or 一点儿 | Before a complaint, use 有一点儿: 有一点儿疼 "it hurts a bit", 有一点儿冷. After a word that compares or asks, use 一点儿: 慢一点儿 "a bit slower".
+g 我 {有 一点儿|一点儿|一点儿 有} 发烧。 = I've got a bit of a fever. | Before a complaint: 有一点儿.
+g 这个 药 一 天 吃 三 {次|个|遍 了}。 = Take this three times a day. | Times are counted with 次.
+g 我 {头|头 有|头 是} 疼。 = I've got a headache. | Nothing goes between the body part and 疼.
+s Say your stomach has hurt since this morning. = 我 从 今天 早上 开始 肚子 疼 / 我 肚子 疼， 从 今天 早上 开始 / 从 今天 早上 开始 我 肚子 疼 / 我 从 早上 开始 肚子 疼
+s Ask how many times a day to take it. = 一 天 吃 几 次 / 一 天 几 次 / 这个 药 一 天 吃 几 次 / 每 天 吃 几 次
+X(药剂师): 您好，哪儿 不 舒服？ = Hello, where does it hurt?
+> (Sore throat, and a bit of a fever) 我 嗓子 疼，还 有 一点儿 发烧。 = I have a sore throat, and a bit of a fever. ~ Clear, and she's already reaching for the shelf. / 我 有 嗓子，还 发烧。 ~ "I have a throat." Good. What's wrong with it? / 我 是 嗓子 疼 了 吗？ ~ You're the one who should know.
+X(药剂师): 从 什么 时候 开始 的？ = Since when?
+> (Since yesterday evening) 从 昨天 晚上 开始。 = Since yesterday evening. ~ 从 and 开始 like a pair of brackets. / 到 昨天 晚上。 ~ That's "until last night". Then you'd be well. / 昨天 晚上 以后 见。 ~ That sounds like a goodbye.
+X(药剂师): 对 药 过敏 吗？ = Any allergies to medicines?
+> (No allergies) 不 过敏。 = No. ~ Quick, and important. / 没 问题 过敏。 ~ She has to ask again. Just 不过敏. / 过敏，谢谢。 ~ You've said yes. She's putting the box back.
+X(药剂师): 这个 药 一 次 吃 两 片。 = Take two tablets at a time.
+> (Before or after meals?) 饭 前 吃 还是 饭 后 吃？ = Before meals or after? ~ Exactly the question she likes. / 前 饭 还是 后 饭？ ~ The noun comes first: 饭前, 饭后. / 饭 前 吃 吗 饭 后？ ~ A choice needs 还是.
+X(药剂师): 饭 后。 多 喝 热水！ = After. And drink lots of hot water!
+t You are a pharmacist in Hangzhou, calm and precise. The learner feels ill. Ask what hurts, since when, about fever, cough and allergies, then recommend something and say how often to take it. Mention hot water. | Describe two symptoms / Say since when / Ask how to take the medicine
+
+# a2-03 | 能帮我一个忙吗？ | Ask for favours politely | llave
+can Ask for a favour big or small, say why, and say yes or no to one
+scene A friend from Toronto lands tonight, and you have to be at the radio station for a trial shift. Somebody has to open the door. 罗大爷 is playing chess against himself and losing.
+T: 罗 大爷，您 能 帮 我 一 个 忙 吗？ = Mr Luo, could you do me a favour?
+R: 什么 忙？ 说 吧。 = What favour? Go ahead.
+T: 今天 晚上 我 有 一 个 朋友 要 来。 = A friend of mine's coming tonight.
+^T: 您 可以 帮 我 开 一下 门 吗？ = Could you open the door for me?
+R: 可以 啊。 他 几 点 到？ = Of course. What time does he arrive?
+T: 她 九 点 左右 到。 我 十 点 才 回来。 = She arrives around nine. I won't be back until ten.
+R: 没 问题。 我 怎么 知道 是 她？ = No problem. How will I know it's her?
+^T: 她 头发 很 短，拿 一 个 黄色 的 箱子。 = Her hair's very short, and she's got a yellow suitcase.
+R: 她 会 说 中文 吗？ = Does she speak Chinese?
+T: 不 会，只 会 说 "你好"。 = No, only 你好.
+R: 够 了！ 豆豆 也 会 说 "你好"。 = That's enough! Doudou can say 你好 too.
+T: 太 谢谢 您 了！ 我 请 您 吃 包子！ = Thank you so much! I'll treat you to dumplings!
+R: 不用，不用。 陪 我 下 一 盘 棋 吧！ = No need, no need. Play a game of chess with me!
+? What does Alex need from Mr Luo? = He should open the door for a friend / He should lend him a suitcase / He should feed the bird
+? What does Mr Luo want in return? = A game of chess / Some dumplings / Ten yuan
++ 能 帮 我 一 个 忙 吗？ = Could you do me a favour? | 帮忙 splits: 帮 + person + 一个忙.
++ 开 一下 门。 = Just open the door. | 一下 after a verb makes it small and quick. Every polite request likes one.
++ 我 十 点 才 回来。 = I won't be back until ten. | 才 says later than you'd like. 就 says sooner: 我八点就回来.
++ 没 问题。 = No problem. | The best thing to hear after asking.
++ 我 请 您 吃 包子。 = I'll treat you to dumplings. | 请 plus a person: it's on me.
+! 能, 可以, 会 | 能 is being able to, right now: 你能来吗? 可以 is being allowed, or a polite "could you": 可以帮我吗? 会 is having learned how: 会说中文. For favours, 能 and 可以 both work.
+g 你 {会|能 会|可以 了} 说 中文 吗？ = Can you speak Chinese? | A learned skill is 会.
+g 他 应该 八 点 到， 九 点 {才|就|都 是} 到。 = He should have arrived at eight and didn't arrive until nine. | Later than expected: 才.
+g 请 帮 我 看 {一下|一点儿|一个} 箱子。 = Please keep an eye on my suitcase. | A quick action: verb plus 一下.
+s Ask a neighbour politely to open the window. = 可以 帮 我 开 一下 窗户 吗 / 能 帮 我 开 一下 窗户 吗 / 您 能 帮 我 开 一下 窗户 吗 / 您 可以 开 一下 窗户 吗 / 可以 开 一下 窗户 吗
+s Say yes to a favour, no problem. = 没 问题 / 可以， 没 问题 / 好， 没 问题 / 当然， 没 问题
+T: 林月，你 现在 忙 吗？ = Lin Yue, are you busy right now?
+V: 不 忙，怎么 了？ = No, what's up?
+> (Ask her for a favour) 你 能 帮 我 一 个 忙 吗？ = Could you do me a favour? ~ Now she's curious. / 你 能 忙 我 帮 吗？ ~ 帮 comes first: 帮我一个忙. / 你 忙 一 个 吗？ ~ She's just said she isn't busy.
+V: 可以 啊，什么 忙？ = Sure, what is it?
+> (Could she look after your plants? You're going to Shanghai) 我 要 去 上海，你 可以 帮 我 浇 一下 花 吗？ = I'm going to Shanghai, could you water my plants? ~ Reason first, request second. That's the Chinese order. / 你 帮 我 花，我 要 去 上海。 ~ She doesn't know what to do with the flowers. / 我 要 去 上海，你 会 浇 花 吗？ ~ That asks whether she knows how to. She does.
+V: 没 问题。 你 什么 时候 回来？ = No problem. When are you back?
+> (Not until Sunday evening) 我 星期天 晚上 才 回来。 = I won't be back until Sunday evening. ~ 才 says sorry, it's a while. / 我 星期天 晚上 就 回来。 ~ 就 sounds as if that were wonderfully soon. / 我 才 星期天 回来 晚上。 ~ Time, then 才, then the verb.
+V: 好，钥匙 给 我 吧！ = OK, give me the key!
+> (Thank her, and you'll treat her to a coffee) 太 谢谢 你 了！ 我 请 你 喝 咖啡！ = Thank you so much! I'll treat you to a coffee! ~ 请 settles all accounts. / 太 谢谢 你 了！ 你 请 我 喝 咖啡！ ~ Now she's watering your plants and paying as well. / 太 谢谢 你 吗？ ~ Not a question. 太谢谢你了!
+V: 要 大 杯 的！ = A large one!
+t You are 林月, 29, a boat captain in Hangzhou and a helpful neighbour. The learner needs a favour (watering plants, collecting a parcel, meeting a guest). Ask for the details: what, when, how long. Then ask for a small favour back. | Ask for a favour with a reason / Answer her questions / Say yes or a gentle no to her favour
+
+# a2-04 | 我的手机不见了 | Report something you lost | celular
+can Say what you've lost, where and when, and describe it
+scene The lost property counter at the metro. The man behind it has a drawer of umbrellas, a drawer of keys and one drawer he doesn't talk about.
+T: 您好，我 的 手机 不见 了。 = Hello, my phone's gone.
+X(工作人员): 什么 时候 丢 的？ = When did you lose it?
+^T: 大概 半 个 小时 以前。 = About half an hour ago.
+X(工作人员): 在 哪儿 丢 的？ = Where did you lose it?
+T: 可能 在 地铁 上。 我 坐 的 是 五 号 线。 = Perhaps on the metro. I took line five.
+X(工作人员): 手机 是 什么 颜色 的？ = What colour's the phone?
+^T: 黑色 的，后面 有 一 只 青蛙。 = Black, with a frog on the back.
+X(工作人员): 青蛙？ = A frog?
+T: 是 贴纸，不 是 真 的。 = It's a sticker, not a real one.
+X(工作人员): 您 刚才 打 过 电话 吗？ = Did you try ringing it just now?
+T: 打 过 了，没 人 接。 = I did, nobody answered.
+X(工作人员): 等 一下……哪儿 来 的 雨 声？ = Just a moment… where's that rain coming from?
+T: 那 是 我 的 铃声！ 在 您 的 抽屉 里！ = That's my ringtone! It's in your drawer!
+? What's on the back of the phone? = A sticker of a frog / A cracked corner / Alex's name
+? Where is the phone? = In the man's drawer / On line five / At the teahouse
++ 我 的 手机 不见 了。 = My phone's gone. | "Not to be seen any more". 丢了 is "lost".
++ 半 个 小时 以前。 = Half an hour ago. | 以前 after the time: "before". 三天以前, three days ago.
++ 是 什么 颜色 的？ = What colour is it? | 是…的 wraps a description: 是黑色的.
++ 可能 在 地铁 上。 = Perhaps on the metro. | 可能 is "maybe". 上 is for vehicles you can stand in.
++ 没 人 接。 = Nobody answered. | 没人 is "nobody", 接 picks up a phone or a person.
+! 过, once upon a time | 过 after a verb says you've had that experience: 我打过电话 "I've rung", 你去过上海吗？ "Have you ever been to Shanghai?" No 过 without it having happened: 没去过.
+g 你 去 {过|了 过|的} 北京 吗？ = Have you ever been to Beijing? | Experience: verb plus 过.
+g 我 三 天 {以前|以后|后面} 丢 的。 = I lost it three days ago. | "Ago" is 以前, after the time.
+g 我 的 包 是 黑色 {的|了|吗}。 = My bag's black. | 是…的 around the colour.
+s Say your wallet is gone. = 我 的 钱包 不见 了 / 我 的 钱包 丢 了 / 我 钱包 不见 了 / 我 把 钱包 弄丢 了
+s Say it's red and very small. = 是 红色 的， 很 小 / 它 是 红色 的， 很 小 / 红色 的， 很 小
+X(工作人员): 您好，有 什么 事？ = Hello, what can I do for you?
+> (Your bag's gone) 您好，我 的 包 不见 了。 = Hello, my bag's gone. ~ Calm and clear. / 您好，我 不见 了。 ~ "I have disappeared." He can see you quite well. / 您好，我 没 有 包 吗？ ~ You're asking him whether you own a bag.
+X(工作人员): 在 哪儿 丢 的？ = Where did you lose it?
+> (Perhaps on the bus, an hour ago) 可能 在 公交车 上，一 个 小时 以前。 = Perhaps on the bus, an hour ago. ~ Place and time, and an honest 可能. / 可以 在 公交车 上，一 个 小时 以前。 ~ 可以 gives permission. Perhaps is 可能. / 可能 在 公交车 上，一 个 小时 以后。 ~ 以后 is later. You'd still have the bag.
+X(工作人员): 是 什么 样 的 包？ = What kind of bag?
+> (Black, not big, with a microphone inside) 黑色 的，不 大，里面 有 一 个 麦克风。 = Black, not big, there's a microphone inside. ~ He looks up. Nobody ever says that. / 黑色 吗，不 大，里面 是。 ~ Something's missing after 里面有…. / 黑色 的 大，麦克风 有 里面。 ~ 里面 first, then 有: 里面有麦克风.
+X(工作人员): 是 不 是 这个？ = Is it this one?
+> (Yes, it's mine! Thank you so much!) 对，是 我 的！ 太 谢谢 您 了！ = Yes, it's mine! Thank you so much! ~ 我的 all alone means "mine". / 对，是 我！ 太 谢谢 您 了！ ~ "Yes, it's me!" The bag is 我的. / 对，是 您 的！ ~ You've just given it to him.
+X(工作人员): 请 在 这儿 签名。 = Please sign here.
+t You work at the lost property counter of the Hangzhou metro. You're polite, dry and thorough. Ask what the learner has lost, when, where, what it looks like and what was inside. Find something that nearly matches before finding the right one. | Say what you lost / Say when and where / Describe it
+
+# a2-05 | 不好意思，我去不了 | Turn down an invitation gracefully | copa
+can Say no to an invitation with a reason, and suggest another day
+scene 小马's girlfriend's cousin is getting married on Saturday. There will be four hundred guests, eleven courses and karaoke. He's holding a red envelope and a red invitation.
+M: 艾力！ 星期六 来 喝 喜酒 吧！ = Alex! Come to the wedding on Saturday!
+T: 谁 结婚 啊？ = Who's getting married?
+M: 我 女朋友 的 表哥！ 很 热闹 的！ = My girlfriend's cousin! It'll be great fun!
+^T: 谢谢 你 请 我！ 不过，星期六 我 去 不了。 = Thanks for inviting me! But I can't make it on Saturday.
+M: 啊？ 为什么？ = Oh? Why not?
+T: 因为 我 得 去 电台 上班。 = Because I have to work at the radio station.
+M: 不 能 换 一 天 吗？ = Can't you swap days?
+^T: 不好意思，这 次 真的 不行。 = I'm sorry, this time I really can't.
+M: 那 太 可惜 了！ 有 十一 个 菜 呢！ = What a pity! There'll be eleven courses!
+T: 下 次 吧！ 星期天 你 有 空 吗？ 我 请 你们 吃饭。 = Next time! Are you free on Sunday? I'll take you two out for dinner.
+M: 星期天？ 好 啊！ 我 给 你 带 喜糖！ = Sunday? OK! I'll bring you wedding sweets!
+T: 那 就 这么 说定 了！ = That's settled, then!
+? Why can't Alex go to the wedding? = Alex has to work / Alex is ill / Alex doesn't like karaoke
+? What does Alex suggest instead? = Dinner on Sunday / Karaoke on Friday / A boat trip
++ 谢谢 你 请 我！ = Thanks for inviting me! | Thanks first. Then the no hurts less.
++ 我 去 不了。 = I can't make it. | 去不了: something stops you. 不去 would mean you don't want to.
++ 不好意思。 = Sorry, how embarrassing. | Lighter than 对不起. For small things, and for saying no.
++ 太 可惜 了！ = What a pity! | For missing something good.
++ 下 次 吧！ = Next time, then! | 吧 softens it. Add a real day and people will believe you.
+! 因为…所以… | "Because … so …" come as a pair in Chinese: 因为我要上班，所以去不了. You may leave out one of them, and in conversation people often do.
+g {因为|所以|不过} 我 要 上班， 所以 去 不了。 = Because I have to work, I can't come. | The reason opens with 因为.
+g 我 很 想 去， {不过|因为|还是} 我 没 有 时间。 = I'd love to go, but I have no time. | 不过 is a soft "but".
+g 今天 我 太 累 了， 去 {不了|了 不|没 了}。 = I'm too tired today, I can't make it. | Can't manage it: verb plus 不了.
+s Turn down an invitation: sorry, you can't make it tomorrow. = 不好意思， 明天 我 去 不了 / 不好意思， 我 明天 去 不了 / 对不起， 明天 我 去 不了 / 对不起， 我 明天 去 不了
+s Suggest next time instead. = 下 次 吧 / 下 次 再 去 吧 / 下 次 一起 去 吧 / 我们 下 次 去 吧
+I: 艾力！ 星期五 我 有 演出，来 看 吧！ = Alex! I've got a show on Friday, come and watch!
+> (Thank her, but you can't make it on Friday) 谢谢 你 请 我！ 不过，星期五 我 去 不了。 = Thanks for inviting me! But I can't make it on Friday. ~ Thanks, a soft but, and the no. Perfect. / 不 去。 ~ "Not going." She looks at her shoes. / 谢谢！ 星期五 我 不 能 演出。 ~ She didn't ask you to perform.
+I: 啊……为什么？ = Oh… why?
+> (Because you have to go to Shanghai) 因为 我 得 去 上海。 = Because I have to go to Shanghai. ~ 得 (děi) is "have to". A real reason is a kind one. / 所以 我 得 去 上海。 ~ That's "so". The reason takes 因为. / 因为 上海 得 我。 ~ Turned round: 我得去上海.
+I: 太 可惜 了！ 是 新 戏 呢！ = What a pity! It's a new piece!
+> (Ask whether there's another show) 真 可惜！ 还 有 别的 演出 吗？ = Such a pity! Is there another show? ~ You've turned a no into a maybe. / 真 可惜！ 演出 是 什么？ ~ Now she wonders whether you listened. / 真 便宜！ 还 有 吗？ ~ 便宜 is cheap. A pity is 可惜.
+I: 下 个 星期三 还 有 一 场！ = There's another one next Wednesday!
+> (You'll definitely come next Wednesday) 太 好 了！ 下 个 星期三 我 一定 去！ = Great! Next Wednesday I'll definitely come! ~ 一定 is a promise. / 太 好 了！ 上 个 星期三 我 一定 去！ ~ 上个 is last Wednesday. / 太 好 了！ 下 个 星期三 我 去 不了！ ~ And again no. Poor Xiaoyu.
+I: 说定 了！ = It's a deal!
+t You are 小雨, 22, an opera student in Hangzhou. You enthusiastically invite the learner to three things this week (a show, karaoke, a six o'clock morning exercise in the park). Accept a no if there's a reason, and be easy to win over with another date. | Turn something down with a reason / Say what a pity it is / Suggest another day
+
+# a2-06 | 我年轻的时候 | Ask an older person about the past | grabadora
+can Understand and ask how life used to be
+scene The teahouse after closing. Rain. 陈阿姨 is wiping a pale green cup. There's a photo on the wall behind her: two girls on a stage, one with a painted moustache.
+T: 陈 阿姨，照片 上 的 人 是 您 吗？ = Auntie Chen, is that you in the photo?
+C: 是 啊，左边 那个。 那 时候 我 二十四 岁。 = Yes, on the left. I was twenty-four then.
+^T: 您 年轻 的 时候 也 唱 戏？ = You sang opera too when you were young?
+C: 天天 唱！ 那 时候 这儿 不 是 茶馆，是 戏台。 = Every day! Back then this wasn't a teahouse, it was a stage.
+T: 那 时候 运河 是 什么 样子 的？ = What was the canal like then?
+C: 船 多，桥 少，水 很 脏。 可是 晚上 有 很 多 星星。 = Lots of boats, few bridges, dirty water. But at night there were lots of stars.
+^T: 右边 的 人 是 谁？ = Who's the one on the right?
+C: 是 苏梅。 她 唱 得 比 我 好。 = That's Su Mei. She sang better than me.
+T: 她 现在 在 哪儿？ = Where is she now?
+C: 一九八六 年 她 去 深圳 了。 她 说，桂花 开 了 就 回来。 = In 1986 she went to Shenzhen. She said she'd be back when the osmanthus bloomed.
+T: 后来 呢？ = And then?
+C: 后来 桂花 开 了 很 多 次。 = Then the osmanthus bloomed, many times.
+C: 好 了，不 说 了。 雨 停 了，你 听。 = Right, enough of that. The rain's stopped, listen.
+? What was the teahouse before? = A stage / A school / A shop
+? Who's the woman on the right? = Su Mei, who left in 1986 / Auntie Chen's sister / A famous actress
++ 您 年轻 的 时候…… = When you were young… | …的时候 closes the "when" part. It comes first in the sentence.
++ 那 时候…… = Back then… | Opens the door to every story.
++ 是 什么 样子 的？ = What was it like? | For places, people and times.
++ 她 唱 得 比 我 好。 = She sang better than me. | Verb, 得, 比, and then how.
++ 一九八六 年。 = 1986. | Years are read digit by digit: one-nine-eight-six.
+! No past tense, no problem | 那时候我二十四岁: nothing in the verb says "was". 那时候, 以前 and 小时候 do all the work. Leave out 了 for how things used to be: 以前这儿是戏台. Save it for the single things that happened: 她去深圳了.
+g 我 小 的 {时候|时间|小时}， 住 在 海边。 = When I was little, I lived by the sea. | "When" is …的时候. 小时 is an hour.
+g {以前|以后|然后} 这儿 没 有 桥。 = There didn't use to be a bridge here. | 以前 is "before, in the old days".
+g 她 跑 得 {比|很|跟} 我 快。 = She runs faster than me. | A comparison: 比.
+s Ask an older person where they lived when they were young. = 您 年轻 的 时候 住 在 哪儿 / 您 年轻 的 时候 住 哪儿 / 年轻 的 时候， 您 住 在 哪儿 / 您 年轻 的 时候 住 在 哪里
+s Say there weren't any mobile phones back then. = 那 时候 没 有 手机 / 那 时候 还 没 有 手机 / 以前 没 有 手机
+R: 我 小 的 时候，这儿 没 有 路 灯。 = When I was little there were no street lamps here.
+> (Ask what it was like at night) 那 晚上 是 什么 样子 的？ = So what was it like at night? ~ He closes his eyes to look. / 那 晚上 是 几 点？ ~ He was telling you about the dark, not the hour. / 那 晚上 吃 什么？ ~ You're hungry. He was in 1955.
+R: 很 黑。 每 条 船 上 有 一 盏 小 灯。 = Very dark. Every boat had a little lamp.
+> (That must have been very beautiful) 一定 很 漂亮！ = That must have been beautiful! ~ 一定 also means "must have been". / 不 一定 漂亮。 ~ "Not necessarily beautiful." He opens his eyes. / 漂亮 了 吗？ ~ An odd question for 1955.
+R: 是 啊。 我 爸爸 也 有 一 条 船。 = Yes. My father had a boat too.
+> (Did you help him?) 您 那 时候 帮 他 工作 吗？ = Did you help him with the work back then? ~ 那时候 is all the past you need. / 您 明天 帮 他 吗？ ~ Tomorrow is a bit late. / 您 帮 他 工作 过 船 吗？ ~ Nearly. Leave out 过船.
+R: 帮！ 我 修 碗，他 开 船。 = I did! I mended bowls and he steered.
+> (Ask who taught him to mend bowls) 是 谁 教 您 的？ = Who taught you? ~ 是…的 for the detail behind a fact. He smiles for a long time. / 您 教 谁 了？ ~ Turned round: that's "who did you teach?" / 谁 是 您 教？ ~ Nearly: 是谁教您的.
+R: 我 爷爷。 他 的 手 比 我 的 稳。 = My grandfather. His hands were steadier than mine.
+t You are 罗大爷, 78, who has lived by the Grand Canal in Hangzhou all his life and mended porcelain. The learner asks about the past. Tell small, vivid things about boats, lamps, food and winters. Speak slowly, and ask what it was like where the learner grew up. | Ask what something was like / Ask one follow-up question / Say what it was like where you grew up
+
+# a2-07 | 有什么推荐的？ | Choose from a menu with the waiter | pez
+can Ask what's good, say what you can't eat, order for a table and ask for the bill
+scene A restaurant with a fish tank for a front wall. The menu is as thick as a novel and has no pictures. 林月 says she'll only help if you're in danger.
+X(服务员): 两 位 想 吃 点儿 什么？ = What would you two like to eat?
+T: 你们 有 什么 推荐 的？ = What do you recommend?
+X(服务员): 西湖 醋鱼 和 东坡肉 是 我们 的 招牌菜。 = West Lake vinegar fish and Dongpo pork are our specialities.
+^T: 东坡肉 是 用 什么 做 的？ = What's Dongpo pork made of?
+X(服务员): 是 用 五花肉、酱油 和 黄酒 做 的。 = Pork belly, soy sauce and yellow wine.
+T: 听 起来 很 好吃。 来 一 份！ = Sounds delicious. One, please!
+V: 我 不 吃 猪肉，来 一 条 鱼 吧。 = I don't eat pork, let's have a fish.
+X(服务员): 有 什么 忌口 吗？ = Is there anything you can't eat?
+^T: 我 对 花生 过敏，请 别 放 花生。 = I'm allergic to peanuts, please don't put any in.
+X(服务员): 好的。 主食 要 米饭 还是 面条？ = OK. Rice or noodles with that?
+T: 两 碗 米饭。 再 来 一 壶 龙井茶。 = Two bowls of rice. And a pot of Longjing tea.
+X(服务员): 好的，请 稍 等。 = Certainly, just a moment, please.
+V: 你 不 需要 我 帮忙 了！ = You don't need my help any more!
+? What can't Alex eat? = Peanuts / Pork / Fish
+? What does Alex order to drink? = A pot of Longjing tea / Yellow wine / Soya milk
++ 有 什么 推荐 的？ = What do you recommend? | Waiters light up at this one.
++ 来 一 份…… = I'll have one… | "Come one portion." The most natural way to order.
++ 我 对 花生 过敏。 = I'm allergic to peanuts. | 对 introduces the thing you react to.
++ 请 别 放 香菜。 = Please don't put in any coriander. | 放 is to put in. Learn this one with your own least favourite.
++ 买单！ = The bill, please! | Said across the room. In a smart place: 请结一下账.
+! What it's made of | 是用…做的 is "is made with": 这个汤是用什么做的？ You'll need it if there's something you can't eat, and it's a compliment if there isn't.
+g 我 {对|给|跟} 牛奶 过敏。 = I'm allergic to milk. | You react to something: 对…过敏.
+g 这个 菜 是 {用|做|从 用} 什么 做 的？ = What's this dish made of? | 用 is "using".
+g 再 {来|去|走} 一 碗 米饭！ = Another bowl of rice! | In a restaurant food "comes": 来.
+s Ask the waiter what they recommend. = 有 什么 推荐 的 / 你们 有 什么 推荐 的 / 有 什么 推荐 的 吗 / 您 推荐 什么 / 你们 有 什么 推荐
+s Ask for no chilli. = 请 别 放 辣椒 / 别 放 辣椒 / 请 不要 放 辣椒 / 不要 放 辣椒， 谢谢 / 不要 辣
+X(服务员): 您好，想 吃 点儿 什么？ = Hello, what would you like?
+> (Ask what they recommend) 你们 有 什么 推荐 的？ = What do you recommend? ~ She leans in. This is going to be good. / 你们 有 什么？ ~ "What do you have?" She points at two hundred pages. / 你们 推荐 我 吗？ ~ "Do you recommend me?" She's only just met you.
+X(服务员): 今天 的 鱼 很 新鲜。 = The fish is very fresh today.
+> (Sounds good, one please) 听 起来 不错，来 一 条！ = Sounds good, one please! ~ Fish are counted with 条, like rivers. / 看 起来 不错，是 一 条。 ~ You haven't seen it yet, and you order with 来. / 听 起来 不错，走 一 条！ ~ That sends the fish for a walk.
+X(服务员): 有 什么 忌口 吗？ = Anything you can't eat?
+> (Allergic to peanuts, and no coriander please) 我 对 花生 过敏，请 别 放 香菜。 = I'm allergic to peanuts, and please, no coriander. ~ She writes it down twice. / 花生 对 我 过敏。 ~ Now the peanuts are allergic to you. / 我 过敏 花生，没 放 香菜。 ~ 对花生过敏, and a request takes 别.
+X(服务员): 喝 什么？ = And to drink?
+> (A pot of green tea) 来 一 壶 绿茶。 = A pot of green tea. ~ 壶 is the pot. / 来 一 条 绿茶。 ~ A strip of tea? Pots are 壶, cups 杯. / 绿茶 喝 我。 ~ The tea is drinking you.
+X(服务员): 好的，马上 来！ = Right away!
+t You are a quick, proud waitress in a Hangzhou restaurant with a fish tank. Recommend local dishes (西湖醋鱼, 东坡肉, 龙井虾仁), explain what they're made of when asked, check for allergies, and offer rice and tea. | Ask for a recommendation / Say what you can't eat / Order food and a drink, then ask for the bill
+
+# a2-08 | 喂？ | Survive a phone call | telefono
+can Say who's calling, ask for someone, leave a message and check that you understood
+scene You have to ring the radio station about the job. No faces, no hands, no pointing. You've written the first sentence on your arm.
+X(前台): 喂，您好，运河 电台。 = Hello, Canal Radio.
+T: 喂，您好。 请问，方 老师 在 吗？ = Hello. Is Ms Fang there, please?
+X(前台): 您 是 哪 位？ = Who's calling, please?
+^T: 我 是 艾力，是 来 找 工作 的。 = I'm Alex, I'm calling about the job.
+X(前台): 不好意思，方 老师 正在 开会。 = I'm sorry, Ms Fang's in a meeting.
+T: 那 我 什么 时候 再 打 比较 好？ = When would be a good time to ring again?
+X(前台): 您 下午 三 点 以后 打 吧。 要 留言 吗？ = Ring after three. Would you like to leave a message?
+^T: 好，请 她 给 我 回 个 电话。 = Yes, please ask her to call me back.
+X(前台): 您 的 号码 是 多少？ = What's your number?
+T: 幺 三 五，八 零 零 幺，二 六 六 九。 = 135 8001 2669.
+X(前台): 二 六 六 九，对 吗？ = 2669, is that right?
+T: 对。 麻烦 您 了！ = Yes. Thank you for your trouble!
+X(前台): 不 客气，再见。 = You're welcome, goodbye.
+? Why can't Ms Fang come to the phone? = She's in a meeting / She's on holiday / She's having lunch
+? What does Alex ask for? = That Ms Fang calls back / The address / An appointment at three
++ 喂？ = Hello? | Only on the phone. Wéi, rising.
++ 请问，…在 吗？ = Is … there, please? | 在 alone is "to be in".
++ 您 是 哪 位？ = Who's calling, please? | 位 is the polite counting word for people.
++ 她 正在 开会。 = She's in a meeting right now. | 正在 plus a verb: in the middle of it.
++ 麻烦 您 了！ = Thank you for your trouble! | For when someone has taken pains.
+! 幺 for one | In phone numbers, room numbers and bus lines, 一 is read yāo, because yī sounds too much like qī (seven) on a bad line. In prices and dates it stays yī.
+g 她 {正在|已经|刚才 在 了} 开会， 请 您 等 一下。 = She's in a meeting, please wait a moment. | In the middle of something: 正在.
+g 请 她 {给|对|从} 我 回 个 电话。 = Please ask her to call me back. | You phone "to" someone: 给.
+g 您 是 哪 {位|个 位|件}？ = Who's calling, please? | The polite word for people is 位.
+s On the phone, ask politely whether Ms Wang is there. = 喂， 您好， 请问 王 老师 在 吗 / 您好， 请问 王 老师 在 吗 / 请问， 王 老师 在 吗 / 喂， 您好， 请问 王 女士 在 吗 / 请问 王 女士 在 吗
+s Say you'll ring again tomorrow. = 我 明天 再 打 / 我 明天 再 打 电话 / 那 我 明天 再 打 / 我 明天 再 打 过来
+X(前台): 喂，您好。 = Hello.
+> (Hello. Is Ms Fang there, please?) 喂，您好。 请问，方 老师 在 吗？ = Hello. Is Ms Fang there, please? ~ Textbook perfect, in the good sense. / 你 是 方 老师？ ~ A bit sudden. Start with 请问. / 喂，方 老师 是 吗？ ~ Is she there: 在吗.
+X(前台): 您 是 哪 位？ = Who's calling?
+> (It's Alex) 我 是 艾力。 = It's Alex. ~ On the phone, too, you're 我是. / 这 是 艾力 电话。 ~ English phone habits. Just 我是艾力. / 我 在 艾力。 ~ 在 is where you are, not who.
+X(前台): 她 正在 开会。 您 要 留言 吗？ = She's in a meeting. Would you like to leave a message?
+> (Please ask her to call you back) 请 她 给 我 回 个 电话。 = Please ask her to call me back. ~ 请 also means "ask somebody to". / 请 她 回家 电话 我。 ~ 回家 sends her home. 给我回个电话. / 请 我 给 她 电话。 ~ Turned round. That makes you do the phoning.
+X(前台): 好的，您 的 号码？ = Certainly, and your number?
+> (Say that she has your number, and thank her for her trouble) 她 有 我 的 号码。 麻烦 您 了！ = She's got my number. Thank you for your trouble! ~ Smooth as a native. / 她 是 我 的 号码。 ~ She isn't a number. 她有. / 麻烦 我 了！ ~ The trouble is all hers: 麻烦您了.
+X(前台): 不 客气，再见！ = You're welcome, goodbye!
+t You are the receptionist at a small radio station in Hangzhou, on the phone. Ms Fang (方老师) isn't available. Ask who's calling and why, offer a time to call back, take a message, and repeat numbers to check them. | Ask for Ms Fang / Say who you are and why you're calling / Leave a message
+
+# a2-09 | 网又断了 | Complain and get it fixed | foco
+can Explain a problem that keeps coming back, and stay friendly until it's solved
+scene Four hours of frogs, ninety-eight per cent uploaded, and then the little circle again. You ring the internet company for the third time this week. They have very nice music.
+X(客服): 您好，请问 有 什么 可以 帮 您？ = Hello, how can I help you?
+T: 我 家 的 网 又 断 了。 = My internet's down again.
+X(客服): 什么 时候 断 的？ = When did it go down?
+^T: 十 分钟 以前。 这 个 星期 已经 第三 次 了。 = Ten minutes ago. It's the third time this week already.
+X(客服): 您 重启 路由器 了 吗？ = Have you restarted the router?
+T: 重启 过 两 次，还是 不行。 = I've restarted it twice, it still doesn't work.
+X(客服): 灯 是 什么 颜色 的？ = What colour's the light?
+T: 红色 的，一直 在 闪。 = Red, and it keeps flashing.
+X(客服): 我们 明天 派 人 去 看看。 = We'll send someone tomorrow to have a look.
+^T: 明天 几 点？ 上 次 我 等 了 一 天，没 人 来。 = Tomorrow at what time? Last time I waited all day and nobody came.
+X(客服): 非常 抱歉！ 明天 上午 九 点，可以 吗？ = I'm very sorry! Tomorrow at nine, would that be all right?
+T: 可以。 请 他 来 以前 打 个 电话。 = Yes. Please ask him to ring before he comes.
+X(客服): 好的，已经 记 下来 了。 = Certainly, I've noted it down.
+? How often has the internet gone down this week? = Three times / Twice / Every day
+? What happened last time? = Nobody came / They came at nine / They changed the router
++ 网 又 断 了。 = The internet's down again. | 又 is "again" for what has already happened. For the future it's 再.
++ 已经 第三 次 了。 = That's the third time already. | 第 in front makes a number a rank: third.
++ 还是 不行。 = It still doesn't work. | 不行 is "no go". For machines and for ideas.
++ 我 等 了 一 天。 = I waited all day. | How long goes after the verb, not before it.
++ 非常 抱歉。 = We're very sorry. | What a company says. A friend says 不好意思.
+! 又 or 再 | Both are "again". 又 looks back: 网又断了 "it's gone down again". 再 looks ahead: 明天再打 "ring again tomorrow". Mixing them up is the most common slip there is, so listen for them.
+g 昨天 下雨， 今天 {又|再|还是} 下雨 了。 = It rained yesterday and it's rained again today. | It has already happened: 又.
+g 请 您 明天 {再|又|才} 来。 = Please come again tomorrow. | Still ahead: 再.
+g 我 等 了 {两 个 小时|两 点|第二 小时}。 = I waited for two hours. | A length of time is 两个小时. 两点 is two o'clock.
+s Say the washing machine is broken again. = 洗衣机 又 坏 了 / 洗衣机 又 坏 了， 怎么 办 / 我 的 洗衣机 又 坏 了
+s Say you've been waiting for an hour already. = 我 已经 等 了 一 个 小时 了 / 我 等 了 一 个 小时 了 / 我 已经 等 了 一 个 小时
+X(客服): 您好，有 什么 可以 帮 您？ = Hello, how can I help?
+> (Your internet's down again) 我 家 的 网 又 断 了。 = My internet's down again. ~ That 又 carries the whole week. / 我 家 的 网 再 断 了。 ~ It's already happened: 又. / 我 家 断 了。 ~ "My home has snapped." They'd send the fire brigade.
+X(客服): 您 重启 路由器 了 吗？ = Have you restarted the router?
+> (Yes, twice, and it still doesn't work) 重启 过 两 次，还是 不行。 = Twice, and it still doesn't work. ~ You've saved ten minutes of questions. / 重启 两 次 过，不 是。 ~ 过 goes right after the verb, and "doesn't work" is 不行. / 没 重启，还是 好。 ~ You've just said you didn't, and it's fine.
+X(客服): 我们 会 派 人 去 的。 = We'll send someone.
+> (Ask what time tomorrow. Last time nobody came) 明天 几 点？ 上 次 没 人 来。 = Tomorrow at what time? Last time nobody came. ~ Friendly, and with evidence. / 明天 几 点？ 下 次 没 人 来。 ~ 下次 is next time. Don't give them ideas. / 什么 人？ 上 次 有 人 来。 ~ You've told them that someone did come.
+X(客服): 非常 抱歉！ 上午 十 点，可以 吗？ = We're very sorry! Ten in the morning, all right?
+> (Yes. Please ask him to ring before he comes) 可以。 请 他 来 以前 打 个 电话。 = Yes. Please ask him to ring before he comes. ~ 以前 after the action: "before coming". / 可以。 请 他 以前 来 打 电话。 ~ The order is 来以前. / 可以。 请 他 来 以后 打 个 电话。 ~ 以后: he'd ring once he's already at the door.
+X(客服): 好的，祝 您 愉快！ = Certainly, have a nice day!
+t You work on the phone for an internet company in Hangzhou. You're polite and follow a script. Ask about the problem, the router and the light, offer a vague date, and only name a time when the learner insists. | Explain the problem and how often it has happened / Say what you've already tried / Get a definite time
+
+# a2-11 | 可以试试吗？ | Buy clothes that fit | camisa
+can Ask to try something on, say what's wrong with it, and choose
+scene 小雨 says you can't start at a radio station in a raincoat. She's taken you to a shop near the silk market. You say nobody sees you on the radio. She says you'll see you.
+X(店员): 欢迎 光临！ 想 买 什么？ = Welcome! What are you looking for?
+T: 我 想 买 一 件 衬衫，上班 穿 的。 = I'd like a shirt, for work.
+X(店员): 这 件 怎么样？ 今年 很 流行。 = How about this one? It's very fashionable this year.
+^T: 太 花 了！ 有 没有 蓝色 的？ = It's too loud! Do you have it in blue?
+X(店员): 有。 您 穿 多大 号 的？ = We do. What size do you take?
+T: 我 不 知道，可以 试试 吗？ = I don't know, can I try it on?
+X(店员): 当然，试衣间 在 那边。 = Of course, the fitting room's over there.
+I: 出来 让 我 看看！ 嗯……袖子 太 长 了。 = Come out, let me see! Hm… the sleeves are too long.
+^T: 有 小 一 号 的 吗？ = Do you have it one size smaller?
+X(店员): 有，给 您。 = We do, here you are.
+I: 这 件 好！ 又 舒服 又 好看！ = This one's good! Comfortable and good-looking!
+T: 可是 有 点儿 贵…… = But it's a bit dear…
+I: 不 贵！ 比 你 的 麦克风 便宜 多 了！ = It isn't! It's much cheaper than your microphone!
+? What's wrong with the first blue shirt? = The sleeves are too long / It's too loud / It's too dear
+? What does Xiaoyu compare the price with? = Alex's microphone / Her costume / A silk scarf
++ 可以 试试 吗？ = Can I try it on? | 试 twice, for a quick try.
++ 有 没有 蓝色 的？ = Do you have it in blue? | Colour plus 的 stands for the whole shirt.
++ 小 一 号 的。 = One size smaller. | 大一号的 is one size larger.
++ 有 点儿 贵。 = It's a bit dear. | 有点儿 before a complaint. Said slowly, it sometimes helps.
++ 又 舒服 又 好看。 = Both comfortable and good-looking. | 又…又… stacks two good things, or two bad ones.
+! 穿 and 戴 | Clothes and shoes you 穿. Hats, glasses, watches and scarves you 戴. Counting words: shirts and coats 一件, trousers 一条, shoes 一双 "a pair".
+g 我 想 买 一 {件|条|双} 衬衫。 = I'd like to buy a shirt. | Shirts are counted with 件, trousers with 条, shoes with 双.
+g 这 双 鞋 又 便宜 {又|也|再} 好看。 = These shoes are cheap and good-looking. | 又 comes twice.
+g 他 {戴|穿|拿 穿} 着 一 顶 帽子。 = He's wearing a hat. | Hats are 戴.
+s Ask whether you can try on this pair of trousers. = 这 条 裤子 可以 试试 吗 / 我 可以 试试 这 条 裤子 吗 / 可以 试试 这 条 裤子 吗 / 这 条 裤子 我 可以 试试 吗
+s Ask if they have a bigger one. = 有 大 一点儿 的 吗 / 有 没有 大 一点儿 的 / 有 大 一 号 的 吗 / 有 没有 大 一 号 的
+X(店员): 欢迎 光临！ 想 买 什么？ = Welcome! What are you looking for?
+> (You'd like to buy a coat) 我 想 买 一 件 外套。 = I'd like to buy a coat. ~ 件 for the top half. / 我 想 买 一 双 外套。 ~ 双 is a pair. You have only one back. / 我 想 卖 一 件 外套。 ~ Careful: 卖 (mài, falling) is "sell". 买 dips.
+X(店员): 这 件 红色 的 怎么样？ = How about this red one?
+> (A bit loud. Do they have black?) 有 点儿 花。 有 没有 黑色 的？ = It's a bit loud. Do you have it in black? ~ A soft no, and the next question. / 有 点儿 花 了 吗？ 黑色。 ~ Tell her, don't ask her: 有点儿花. / 一点儿 花。 有 黑色？ ~ Before a complaint it's 有点儿.
+X(店员): 有，给 您。 试衣间 在 那边。 = We do, here you are. The fitting room's over there.
+> (You've tried it: too big. One size smaller?) 太 大 了，有 小 一 号 的 吗？ = Too big. Do you have one size smaller? ~ She has it in her hand already. / 太 大 了，有 一 号 小 吗？ ~ 小一号的: small first. / 太 小 了，有 小 一 号 的 吗？ ~ If it's too small, smaller won't help.
+X(店员): 这 件 呢？ = How about this one?
+> (Just right. How much?) 正 好！ 多少 钱？ = Just right! How much is it? ~ 正好: neither big nor small. / 好 正！ 多少 钱？ ~ Turned round: 正好. / 正在！ 多少 钱？ ~ 正在 is "in the middle of doing".
+X(店员): 三百 八，今天 打 八 折。 = Three hundred and eighty, with twenty per cent off today.
+t You are a persuasive shop assistant near the silk market in Hangzhou. Everything suits everyone, according to you. Ask what the learner needs, size and colour, bring alternatives and praise a little too much. | Say what you're looking for / Say what's wrong with one thing / Decide and ask the price
+
+# a2-12 | 她长什么样？ | Describe a person so others can spot them | sombrero
+can Say what someone looks like, what they're wearing and what they're like
+scene Ms Fang from the radio is arriving at the boat landing. You're stuck in the recording booth, so 小马 will meet her. He has never seen her. He's written "important lady" on a piece of cardboard.
+M: 她 长 什么 样？ = What does she look like?
+T: 她 五十 岁 左右，个子 不 高。 = She's around fifty, not tall.
+M: 头发 呢？ = And her hair?
+^T: 长 头发，黑色 的，戴 一 副 圆 眼镜。 = Long hair, black, and she wears round glasses.
+M: 她 今天 穿 什么 衣服？ = What's she wearing today?
+T: 她 说 穿 一 件 绿 大衣，背着 一 个 大 包。 = She said a green coat, and she's carrying a big bag on her back.
+M: 她 人 怎么样？ 凶 不 凶？ = What's she like? Is she fierce?
+^T: 看 起来 很 严肃，其实 很 幽默。 = She looks serious, but actually she's very funny.
+M: 等等！ 有 一 个 穿 绿 大衣 的……是 个 男 的。 = Wait! There's someone in a green coat… it's a man.
+T: 不 是 他！ = That's not her!
+M: 又 来 了 一 个！ 圆 眼镜，大 包，正在 笑。 = Here comes another! Round glasses, big bag, laughing.
+T: 她 在 笑 什么？ = What's she laughing at?
+M: 她 在 看 我 的 牌子。 = She's looking at my sign.
+? How does Ms Fang look? = Long black hair and round glasses / Short grey hair / Tall, with a red hat
+? What's she like? = Serious at first, but funny / Strict and cold / Shy
++ 她 长 什么 样？ = What does she look like? | 长 (zhǎng) is "to grow": how has she grown?
++ 五十 岁 左右。 = Around fifty. | 左右, "left-right", after a number is "about".
++ 看 起来 很 严肃。 = She looks serious. | 看起来 for how it seems, 听起来 for how it sounds.
++ 其实…… = Actually… | Turns the picture round.
++ 她 人 很 好。 = She's a nice person. | 人 for character, not for looks.
+! 穿绿大衣的人 | Chinese puts the whole description in front and links it with 的: 穿绿大衣的人 "the person who's wearing a green coat", 戴眼镜的那个 "the one with glasses". Whatever comes after "who" in English comes first here.
+g {戴 眼镜 的|戴 眼镜|的 戴 眼镜} 那个 人 是 谁？ = Who's that person with glasses? | The description comes first, then 的.
+g 她 看 {起来|出来|下来} 很 年轻。 = She looks young. | How it seems: 看起来.
+g 他 三十 岁 {左右|上下 左|前后 的}。 = He's about thirty. | Round about: 左右, after the number.
+s Say he's very tall and has short hair. = 他 很 高， 头发 很 短 / 他 个子 很 高， 头发 很 短 / 他 很 高， 短 头发 / 他 个子 很 高， 短 头发
+s Say she looks very serious. = 她 看 起来 很 严肃 / 她 看上去 很 严肃
+V: 你 妹妹 明天 到？ 她 长 什么 样？ = Your sister arrives tomorrow? What does she look like?
+> (Not tall, curly brown hair) 她 个子 不 高，棕色 的 卷发。 = She isn't tall, she's got curly brown hair. ~ Two strokes, and there's a person. / 她 不 长，棕色 头发。 ~ People are 高 or 矮, not 长. / 她 是 个子，棕色 卷发。 ~ "She is a height." 个子不高.
+V: 戴 眼镜 吗？ = Does she wear glasses?
+> (Yes, big round ones) 戴，又 大 又 圆 的。 = Yes, big round ones. ~ 又…又… like a native. / 穿，大 圆。 ~ Glasses are 戴. / 戴，又 大 和 圆。 ~ 又 needs its twin: 又大又圆.
+V: 她 人 怎么样？ = What's she like?
+> (She looks shy, but actually she talks a lot) 看 起来 很 害羞，其实 话 很 多。 = She looks shy, but actually she talks a lot. ~ 话很多, "many words". Everyone knows one. / 看 起来 很 害羞，所以 话 很 多。 ~ 所以 is "so". You want the twist: 其实. / 看见 很 害羞，话 其实。 ~ How it seems is 看起来, and 其实 opens the second half.
+V: 哈哈，我 怎么 找到 她？ = Haha, how will I find her?
+> (She's the one with the yellow suitcase) 拿 黄 箱子 的 那个 就 是 她。 = The one with the yellow suitcase, that's her. ~ Description, 的, 那个. The Chinese spotlight. / 她 是 那个 的 拿 黄 箱子。 ~ The description goes first: 拿黄箱子的那个. / 黄 箱子 是 她。 ~ "The yellow suitcase is her."
+V: 好，我 一定 能 找到！ = OK, I'm sure I'll find her!
+t You are 小马, 33, in Hangzhou. You have to meet a guest of the learner's at the boat landing and you've never seen them. Ask about height, hair, clothes and character, and make a comic guess or two. | Say what the person looks like / Say what they're wearing / Say what they're like
+
+# a2-10 | 我们去哪儿玩儿？ | Plan a trip together | maleta
+can Compare options, agree on a plan and share out the jobs
+scene The kitchen table, a map, one pen and four opinions. There's a long weekend coming, and 林月 can borrow a boat.
+V: 三 天 假！ 我们 去 哪儿 玩儿？ = Three days off! Where shall we go?
+I: 去 海边 吧！ = Let's go to the seaside!
+M: 山里 比 海边 凉快。 = It's cooler in the mountains than at the seaside.
+^T: 去 乌镇 怎么样？ 可以 坐 船 去。 = How about Wuzhen? We could go by boat.
+V: 坐 船 要 多 长 时间？ = How long does it take by boat?
+T: 大概 五 个 小时。 路上 可以 录 水 声。 = About five hours. I can record the water on the way.
+I: 要是 下雨 怎么 办？ = What if it rains?
+^T: 要是 下雨，就 更 好 了！ = If it rains, so much the better!
+V: 只有 你 这么 想。 那 谁 带 什么？ = Only you think like that. So who's bringing what?
+M: 我 负责 吃 的！ = I'm in charge of food!
+I: 我 带 音箱。 = I'll bring a speaker.
+V: 我 开 船。 艾力，你 订 房间，好 吗？ = I'll steer. Alex, you book the rooms, OK?
+T: 好，包 在 我 身上！ = OK, leave it to me!
+? How do they want to travel? = By boat / By train / By car
+? What's Alex's job? = Booking the rooms / Bringing the food / Steering the boat
++ 我们 去 哪儿 玩儿？ = Where shall we go? | 玩儿 is for everything that isn't work: "to play".
++ 要 多 长 时间？ = How long does it take? | 要 here is "to need".
++ 要是 下雨，就…… = If it rains, then… | 要是 opens the "if", 就 opens the "then".
++ 山里 比 海边 凉快。 = It's cooler in the mountains than at the seaside. | To say much cooler, add 多了 at the end.
++ 包 在 我 身上！ = Leave it to me! | "Wrapped on my body". A cheerful promise.
+! If, then | 要是…就… or 如果…就…: 要是你来，我就高兴. 就 stands right before the verb, after the person. You can drop the "if" word, but the 就 likes to stay.
+g 要是 你 有 时间， 我们 {就|才|都 就} 一起 去。 = If you have time, we'll go together. | The "then" word is 就, before the verb.
+g 坐 火车 要 多 {长|大|远} 时间？ = How long does it take by train? | Length of time: 多长时间.
+g 火车 {比|跟|很} 船 快 多 了。 = The train's much faster than the boat. | 比, and 多了 for "much".
+s Suggest going to Shanghai together. = 我们 一起 去 上海 吧 / 一起 去 上海， 怎么样 / 我们 一起 去 上海 怎么样 / 我们 去 上海 吧
+s Ask what to do if it rains. = 要是 下雨 怎么 办 / 如果 下雨 怎么 办 / 下雨 怎么 办 / 要是 下雨 了 怎么 办
+V: 星期六 我们 去 哪儿？ = Where shall we go on Saturday?
+> (Suggest the mountains, it's cooler) 去 山里 吧，那儿 比较 凉快。 = Let's go to the mountains, it's cooler there. ~ Idea plus reason. She's looking at the map. / 去 山里 吗，很 比 凉快。 ~ 比 needs two things. Alone, use 比较. / 山里 去 了，凉快。 ~ That says you've already been.
+V: 怎么 去？ = How do we get there?
+> (By bus, it takes two hours) 坐 公交车，要 两 个 小时。 = By bus, it takes two hours. ~ 坐 for anything you sit in. / 开 公交车，要 两 点。 ~ You'd be driving the bus until two o'clock. / 走 公交车，两 个 小时。 ~ 走 is on foot.
+V: 要是 下雨 呢？ = And if it rains?
+> (If it rains, we'll go to the cinema) 要是 下雨，我们 就 去 看 电影。 = If it rains, we'll go to the cinema. ~ 要是, 我们, 就. In that order. / 要是 下雨，就 我们 看 电影。 ~ The person first, then 就. / 因为 下雨，我们 看 电影。 ~ 因为 says it's raining already.
+V: 行！ 谁 带 吃 的？ = Fine! Who's bringing the food?
+> (Leave it to you!) 包 在 我 身上！ = Leave it to me! ~ She's never been offered food so confidently. / 包子 在 我 身上！ ~ "The dumplings are on my body." Almost as good. / 包 在 你 身上！ ~ That leaves it to her.
+V: 太 好 了，出发！ = Great, off we go!
+t You are 林月, 29, planning a free Saturday with the learner in Hangzhou. You prefer the water, you're practical, and you ask about time, money and rain. Disagree once, then find a compromise. | Suggest a place and say why / Say how to get there and how long it takes / Agree who brings what
+
+# a2-cp | 船坏了 | Things go wrong on the way | puente
+can Explain what's gone wrong / Ask strangers for help / Tell the story of a day
+scene Friday, twenty past eight in the evening, halfway to Wuzhen. The engine said something rude and stopped. 小雨 has a speaker and no signal, 小马 has eleven boxes of food, and there's a light in one farmhouse on the bank.
+V: 不 行，发动机 坏 了。 = No good, the engine's broken.
+I: 手机 没 信号！ = My phone's got no signal!
+T: 别 着急。 那边 有 灯，我 去 问问。 = Don't worry. There's a light over there, I'll go and ask.
+M: 你 一 个 人 去？ 带 一 盒 包子 吧！ = Going alone? Take a box of dumplings!
+T: 您好！ 不好意思，这么 晚 打扰 您。 = Hello! I'm sorry to disturb you so late.
+X(农民): 怎么 了？ 你 是 谁？ = What's the matter? Who are you?
+T: 我们 的 船 坏 了，手机 也 没 信号。 = Our boat's broken down, and our phones have no signal.
+X(农民): 从 哪儿 来 的？ = Where have you come from?
+T: 从 杭州 来 的，要 去 乌镇。 = From Hangzhou, we're on our way to Wuzhen.
+X(农民): 坐 船 去 乌镇？ 坐 火车 只 要 半 个 小时！ = By boat to Wuzhen? It's only half an hour by train!
+T: 我 知道…… 您 会 修 船 吗？ = I know… Can you repair boats?
+X(农民): 我 不 会，我 弟弟 会。 不过 他 明天 早上 才 回来。 = I can't, my brother can. But he won't be back until tomorrow morning.
+T: 那 我们 可以 在 这儿 住 一 晚 吗？ = Could we stay here for a night, then?
+X(农民): 可以！ 那 盒子 里 是 什么？ 好 香！ = You can! What's in that box? It smells wonderful!
+? What's wrong with the boat? = The engine has broken down / It has hit a bridge / It has run out of fuel
+? Who can repair it? = The farmer's younger brother / The farmer / Lin Yue
+? When can it be repaired? = Tomorrow morning / In half an hour / On Sunday
+X(农民): 谁 啊？ 这么 晚！ = Who's there? At this hour!
+> (Apologise for disturbing her and say what's happened) 不好意思， 打扰 您 了。 我们 的 船 坏 了。 = Sorry to disturb you. Our boat's broken down. ~ Sorry first, problem second. The door opens wider. / 您好， 我们 坏 了。 ~ "We are broken." You look it. / 对不起， 打 您 了。 我们 的 船 坏 了。 ~ 打 alone is "hit"! Disturbing is 打扰.
+X(农民): 你们 几 个 人？ 从 哪儿 来 的？ = How many of you are there? Where have you come from?
+> (Four of you, from Hangzhou) 四 个 人， 从 杭州 来 的。 = Four of us, from Hangzhou. ~ The 的 is there, because the coming is over. / 四 点， 去 杭州。 ~ That's four o'clock, going to Hangzhou. / 四 个 人， 杭州 从 来。 ~ 从 stands before the place.
+X(农民): 吃饭 了 吗？ = Have you eaten?
+> (Yes, you've brought dumplings. Offer her some) 吃 了。 我们 带 了 包子， 您 尝尝！ = We have. We brought dumplings, try some! ~ 尝尝, "have a little taste". You've just bought four beds. / 没 吃 了。 包子 您 吃！ ~ 没 and 了 don't share a sentence like that. / 吃 了。 我们 是 包子， 您 尝尝！ ~ You're offering yourselves.
+X(农民): 哎呀， 真 好吃！ 你们 今天 晚上 住 这儿 吧！ = My goodness, these are good! Stay here tonight!
+> (Thank her, that's so kind of her) 太 谢谢 您 了！ 您 人 真 好！ = Thank you so much! You're so kind! ~ 人真好 is about who she is, not what she did. / 太 谢谢 您 了！ 您 真 人！ ~ "You are a real human." Also true. / 不用 谢！ ~ That's what she should say.
+X(农民): 哪里 哪里。 你 的 中文 怎么 这么 好？ = Not at all. How come your Chinese is so good?
+> (You've been studying for half a year, and your neighbours teach you every day) 我 学 了 半 年 了， 邻居 天天 教 我。 = I've been studying for half a year, my neighbours teach me every day. ~ 了 twice: half a year so far, and still going. / 我 学 半 年 以后， 邻居 教 我。 ~ 以后 puts it in the future. / 我 半 年 学 邻居。 ~ You've studied the neighbours for half a year. That too.
+X(农民): 那 我 也 教 你 一 句：远亲 不如 近邻！ = Then I'll teach you something too: a near neighbour is better than a distant cousin!
+t You are a farmer in a house by the canal between Hangzhou and Wuzhen, late in the evening. A stranger knocks. Be suspicious for a moment, then warm. Ask what happened, how many they are, where they're from, whether they've eaten, and offer beds. | Explain what went wrong / Answer her questions / Tell her about your day and thank her

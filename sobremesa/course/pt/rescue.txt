@@ -1,0 +1,29 @@
+% catch | You didn’t catch it | Ask again without stopping the conversation
+Desculpe? = Sorry? | The shortest polite way to ask for a repeat. “O quê?” is fine with friends and blunt with everyone else. | Someone says something and you miss all of it. Give the shortest polite answer.
+Pode repetir, por favor? = Could you say that again, please? | With a friend: Podes repetir? | You need the whole thing again, and you’re speaking to a stranger.
+Mais devagar, por favor. = More slowly, please. | The Portuguese swallow half their vowels, so everybody asks this. It keeps them from switching to English. | You know the words. They just go by too fast.
+Como assim, amanhã? = What do you mean, tomorrow? | Swap in the bit that surprised you: Como assim, fechado? | Someone says “amanhã” and that can’t be right.
+
+% word | You don’t know the word | Keep talking anyway
+Como se diz “scarf” em português? = How do you say “scarf” in Portuguese? | The word in the middle can be in any language. | You want the Portuguese for “scarf”, so you simply ask.
+É uma coisa para… = It’s a thing for… | Then say what it does: …para abrir garrafas. | You’ve forgotten the word, but you know what the thing is for. How do you begin?
+É como uma chávena, mas maior. = It’s like a cup, but bigger. | Start from something close and say what’s different. | You can’t find the word for a mug. Compare it with a cup.
+Tenho a palavra debaixo da língua. = It’s on the tip of my tongue. | In Portugal the word hides under the tongue. Usually somebody helps. | You knew the word this morning. Now it’s nearly there, but not quite.
+
+% check | Check you’ve understood | Say it back before you act on it
+Então é à esquerda, não é? = So it’s on the left, isn’t it? | “Não é?” at the end turns anything into a question. Said fast, it’s “né?”. | Someone gave you directions. Say back what you heard: on the left.
+Se bem percebi, encontramo-nos às oito. = If I’ve understood correctly, we’re meeting at eight. | The first three words work in front of anything. | You think the plan is eight o’clock. Say so and let them correct you.
+O que quer dizer isso? = What does that mean? | Point at a sign or repeat the word first. | There’s a word on the menu you’ve never seen.
+Pode escrever-me isso? = Could you write it down for me? | Best thing for addresses, names and prices. | The street name is long and you’ll never remember it.
+
+% time | You need a moment | Stay in the conversation while you think
+Espere, estou a pensar. = Hold on, I’m thinking. | With a friend: Espera, estou a pensar. | Someone polite asks a hard question. Ask them to wait, you’re thinking.
+Como é que hei de dizer… = How shall I put it… | Said slowly, with the voice hanging. | You know what you mean and not yet how to say it. Fill the gap.
+Boa pergunta. = Good question. | Two words, two seconds gained. | You have no idea, but you’d like to look thoughtful.
+Bem, depende. = Well, it depends. | Then say what it depends on. | The answer isn’t yes and it isn’t no.
+
+% back | You said it wrong | Mend it and carry on
+Não, quer dizer… = No, I mean… | Then just say the right word. Nobody needs an apology. | You said Monday and meant Tuesday. Begin again.
+Não me expliquei bem. = I didn’t put that well. | It takes the blame and opens a second try. | They look hurt, and that’s not what you meant.
+Diz-se “o” ou “a”? = Is it “o” or “a”? | “Diz-se”: one says. | You’re not sure whether a word is masculine or feminine. Ask.
+Corrija-me se eu me enganar. = Correct me if I get it wrong. | With a friend: Corrige-me se eu me enganar. People are too polite to do it unless you ask. | You want this person to tell you about your mistakes.

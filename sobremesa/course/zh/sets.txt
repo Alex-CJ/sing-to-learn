@@ -1,0 +1,441 @@
+% family | Family | The people everyone asks about | A1
+妈妈 = mum | 我 {妈妈} 住 在 苏州。 = My mum lives in Suzhou.
+爸爸 = dad | 我 {爸爸} 在 医院 工作。 = My dad works in a hospital.
+父母 = parents | 我 {父母} 星期六 来。 = My parents are coming on Saturday.
+弟弟 = younger brother | 我 有 一 个 {弟弟}。 = I have a younger brother.
+妹妹 = younger sister | 我 {妹妹} 学 医。 = My sister studies medicine.
+儿子 = son | 他们 的 {儿子} 三 岁。 = Their son is three.
+女儿 = daughter | 我 {女儿} 会 说 三 种 语言。 = My daughter speaks three languages.
+爷爷奶奶 = grandparents (father’s side) | 我 {爷爷奶奶} 结婚 五十 年 了。 = My grandparents have been married for fifty years.
+叔叔 = uncle (father’s younger brother) | 我 {叔叔} 总是 讲 一样 的 笑话。 = My uncle always tells the same jokes.
+表妹 = younger female cousin | 我 {表妹} 五月 结婚。 = My cousin is getting married in May.
+侄子 = nephew (brother’s son) | 今天 晚上 我 帮 哥哥 看 {侄子}。 = I'm looking after my nephew for my brother tonight.
+对象 = partner, the person you’re seeing | 我 跟 我 {对象} 一月 开始 住 在 一起。 = I’ve lived with my partner since January.
+太太 = wife | 这 是 我 {太太}。 = This is my wife.
+女朋友 = girlfriend | 你 {女朋友} 也 是 这儿 的 人 吗？ = Is your girlfriend from here too?
+婆婆 = mother-in-law (husband’s mother) | 我 {婆婆} 做 饭 比 我 好吃。 = My mother-in-law cooks better than me.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+家 = house, home | 今天 我 在 {家}。 = I’m staying at home today.
+房间 = room, bedroom | 我 的 {房间} 对着 马路。 = My room looks onto the street.
+厨房 = kitchen | 我们 都 在 {厨房}。 = We’re all in the kitchen.
+洗手间 = bathroom | 我 可以 用 一下 {洗手间} 吗？ = May I use the bathroom?
+客厅 = living room | {客厅} 里 有 一 张 沙发。 = There’s a sofa in the living room.
+床 = bed | 我 弟弟 还 在 {床} 上。 = My brother is still in bed.
+桌子 = table | 把 盘子 放 在 {桌子} 上。 = Put the plates on the table.
+椅子 = chair | 还 少 一 把 {椅子}。 = We’re one chair short.
+门 = door | 请 把 {门} 关上。 = Close the door, please.
+窗户 = window | 开 一下 {窗户}，太 热 了。 = Open the window, it’s hot.
+钥匙 = key | 我 找 不 到 {钥匙} 了。 = I can’t find my key.
+电 = light, electricity | 又 停 {电} 了。 = The power’s gone again.
+地 = floor, ground | {地} 是 湿 的，小心！ = The floor’s wet, careful.
+天花板 = ceiling | {天花板} 在 漏水。 = Water’s dripping from the ceiling.
+垃圾 = rubbish | 今天 谁 去 倒 {垃圾}？ = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+盘子 = plate, dish | 给 我 一 个 {盘子}，好 吗？ = Can you pass me a plate?
+杯子 = cup, glass | 这个 {杯子} 是 我 奶奶 的。 = This cup is my grandmother’s.
+碗 = bowl | 再 来 一 {碗} 米饭！ = Another bowl of rice, please!
+勺子 = spoon | 喝 汤 要 用 {勺子}。 = I need a spoon for the soup.
+筷子 = chopsticks | 饺子 要 用 {筷子} 吃。 = You eat jiaozi with chopsticks.
+刀 = knife | 这 把 {刀} 什么 都 切 不 动。 = This knife doesn’t cut anything.
+餐巾纸 = napkin | 能 给 我 一 张 {餐巾纸} 吗？ = Can you give me a napkin?
+盐 = salt | 有 点儿 淡，加 点儿 {盐}。 = It’s a bit bland, add some salt.
+酱油 = soy sauce | 饺子 不 用 {酱油}，用 醋。 = You don’t have jiaozi with soy sauce, you have them with vinegar.
+糖 = sugar | 咖啡 不 加 {糖}。 = The coffee without sugar.
+账单 = bill | 能 把 {账单} 给 我们 吗？ = Could you bring us the bill, please?
+茶壶 = teapot | {茶壶} 空 了，再 加 点儿 水。 = The teapot’s empty, add some more water.
+好吃 = tasty | 每 个 菜 都 很 {好吃}。 = It was all delicious.
+辣 = spicy | 这个 菜 很 {辣} 吗？ = Is it very spicy?
+饱 = full | 谢谢，我 吃 {饱} 了。 = Thanks, I’m full.
+
+% market | At the market | Fruit, vegetables and how much | A1
+水果 = fruit | 我 在 菜市场 买 {水果}。 = I buy fruit at the market.
+蔬菜 = vegetables | 这些 {蔬菜} 很 新鲜。 = These vegetables are very fresh.
+西红柿 = tomato | 我 要 半 斤 {西红柿}。 = I'd like half a jin (250 g) of tomatoes, please.
+葱 = spring onion | 要 {葱}，不 要 香菜。 = With spring onion, without coriander.
+土豆 = potato | 一 盘 {土豆} 丝，不 要 辣 的。 = A plate of shredded potato, not spicy.
+白菜 = Chinese cabbage | 冬天 我们 天天 吃 {白菜}。 = In winter we eat Chinese cabbage every day.
+姜 = ginger | 感冒 了 就 喝 {姜} 茶。 = If you have a cold, drink ginger tea.
+苹果 = apple | 我 早上 吃 一 个 {苹果}。 = I eat an apple in the morning.
+香蕉 = banana | 这些 {香蕉} 还 很 绿。 = The banana is very green.
+橙汁 = orange juice | 来 一 杯 大 杯 的 {橙汁}。 = A large orange juice.
+鸡蛋 = egg | 我 要 一 碗 面，加 一 个 {鸡蛋}。 = I'd like a bowl of noodles with an egg.
+豆腐 = tofu | 哪 种 {豆腐} 适合 做 汤？ = Which tofu is good for soup?
+肉 = meat | 我 不 吃 {肉}。 = I don’t eat meat.
+袋子 = bag | 不 要 {袋子}，谢谢。 = I don’t need a bag, thanks.
+便宜 = cheap | 这儿 什么 都 更 {便宜}。 = Everything’s cheaper here.
+
+% day | A normal day | The verbs you use before noon | A1
+醒 = to wake up | 我 每天 七 点 {醒}。 = I wake up at seven.
+起床 = to get up | 星期天 我 很 晚 {起床}。 = On Sundays I get up late.
+洗澡 = to have a shower or bath | 我 晚上 {洗澡}。 = I shower at night.
+穿衣服 = to get dressed | 我 {穿衣服} 只 要 五 分钟。 = I get dressed in five minutes.
+吃早饭 = to have breakfast | 你 一般 几 点 {吃早饭}？ = What time do you usually have breakfast?
+出门 = to go out, to leave | 我 八 点 {出门}。 = I leave home at eight.
+到 = to arrive | 我 总是 很 早 就 {到}。 = I always arrive early.
+上班 = to work | 我 星期一 到 星期五 {上班}。 = I work Monday to Friday.
+吃午饭 = to have lunch | 我们 十二 点 {吃午饭}。 = We have lunch at twelve.
+回家 = to go home | 我 坐 地铁 {回家}。 = I go home on the metro.
+休息 = to rest | 今天 我 在 家 {休息}。 = Today I'm resting at home.
+做饭 = to cook | 星期天 我 爸爸 {做饭}。 = My dad cooks on Sundays.
+洗碗 = to do the dishes | 你 做饭，我 {洗碗}。 = You cook, I'll do the dishes.
+睡觉 = to go to bed, to sleep | 你 几 点 {睡觉}？ = What time do you go to bed?
+睡着 = to fall asleep | 他 五 分钟 就 {睡着} 了。 = He fell asleep in five minutes.
+
+% time | Days and times | When, how often, how long | A1
+今天 = today | {今天} 我 不 行，明天 可以。 = I can’t today, but tomorrow I can.
+昨天 = yesterday | {昨天} 下 了 一 天 雨。 = It rained all day yesterday.
+明天 = tomorrow | {明天} 见！ = See you tomorrow.
+星期 = week | 下 个 {星期} 我 不 上班。 = I’m not working next week.
+月 = month | 我 每 个 {月} 交 房租。 = I pay the rent every month.
+周末 = weekend | 这个 {周末} 你 干什么？ = What are you doing at the weekend?
+星期一 = Monday | 我 {星期一} 开始 上课。 = I start classes on Monday.
+星期四 = Thursday | 博物馆 {星期四} 不 开门。 = The museum closes on Thursday.
+早 = early | 现在 喝 酒 太 {早} 了！ = It’s too early for a drink!
+晚 = late | 对不起，我 来 {晚} 了。 = Sorry I’m late.
+总是 = always | 你 {总是} 点 一样 的 菜。 = You always order the same thing.
+有时候 = sometimes | {有时候} 我 走路 上班。 = Sometimes I walk to work.
+从来不 = never (habit) | 我 晚上 {从来不} 喝 咖啡。 = I never drink coffee at night.
+还没 = not yet | 我 {还没} 准备 好。 = I’m not ready yet.
+马上 = right away, very soon | 我 {马上} 就 回来。 = I’ll be back soon.
+
+% city | Around town | Finding places and asking the way | A1
+路 = street | 这 条 {路} 叫 什么 名字？ = What’s this street called?
+路口 = corner, crossing | {路口} 有 一 家 药店。 = There’s a pharmacy on the corner.
+楼 = building; floor | 我 住 在 那 栋 {楼} 里。 = I live in that building.
+公园 = park | 星期天 我 在 {公园} 里 跑步。 = On Sundays I run in the park.
+商店 = shop | {商店} 九 点 开门。 = The shop opens at nine.
+菜市场 = market | {菜市场} 今天 不 开。 = The market’s closed today.
+银行 = bank | 我 得 去 {银行} 取 钱。 = I have to go to the bank to get some money.
+药店 = pharmacy | 这 附近 有 {药店} 吗？ = Is there a pharmacy around here?
+桥 = bridge | 过 了 {桥} 就 到 了。 = It’s just over the bridge.
+车站 = stop, station | 公交 {车站} 在 哪儿？ = Where’s the bus stop?
+一直 = straight on | {一直} 走，过 两 个 路口。 = Go straight on for two blocks.
+右边 = right | 在 你 的 {右边}。 = It’s on the right.
+左 = left | 往 {左} 拐。 = Turn left.
+近 = near | 很 {近}，走路 两 分钟。 = It’s near, two minutes on foot.
+远 = far | 不 {远}，走路 十 分钟。 = It’s not far, ten minutes.
+
+% clothes | Clothes | What to wear and whether it fits | A2
+衬衫 = shirt | 这 件 {衬衫} 很 适合 你。 = That shirt really suits you.
+T恤 = T-shirt | 我 在 音乐会 上 买 了 一 件 {T恤}。 = I bought a T-shirt at the concert.
+裤子 = trousers | 这 条 {裤子} 太 大 了。 = These trousers are too big for me.
+裙子 = skirt, dress | 这 条 {裙子} 有 蓝色 的 吗？ = Do you have this skirt in blue?
+旗袍 = qipao, a close-fitting Chinese dress | 她 结婚 那 天 穿 了 一 件 红 {旗袍}。 = On her wedding day she wore a red qipao.
+鞋 = shoes | 这 双 {鞋} 穿着 脚 疼。 = My feet hurt in these shoes.
+运动鞋 = trainers | 最好 穿 {运动鞋} 来。 = Better come in trainers.
+毛衣 = jumper | 带 一 件 {毛衣}，外面 冷。 = Take a jumper, it’s cold.
+外套 = jacket | 我 把 {外套} 忘 在 出租车 上 了。 = I left my jacket in the taxi.
+眼镜 = glasses | 不 戴 {眼镜}，我 什么 都 看 不 见。 = I can’t see a thing without my glasses.
+口袋 = pocket | 手机 在 我 {口袋} 里。 = My phone’s in my pocket.
+号 = size | 您 穿 多大 {号} 的？ = What size are you?
+试 = to try on | 我 可以 {试} 一下 吗？ = Can I try it on?
+合适 = to fit, right | 这 件 有点儿 小，不 {合适}。 = This one’s a bit small, it doesn’t fit.
+穿 = to put on | 我 不 知道 参加 婚礼 {穿} 什么。 = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+头 = head | 我 {头} 疼。 = I have a headache.
+肚子 = stomach | 我 {肚子} 不 舒服。 = I have an upset stomach.
+嗓子 = throat | 我 一 说话 {嗓子} 就 疼。 = My throat hurts when I talk.
+腰 = lower back, waist | 我 搬 箱子 的 时候 把 {腰} 扭 了。 = I hurt my back carrying boxes.
+手 = hand | 把 {手} 给 我。 = Give me your hand.
+胳膊 = arm | 他 把 {胳膊} 摔 断 了。 = He broke his arm.
+腿 = leg | 我 {腿} 上 青 了 一 块。 = I have a bruise on my leg.
+脚 = foot | 我 的 {脚} 太 大，买 不 到 鞋。 = My feet are too big, I can’t find shoes.
+发烧 = to have a fever | 我 昨天 晚上 {发烧} 了，三十九 度。 = I had a fever last night, 39 degrees.
+感冒 = cold, flu | 办公室 里 一 半 人 都 {感冒} 了。 = Half the office has a cold.
+咳嗽 = cough | 我 {咳嗽} 一 个 星期 了。 = I’ve had a cough for a week.
+处方 = prescription | 买 这 种 药 要 {处方}。 = You need a prescription for this.
+药 = medicine | 这 种 {药} 八 个 小时 吃 一 片。 = Take one tablet of this medicine every eight hours.
+头晕 = dizzy | 我 有点儿 {头晕}，想 坐 一会儿。 = I feel a bit dizzy, I'd like to sit down for a while.
+好 = well again, good | 祝 你 早日 {好} 起来！ = Get well soon!
+
+% weather | Weather | The safest small talk there is | A2
+天气 = weather | 最近 {天气} 很 奇怪。 = The weather’s very strange.
+太阳 = sun | 今天 {太阳} 很 大。 = It’s very sunny.
+雨 = rain | {雨} 五 点 就 开始 下 了。 = The rain started at five.
+下雨 = to rain | 快 要 {下雨} 了。 = It’s going to rain.
+云 = cloud | 天上 一 朵 {云} 都 没 有。 = There’s not a single cloud.
+风 = wind | {风} 这么 大，不 能 在 外面 吃饭。 = You can’t eat outside in this wind.
+冷 = cold | 今天 真 {冷}！ 多 穿 点儿。 = It’s so cold today! Put on something warm.
+热 = heat | 这么 {热}，开 空调 吧。 = It’s so hot, turn on the air conditioning.
+台风 = typhoon | {台风} 把 一 棵 树 刮 倒 了。 = The typhoon blew down a tree.
+雪 = snow | 我 在 这儿 从来 没 见 过 {雪}。 = I’ve never seen snow here.
+伞 = umbrella | 我 忘 了 带 {伞}。 = I forgot my umbrella.
+度 = degree | 今天 三十 {度}。 = It’s thirty degrees.
+阴天 = overcast day | 今天 {阴天}，可是 没 下雨。 = It’s overcast today but it isn’t raining.
+淋湿 = soaked by rain | 我 没 带 伞，全身 都 {淋湿} 了。 = I had no umbrella and got soaked.
+季节 = season | 现在 是 桂花 开 的 {季节}。 = It’s the season when the osmanthus blooms.
+
+% travel | Getting there | Metro, buses, airports | A2
+票 = ticket | 一 张 {票} 多少 钱？ = How much is the ticket?
+站 = station | 下 一 {站} 下车。 = Get off at the next station.
+公交车 = bus | {公交车} 二十 分钟 一 班。 = The bus comes every twenty minutes.
+高铁 = high-speed train | {高铁} 六 点 开。 = The high-speed train leaves at six.
+飞机 = plane | 我 没 赶上 {飞机}。 = I missed my plane.
+航班 = flight | 我 的 {航班} 晚点 了。 = My flight’s delayed.
+行李箱 = suitcase | 我 的 {行李箱} 没 到。 = My suitcase didn’t arrive.
+护照 = passport | 请 出示 您 的 {护照}。 = May I see your passport?
+座位 = seat | 这个 {座位} 有 人 吗？ = Is this seat taken?
+堵车 = traffic jam, to be stuck in traffic | 对不起，路上 {堵车} 了。 = Sorry, there was a lot of traffic.
+上 = to get on | 我们 {上} 错 车 了。 = We got on the wrong bus.
+下车 = to get off | 去 博物馆 在 哪儿 {下车}？ = Where do I get off for the museum?
+开车 = to drive | 我 不 会 {开车}。 = I can’t drive.
+晚点 = delay | 火车 {晚点} 了 一 个 小时。 = The train’s an hour late.
+旅行 = to travel, trip | 祝 你 {旅行} 愉快！ = Have a good trip!
+
+% money | Money and shopping | Paying, changing, taking back | A2
+钱 = money | 我 身上 没 带 {钱}。 = I have no money on me.
+现金 = cash | 这儿 只 收 {现金}。 = They only take cash here.
+刷卡 = to pay by card | 可以 {刷卡} 吗？ = Can I pay by card?
+零钱 = change | 您 有 {零钱} 吗？ 我 只 有 一百 的。 = Do you have change? I've only got a hundred.
+价格 = price | 这 是 最低 {价格} 吗？ = Is that the lowest price?
+打折 = to give a discount | 能 {打折} 吗？ = Could you give me a discount?
+小票 = receipt | {小票} 请 收 好。 = Keep your receipt.
+贵 = expensive | 这个 很 {贵} 吧？ = It’s very expensive, isn’t it?
+免费 = free | 星期天 门票 {免费}。 = Entry is free on Sundays.
+花 = to spend | 我 这个 月 {花} 了 太 多 钱。 = I spent too much this month.
+存 = to save, to put aside | 我 在 {存} 钱 去 旅行。 = I’m saving for a trip.
+借 = to lend, to borrow | 你 能 {借} 我 一百 块 吗？ = Can you lend me a hundred yuan?
+欠 = to owe | 你 还 {欠} 我 一 顿 饭 呢。 = You still owe me a dinner.
+退 = to return (goods) | 我 想 {退} 这 双 鞋。 = I’d like to return these shoes.
+排队 = to queue | 是 在 这儿 {排队} 付 钱 吗？ = Is this the queue to pay?
+
+% people | What people are like | Describing someone fairly, or not | A2
+热心 = warm-hearted, always ready to help | 邻居 很 {热心}，什么 都 帮。 = The neighbour’s very warm-hearted and helps with everything.
+友好 = nice, friendly | 你 表妹 对 大家 都 很 {友好}。 = Your cousin’s friendly to everyone.
+严肃 = serious | 他 看 起来 很 {严肃}，其实 很 好玩。 = He looks serious, but he’s great fun.
+安静 = quiet | 他 很 {安静}，熟 了 以后 话 很 多。 = He’s quiet, but once you know him he talks a lot.
+爱说话 = chatty | 今天 的 司机 很 {爱说话}，说 了 一路。 = Today’s driver was chatty, he talked the whole way.
+懒 = lazy | 他 不 是 {懒}，是 累。 = He’s not lazy, he’s tired.
+努力 = hard-working | 她 是 我们 组 最 {努力} 的 人，每天 最 晚 走。 = She’s the hardest worker in our team, the last to leave every day.
+固执 = stubborn | 他 很 {固执}，谁 的 话 都 不 听。 = He’s stubborn, he won’t listen to anyone.
+吃醋 = to be jealous (in love), "to eat vinegar" | 我 跟 朋友 吃 个 饭，他 就 {吃醋} 了。 = I had dinner with a friend, and he got jealous.
+大方 = generous | 他 对 朋友 很 {大方}，总是 他 请客。 = He’s generous with friends, it’s always his treat.
+小气 = stingy | 别 这么 {小气}，请 我 喝 杯 咖啡 吧。 = Don’t be stingy, buy me a coffee.
+幽默 = funny | 她 很 {幽默}，大家 都 笑 了。 = She’s funny, everyone laughed.
+高 = tall | 我 弟弟 比 我 {高}。 = My brother’s taller than me.
+年轻 = young | 他们 看 起来 比 实际 {年轻}。 = They look very young for their age.
+可靠 = reliable | 我们 要 找 一 个 {可靠} 的 人。 = We need someone reliable.
+
+% feelings | How you feel | Past 好 and 不好 | B1
+高兴 = happy | 我 真 为 你 {高兴}！ = I’m very happy for you.
+难过 = sad | 听到 这个 消息，我 很 {难过}。 = The news made me sad.
+生气 = angry | 你 别 {生气}，听 我 说。 = Don’t be angry, hear me out.
+担心 = worried | 他 很 {担心} 工作 的 事。 = He’s worried about work.
+紧张 = nervous | 在 很 多 人 面前 说话，我 会 {紧张}。 = I get nervous speaking in public.
+累 = tired | 等 了 三 个 小时，我 {累} 了。 = After three hours of waiting I'm tired.
+无聊 = bored | 孩子们 觉得 很 {无聊}。 = The children are bored.
+骄傲 = proud | 你 奶奶 一定 会 为 你 {骄傲}。 = Your grandmother would be proud.
+怕 = to be afraid of | 我 {怕} 坐 飞机。 = I’m scared of flying.
+不好意思 = embarrassed | 在 大家 面前 唱歌，我 有点儿 {不好意思}。 = I’m embarrassed to sing in public.
+梦想 = hope, dream | 她 的 {梦想} 是 学 音乐。 = Her dream is to study music.
+想 = to feel like; to miss | 我 今天 不 {想} 出门。 = I don’t feel like going out.
+想念 = to miss (someone) | 我 很 {想念} 你。 = I miss you a lot.
+放松 = to relax | {放松} 一点儿，没 事 的！ = Relax, it’ll be all right!
+后悔 = to regret | 我 什么 都 不 {后悔}。 = I don’t regret anything.
+
+% work | Work | Offices, bosses and Fridays | B1
+开会 = to have a meeting | 我们 十 点 {开会}。 = The meeting’s at ten.
+老板 = boss | 我 的 {老板} 在 休假。 = My boss is on holiday.
+同事 = colleague | 他 是 我 的 {同事}。 = He’s a colleague.
+公司 = company | {公司} 又 开 了 一 个 办公室。 = The company opened another office.
+工资 = pay, salary | 我 涨 {工资} 了！ = They gave me a raise.
+工作 = job, work | 他们 给 我 介绍 了 一 份 兼职 {工作}。 = They found me a part-time job.
+时间 = time, hours | 我 的 上班 {时间} 很 灵活。 = I have flexible hours.
+邮件 = email | 我 昨天 给 你 发 了 一 封 {邮件}。 = I sent you an email yesterday.
+面试 = interview | 我 明天 有 一 个 {面试}。 = I have an interview tomorrow.
+招 = to recruit | 他们 要 {招} 两 个 人。 = They’re going to hire two people.
+辞职 = to resign | 他 突然 {辞职} 了，自己 开 了 店。 = He suddenly resigned and opened a shop of his own.
+炒鱿鱼 = to be fired ("fry squid") | 十二月 他 被 老板 {炒鱿鱼} 了。 = They sacked him in December.
+交 = to hand in | 报告 今天 必须 {交}。 = This has to be handed in today.
+加班 = to work overtime | 今天 又 要 {加班}，不 能 回家 吃饭 了。 = I've got to work late again, I can’t get home for dinner.
+负责 = to take care of | 这 件 事 我 来 {负责}。 = I’ll take care of that.
+
+% phone | Phone and internet | When the wifi goes | B1
+密码 = password | 我 忘 了 {密码}。 = I’ve forgotten the password.
+信号 = signal | 这儿 没 有 {信号}。 = There’s no signal here.
+没电 = out of battery | 我 手机 快 {没电} 了。 = I’m low on battery.
+充电器 = charger | 谁 有 {充电器}？ = Does anyone have a charger?
+屏幕 = screen | 我 手机 的 {屏幕} 碎 了。 = My screen broke.
+消息 = message; news | 我 没 看到 你 发 的 {消息}。 = I didn’t see your message.
+电话 = phone, call | 我 有 三 个 没 接 的 {电话}。 = I’ve got three missed calls.
+链接 = link | 把 {链接} 发 给 我。 = Send me the link.
+文件 = file | 这个 {文件} 我 打 不 开。 = I can’t open the file.
+下载 = to download | 你 得 先 {下载} 这个 应用。 = You have to download the app.
+删 = to delete | 我 不 小心 把 照片 {删} 了。 = I deleted the photo by accident.
+保存 = to save | 你 {保存} 了 吗？ = Did you save it?
+挂 = to hang up; to hang | 我 话 还 没 说完，他 就 {挂} 了。 = He hung up on me mid-sentence.
+扫码 = to scan a code | 您 {扫码} 付 钱 就 行。 = Just scan the code to pay.
+网 = internet; net | {网} 又 断 了。 = The internet’s down again.
+
+% free | Free time | What you do when nobody’s asking | B1
+电影 = film | 我们 看 了 一 部 很 好 的 {电影}。 = We saw a really good film.
+戏 = play, opera | 这 出 {戏} 要 演 两 个 小时。 = The play lasts two hours.
+歌 = song | 再 放 一 遍 那 首 {歌}。 = Play that song again.
+音乐会 = concert | 我们 去 听 了 一 场 免费 的 {音乐会}。 = We went to a free concert.
+比赛 = match | 昨天 的 {比赛} 谁 赢 了？ = Who won the match?
+球场 = pitch, court | {球场} 见！ = See you at the pitch.
+队 = team | 我 喜欢 的 {队} 又 输 了。 = My team lost again.
+下棋 = to play chess | 两 位 大爷 在 树 下 {下棋}。 = Two old men are playing chess under the tree.
+读书 = to read, to study | 我 参加 了 一 个 {读书} 会。 = I’m in a reading club.
+画画 = to draw | {画画} 的 时候 我 很 放松。 = Drawing relaxes me.
+乐器 = musical instrument | 你 会 什么 {乐器}？ = What instrument do you play?
+游泳 = to swim | 我 一 个 星期 {游泳} 两 次。 = I go swimming twice a week.
+散步 = to go for a walk, to walk (a dog) | 吃 完 饭，我们 去 {散步} 吧。 = After dinner let’s go for a walk.
+约 = to arrange to | 我 跟 他们 {约} 了 八 点 见面。 = I arranged to see them at eight.
+玩儿 = to play, to have fun | 我们 {玩儿} 得 很 开心。 = We had a lot of fun.
+
+% nature | Out of town | Hills, sea and what bites | B1
+农村 = countryside | 我 叔叔 住 在 {农村}。 = My uncle lives in the country.
+山 = mountain | 从 这儿 能 看见 {山}。 = You can see the mountain from here.
+树林 = forest | 我们 在 {树林} 里 迷路 了。 = We got lost in the forest.
+河 = river | 下 了 三 天 雨，{河} 里 的 水 高 了 很 多。 = It rained for three days and the river’s much higher.
+湖 = lake | 我们 在 {湖} 上 划 了 船。 = We rented a boat on the lake.
+海边 = seaside | 我们 在 {海边} 玩儿 了 一 天。 = We spent the day at the beach.
+浪 = wave | 刚才 那个 {浪} 真 大！ = That wave was huge.
+沙子 = sand | 我 鞋 里 都 是 {沙子}。 = I’ve got sand in my shoes.
+树 = tree | 我们 坐 在 {树} 下 吃 午饭。 = We ate under a tree.
+花 = flower | 这 种 {花} 叫 什么？ = What’s this flower called?
+狗 = dog | 这 只 {狗} 不 咬人。 = The dog doesn’t bite.
+鸟 = bird | 一 只 {鸟} 把 我 叫 醒 了。 = A bird woke me up.
+蚊子 = mosquito | {蚊子} 咬 了 我 一 口。 = I got bitten by a mosquito.
+星星 = star | 在 那儿 能 看见 满天 的 {星星}。 = You can see all the stars out there.
+竹子 = bamboo | 熊猫 天天 吃 {竹子}。 = Pandas eat bamboo every day.
+
+% links | Words that hold a sentence together | Because, although, so | B1
+因为 = because | 我 没 去，{因为} 我 病 了。 = I didn’t go because I was ill.
+所以 = so | 外面 在 下雨，{所以} 我们 没 出门。 = It was raining, so we stayed.
+虽然 = although | {虽然} 有点儿 贵，但是 很 值得。 = Although it’s expensive, it’s worth it.
+但是 = but | 这个 很 旧，{但是} 还 很 好用。 = It’s old, but it still works well.
+而且 = and what’s more | 他 会 做饭，{而且} 做 得 很 好。 = He can cook, and what’s more he cooks well.
+同时 = at the same time | 他 不 能 {同时} 说话 和 走路。 = He can’t talk and walk at the same time.
+就 = then, as soon as | 我 一 到 {就} 告诉 你。 = I’ll let you know as soon as I arrive.
+为了 = in order to | {为了} 赶 火车，我 五 点 就 起床 了。 = I got up at five to catch the train.
+除了 = apart from, except | {除了} 星期一，博物馆 每天 都 开。 = The museum’s open every day except Monday.
+尽管 = in spite of, even though | {尽管} 下 着 大 雨，我们 还是 去 了。 = We went despite the rain.
+只要 = as long as | {只要} 他 不 唱歌，我 就 去。 = I’ll go as long as he doesn’t sing.
+除非 = unless | {除非} 你 去，不然 我 不 去。 = I’m not going unless you come.
+也就是说 = that is | 我 星期一 回来，{也就是说}，后天。 = I’ll be back on Monday, that is, the day after tomorrow.
+其实 = actually | {其实} 我 不 介意。 = Actually, it doesn’t bother me.
+对了 = by the way | {对了}，你 吃 了 吗？ = By the way, have you eaten?
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+看法 = view, opinion | 我 理解 你 的 {看法}。 = I understand your point of view.
+道理 = sense, reason | 你 说 得 有 {道理}。 = What you say makes sense.
+好处 = advantage | 住 在 市中心 的 {好处} 是 去 哪儿 都 近。 = The advantage of living in the centre is that everything’s near.
+坏处 = drawback | {坏处} 是 太 吵。 = The drawback is that it’s too noisy.
+证据 = proof, evidence | 没 有 {证据}，不 能 说 是 他。 = There’s no proof of that.
+偏见 = prejudice | 你 对 年轻人 有 {偏见}。 = You’re prejudiced against young people.
+大多数 = majority | {大多数} 人 都 反对。 = The majority voted against.
+猜 = to guess, to suppose | 我 {猜} 你 是 对 的。 = I suppose you’re right.
+怀疑 = to doubt | 我 {怀疑} 这 有 没有 用。 = I doubt it’ll change anything.
+承认 = to admit | 我 {承认}，是 我 错 了。 = I admit I was wrong.
+否认 = to deny | 没 有 人 {否认} 这 一点。 = Nobody denies it.
+证明 = to prove, to show | 这 什么 都 {证明} 不 了。 = That doesn’t prove anything.
+说服 = to convince | 好 吧，你 {说服} 我 了。 = You’ve convinced me.
+支持 = to support | 我 {支持} 这个 想法，可是 不 支持 这个 计划。 = I support the idea, not the plan.
+取决于 = to depend on | 这 {取决于} 你 怎么 看。 = It depends how you look at it.
+
+% news | In the news | What people argue about at the next table | B2
+报纸 = newspaper | 我 爷爷 还 在 买 {报纸}。 = My grandfather still buys the newspaper.
+新闻 = piece of news | 你 看 今天 的 {新闻} 了 吗？ = Have you seen the news? (one story)
+政府 = government | {政府} 说 会 帮忙。 = The government promised help.
+法律 = law | 这 是 一 条 新 的 {法律}。 = It’s a new law.
+权利 = right, what you’re entitled to | 你 有 {权利} 知道。 = You have a right to know.
+垃圾分类 = sorting rubbish | 上海 的 {垃圾分类} 很 严格。 = Shanghai’s rules on sorting rubbish are strict.
+税 = tax | 又 要 加 {税} 了。 = They’ve put taxes up again.
+市长 = mayor | {市长} 没 回答 记者 的 问题。 = The mayor didn’t answer.
+房价 = house prices | 大 城市 的 {房价} 太 高 了。 = Housing is extremely expensive.
+调查 = survey, poll | 他们 在 街上 做 了 一 个 {调查}。 = They did a survey in the street.
+环境 = environment | 这样 对 {环境} 不 好。 = It’s bad for the environment.
+差距 = gap (between rich and poor, say) | 贫富 {差距} 越来越 大。 = The gap between rich and poor is growing.
+投票 = to vote | 你 去 {投票} 了 吗？ = Have you been to vote yet?
+要求 = to demand | 居民 {要求} 他们 给 一 个 答复。 = The neighbours demand an answer.
+报警 = to call the police | 发现 东西 被 偷 了，我们 马上 {报警} 了。 = When we found we’d been robbed we called the police at once.
+
+% deal | Deals and small print | Before you sign anything | B2
+合同 = contract | 签 {合同} 以前 要 好好儿 看。 = Read a contract carefully before you sign it.
+签 = to sign | 请 在 这儿 {签} 字。 = Sign here, please.
+签名 = signature | 就 差 您 的 {签名} 了。 = Only your signature is missing.
+截止日期 = deadline | {截止日期} 是 星期五。 = The deadline’s Friday.
+协议 = agreement | 我们 终于 达成 了 {协议}。 = We finally reached an agreement.
+罚款 = fine | 他 开 得 太 快，被 {罚款} 了。 = He drove too fast and was fined.
+房东 = landlord, landlady | 我 要 跟 {房东} 谈谈 房租。 = I want to talk to the landlord about the rent.
+债 = debt | 她 终于 还 清 了 {债}。 = She finally paid off her debt.
+保修 = guarantee | 这 台 电脑 还 在 {保修} 期 内。 = It’s still under guarantee.
+遵守 = to keep, to carry out | 她 总是 {遵守} 自己 的 诺言。 = She always keeps her promises.
+让步 = to give way | 谁 都 不 愿意 {让步}。 = Nobody wanted to give way.
+拒绝 = to reject | 他们 {拒绝} 了 我们 的 条件。 = They rejected our offer.
+推迟 = to postpone | 会议 {推迟} 到 下 星期 了。 = The meeting’s been put off until next week.
+投诉 = to complain (officially) | 我 打 电话 去 {投诉} 了。 = I phoned to complain.
+继承 = to inherit | 她 {继承} 了 奶奶 的 房子。 = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+然而 = however (written) | 价格 不 低，{然而} 我 还是 推荐。 = It’s expensive; nevertheless, I recommend it.
+事实上 = in fact | {事实上}，是 我 先 打 给 她 的。 = In fact, I called her first.
+反过来说 = looked at the other way round | {反过来说}，这样 更 省 钱。 = On the other hand, it’s cheaper.
+因此 = therefore | 没 有 钱，{因此} 也 没 有 旅行。 = There’s no money; therefore, there’s no trip.
+与其说 = less (this) than (that) | {与其说} 他 害羞，不如说 他 话 少。 = He’s not so much shy as a man of few words.
+前提是 = on condition that | 可以 借 给 你，{前提是} 你 要 爱护 它。 = I’ll lend it to you, as long as you look after it.
+即便如此 = even so | 雨 很 大。 {即便如此}，我们 还是 出门 了。 = It was raining; even so, we went out.
+至于 = as for | {至于} 日期，不 着急。 = As for the date, there’s no hurry.
+反正 = anyway | {反正} 已经 晚 了，慢慢 走 吧。 = We’re late anyway, let’s take our time.
+以防万一 = just in case | 带 件 毛衣 吧，{以防万一}。 = Take a jumper, just in case.
+说不定 = maybe | 他 {说不定} 已经 走 了。 = Maybe he’s already left. (three words)
+宁可 = would rather | 我 {宁可} 不 睡，也 要 看完。 = I'd rather go without sleep than not finish it.
+与此同时 = meanwhile | 她 在 切 菜。 {与此同时}，我 去 烧 水。 = She’s chopping vegetables. Meanwhile I'll boil the water.
+既然 = since, seeing that | {既然} 你 来 了，就 帮帮 我 吧。 = Since you’re here, help me.
+毕竟 = after all | {毕竟} 是 你 的 房子，你 决定。 = After all, it’s your house.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+谦虚 = humble | 她 很 有名，可是 非常 {谦虚}。 = She’s famous and very humble.
+内向 = introverted, reserved | 他 比较 {内向}，不 爱 说 自己 的 事。 = He’s rather reserved and doesn’t like talking about himself.
+大胆 = bold, daring | 这个 问题 真 {大胆}！ = What a cheeky question!
+斤斤计较 = to haggle over every little thing | 朋友 之间，别 {斤斤计较}。 = Don’t count every penny between friends.
+天真 = naive | 我 那 时候 太 {天真} 了，什么 都 信。 = I was so naive then, I believed everything.
+嫉妒 = envious | 他 这么 说，是 因为 {嫉妒} 你。 = He says that because he’s envious of you.
+明智 = sensible | 这 是 我 今天 听到 的 最 {明智} 的 话。 = It’s the most sensible thing I’ve heard today.
+敏感 = sensitive | 我 的 皮肤 很 {敏感}。 = I have very sensitive skin.
+傲慢 = arrogant | 他 回答 得 很 {傲慢}，看 都 不 看 我。 = He answered arrogantly, without even looking at me.
+谨慎 = cautious | 我 的 律师 很 {谨慎}，每 个 字 都 要 看 三 遍。 = My lawyer’s cautious, reading every word three times.
+八卦 = nosy; gossip | 我 的 邻居 很 {八卦}，谁家 的 事 都 知道。 = My neighbour’s nosy and knows everybody’s business.
+挑剔 = picky, hard to please | 我们 老板 特别 {挑剔}，一 个 逗号 也 要 改。 = Our boss is really picky and will change even a comma.
+粗心 = careless | 我 今天 太 {粗心} 了，把 钥匙 忘 在 冰箱 里。 = I've been so careless today, I left my keys in the fridge.
+记仇 = resentful, one to hold a grudge | 我 不 {记仇}，可是 我 记得。 = I don’t hold grudges, but I remember. (a woman speaking)
+机智 = quick-witted | 你 姐姐 真 {机智}，一 句 话 就 把 他 说服 了。 = Your sister’s quick-witted, one sentence and she’d won him over.
+
+% sayings | Things nobody means literally | Drums, needles and one eye shut | C2
+说漏嘴 = to let something slip | 我 {说漏嘴} 了，她 知道 晚会 的 事 了。 = I let it slip, she knows about the party.
+开玩笑 = to joke, to pull someone’s leg | 你 不 是 在 {开玩笑} 吧？ = You’re not pulling my leg, are you?
+搭把手 = to lend a hand | 能 帮 我 {搭把手} 吗？ 这个 箱子 太 重。 = Can you lend me a hand? This box is too heavy.
+一针见血 = to hit the nail on the head ("one needle, and blood") | 你 说 得 {一针见血}。 = You hit the nail on the head.
+睁一只眼闭一只眼 = to turn a blind eye ("one eye open, one shut") | 老板 对 这 事 {睁一只眼闭一只眼}。 = The boss turns a blind eye.
+有话直说 = to speak your mind | 我 姑姑 这个 人，{有话直说}。 = My aunt speaks her mind.
+受够了 = to be fed up | 天天 这么 吵，我 真的 {受够了}。 = I’m fed up with the noise.
+袖手旁观 = to stand by and do nothing ("hands in sleeves") | 我 不 会 {袖手旁观} 的。 = I’m not going to stand by and do nothing.
+天价 = a fortune ("a price as high as the sky") | 那 条 裙子 是 {天价}，我 不 敢 试。 = That dress costs a fortune, I didn’t dare try it on.
+抓紧时间 = to get a move on | {抓紧时间}，要 来不及 了！ = Get a move on, it’s late.
+打退堂鼓 = to back out, to throw in the towel | 都 到 这儿 了，别 {打退堂鼓}。 = Don’t throw in the towel now.
+绕弯子 = to beat about the bush ("go in circles") | 别 {绕弯子} 了，直 说 吧。 = Don’t beat about the bush.
+拼命 = to give it all you’ve got ("stake your life") | 比赛 前 他们 天天 {拼命} 练习。 = Before the match they trained every day as if their lives depended on it.
+上当 = to be taken in, to be ripped off | 我 {上当} 了，买 了 个 假 的。 = They sold me a fake.
+一夜没合眼 = not to sleep a wink | 我 担心 得 {一夜没合眼}。 = I was so worried I didn’t sleep a wink.
+
+% exact | The exact verb | One word instead of five | C2
+犹豫 = to hesitate | 她 毫 不 {犹豫} 地 答应 了。 = She answered without hesitating.
+耳语 = to whisper in someone’s ear | 他 在 我 旁边 {耳语} 了 几 句。 = He whispered it in my ear.
+责备 = to reproach, to tell off | 妈妈 {责备} 我 又 迟到 了。 = My mum told me off for being late.
+炫耀 = to show off | 他 总 爱 {炫耀} 他 的 新 车。 = He loves to show off his car.
+怀念 = to look back on with longing | 她 {怀念} 小 时候 的 大海。 = She longs for the sea of her childhood.
+倾诉 = to pour out your heart | 我 只是 想 找 个 人 {倾诉} 一下。 = I just needed to get it off my chest.
+忍受 = to put up with, to stand | 这么 热，我 没 办法 {忍受}。 = I can’t stand this heat.
+回避 = to dodge | 市长 {回避} 了 这个 问题。 = The mayor dodged the question.
+暗示 = to hint | 你 在 {暗示} 什么？ = What are you hinting at?
+绊倒 = to trip | 我 被 狗 {绊倒} 了。 = I tripped over the dog.
+浪费 = to waste | 别 {浪费} 水！ = Don’t squander the water.
+假装 = to pretend | 他 {假装} 不 在乎。 = He pretends he doesn’t care.
+猜中 = to guess right | 你 第一 次 就 {猜中} 了！ = You got it right first time.
+吓跑 = to scare away | 这 声音 会 把 客人 {吓跑} 的。 = That noise scares the customers away.
+澄清 = to clarify, to set straight | 我 想 {澄清} 一下 我 刚才 说 的 话。 = Let me qualify what I said.

@@ -1,0 +1,409 @@
+% a1 | À qui est cette tortue ? | There's a tortoise on the stairs | You're on your way up when you nearly step on something. It's a tortoise. It's on the third step, looking up. Monsieur Armand is coming down with his newspaper.
+@ start
+R: Bonjour, Alex. C'est votre tortue ? = Good morning, Alex. Is it your tortoise?
+> Non, ce n'est pas ma tortue. Elle est à vous ? = No, it isn't my tortoise. Is it yours? ~ "Être à" says who owns something. And it's his turn now. -> his
+> Elle est belle ! Elle s'appelle comment ? = It's beautiful! What's its name? ~ You skipped the question and went straight to the tortoise. He likes that. -> name
+> Je ne sais pas. Elle monte ? = I don't know. Is it going up? ~ A very good question. It's been on this step since Tuesday. -> name
+@ his
+R: Non, moi, j'ai un poisson. Un seul. = No, I have a fish. Just one.
+R: Regardez, il y a un papier sur son dos. = Look, there's a piece of paper on its back.
+> Qu'est-ce qu'il y a sur le papier ? = What does the paper say? ~ "Qu'est-ce qu'il y a": what is there. You'll use it every day. -> note
+> D'abord, un peu de salade pour elle ! = First, a little lettuce for it! ~ "D'abord" puts things in order. Hunger first. -> salad
+@ name
+R: Il y a un nom ici : « Turbo ». = There's a name here: "Turbo".
+> Bonjour, Turbo ! Tu as faim ? = Hello, Turbo! Are you hungry? ~ In French you have hunger: "avoir faim". -> salad
+> Turbo ? C'est drôle ! Et il y a un numéro ? = Turbo? That's funny! And is there a number? ~ "Il y a" asks if something exists. The practical way. -> note
+@ salad
+R: Elle mange bien. Elle vous aime beaucoup. = It's eating well. It likes you a lot.
+> Moi aussi, je l'aime bien. Elle peut dormir chez moi ? = I like it too. Can it sleep at my place? ~ "Chez moi": at my place. You've decided something. -> stay
+> Oui, mais elle n'est pas à moi. On cherche ? = Yes, but it isn't mine. Shall we look? ~ "On cherche ?" is a suggestion in two words. -> note
+@ note
+R: « Je suis à Zélie, au premier étage. » = "I belong to Zélie, on the first floor."
+> Au premier ? C'est tout près ! On y va. = On the first floor? That's very near! Let's go. ~ "On y va": let's go. The most useful three words in France. -> door
+> Trois étages en trois jours ! Bravo, Turbo ! = Three floors in three days! Well done, Turbo! ~ You've done the maths. So has the tortoise. -> door
+@ door
+Y(Zélie): Turbo ! Il était où ? = Turbo! Where was he?
+> Dans l'escalier. Il va bien. = On the stairs. He's fine. ~ Where, and how he is. Everything a five-year-old needs to know. -> !home
+> Il voulait voir monsieur Armand, je pense. = He wanted to see Monsieur Armand, I think. ~ A little story is better than an address. She believes you. -> !visit
+@ stay
+R: Colette dit : pas d'animaux dans la maison… = Colette says: no animals in the house…
+> Juste une nuit, s'il vous plaît. Elle est très calme ! = Just one night, please. It's very quiet! ~ "Juste une nuit" makes the favour small. -> !night
+> D'accord. Alors, on regarde le papier. = OK. Then let's look at the paper. ~ "Alors" shows you've listened and changed your mind. -> note
+! home | Home before lunch | Zélie gives you a drawing: you, the stairs and a green dot. It's on your wall now.
+! visit | A friend on the second floor | From now on Turbo visits Monsieur Armand every week. He leaves on Monday and arrives on Wednesday.
+! night | One night only | In the morning the tortoise is under Colette's desk with a lettuce leaf. "What tortoise?" says Colette.
+
+% a1b | Ce n'est pas mon café | The waiter brings the wrong thing | Sunday morning on a café terrace. You ordered a coffee. The waiter puts down a gigantic ice cream with three little umbrellas in it and smiles.
+@ start
+X(Le serveur): Voilà votre glace ! Bon appétit ! = Here's your ice cream! Enjoy!
+> Excusez-moi, je voudrais un café. = Excuse me, I'd like a coffee. ~ Politely get his attention, then say what you want. -> coffee
+> Une glace ? Elle est à quoi ? = An ice cream? What flavour is it? ~ "À quoi" asks for the flavour. Curiosity wins. -> flavour
+> Merci ! C'est pour qui ? = Thank you! Who's it for? ~ "Pour qui ?" helps him find his own mistake. -> whose
+@ coffee
+X(Le serveur): Oh, pardon ! Un café. Et la glace, alors ? = Oh, sorry! A coffee. And the ice cream, then?
+> Je ne sais pas. C'est pour la dame, là-bas ? = I don't know. Is it for the lady over there? ~ "Là-bas": over there. You looked around the terrace for him. -> lady
+> Ça va. Je prends les deux ! = It's fine. I'll take both! ~ "Les deux": both. A courageous sentence at ten in the morning. -> both
+@ flavour
+X(Le serveur): Au citron, à la fraise et… à la lavande. = Lemon, strawberry and… lavender.
+> À la lavande ? Je veux bien goûter ! = Lavender? I'd love to taste it! ~ "Je veux bien" plus a verb opens every kitchen. -> taste
+> Non merci. Juste un café, s'il vous plaît. = No thank you. Just a coffee, please. ~ "Juste" keeps a no small and friendly. -> coffee
+@ whose
+Y(Une dame): Excusez-moi ! C'est ma glace ! = Excuse me! That's my ice cream!
+> Pardon, madame ! Voilà. = Sorry! Here you are. ~ "Voilà" when you hand something over. -> lady
+> Elle est très belle, madame. Elle est bonne ? = It's very beautiful. Is it good? ~ A compliment to an ice cream. She's delighted. -> lady
+@ lady
+Y(Une dame): Vous êtes tout seul ? Il y a une place ici. = Are you on your own? There's a seat here.
+> Merci beaucoup ! Moi, c'est Alex. = Thank you very much! I'm Alex. ~ Thank her, say your name, sit down. That's all there is to it. -> !table
+> C'est gentil, mais j'ai mon livre. Bon dimanche ! = That's kind, but I have my book. Have a good Sunday! ~ Kind, "mais", and a wish. A perfect little no. -> !wave
+@ both
+X(Le serveur): Les deux ? Vous êtes sûr ? Elle est très grande. = Both? Are you sure? It's very big.
+> Oui, j'ai très faim ! = Yes, I'm very hungry! ~ "J'ai faim": you have hunger. Today, a lot of it. -> !full
+> Non. Mais c'est dimanche ! = No. But it's Sunday! ~ In France that's a complete argument. -> taste
+@ taste
+X(Le serveur): Alors ? C'est bon ? = So? Is it good?
+> C'est délicieux ! Et très bizarre. = It's delicious! And very strange. ~ An honest answer in five words. He laughs. -> !chef
+> Un verre d'eau, s'il vous plaît ! = A glass of water, please! ~ Short, clear, urgent. -> !full
+! table | A place at the table | Her name is Odile and she comes every Sunday. Now you do too.
+! wave | Until next Sunday | She waves an ice-cream spoon at you when you leave. The waiter says the coffee is on her.
+! full | All three umbrellas | You finish it. You go up the hill very, very slowly.
+! chef | The secret of the lavender | The waiter fetches the cook. You understand three words: "jardin", "ma mère" and "jamais".
+
+% a2 | Le colis du voisin | A parcel that hums | The bell rings. A courier with a crash helmet and eleven more parcels is holding a box. The box is humming.
+@ start
+X(Le livreur): Bonjour. Alex ? Une signature, s'il vous plaît. = Hello. Alex? A signature, please.
+> Oui, c'est moi, mais je n'ai rien commandé. = Yes, that's me, but I haven't ordered anything. ~ Yes to one thing, no to the other. "Rien" sits right after "ai". -> nothing
+> Attendez. Pourquoi est-ce qu'il fait du bruit ? = Wait. Why's it making a noise? ~ You don't sign for a box that hums. Sensible. -> noise
+> D'accord. Je signe où ? = OK. Where do I sign? ~ Quick and friendly. And now it's your box. -> signed
+@ nothing
+X(Le livreur): C'est écrit : « Alex, sixième étage ». Et je suis très en retard. = It says: "Alex, sixth floor". And I'm very late.
+> Je peux voir l'étiquette, s'il vous plaît ? = Can I see the label, please? ~ A polite "je peux" slows everyone down. -> label
+> Je comprends, mais je ne peux pas le prendre. = I understand, but I can't take it. ~ "Je comprends, mais" keeps a no soft. -> stuck
+@ noise
+X(Le livreur): Ah, ça. Il chante depuis ce matin. Je crois qu'il y a des abeilles. = Ah, that. It's been singing since this morning. I think there are bees in it.
+> Des abeilles ?! Il faut regarder l'adresse. = Bees?! We have to look at the address. ~ "Il faut" plus a verb: calm in five syllables. -> label
+> La boulangerie a des abeilles sur le toit ! = The bakery has bees on its roof! ~ You remembered. That solves half of it. -> malik
+@ label
+X(Le livreur): Voyons… « Malik, au 6 ». Au numéro six ! Pas au sixième ! = Let's see… "Malik, at 6". At number six! Not on the sixth!
+> C'est la porte à côté. Je descends avec vous. = That's next door. I'll come down with you. ~ "La porte à côté": next door. You've saved him six flights of doubt. -> malik
+> Pas grave, ça arrive à tout le monde. = Never mind, it happens to everyone. ~ Worth more to him than a tip. -> !coffee
+@ stuck
+X(Le livreur): Si je le rapporte, elles vont mourir de froid. = If I take it back, they'll die of cold.
+> Alors, on va trouver la bonne personne. Je peux voir l'adresse ? = Then let's find the right person. Can I see the address? ~ From "I can't" to "we". Well turned. -> label
+> Donnez-les-moi. Je vais demander aux voisins. = Give them to me. I'll ask the neighbours. ~ Generous. You're now responsible for four thousand bees. -> signed
+@ signed
+C: Alex… pourquoi est-ce qu'il y a un carton qui chante dans ma librairie ? = Alex… why's there a box singing in my bookshop?
+> C'était pour quelqu'un d'autre. Vous m'aidez à le trouver ? = It was for someone else. Will you help me find them? ~ "C'était pour": nobody's to blame, and you're asking for help. -> malik
+> C'est une longue histoire. Il reste du café ? = It's a long story. Is there any coffee left? ~ Colette always has coffee for long stories. -> !shop
+@ malik
+M: Mes abeilles ! Je les attends depuis dix jours ! = My bees! I've been waiting for them for ten days!
+> Elles sont montées jusqu'au sixième. Elles ont bien voyagé. = They went up to the sixth floor. They had a good trip. ~ "Monter" goes with "être". The bees liked the view. -> !honey
+> Tu as besoin d'aide pour les installer ? = Do you need help settling them in? ~ A sentence that costs you the whole afternoon. -> !suit
+! coffee | Two sugars | He puts down the box, breathes out for the first time today and asks if there's any coffee. The van gets a parking ticket. He says it was worth it.
+! shop | A reading with music | Four customers stay to listen to the box. One of them buys a book about bees. Colette is thinking of keeping it.
+! honey | First jar | In August there's a jar outside your door. The label says: "Lavender, sixth floor".
+! suit | In a white suit | You look like an astronaut. You get stung once, on the nose. Malik takes a photo. It's hanging in the bakery.
+
+% a2b | Terminus | You fell asleep on the bus | You wake up. The bus is empty, it's getting dark, and outside there are cows. The driver is looking at you in the mirror.
+@ start
+X(La conductrice): On arrive au terminus. Vous alliez où ? = We're nearly at the end of the line. Where were you going?
+> Je me suis endormi ! J'allais à la Croix-Rousse. = I fell asleep! I was going to the Croix-Rousse. ~ "Je me suis endormi" is the accident, "j'allais" the plan that failed. -> asleep
+> On est où, là ? Je ne connais pas du tout. = Where are we? I don't know this place at all. ~ "Connaître" for places. Calm and clear. -> where
+> Au terminus. = To the last stop. ~ A small lie to save your pride. She knows. -> lie
+@ asleep
+X(La conductrice): Ouh là. C'est à quarante minutes, dans l'autre sens. = Oh dear. That's forty minutes away, in the other direction.
+> Quarante minutes ! Il y a un autre bus ? = Forty minutes! Is there another bus? ~ Repeat the shocking bit, then ask the useful thing. -> back
+> Oh non ! Pourquoi vous ne m'avez pas réveillé ? = Oh no! Why didn't you wake me? ~ Honest. She's a little hurt, and she has an answer. -> wake
+@ where
+X(La conductrice): À Saint-Romain. Il y a une église, une fromagère et beaucoup de vaches. = In Saint-Romain. There's a church, a cheesemaker and a lot of cows.
+> C'est joli ! Je vais me promener un peu. = It's pretty! I'm going for a little walk. ~ You've turned a mistake into an outing. -> walk
+> Et comment je rentre à Lyon ? = And how do I get back to Lyon? ~ "Comment je rentre à… ?" is the sentence that gets you home. -> back
+@ lie
+X(La conductrice): Ah bon ? Et vous allez voir qui ? Les vaches ? = Oh yes? And who are you going to see? The cows?
+> Oui. J'ai rendez-vous avec la brune. = Yes. I have an appointment with the brown one. ~ She laughs so hard she stalls the bus. -> walk
+> En vrai, je me suis endormi. J'allais à la Croix-Rousse. = Actually, I fell asleep. I was going to the Croix-Rousse. ~ "En vrai" and all is forgiven. -> asleep
+@ wake
+X(La conductrice): Vous dormiez si bien. Je n'ai pas osé. = You were sleeping so well. I didn't dare.
+> C'est gentil. J'ai beaucoup travaillé cette semaine. = That's kind. I've worked a lot this week. ~ You explained without arguing. You're friends now. -> back
+> Vous avez raison. J'ai très bien dormi ! = You're right. I slept very well! ~ You can't be angry with this woman. -> back
+@ back
+X(La conductrice): Je repars dans vingt-cinq minutes. Vous pouvez attendre avec moi. = I leave again in twenty-five minutes. You can wait with me.
+> Avec plaisir. Je vous apporte un café ? = With pleasure. Shall I bring you a coffee? ~ "Je vous apporte…?" gives something back. -> !front
+> Merci ! Je vais voir le village, et je reviens. = Thank you! I'll look at the village and come back. ~ A thank you and a plan. -> walk
+@ walk
+Y(La fromagère): Vous êtes perdu ou vous avez faim ? = Are you lost or hungry?
+> Les deux ! Qu'est-ce que vous faites comme fromage ? = Both! What kind of cheese do you make? ~ An honest answer and a question she's been waiting for all day. -> !cheese
+> Un peu perdu. Vous vivez ici depuis longtemps ? = A bit lost. Have you lived here long? ~ "Depuis longtemps ?" starts a story. It's a long one. -> !story
+! front | The seat behind the driver | She drives, you talk. She tells you the name of every cow until Lyon begins. This time you don't sleep for a second.
+! cheese | Eleven cheeses | You taste eleven. You buy three. On the bus nobody sits next to you.
+! story | Since 1971 | She tells you about the winter with two metres of snow and the postman on skis. She married him. You miss two more buses.
+
+% b1 | Deux fêtes | You've said yes to two people for the same evening | Saturday. You promised Nour you'd come to her birthday. An hour ago you also told Malik you'd help him with his first big order. Nour is calling.
+@ start
+V: Coucou ! Je t'ai gardé la place à côté de moi, samedi. Tu arrives à quelle heure ? = Hi! I've saved you the seat next to me on Saturday. What time are you coming?
+> Nour, il faut que je te dise quelque chose. J'ai honte. = Nour, I have to tell you something. I'm ashamed. ~ The worst is behind you. She already knows it's something. -> honest
+> Euh… ça commence à quelle heure, déjà ? = Er… what time does it start again? ~ "Déjà" at the end means "remind me". You bought ten seconds. -> stall
+> À huit heures. Je partirai peut-être un peu tôt. = At eight. I may leave a bit early. ~ "Peut-être" is hiding a lot here. -> early
+@ honest
+V: Oh là. Qu'est-ce que tu as fait ? = Uh-oh. What have you done?
+> J'ai promis à Malik de l'aider le même soir. J'avais complètement oublié. = I promised Malik I'd help him the same evening. I'd completely forgotten. ~ The fact first, no story around it. -> hurt
+> J'ai dit oui à Malik aussi. Je ne sais pas dire non, c'est une maladie. = I said yes to Malik too. I can't say no, it's an illness. ~ Funny and true. The fact comes first, so the joke isn't hiding anything. -> joke
+@ stall
+V: À huit heures. Pourquoi tu prends cette voix ? = At eight. Why are you using that voice?
+> Parce que j'ai fait une bêtise. J'ai aussi dit oui à Malik. = Because I've done something stupid. I said yes to Malik too. ~ "Faire une bêtise" owns the mistake without drama. -> hurt
+> Quelle voix ? = What voice? ~ A question for a question. She isn't fooled. -> caught
+@ early
+V: Tôt ? C'est mon anniversaire, Alex. Tu as quoi, après ? = Early? It's my birthday, Alex. What have you got afterwards?
+> Tu as raison, pardon. Je recommence. = You're right, sorry. I'll start again. ~ You turned back in time. -> honest
+> Rien d'important. = Nothing important. ~ Careful. Malik wouldn't enjoy hearing that, and Malik talks. -> caught
+@ caught
+V: Malik vient de m'écrire que tu fais trois cents choux avec lui samedi. = Malik's just texted me that you're making three hundred cream puffs with him on Saturday.
+> J'aurais dû te le dire tout de suite. = I should have told you straight away. ~ "J'aurais dû": I should have. No excuse behind it. -> hurt
+> Malik, quel bavard ! Bon… aide-moi à réfléchir. = Malik, what a blabbermouth! OK… help me think. ~ You turned a fight into a puzzle, and Nour can't resist one. -> plan
+@ joke
+V: Ha ! Une maladie grave. Mais j'aurais préféré le savoir plus tôt. = Ha! A serious one. But I'd have preferred to know sooner.
+> C'est normal. Comment je peux me rattraper ? = Of course. How can I make it up to you? ~ You gave her the point and offered something. -> plan
+> Je sais. Je ne voulais pas te décevoir, et voilà. = I know. I didn't want to let you down, and look. ~ You named the feeling under the mistake. -> hurt
+@ hurt
+V: Franchement, ça me fait un peu de peine. = Honestly, it hurts a little.
+> Je comprends. Tu comptes plus pour moi que trois cents choux. = I understand. You matter more to me than three hundred cream puffs. ~ She'll quote that sentence for years. -> choose
+> Et si on faisait les deux ? J'ai une idée. = What if we did both? I've got an idea. ~ "Et si" and the -ait form: a suggestion with no pressure in it. -> plan
+@ choose
+V: Je ne veux pas que tu laisses tomber Malik. C'est sa première grosse commande. = I don't want you to let Malik down. It's his first big order.
+> Alors, dimanche matin, rien que toi et moi. = Then Sunday morning, just you and me. ~ "Rien que": nothing but. Smaller, and all hers. -> !breakfast
+> Tu es sûre ? Et si je venais à minuit avec des choux ? = Are you sure? What if I came at midnight with cream puffs? ~ You asked first. Then you made it romantic about pastry. -> !midnight
+@ plan
+V: Attends. Malik a besoin de mains, non ? Et moi, j'aurai quinze invités qui s'ennuient. = Wait. Malik needs hands, doesn't he? And I'll have fifteen bored guests.
+> Tu es géniale ! Mais il faut d'abord lui demander. = You're a genius! But we have to ask him first. ~ "Il faut" without pointing at anyone. -> !both
+> Tu changerais vraiment ta fête pour ça ? = Would you really change your party for this? ~ You checked that the gift was free. -> !both
+! breakfast | Sunday, ten o'clock | Tartines, two bowls of coffee and no phones. She says it was better than the party and that you missed a dreadful karaoke.
+! midnight | Ten past twelve | You arrive with a box in your arms. She's wearing a paper crown. You eat on the pavement outside her door.
+! both | Fifteen pairs of hands | The order is finished by eleven. Half the cream puffs are crooked, and the customer writes that they've never seen any so cheerful.
+
+% b1b | Le secret de Malik | You heard something you weren't meant to hear | You came down at night for a glass of water. There's light in the bakery and Malik is on the phone: "Non, je n'ai encore rien dit à ma mère. Je pars en janvier." He turns round and sees you.
+@ start
+M: Alex… Tu es là depuis quand ? = Alex… How long have you been there?
+> Depuis « rien dit à ma mère ». = Since "haven't told my mother". ~ You quoted him exactly. Now nobody has to pretend. -> heard
+> Je viens d'arriver. Tout va bien ? = I've just got here. Is everything OK? ~ "Venir de": to have just done something. You left him the choice. -> open
+> Je n'ai rien entendu, je te jure. = I didn't hear anything, I swear. ~ Kind, and nobody has ever sworn that without having heard everything. -> swear
+@ heard
+M: On me propose six mois sur un bateau. Boulanger à bord. Je pars en janvier. = I've been offered six months on a ship. Baker on board. I leave in January.
+> C'est génial ! Et toi, tu te sens comment ? = That's great! And how do you feel? ~ First the joy, then the question. Most people forget one of the two. -> feel
+> Et tu comptais le dire à ta mère quand ? = And when were you planning to tell your mother? ~ "Tu comptais" carries a small reproach. He heard it. -> mother
+@ open
+M: Plus ou moins. Je peux te dire un truc ? Mais tu ne le répètes pas. = More or less. Can I tell you something? But don't repeat it.
+> Bien sûr. Assieds-toi, je fais du thé. = Of course. Sit down, I'll make tea. ~ You didn't promise with words. You promised with a kettle. -> heard
+> Ça dépend. Si c'est grave, je ne peux rien te promettre. = It depends. If it's serious, I can't promise you anything. ~ Honest before it's too late. He respects that. -> heard
+@ swear
+M: Alex. Tu es rouge comme une cerise. = Alex. You're as red as a cherry.
+> Bon, d'accord. J'en ai entendu un petit bout. Pardon. = OK, fine. I heard a little bit. Sorry. ~ "Un petit bout" is doing heroic work here. -> heard
+> C'est la chaleur du four. = It's the heat from the oven. ~ The oven's off. He starts laughing, and that helps him begin. -> heard
+@ feel
+M: Content. Et en même temps, j'ai l'impression d'abandonner tout le monde. = Happy. And at the same time I feel as if I'm abandoning everyone.
+> Partir, ce n'est pas abandonner. = Leaving isn't abandoning. ~ One short sentence he'll take with him in his suitcase. -> mother
+> Qu'est-ce qui te fait le plus peur ? = What scares you most? ~ That goes underneath the first answer. Good listeners ask twice. -> fear
+@ fear
+M: Qu'elle dise « c'est bien, mon fils », et que je l'entende pleurer après. = That she'll say "good for you, son", and that I'll hear her crying afterwards.
+> Elle pleurera. Et elle sera fière. Les deux à la fois. = She will cry. And she'll be proud. Both at once. ~ You didn't take the sad part away. You put something next to it. -> mother
+> Peut-être qu'elle a besoin de pleurer avec quelqu'un. = Maybe she needs to cry with someone. ~ A thought that hadn't occurred to him. -> mother
+@ mother
+M: Et si c'était toi qui lui disais ? Tu trouves toujours les mots. = What if you told her? You always find the words.
+> Non, Malik. Il faut que ça vienne de toi. = No, Malik. It has to come from you. ~ A no that treats him as the man he is. -> !morning
+> Je viens avec toi, si tu veux. Mais c'est toi qui parles. = I'll come with you if you like. But you do the talking. ~ Fairly divided: his words, your shoulder. -> !together
+> Dis-le-lui comme tu sais le faire : avec du pain. = Tell her the way you do best: with bread. ~ You found the language he's really fluent in. -> !bread
+! morning | Six in the morning | He tells her before the first customers, alone, by the oven. When you come down there are two cups on the counter and nobody's talking. It's a good silence.
+! together | The three of you | You don't say a word. You only hold the tray. Later she says you were a great help, and she means it.
+! bread | Her own recipe | He bakes his grandmother's bread without a word. She tears off a piece, smells it and asks: "Tu pars quand ?"
+
+% b2 | La trompette du troisième | The boy downstairs has grown up. So has his trumpet | Eleven at night. The same eight bars for the ninth time. You get up at six. You go down in your socks and knock. His father opens.
+@ start
+X(Le père): Oui ? Si c'est pour la fuite, le plombier est passé. = Yes? If it's about the leak, the plumber's been.
+> Non, c'est pour la musique. Vous avez une minute ? = No, it's about the music. Do you have a minute? ~ Subject on the table, and you ask for time instead of complaining. -> music
+> Votre fils joue bien. Le problème, c'est l'heure. = Your son plays well. The problem's the time. ~ You separated the child from the problem in nine words. -> praise
+> Vous savez quelle heure il est ? = Do you know what time it is? ~ A question that isn't one. He heard the accusation. -> clash
+@ music
+X(Le père): Ça vous gêne ? Personne ne nous a jamais rien dit. = Does it bother you? Nobody's ever said anything to us.
+> Je préfère vous le dire moi-même plutôt que d'écrire au syndic. = I'd rather tell you myself than write to the building manager. ~ The kindness behind the complaint, said out loud. -> exam
+> Ça m'étonne. On l'entend sur trois étages. = That surprises me. You can hear it on three floors. ~ True, and it leaves him standing there alone with it. -> clash
+@ praise
+X(Le père): Merci. Il a son concours vendredi, et je rentre tard. = Thank you. He's got his exam on Friday, and I get home late.
+> Je comprends mieux. C'est pour le conservatoire ? = Now I understand. Is it for the conservatoire? ~ You got curious before you got practical. -> exam
+> Je comprends. Il n'empêche que je me lève à six heures. = I understand. All the same, I get up at six. ~ "Il n'empêche que" holds both things at once, his reason and yours. -> deal
+@ clash
+X(Le père): Écoutez, je suis chez moi, je fais ce que je veux. = Look, I'm in my own home, I do what I like.
+> Vous avez raison, j'ai mal commencé. On reprend ? = You're right, I started badly. Shall we begin again? ~ It costs you nothing, and he has no answer to it. -> praise
+> Jusqu'à vingt-deux heures, d'après le règlement. = Until ten, according to the rules. ~ Correct. He goes to look for the rules. You go to look for earplugs. -> rules
+@ rules
+X(Le père): Vous me menacez avec le règlement ? = Are you threatening me with the rules?
+> Pas du tout. J'aimerais qu'on s'arrange entre voisins. = Not at all. I'd like us to sort it out between neighbours. ~ Firm and still friendly. -> deal
+> Je vous informe, c'est tout. Bonne nuit. = I'm letting you know, that's all. Good night. ~ You've won. Listen to how quiet the staircase is. -> !cold
+@ exam
+X(Le père): Il travaille ce morceau depuis un an. Il se trompe toujours à la même mesure. = He's been working on this piece for a year. He always goes wrong at the same bar.
+> La sixième. Je la connais bien. Il y est presque ! = The sixth. I know it well. He's nearly there! ~ Nine nights through the floor have made you an expert. -> friend
+> Et il n'y a pas un endroit où il pourrait répéter ? = And isn't there somewhere he could practise? ~ A search instead of a ban. -> deal
+@ deal
+X(Le père): Qu'est-ce que vous proposez ? Il ne peut pas arrêter à trois jours du concours. = What do you suggest? He can't stop three days before the exam.
+> Jusqu'à dix heures. Et vendredi, toute la nuit s'il le faut. = Until ten. And on Friday, all night if need be. ~ A limit and a gift in one sentence. -> !mute
+> La librairie ferme à sept heures. Je vais parler à Colette. = The bookshop closes at seven. I'll talk to Colette. ~ You went looking for a third option. There usually is one. -> !shop
+@ friend
+X(Le père): Vous voulez bien l'écouter une fois ? Il a peur quand il y a quelqu'un. = Would you listen to him once? He gets scared when there's someone there.
+> Une fois. Et ensuite, on dort tous. = Once. And then we all sleep. ~ A yes with an edge to it. -> !bravo
+> À une condition : que vous m'invitiez au concours. = On one condition: that you invite me to the exam. ~ "Que vous m'invitiez": conditions take the special form. -> !bravo
+! cold | The rules win | It's never loud after ten again. It's never "bonjour" on the stairs again either.
+! mute | With a mute | He plays until ten with a sock in the bell. On Friday night the whole building hears him, and nobody knocks.
+! shop | Trumpet after closing time | By Thursday, people are standing outside the shop window listening. Colette has put out chairs.
+! bravo | The sixth bar | He gets through it. You clap in your socks. On Friday there's someone in the front row who knows exactly when to hold their breath.
+
+% b2b | Une étoile | Somebody has written something nasty about the bakery | One star. "Bread fine. Baker talks too much. Croissant smaller than in 2019." Malik has read it fourteen times and wants to answer. Now.
+@ start
+M: Écris : « Monsieur, vous n'avez aucun goût. » Avec trois points d'exclamation. = Write: "Sir, you have no taste." With three exclamation marks.
+> Je l'écris, mais on ne l'envoie pas avant demain. = I'll write it, but we won't send it until tomorrow. ~ You took the anger seriously and the button away. -> tomorrow
+> Avant de répondre : il y a du vrai dans ce qu'il dit ? = Before we answer: is there some truth in what he says? ~ The bravest question in the bakery. He's put the rolling pin down. -> truth
+> Trois ? Pourquoi pas cinq ? = Three? Why not five? ~ You're completely on his side. This is going to be fun, and expensive. -> war
+@ tomorrow
+M: Demain, je ne serai plus en colère. = Tomorrow I won't be angry any more.
+> C'est bien l'idée. = That's exactly the idea. ~ He sees it, and he hates that he sees it. -> truth
+> Alors ce soir on écrit avec la colère, et demain on corrige avec un café. = Then tonight we write with anger, and tomorrow we correct with coffee. ~ A method. Many good letters have been written like that. -> draft
+@ truth
+M: Bon, oui, je parle beaucoup. Mais mes croissants n'ont pas rétréci ! = All right, yes, I talk a lot. But my croissants haven't shrunk!
+> Alors dis-le : il a raison sur un point, et tort sur l'autre. = Then say so: he's right on one point and wrong on the other. ~ You cut the review in two and kept the useful half. -> draft
+> Et si on l'invitait à venir les mesurer ? = What if we invited him to come and measure them? ~ The most Malik idea possible, and it came from you. -> invite
+@ war
+M: Cinq ! Et ajoute que sa mère serait déçue ! = Five! And add that his mother would be disappointed!
+> C'est fait. Je te le relis à voix haute avant d'envoyer. = Done. I'll read it back to you aloud before sending. ~ Nothing cools a letter down like hearing it. -> draft
+> Envoyé. = Sent. ~ One word. There's no going back. -> !famous
+@ draft
+M: Lis-le-moi comme si tu étais lui. = Read it to me as if you were him.
+> « Je parle trop, c'est vrai. Quant au croissant, je maintiens : quatre-vingts grammes depuis 1987. » = "I talk too much, it's true. As for the croissant, I stand by it: eighty grams since 1987." ~ An apology and a spine. That's him, in writing. -> !grams
+> On sent que ça nous touche. Et si on l'invitait ? = You can tell it gets to us. What if we invited him? ~ You said how it lands, and gave the letter its last line. -> invite
+@ invite
+M: Et s'il vient et qu'il me remet une étoile ? = And if he comes and gives me one star again?
+> Au moins, il aura bien mangé. = At least he'll have eaten well. ~ "Il aura mangé": the future seen from its end, used as a shrug. -> !ruler
+> Alors je lui donnerai raison, devant toi. = Then I'll tell him he's right, in front of you. ~ A joke that only works because you never would. -> !ruler
+! famous | Five exclamation marks | By midnight three thousand people have shared it. On Saturday there's a queue round the corner, and everyone wants to be told off about their mother.
+! grams | Eighty grams since 1987 | He changes it to three stars and adds: "I weighed it. He's right." Malik has framed the scales.
+! ruler | The man with the ruler | He comes on a Tuesday with a ruler. He's a retired surveyor and hasn't talked to anyone since Sunday. He stays two hours. The croissant measures fourteen centimetres.
+
+% c1 | L'idée empruntée | In a meeting, someone presents your idea as their own | You told Mathilde from the gallery about it over coffee on Tuesday: a night exhibition, lit only by the neighbours' own lamps. On Thursday, in front of Madame Morel, she says "il m'est venu une idée".
+@ start
+Y(Mathilde): Il m'est venu une idée : une exposition de nuit, éclairée par les lampes des voisins. = An idea came to me: a night exhibition, lit by the neighbours' lamps.
+> Je suis ravi que tu reprennes ce dont on a parlé mardi. = I'm delighted you're picking up what we talked about on Tuesday. ~ Friendly, precise, dated. Everyone heard "mardi". -> named
+> Intéressant. Et comment tu la mettrais en œuvre ? = Interesting. And how would you carry it out? ~ You politely handed her the rope. -> rope
+> C'est mon idée. = That's my idea. ~ True, and three words long. The room has gone very quiet. -> blunt
+@ named
+Y(Mathilde): Ah… oui, on en avait parlé. Alex avait une idée un peu voisine. = Ah… yes, we'd talked about it. Alex had a slightly similar idea.
+> Un peu voisine, oui. Elle habite sur le même palier. = Slightly similar, yes. It lives on the same landing. ~ "Voisine" means both "similar" and "neighbour". The gallerist almost smiled. -> director
+> Disons que je l'ai plantée et que tu l'arroses. = Let's say I planted it and you're watering it. ~ A picture that credits you both. -> director
+@ rope
+Y(Mathilde): Eh bien… je n'y ai pas encore réfléchi en détail. Ça m'est venu à l'instant. = Well… I haven't thought it through in detail yet. It came to me just now.
+> Si tu permets, j'y travaille depuis une quinzaine de jours. = If I may, I've been working on it for a couple of weeks. ~ "Si tu permets", and then you simply know more. That's the proof. -> director
+> C'est curieux, mardi tu m'en demandais les détails. = How curious, on Tuesday you were asking me for the details. ~ "C'est curieux" is one of the coldest things you can say politely. -> named
+@ blunt
+Y(Mme Morel): Un instant. À qui est cette idée, au juste ? = One moment. Whose idea is it, exactly?
+> Pardon, je l'ai dit un peu sèchement. Nous en avons discuté ensemble mardi. = Sorry, I put it a bit curtly. We discussed it together on Tuesday. ~ You corrected the tone and kept the fact. -> director
+> À moi. Les croquis sont dans vos mails, datés du 3. = Mine. The sketches are in your emails, dated the 3rd. ~ Beyond dispute. Mathilde is studying the table. -> !proof
+@ director
+Y(Mme Morel): Peu m'importe qui l'a eue. Ce que je veux savoir, c'est qui saura la mener à bien. = I don't mind who had it. What I want to know is who'll be able to see it through.
+> Nous deux. J'apporte les lampes, Mathilde apporte la presse. = Both of us. I'll bring the lamps, Mathilde will bring the press. ~ You shared it out, and you did the sharing. -> after
+> Moi. Et j'aimerais que Mathilde prenne la presse en charge. = I will. And I'd like Mathilde to take charge of the press. ~ An order in evening dress. -> after
+@ after
+Y(Mathilde): Alex, écoute… tout à l'heure, je n'ai pas été très élégante. = Alex, listen… earlier on I wasn't very graceful.
+> Ça m'a refroidi, je l'avoue. Mais je préfère que tu me le dises. = It put a chill on me, I admit. But I'd rather you told me. ~ You didn't pretend it was nothing. -> !lamps
+> N'en parlons plus. La prochaine fois, cite-moi, et je te la donne, l'idée. = Let's say no more about it. Next time, quote me and I'll give you the idea. ~ A joke with a contract inside. -> !contract
+! proof | Dated and signed | The project is yours. You work on it alone, and at the opening Mathilde greets you with two fingers. You were right, and it was a little lonely.
+! lamps | Forty-three lamps | At dusk the neighbours carry their own lamps down the hill. On the wall there are two names in the same size.
+! contract | In writing | She sends you a contract as a joke: one clause, two signatures. You frame it. You go on to do three more exhibitions together.
+
+% c1b | Le micro | At a wedding, they hand you the microphone by mistake | Malik's cousin's wedding. A hundred and eighty guests. The host says "and now, a great friend of the groom" and looks at you. You met the groom two hours ago, in the car park.
+@ start
+X(L'animateur): On l'applaudit ! À vous, le micro ! = A round of applause! Over to you, the microphone's yours!
+> Je crains que vous ne vous trompiez d'ami. Mais puisque je suis là… = I'm afraid you've got the wrong friend. But since I'm here… ~ The truth in one line, and "puisque" keeps the floor. They're laughing already. -> honest
+> Karim et moi, ça fait… une éternité. = Karim and I go back… an eternity. ~ Technically it felt like one. The groom has gone pale. -> bluff
+> Permettez-moi de céder la parole à quelqu'un qui le connaît vraiment. = Allow me to give the floor to someone who really knows him. ~ Out like a diplomat. But who are you pointing at? -> cede
+@ honest
+X(Le marié): C'est la personne du parking ! = It's the person from the car park!
+> Exactement. Et en dix minutes de parking, il a parlé d'elle pendant neuf. = Exactly. And in ten minutes in a car park, he talked about her for nine. ~ A tiny, true detail. Worth more than twenty years of friendship. -> detail
+> Les grandes amitiés naissent où elles peuvent. = Great friendships are born where they can. ~ A maxim, dead serious. You could stop here and be a legend. -> detail
+@ bluff
+X(Le marié): Ah oui ? Alors raconte comment on s'est connus ! = Oh yes? Then tell them how we met!
+> Il faisait froid, il cherchait ses clés, et moi, la sortie. = It was cold, he was looking for his keys, and I for the exit. ~ Every word is true. Half the room thinks it was the army. -> detail
+> Bon, j'avoue : il y a deux heures. Mais elles m'ont suffi. = All right, I confess: two hours ago. But they were enough for me. ~ "Elles m'ont suffi" turns the confession into the compliment. -> detail
+@ cede
+Y(La grand-mère): Ne me regarde pas, mon petit. J'ai déjà pleuré. = Don't look at me, dear. I've already cried.
+> Dites-nous seulement une chose : qu'est-ce qu'il faut pour durer ? = Just tell us one thing: what does it take to last? ~ You turned a panic into an interview with the one person who knows. -> grandma
+> Avec votre permission, madame : j'essaie, et vous me corrigez. = With your permission: I'll try, and you correct me. ~ You asked for a chaperone. The room is yours. -> detail
+@ grandma
+Y(La grand-mère): Cinquante-deux ans. On ne s'est jamais couchés fâchés. Il y a eu des nuits où on ne s'est pas couchés. = Fifty-two years. We never went to bed angry. There were nights when we didn't go to bed.
+> Je n'ai rien à ajouter. À votre santé, madame. = I have nothing to add. Your health, madam. ~ Knowing when to stop is the hardest part of a toast. -> !grandma
+> Alors, qu'ils dorment beaucoup, et que les autres nuits soient bonnes aussi ! = Then may they sleep a lot, and may the other nights be good too! ~ You took her line and made it a wish, with "que" and the special form. -> !grandma
+@ detail
+X(Le marié): Et qu'est-ce que j'ai dit, sur elle ? = And what did I say about her?
+> Qu'elle rit avant la fin des blagues. Et que c'est pour ça qu'elle les raconte mal. = That she laughs before the end of jokes. And that that's why she tells them badly. ~ She's laughing now, before the end. The whole room can see it's true. -> !laugh
+> Dis-le-lui toi-même, elle est à un mètre. = Tell her yourself, she's one metre away. ~ You gave the moment back to its owner. -> !groom
+! grandma | The only toast anyone remembers | Forty people write it down. She's asked for it at the next three weddings and charges a slice of cake.
+! laugh | Before the end of the joke | You're in eleven of the wedding photos. In the album, under your name, it says "ami de toujours".
+! groom | He'd written nothing down | He takes the microphone and can't speak. Then he can. You go back to your seat and nobody notices, which is how it should be.
+
+% c2 | La visite de la sœur | Colette's elder sister says nothing directly. Neither can you | Tante Huguette is visiting from Dijon. She looks at your plate, your shoes and the salmon-coloured staircase. Everything she says is a compliment, and none of it is.
+@ start
+Y(Tante Huguette): Ah, voilà donc le fameux Alex. Je vous imaginais plus grand. = Ah, so this is the famous Alex. I imagined you taller.
+> Colette exagère toujours, par affection. = Colette always exaggerates, out of affection. ~ You put her sister between you as a shield. Elegant. -> sister
+> Je gagne à être vu assis. = I'm best seen sitting down. ~ You laughed first, so there's nothing left to hit. -> laugh
+> Et moi, je vous imaginais plus sévère. = And I imagined you stricter. ~ Same coin, returned. She turns it over to see if it's real. -> duel
+@ sister
+Y(Tante Huguette): Colette a toujours été… généreuse. Avec tout le monde. Même avec le sel. = Colette's always been… generous. With everyone. Even with the salt.
+> Vous parlez du sel, ou de moi ? = Do you mean the salt, or me? ~ You named both digs and kept hold of your fork. -> laugh
+> Elle parle de votre gratin chaque fois qu'elle rate le sien. = She talks about your gratin every time she spoils hers. ~ A truth she wasn't expecting. Her hand has stopped over the bread. -> soft
+@ laugh
+Y(Tante Huguette): Tiens, il a de la repartie. Et l'escalier, c'est… voulu ? = Well, well, quick with an answer. And the staircase, is it… deliberate?
+> Assumé, plutôt. = Owned up to, rather. ~ One word, exactly right. She raises an eyebrow, and that's a great deal. -> soft
+> On y monte moins vite, mais on ne l'oublie pas. = You climb it more slowly, but you don't forget it. ~ Something you could also say about Aunt Huguette. She's noticed. -> soft
+@ duel
+Y(Tante Huguette): Sévère, moi ? Je suis exactement comme ma sœur. En mieux coiffée. = Strict, me? I'm exactly like my sister. With better hair.
+> C'est à voir. En cuisine, je veux dire. Devant témoins. = That remains to be seen. In the kitchen, I mean. In front of witnesses. ~ A glove dropped very softly. -> kitchen
+> C'est drôle, elle dit la même chose, mot pour mot. = Funny, she says the same thing, word for word. ~ You told her they're alike. It's what they never say. -> soft
+@ soft
+Y(Tante Huguette): Voilà neuf ans qu'elle ne m'a pas demandé ma recette. Comme si j'allais la lui faire payer. = It's nine years since she asked for my recipe. As if I were going to charge her for it.
+> Il se peut qu'elle attende depuis neuf ans que vous la lui proposiez. = It may be that she's been waiting nine years for you to offer it. ~ You translated one silence into another. -> bridge
+> Dommage. C'est la table qui y perd. = A pity. It's the table that loses out. ~ Nobody's to blame, and still something is missing. -> bridge
+@ kitchen
+C: Qu'est-ce que vous complotez, tous les deux ? = What are you two plotting?
+> Votre sœur fait le gratin ce soir. Moi, je ne fais que noter. = Your sister's making the gratin tonight. I'm only taking notes. ~ You lit the match and stepped behind the fridge. -> !duel
+> Que vous vous manquez, et que ni l'une ni l'autre ne le dira la première. = That you miss each other, and that neither of you will say it first. ~ One direct sentence after an hour of indirect ones. It lands like a plate. -> !nine
+@ bridge
+Y(Tante Huguette): Hmm. Et vous vous mêlez toujours de ce qui ne vous regarde pas ? = Hmm. And do you always meddle in what doesn't concern you?
+> Seulement quand ça me regarde. = Only when it does concern me. ~ She moves her chair to make room for you. -> !nine
+> Les murs sont minces ici. On entend la famille au travers. = The walls are thin here. You can hear family through them. ~ You said "la famille" and counted yourself in. She let you. -> !recipe
+! duel | Two gratins | Two sisters, two dishes, one oven. Nobody wins. You eat both and are asked eleven times which is better. You say "c'est difficile à dire", and it's the best sentence of your career.
+! nine | Nine years | Colette looks at the floor, then at her sister. "Passe-moi la muscade", she says. It's the longest apology you've ever heard.
+! recipe | On the back of a receipt | Before she leaves, Huguette writes something on the back of a receipt and slides it under your plate. It's the recipe. At the bottom it says: "for both of you. Less salt."
+
+% c2b | Ce que la lettre ne dit pas | A letter to translate, and the reader won't like it | Monsieur Armand has had a letter from the brother he hasn't spoken to in twenty years. It's in English: the brother left for Montreal. It says "I'm not angry any more. I just got used to it". He's asked you to read it to him in French.
+@ start
+R: Allez-y, lisez. Sans dentelle. La dentelle, c'était mon métier d'à côté. = Go on, read. No lace. Lace was the trade next door.
+> « Je ne suis plus en colère. Je m'y suis fait, c'est tout. » = "I'm not angry any more. I just got used to it, that's all." ~ Word for word. You trusted him to take it. -> exact
+> Il dit qu'il n'est plus en colère, monsieur Armand. = He says he isn't angry any more, Monsieur Armand. ~ True, and half. He's a weaver: he can feel a missing thread. -> half
+> Avant de vous la lire : que voudriez-vous qu'elle dise ? = Before I read it to you: what would you like it to say? ~ A door into the twenty years. He looks out of the window. -> wish
+@ exact
+R: « Je m'y suis fait. » On n'écrit pas ça en colère. On l'écrit lentement. = "I got used to it." You don't write that in anger. You write it slowly.
+> En anglais, c'est encore plus calme. Et donc plus lourd. = In English it's even calmer. And therefore heavier. ~ You translated the temperature as well as the words. -> why
+> Il l'a écrit, pourtant. On n'écrit pas à quelqu'un qu'on a oublié. = And yet he wrote it. You don't write to someone you've forgotten. ~ You pointed at the envelope instead of the sentence. -> why
+@ half
+R: Et après ? Il y a une autre phrase derrière ce point, je la vois d'ici. = And then? There's another sentence after that full stop, I can see it from here.
+> Vous avez raison. « Je m'y suis fait. » J'ai voulu vous l'épargner. = You're right. "I got used to it." I wanted to spare you that. ~ You confessed to the kindness as if it were a fault. It was a little of both. -> exact
+> Oui, et je ne savais pas comment la dire sans qu'elle fasse mal : « Je m'y suis fait. » = Yes, and I didn't know how to say it without it hurting: "I got used to it." ~ The translator's oldest problem, admitted aloud. -> exact
+@ wish
+R: Qu'il crie. À un cri, on peut répondre. = That he'd shout. You can answer a shout.
+> Il ne crie pas. Je crois qu'il laisse la porte entrouverte : « Je ne suis plus en colère. Je m'y suis fait. » = He doesn't shout. I think he's leaving the door ajar: "I'm not angry any more. I got used to it." ~ You read him the tone before the text. That's how he can bear the text. -> exact
+> Alors, ce sera plus difficile : « Je ne suis plus en colère. Je m'y suis fait. » = Then this will be harder: "I'm not angry any more. I got used to it." ~ You warned him, then read it straight. He takes off his glasses to listen. -> exact
+@ why
+R: Vingt ans, parce que je n'ai pas su dire « j'ai eu tort ». Quatre syllabes. Je les ai comptées. = Twenty years, because I couldn't say "I was wrong". Four syllables. I've counted them.
+> En anglais, il n'y en a que trois. Vous y gagnez. = In English there are only three. You come out ahead. ~ A joke at the exact edge of the cliff. He laughs, and that's how he gets down. -> reply
+> Alors votre réponse est déjà écrite. Il ne manque que la date. = Then your answer's already written. Only the date's missing. ~ You cut twenty years down to one line. He'd have cut more. -> reply
+@ reply
+R: Et s'il ne veut plus rien savoir ? On se fait aussi aux lettres qui arrivent trop tard. = And if he doesn't want to know any more? You get used to letters that come too late, as well.
+> Il saura au moins que vous avez essayé dans sa langue. Écrivez, je corrige. = He'll at least know you tried in his language. Write, I'll correct it. ~ Not a promise about him. A promise about you. -> !english
+> Écrivez-lui en français. Il saura quoi faire de l'accent. = Write to him in French. He'll know what to do with the accent. ~ He learnt that voice before he could read. You remembered whose language it is. -> !french
+> N'écrivez pas. Appelez-le, et dites les quatre syllabes. = Don't write. Call him and say the four syllables. ~ You closed the dictionary. Some things don't survive the post. -> !call
+! english | Three syllables | "I was wrong", he writes, in the hand of a man who counted threads for a living. You find one mistake further down. You leave it in.
+! french | With the accent on | He answers in French, eleven days later, with the spelling of someone who left school at fourteen. So did Monsieur Armand. Neither corrects the other.
+! call | It rings four times | You go out onto the stairs and close the door. For a long time you hear nothing. Then you hear him laugh, and you go and buy bread, because it's going to be a long call.

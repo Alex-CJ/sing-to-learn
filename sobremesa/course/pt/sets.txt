@@ -1,0 +1,441 @@
+% family | Family | The people everyone asks about | A1
+a mãe = mum | A minha {mãe} vive em Coimbra. = My mum lives in Coimbra.
+o pai = dad | O meu {pai} trabalha num hospital. = My dad works in a hospital.
+os pais = parents | Os meus {pais} chegam no sábado. = My parents are coming on Saturday.
+o irmão = brother | Tenho um {irmão} mais novo. = I have a younger brother.
+a irmã = sister | A minha {irmã} estuda medicina. = My sister studies medicine.
+o filho = son | O {filho} deles tem três anos. = Their son is three.
+a filha = daughter | A minha {filha} fala três línguas. = My daughter speaks three languages.
+os avós = grandparents | Os meus {avós} estão casados há cinquenta anos. = My grandparents have been married for fifty years.
+o tio = uncle | O meu {tio} conta sempre as mesmas anedotas. = My uncle always tells the same jokes.
+a prima = cousin (female) | A minha {prima} casa-se em maio. = My cousin is getting married in May.
+o sobrinho = nephew | Hoje à noite vou tomar conta do meu {sobrinho}. = I’m going to look after my nephew tonight.
+o companheiro = partner | Vivo com o meu {companheiro} desde janeiro. = I’ve lived with my partner since January.
+a mulher = wife, woman | Apresento-lhe a minha {mulher}. = This is my wife.
+a namorada = girlfriend | A tua {namorada} também é de cá? = Is your girlfriend from here too?
+a sogra = mother-in-law | A minha {sogra} cozinha melhor do que eu. = My mother-in-law cooks better than me.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+a casa = house, home | Hoje fico em {casa}. = I’m staying at home today.
+o quarto = room, bedroom | O meu {quarto} dá para a rua. = My room looks onto the street.
+a cozinha = kitchen | Estamos todos na {cozinha}. = We’re all in the kitchen.
+a casa de banho = bathroom | Posso ir à {casa de banho}? = May I use the bathroom?
+a sala = living room | Há uma poltrona na {sala}. = There’s an armchair in the living room.
+a cama = bed | O meu irmão ainda está na {cama}. = My brother is still in bed.
+a mesa = table | Põe os pratos na {mesa}. = Put the plates on the table.
+a cadeira = chair | Falta-nos uma {cadeira}. = We’re one chair short.
+a porta = door | Fecha a {porta}, por favor. = Close the door, please.
+a janela = window | Abre a {janela}, está calor. = Open the window, it’s hot.
+a chave = key | Não encontro a minha {chave}. = I can’t find my key.
+a luz = light, electricity | A {luz} foi-se outra vez. = The power’s gone again.
+o chão = floor | O {chão} está molhado, cuidado. = The floor’s wet, careful.
+o teto = ceiling, roof | Está a cair água do {teto}. = Water’s dripping from the ceiling.
+o lixo = rubbish | Quem leva o {lixo} hoje? = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+o prato = plate, dish | Passas-me um {prato}? = Can you pass me a plate?
+o copo = glass | Um {copo} de água, por favor. = A glass of water, please.
+a chávena = cup, mug | Esta {chávena} é da minha avó. = This cup is my grandmother’s.
+a colher = spoon | Falta-me uma {colher} para a sopa. = I need a spoon for the soup.
+o garfo = fork | As sardinhas não se comem com {garfo}. = You don't eat sardines with a fork.
+a faca = knife | Esta {faca} não corta nada. = This knife doesn’t cut anything.
+o guardanapo = napkin | Dás-me um {guardanapo}? = Can you give me a napkin?
+o sal = salt | Falta {sal}. = It needs salt.
+a pimenta = pepper | Queres {pimenta}? = Do you want pepper?
+o açúcar = sugar | O café, sem {açúcar}. = The coffee without sugar.
+a conta = bill | Pode trazer-nos a {conta}, por favor? = Could you bring us the bill, please?
+a gorjeta = tip | A {gorjeta} não está incluída. = The tip isn’t included.
+bom = good, tasty | Estava tudo muito {bom}. = It was all delicious.
+picante = spicy | É muito {picante}? = Is it very spicy?
+cheio = full | Obrigado, já estou {cheio}. = Thanks, I'm full. (a man speaking)
+
+% market | At the market | Fruit, vegetables and how much | A1
+a fruta = fruit | Compro a {fruta} no mercado. = I buy fruit at the market.
+os legumes = vegetables | Estes {legumes} estão muito frescos. = These vegetables are very fresh.
+o tomate = tomato | Meio quilo de {tomate}, por favor. = Half a kilo of tomatoes, please.
+a cebola = onion | Com {cebola} e coentros. = With onion and coriander.
+a batata = potato | Uma {batata} com manteiga, e pronto. = A potato with butter and that’s it.
+o abacate = avocado | Este {abacate} já está bom para hoje? = Is this avocado ready for today?
+o limão = lemon | Põe-lhe {limão}. = Squeeze some lemon on it.
+a maçã = apple | De manhã como uma {maçã}. = I eat an apple in the morning.
+a banana = banana | A {banana} está muito verde. = The banana is very green.
+a laranja = orange | Um sumo de {laranja} grande. = A large orange juice.
+o ovo = egg | Quero um {ovo} com feijão. = I want an egg with beans.
+o queijo = cheese | Que {queijo} me recomenda? = Which cheese do you recommend?
+a carne = meat | Não como {carne}. = I don’t eat meat.
+o saco = bag | Não preciso de {saco}, obrigado. = I don’t need a bag, thanks.
+barato = cheap | Aqui é tudo mais {barato}. = Everything’s cheaper here.
+
+% day | A normal day | The verbs you use before noon | A1
+acordar = to wake up | {Acordo} às sete. = I wake up at seven.
+levantar-se = to get up | Ao domingo {levanto-me} tarde. = On Sundays I get up late.
+tomar banho = to have a shower or bath | {Tomo banho} à noite. = I shower at night.
+vestir-se = to get dressed | {Visto-me} em cinco minutos. = I get dressed in five minutes.
+tomar o pequeno-almoço = to have breakfast | O que é que costumas {tomar ao pequeno-almoço}? = What do you usually have for breakfast?
+sair = to go out, to leave | {Saio} de casa às oito. = I leave home at eight.
+chegar = to arrive | {Chego} sempre cedo. = I always arrive early.
+trabalhar = to work | {Trabalho} de segunda a sexta. = I work Monday to Friday.
+almoçar = to have lunch | {Almoçamos} à uma. = We have lunch at one.
+voltar = to come back | {Volto} para casa de metro. = I go back home on the metro.
+descansar = to rest | Hoje {descanso}. = Today I’m having a rest.
+cozinhar = to cook | O meu pai {cozinha} ao domingo. = My dad cooks on Sundays.
+lavar = to wash | Eu {lavo} a loiça. = I wash the dishes.
+deitar-se = to go to bed | A que horas te {deitas}? = What time do you go to bed?
+dormir = to sleep | {Durmo} seis horas. = I sleep six hours.
+
+% time | Days and times | When, how often, how long | A1
+hoje = today | {Hoje} não posso. = I can’t today.
+ontem = yesterday | {Ontem} choveu o dia todo. = It rained all day yesterday.
+amanhã = tomorrow | Até {amanhã}. = See you tomorrow.
+a semana = week | Na próxima {semana} não trabalho. = I’m not working next week.
+o mês = month | Pago a renda todos os {meses}. = I pay the rent every month.
+o fim de semana = weekend | O que fazes no {fim de semana}? = What are you doing at the weekend?
+a segunda-feira = Monday | Na {segunda-feira} começo as aulas. = I start classes on Monday.
+a quinta-feira = Thursday | O museu fecha à {quinta-feira}. = The museum closes on Thursday.
+cedo = early | É muito {cedo} para vinho do Porto. = It's too early for port.
+tarde = late | Desculpa, cheguei {tarde}. = Sorry I’m late.
+sempre = always | Pedes {sempre} a mesma coisa. = You always order the same thing.
+às vezes = sometimes | {Às vezes} vou a pé para o trabalho. = Sometimes I walk to work.
+nunca = never | {Nunca} tomo café à noite. = I never drink coffee at night.
+ainda = still, yet | {Ainda} não estou pronto. = I'm not ready yet. (a man speaking)
+em breve = soon | Volto {em breve}. = I’ll be back soon.
+
+% city | Around town | Finding places and asking the way | A1
+a rua = street | Como se chama esta {rua}? = What’s this street called?
+a esquina = corner | Há uma farmácia na {esquina}. = There’s a pharmacy on the corner.
+o quarteirão = block | Fica a um {quarteirão} daqui. = It’s a block away.
+o parque = park | Ao domingo corro no {parque}. = On Sundays I run in the park.
+a loja = shop | A {loja} abre às nove. = The shop opens at nine.
+o mercado = market | O {mercado} está fechado hoje. = The market’s closed today.
+o banco = bank | Tenho de ir ao {banco}. = I need to go to the bank.
+a farmácia = pharmacy | Há alguma {farmácia} por aqui? = Is there a pharmacy around here?
+a igreja = church | A {igreja} é do século dezassete. = The church is from the seventeenth century.
+a paragem = stop | Onde é a {paragem} do autocarro? = Where’s the bus stop?
+em frente = straight on | Siga sempre {em frente} durante dois minutos. = Keep going straight on for two minutes.
+a direita = right | Fica à {direita}. = It’s on the right.
+a esquerda = left | Vire à {esquerda}. = Turn left.
+perto = near | Fica {perto}? = Is it near?
+longe = far | Não é {longe}, são dez minutos. = It’s not far, ten minutes.
+
+% clothes | Clothes | What to wear and whether it fits | A2
+a camisa = shirt | Essa {camisa} fica-te muito bem. = That shirt really suits you.
+a t-shirt = T-shirt | Comprei uma {t-shirt} no concerto. = I bought a T-shirt at the concert.
+as calças = trousers | Estas {calças} estão-me grandes. = These trousers are too big for me.
+a saia = skirt | Tem esta {saia} em azul? = Do you have this skirt in blue?
+o vestido = dress | Ela pôs um {vestido} vermelho. = She put on a red dress.
+os sapatos = shoes | Doem-me os pés com estes {sapatos}. = My feet hurt in these shoes.
+os ténis = trainers | É melhor vires de {ténis}. = Better come in trainers.
+a camisola = jumper | Leva uma {camisola}, está frio. = Take a jumper, it’s cold.
+o casaco = jacket | Deixei o meu {casaco} no táxi. = I left my jacket in the taxi.
+os óculos = glasses | Não vejo nada sem os meus {óculos}. = I can’t see a thing without my glasses.
+o bolso = pocket | Tenho-o no {bolso}. = I’ve got it in my pocket.
+o tamanho = size | Qual é o teu {tamanho}? = What size are you?
+experimentar = to try on | Posso {experimentar}? = Can I try it on?
+ficar = to fit, to suit | {Fica}-me um pouco pequeno. = It’s a bit small on me.
+vestir = to wear, to put on | Não sei o que {vestir} para o casamento. = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+a cabeça = head | Dói-me a {cabeça}. = I have a headache.
+o estômago = stomach | Estou mal do {estômago}. = I have an upset stomach.
+a garganta = throat | Dói-me a {garganta} quando falo. = My throat hurts when I talk.
+as costas = back | Magoei as {costas}. = I hurt my back.
+a mão = hand | Dá-me a {mão}. = Give me your hand.
+o braço = arm | Ele partiu o {braço}. = He broke his arm.
+a perna = leg | Tenho uma nódoa negra na {perna}. = I have a bruise on my leg.
+o pé = foot | Vamos a {pé}. = Let’s go on foot.
+a febre = fever | Ontem à noite tive {febre}. = I had a fever last night.
+a constipação = cold | Metade do escritório está com uma {constipação}. = Half the office has a cold.
+a tosse = cough | Estou com {tosse} há uma semana. = I’ve had a cough for a week.
+a receita = prescription | Para isto é preciso {receita}. = You need a prescription for this.
+o comprimido = pill | Um {comprimido} de oito em oito horas. = One pill every eight hours.
+tonto = dizzy | Estou {tonto}. = I feel dizzy. (a man speaking)
+as melhoras = get well (wish) | As {melhoras}! = Get well soon!
+
+% weather | Weather | The safest small talk there is | A2
+o tempo = weather | O {tempo} está muito esquisito. = The weather’s very strange.
+o sol = sun | Está muito {sol}. = It’s very sunny.
+a chuva = rain | A {chuva} começa às cinco em ponto. = The rain starts at five on the dot.
+chover = to rain | Vai {chover}. = It’s going to rain.
+a nuvem = cloud | Não há uma única {nuvem}. = There’s not a single cloud.
+o vento = wind | Com este {vento} não se pode comer lá fora. = You can’t eat outside in this wind.
+o frio = cold | Que {frio} que está! = It’s so cold!
+o calor = heat | Com este {calor} não se consegue dormir. = You can’t sleep in this heat.
+a tempestade = storm | A {tempestade} deitou abaixo uma árvore. = The storm knocked down a tree.
+a neve = snow | Aqui nunca vi {neve}. = I’ve never seen snow here.
+o guarda-chuva = umbrella | Esqueci-me do {guarda-chuva}. = I forgot my umbrella.
+o grau = degree | Estão trinta {graus}. = It’s thirty degrees.
+nublado = cloudy | Está {nublado}, mas não chove. = It’s cloudy but it isn’t raining.
+molhar-se = to get wet | {Molhei-me} todo. = I got soaked. (a man speaking)
+a época = season | É a {época} das chuvas. = It’s the rainy season.
+
+% travel | Getting there | Metro, buses, airports | A2
+o bilhete = ticket | Quanto custa o {bilhete}? = How much is the ticket?
+a estação = station | Saia na próxima {estação}. = Get off at the next station.
+o autocarro = bus | O {autocarro} passa de vinte em vinte minutos. = The bus comes every twenty minutes.
+o comboio = train | O {comboio} sai às seis. = The train leaves at six.
+o avião = plane | Perdi o {avião}. = I missed my plane.
+o voo = flight | O meu {voo} está atrasado. = My flight’s delayed.
+a mala = suitcase | A minha {mala} não chegou. = My suitcase didn’t arrive.
+o passaporte = passport | O seu {passaporte}, por favor? = Your passport, please?
+o lugar = seat | Este {lugar} está ocupado? = Is this seat taken?
+o trânsito = traffic | Desculpa, havia muito {trânsito}. = Sorry, there was a lot of traffic.
+entrar = to get on | {Entrámos} no autocarro errado. = We got on the wrong bus.
+sair = to get off | Onde é que {saio} para o museu? = Where do I get off for the museum?
+conduzir = to drive | Não sei {conduzir}. = I can’t drive.
+o atraso = delay | O comboio tem uma hora de {atraso}. = The train’s an hour late.
+a viagem = trip | Boa {viagem}! = Have a good trip!
+
+% money | Money and shopping | Paying, changing, taking back | A2
+o dinheiro = money | Não tenho {dinheiro} comigo. = I have no money on me.
+o numerário = cash | Aqui só aceitam {numerário}. = They only take cash here.
+o cartão = card | Posso pagar com {cartão}? = Can I pay by card?
+o troco = change | Tem {troco} de cinquenta? = Do you have change for fifty?
+o preço = price | Esse é o {preço} final? = Is that the final price?
+o desconto = discount | Faz-me um {desconto}? = Could you give me a discount?
+o recibo = receipt | Guarde o seu {recibo}. = Keep your receipt.
+caro = expensive | É muito {caro}, não é? = It’s very expensive, isn’t it?
+grátis = free | Ao domingo a entrada é {grátis}. = Entry is free on Sundays.
+gastar = to spend | {Gastei} demasiado este mês. = I spent too much this month.
+poupar = to save | Estou a {poupar} para uma viagem. = I’m saving for a trip.
+emprestar = to lend | {Emprestas}-me vinte euros? = Can you lend me twenty euros?
+dever = to owe | Ainda me {deves} um jantar. = You still owe me a dinner.
+devolver = to return, to give back | Queria {devolver} estes sapatos. = I’d like to return these shoes.
+a fila = queue | É esta a {fila} para pagar? = Is this the queue to pay?
+
+% people | What people are like | Describing someone fairly, or not | A2
+amável = kind | A vizinha é muito {amável}. = The neighbour is very kind.
+simpático = nice, friendly | O teu primo é muito {simpático}. = Your cousin’s very nice.
+sério = serious | Parece {sério}, mas é muito divertido. = He looks serious, but he’s great fun.
+calado = quiet | Ele é {calado} até o conheceres. = He’s quiet until you get to know him.
+conversador = chatty | O meu taxista era muito {conversador}. = My taxi driver was very chatty.
+preguiçoso = lazy | Ele não é {preguiçoso}, está cansado. = He’s not lazy, he’s tired.
+trabalhador = hard-working | É o mais {trabalhador} da equipa. = He’s the hardest worker on the team.
+teimoso = stubborn | Ele é {teimoso}, como o pai. = He’s stubborn, like his dad.
+ciumento = jealous | Ficou {ciumento} sem razão nenhuma. = He got jealous over nothing.
+generoso = generous | Ele é {generoso} com toda a gente. = He’s generous with everyone.
+forreta = stingy | Não sejas {forreta}, paga-me um café. = Don’t be stingy, buy me a coffee.
+engraçado = funny | Que {engraçado} que tu és. = You’re so funny.
+alto = tall | O meu irmão é mais {alto} do que eu. = My brother’s taller than me.
+jovem = young | Parece muito {jovem} para a idade. = They look very young for their age.
+de confiança = reliable | Precisamos de alguém {de confiança}. = We need someone reliable.
+
+% feelings | How you feel | Past “bem” and “mal” | B1
+feliz = happy | Estou muito {feliz} por ti. = I’m very happy for you.
+triste = sad | A notícia deixou-me {triste}. = The news made me sad.
+zangado = angry | Estás {zangado} comigo? = Are you angry with me? (to a man)
+preocupado = worried | Ele anda {preocupado} com o trabalho. = He’s worried about work.
+nervoso = nervous | Fico {nervoso} quando falo em público. = I get nervous speaking in public. (a man speaking)
+farto = fed up | Estou {farto} de esperar. = I'm fed up with waiting. (a man speaking)
+aborrecido = bored | O miúdo está {aborrecido}. = The kid's bored.
+orgulhoso = proud | A tua avó ficaria {orgulhosa}. = Your grandmother would be proud.
+o medo = fear | Tenho {medo} de voar. = I’m scared of flying.
+a vergonha = embarrassment | Tenho {vergonha} de cantar em público. = I’m embarrassed to sing in public.
+o sonho = hope, dream | O {sonho} dela é estudar música. = Her dream is to study music.
+a vontade = desire, feeling like it | Não tenho {vontade} de sair. = I don’t feel like going out.
+a saudade = longing, missing someone | Tenho muitas {saudades} tuas. = I miss you a lot.
+animar-se = to cheer up, to dare | {Anima-te}, vais gostar! = Go on, you’ll like it!
+arrepender-se = to regret | Não me {arrependo} de nada. = I don’t regret anything.
+
+% work | Work | Offices, bosses and Fridays | B1
+a reunião = meeting | A {reunião} é às dez. = The meeting’s at ten.
+o chefe = boss | O meu {chefe} está de férias. = My boss is on holiday.
+o colega = colleague, classmate | É um {colega} de trabalho. = He’s a colleague.
+a empresa = company | A {empresa} abriu outro escritório. = The company opened another office.
+o ordenado = salary | Aumentaram-me o {ordenado}. = They gave me a raise.
+o lugar = position, job | Oferecem um {lugar} a tempo parcial. = They’re offering a part-time position.
+o horário = schedule, hours | Tenho um {horário} flexível. = I have flexible hours.
+o e-mail = email | Mandei-te um {e-mail} ontem. = I sent you an email yesterday.
+a entrevista = interview | Amanhã tenho uma {entrevista}. = I have an interview tomorrow.
+contratar = to hire | Vão {contratar} duas pessoas. = They’re going to hire two people.
+demitir-se = to resign | {Demitiu-se} sem avisar. = He resigned without notice.
+despedir = to sack | {Despediram}-no em dezembro. = They sacked him in December.
+entregar = to hand in | É preciso {entregar} isto hoje. = This has to be handed in today.
+por fazer = still to do, pending | Tenho mil coisas {por fazer}. = I’ve got a thousand things to do.
+tratar de = to take care of | Eu {trato} disso. = I’ll take care of that.
+
+% phone | Phone and internet | When the wifi goes | B1
+a palavra-passe = password | Esqueci-me da {palavra-passe}. = I’ve forgotten the password.
+a rede = signal | Aqui não há {rede}. = There’s no signal here.
+a bateria = battery | Tenho pouca {bateria}. = I’m low on battery.
+o carregador = charger | Alguém tem um {carregador}? = Does anyone have a charger?
+o ecrã = screen | Partiu-se-me o {ecrã}. = My screen broke.
+a mensagem = message | Não vi a tua {mensagem}. = I didn’t see your message.
+a chamada = call | Tenho três {chamadas} não atendidas. = I’ve got three missed calls.
+o link = link | Manda-me o {link}. = Send me the link.
+o ficheiro = file | Não consigo abrir o {ficheiro}. = I can’t open the file.
+descarregar = to download | É preciso {descarregar} a aplicação. = You have to download the app.
+apagar = to delete | {Apaguei} a fotografia sem querer. = I deleted the photo by accident.
+guardar = to save | {Guardaste}-o? = Did you save it?
+desligar = to hang up | {Desligou}-me o telefone na cara. = He hung up on me.
+marcar = to dial | {Marque} um para português. = Press one for Portuguese.
+funcionar = to work | A internet não {funciona}. = The internet isn’t working.
+
+% free | Free time | What you do when nobody’s asking | B1
+o filme = film | Vimos um {filme} muito bom. = We saw a really good film.
+a peça = play (theatre) | A {peça} dura duas horas. = The play lasts two hours.
+a canção = song | Põe essa {canção} outra vez. = Play that song again.
+o concerto = concert | Fomos a um {concerto} grátis. = We went to a free concert.
+o jogo = match, game | Quem ganhou o {jogo}? = Who won the match?
+o campo = pitch, court | Encontramo-nos no {campo}. = See you at the pitch.
+a equipa = team | A minha {equipa} perdeu outra vez. = My team lost again.
+as cartas = cards (to play with) | Vamos jogar às {cartas}? = Shall we play cards?
+a leitura = reading | Estou num clube de {leitura}. = I’m in a reading club.
+desenhar = to draw | {Desenhar} relaxa-me. = Drawing relaxes me.
+tocar = to play (an instrument) | Que instrumento é que {tocas}? = What instrument do you play?
+nadar = to swim | Vou {nadar} duas vezes por semana. = I go swimming twice a week.
+passear = to go for a walk, to walk (a dog) | Fomos {passear} o cão. = We went out to walk the dog.
+combinar = to arrange to | {Combinei} vê-los às oito. = I arranged to see them at eight.
+divertir-se = to have fun | {Divertimo-nos} muito. = We had a lot of fun.
+
+% nature | Out of town | Hills, sea and what bites | B1
+o campo = countryside | Os meus tios vivem no {campo}. = My aunt and uncle live in the country.
+a montanha = mountain | Daqui vê-se a {montanha}. = You can see the mountain from here.
+a floresta = forest | Perdemo-nos na {floresta}. = We got lost in the forest.
+o rio = river | O {rio} subiu com a chuva. = The river rose with the rain.
+o lago = lake | Alugámos um barco no {lago}. = We rented a boat on the lake.
+a praia = beach | Passámos o dia na {praia}. = We spent the day at the beach.
+a onda = wave | Aquela {onda} era enorme. = That wave was huge.
+a areia = sand | Tenho {areia} nos sapatos. = I’ve got sand in my shoes.
+a árvore = tree | Comemos debaixo de uma {árvore}. = We ate under a tree.
+a flor = flower | Como se chama esta {flor}? = What’s this flower called?
+o cão = dog | O {cão} não morde. = The dog doesn’t bite.
+o pássaro = bird | Acordou-me um {pássaro}. = A bird woke me up.
+o mosquito = mosquito | Fui picado por um {mosquito}. = I got bitten by a mosquito. (a man speaking)
+a estrela = star | Lá veem-se as {estrelas} todas. = You can see all the stars out there.
+o sismo = earth tremor | Sentiste o {sismo}? = Did you feel the tremor?
+
+% links | Words that hold a sentence together | Because, although, so | B1
+porque = because | Não fui {porque} estava doente. = I didn’t go because I was ill.
+por isso = so | Chovia, {por isso} ficámos. = It was raining, so we stayed.
+embora = although (+ subjunctive) | {Embora} seja caro, vale a pena. = Although it’s expensive, it’s worth it.
+no entanto = however | É velho; {no entanto}, funciona bem. = It’s old; however, it works well.
+além disso = besides | {Além disso}, já é tarde. = Besides, it’s late already.
+enquanto = while | Cozinha {enquanto} eu ponho a mesa. = Cook while I set the table.
+assim que = as soon as | Aviso-te {assim que} chegar. = I’ll let you know as soon as I arrive.
+foi por isso que = that's why | {Foi por isso que} te liguei. = That’s why I called you.
+já = whereas, as for | Eu acordo cedo; {já} ela dorme até às dez. = I get up early; she, on the other hand, sleeps till ten.
+apesar de = despite | Fomos {apesar da} chuva. = We went despite the rain.
+desde que = as long as | Vou, {desde que} ele não cante. = I’ll go as long as he doesn’t sing.
+a não ser que = unless | Não vou, {a não ser que} venhas tu. = I’m not going unless you come.
+ou seja = that is | Volto na segunda, {ou seja}, depois de amanhã. = I’ll be back on Monday, that is, the day after tomorrow.
+na verdade = actually | {Na verdade}, não me incomoda. = Actually, it doesn’t bother me.
+por falar nisso = speaking of which, by the way | {Por falar nisso}, já comeste? = By the way, have you eaten?
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+o ponto de vista = point of view | Percebo o teu {ponto de vista}. = I understand your point of view.
+o argumento = argument, reasoning | Esse {argumento} não me convence. = That argument doesn’t convince me.
+a vantagem = advantage | A {vantagem} é que fica perto. = The advantage is that it’s close.
+a desvantagem = disadvantage | E a {desvantagem}? = And the disadvantage?
+a prova = proof, evidence | Não há {provas} disso. = There’s no proof of that.
+o preconceito = prejudice | Isso cheira-me a {preconceito}. = That sounds like prejudice to me.
+a maioria = majority | A {maioria} votou contra. = The majority voted against.
+supor = to suppose | {Suponho} que tens razão. = I suppose you’re right.
+duvidar = to doubt | {Duvido} que isso mude alguma coisa. = I doubt it’ll change anything.
+reconhecer = to admit | {Reconheço} que me enganei. = I admit I was wrong.
+negar = to deny | Ninguém o {nega}. = Nobody denies it.
+provar = to prove, to show | Isso não {prova} nada. = That doesn’t prove anything.
+convencer = to convince | {Convenceste}-me. = You’ve convinced me.
+apoiar = to support | {Apoio} a ideia, não o plano. = I support the idea, not the plan.
+depender = to depend | {Depende} de como se vê a coisa. = It depends how you look at it.
+
+% news | In the news | What people argue about at the next table | B2
+o jornal = newspaper | O meu avô ainda compra o {jornal}. = My grandfather still buys the newspaper.
+a notícia = piece of news | Já viste a {notícia}? = Have you seen the news? (one story)
+o governo = government | O {governo} prometeu ajuda. = The government promised help.
+a lei = law | É uma {lei} nova. = It’s a new law.
+o direito = right, what you’re entitled to | Tens {direito} a saber. = You have a right to know.
+a greve = strike | Os professores estão em {greve}. = The teachers are on strike.
+o imposto = tax | Aumentaram outra vez os {impostos}. = They’ve put taxes up again.
+o presidente da câmara = mayor | O {presidente da câmara} não respondeu. = The mayor didn’t answer.
+a habitação = housing | A {habitação} está caríssima. = Housing is extremely expensive.
+a sondagem = survey, poll | Fizeram uma {sondagem} na rua. = They did a survey in the street.
+o ambiente = the environment | Faz mal ao {ambiente}. = It’s bad for the environment.
+a desigualdade = inequality | Há cada vez mais {desigualdade}. = There’s more and more inequality.
+votar = to vote | Já foste {votar}? = Have you been to vote yet?
+exigir = to demand | Os vizinhos {exigem} uma resposta. = The neighbours demand an answer.
+apresentar queixa = to report (to the police) | Fomos {apresentar queixa} do roubo. = We went to report the robbery.
+
+% deal | Deals and small print | Before you sign anything | B2
+o contrato = contract | Lê bem o {contrato}. = Read the contract carefully.
+assinar = to sign | {Assine} aqui, por favor. = Sign here, please. (formal)
+a assinatura = signature | Só falta a tua {assinatura}. = Only your signature is missing.
+o prazo = time limit | O {prazo} acaba na sexta. = The time limit runs out on Friday.
+o acordo = agreement | Chegámos finalmente a um {acordo}. = We finally reached an agreement.
+a multa = fine | Apanhei uma {multa}. = I got a fine.
+o dono = owner | Quero falar com o {dono}. = I want to speak to the owner.
+a dívida = debt | Pagou finalmente a sua {dívida}. = She finally paid off her debt.
+a garantia = guarantee | Ainda está na {garantia}. = It’s still under guarantee.
+cumprir = to keep, to carry out | {Cumpre} sempre o que promete. = She always keeps her promises.
+ceder = to give way | Ninguém quis {ceder}. = Nobody wanted to give way.
+recusar = to reject | {Recusaram} a nossa proposta. = They rejected our offer.
+adiar = to postpone | {Adiaram} a reunião. = They postponed the meeting.
+reclamar = to complain, to claim | Liguei para {reclamar}. = I phoned to complain.
+herdar = to inherit | {Herdou} a casa da avó. = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+não obstante = nevertheless (formal) | É caro; {não obstante}, recomendo-o. = It’s expensive; nevertheless, I recommend it.
+de facto = in fact | {De facto}, fui eu que lhe liguei primeiro. = In fact, I called her first.
+por outro lado = on the other hand | {Por outro lado}, é mais barato. = On the other hand, it’s cheaper.
+portanto = therefore | Não há dinheiro; {portanto}, não há viagem. = There’s no money; therefore, there’s no trip.
+antes = rather | Não é tímido, é {antes} reservado. = He isn’t shy, he’s reserved, rather.
+contanto que = as long as | Empresto-to, {contanto que} tenhas cuidado. = I’ll lend it to you, as long as you look after it.
+mesmo assim = even so | Chovia; {mesmo assim}, saímos. = It was raining; even so, we went out.
+quanto a = as for | {Quanto à} data, não há pressa. = As for the date, there’s no hurry.
+de qualquer maneira = anyway | {De qualquer maneira}, já é tarde. = Anyway, it’s already late.
+pelo sim, pelo não = just in case | Leva uma camisola, {pelo sim, pelo não}. = Take a jumper, just in case.
+se calhar = maybe | {Se calhar} já se foi embora. = Maybe he's already left. (two words)
+só para = just to | Diz seja o que for {só para} ganhar. = He’ll say anything just to win.
+entretanto = meanwhile | {Entretanto}, eu faço o café. = Meanwhile, I’ll put the coffee on.
+já que = since, seeing that | {Já que} estás aqui, ajuda-me. = Since you’re here, help me.
+afinal de contas = after all | {Afinal de contas}, a casa é tua. = After all, it’s your house.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+humilde = humble | É famosa e muito {humilde}. = She’s famous and very humble.
+reservado = reserved | É um homem {reservado}. = He’s a reserved man.
+atrevido = daring, cheeky | Que pergunta tão {atrevida}! = What a cheeky question!
+mesquinho = petty, mean | Não sejas {mesquinho} com a gorjeta. = Don’t be mean with the tip. (to a man)
+ingénuo = naive | Fui muito {ingénuo}. = I was very naive. (a man speaking)
+invejoso = envious | É um comentário {invejoso}. = It’s an envious comment.
+sensato = sensible | Foi a coisa mais {sensata} que ouvi hoje. = It’s the most sensible thing I’ve heard today.
+sensível = sensitive | Tenho a pele muito {sensível}. = I have very sensitive skin.
+arrogante = arrogant | Respondeu num tom {arrogante}. = He answered in an arrogant tone.
+cauteloso = cautious | O meu advogado é muito {cauteloso}. = My lawyer is very cautious. (a man)
+metediço = nosy | Tenho um vizinho {metediço}. = I have a nosy neighbour. (a man)
+exigente = demanding | A minha chefe é muito {exigente}. = My boss is very demanding.
+distraído = absent-minded | Hoje ando {distraído}. = I’m absent-minded today. (a man speaking)
+rancoroso = resentful, one to hold a grudge | Não sou {rancorosa}, mas não me esqueço. = I don't hold grudges, but I don't forget. (a woman speaking)
+espirituoso = witty | A tua irmã é muito {espirituosa}. = Your sister is very witty.
+
+% sayings | Things nobody means literally | Pulling hair, throwing towels | C2
+meter a pata na poça = to put your foot in it | {Meti a pata na poça} com a minha sogra. = I put my foot in it with my mother-in-law.
+gozar com alguém = to pull someone’s leg | Estás a {gozar comigo}? = Are you pulling my leg?
+dar uma mãozinha = to lend a hand | {Dás-me uma mãozinha}? = Can you lend me a hand?
+acertar em cheio = to hit the nail on the head | {Acertaste em cheio}. = You hit the nail on the head.
+fechar os olhos a = to turn a blind eye | O chefe {fecha os olhos} a isso. = The boss turns a blind eye to it.
+não ter papas na língua = to speak your mind | A minha tia {não tem papas na língua}. = My aunt speaks her mind.
+estar pelos cabelos = to be fed up | {Estou pelos cabelos} com o barulho. = I’m fed up with the noise.
+ficar de braços cruzados = to stand by and do nothing | Não vou {ficar de braços cruzados}. = I’m not going to stand by and do nothing.
+custar os olhos da cara = to cost a fortune | O vestido {custou os olhos da cara}. = The dress cost a fortune.
+despachar-se = to get a move on | {Despacha-te}, já é tarde. = Get a move on, it’s late.
+atirar a toalha ao chão = to throw in the towel | Não {atires a toalha ao chão} agora. = Don’t throw in the towel now.
+estar com rodeios = to beat about the bush | Não {estejas com rodeios}. = Don’t beat about the bush.
+dar o litro = to give it your all | {Dá o litro}, estás quase a acabar. = Give it your all, you’re nearly done.
+vender gato por lebre = to rip someone off with a fake | {Venderam-me gato por lebre}. = They sold me a fake.
+não pregar olho = not to sleep a wink | Esta noite {não preguei olho}. = I didn’t sleep a wink last night.
+
+% exact | The exact verb | One word instead of five | C2
+hesitar = to hesitate | Respondeu sem {hesitar}. = She answered without hesitating.
+sussurrar = to whisper | {Sussurrou}-mo ao ouvido. = He whispered it in my ear.
+ralhar = to tell off | A minha mãe {ralhou} comigo por chegar tarde. = My mum told me off for being late.
+gabar-se = to boast | Está sempre a {gabar-se} do carro. = He's always boasting about his car.
+ansiar por = to long for | {Anseia} pelo mar da sua infância. = She longs for the sea of her childhood.
+desabafar = to get it off your chest | Só precisava de {desabafar}. = I just needed to get it off my chest.
+aguentar = to put up with, to stand | Não {aguento} este calor. = I can’t stand this heat.
+esquivar-se a = to dodge | O presidente {esquivou-se} à pergunta. = The mayor dodged the question.
+insinuar = to hint | O que é que estás a {insinuar}? = What are you hinting at?
+tropeçar = to trip | {Tropecei} no cão. = I tripped over the dog.
+desperdiçar = to squander | Não {desperdices} água. = Don’t squander the water.
+fingir = to pretend | {Finge} que não se importa. = He pretends he doesn’t care.
+acertar = to get it right | {Acertaste} à primeira. = You got it right first time.
+afugentar = to scare away | Esse barulho {afugenta} os clientes. = That noise scares the customers away.
+matizar = to qualify, to add nuance | Deixa-me {matizar} o que disse. = Let me qualify what I said.

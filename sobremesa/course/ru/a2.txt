@@ -1,0 +1,500 @@
+% A2 | Settling in | Обживаемся | Autumn turns to winter. You fix things, fall ill, buy tickets, survive a dacha and tell people about your past. By the end, everyday life runs in Russian.
+
+# a2-01 | У меня не работает интернет | Report a problem and get help | rozetka
+can Say what's broken and ask someone to help you fix it
+scene You have a video call with your office in half an hour. The internet has chosen this moment. Kostya is wearing his "I can fix that" face.
+^T: Костя, у меня не работает интернет. = Kostya, my internet isn't working.
+M: Совсем не работает? = Not working at all?
+T: Утром работал, а сейчас нет. = It worked this morning, but not now.
+M: Ты уже перезагрузил роутер? = Have you restarted the router already?
+T: Да, два раза. Не помогло. = Yes, twice. It didn't help.
+M: Так. Покажи, где он стоит. = Right. Show me where it is.
+T: Вот здесь, за шкафом. = Right here, behind the wardrobe.
+M: О, привет, Маркиз! Он спит на роутере. = Oh, hello, Markiz! He's sleeping on the router.
+T: Опять этот кот! = That cat again!
+^T: Можешь помочь мне передвинуть шкаф? = Can you help me move the wardrobe?
+M: Могу. На счёт три. Раз, два… = I can. On three. One, two…
+? What had Alex already tried? = Restarting the router twice / Calling the internet company / Moving the wardrobe
+? What was the real problem? = The cat was asleep on the router / The bill wasn't paid / The wardrobe fell
++ У меня не работает интернет. = My internet isn't working. | Swap the thing: не работает душ, свет, телефон.
++ Не помогло. = It didn't help. | "It helped" is "помогло". Good news and bad news, one syllable apart.
++ Можешь помочь? = Can you help? | Polite form: "можете помочь?". Add what with: помочь передвинуть, помочь найти.
++ Покажи, пожалуйста. = Show me, please. | To someone you call "вы": "покажите".
++ Опять! = Again! | With a sigh, for annoying things. The neutral "again" is "снова" or "ещё раз".
+! At me it isn't working | Russians report trouble with "у меня" first: у меня не работает телефон, у меня сломался замок. It says whose problem it is without blaming anyone. For things that have just died, use "сломался" (he), "сломалась" (she), "сломалось" (it).
+g {У меня|Мой|Мне} не работает телефон. = My phone isn't working. | "У меня" puts the problem with you.
+g У меня {сломалась|сломался|сломалось} лампа. = My lamp broke. | "Лампа" is feminine: сломалась.
+g Можешь {помочь|помог|помогаешь} мне? = Can you help me? | After "можешь" comes the infinitive: помочь.
+s Tell a neighbour your shower isn't working. = У меня не работает душ / У меня душ не работает / Душ не работает / У меня сломался душ
+s You restarted it twice and it didn't help. Say so. = Я перезагрузил(а) два раза. Не помогло / Я два раза перезагрузил(а), не помогло / Перезагрузил(а) два раза, не помогло
+C: Алекс, что случилось? Почему так темно? = Alex, what's happened? Why is it so dark?
+> (The light isn't working in your room) У меня не работает свет. ~ Clear, and nobody is to blame. / Мой свет болит. ~ "Болит" is for things that hurt, like a tooth. / Я не работаю. ~ That says you're not working.
+C: Совсем? А лампу вы поменяли? = Not at all? And have you changed the bulb?
+> (Yes, it didn't help) Да, поменял, но не помогло. ~ You answered and saved her the next question. / Да, меняю, но не помогло. ~ She asked about something finished: "поменял". / Нет, спасибо. ~ She asked a real question, so this doesn't fit.
+C: Тогда это пробки. Они в коридоре. = Then it's the fuses. They're in the corridor.
+> (You don't know "пробки") Простите, а что значит «пробки»? ~ The A1 rescue still works, and always will. / Пробки очень вкусные? ~ You're guessing. "Пробки" are fuses here, corks on a bottle and traffic jams outside. / Опять! ~ It would help to know what they are first.
+C: Это электричество. Маленькие, в коробке. = It's the electricity. Little ones, in a box.
+> (Ask her to show you) А, понятно. Можете показать? ~ "Можете", for someone you call "вы". / А, понятно. Можешь показать? ~ Right idea, but with Nina Pavlovna it's "можете". / А, понятно. Можете покажите? ~ After "можете" use the infinitive: "показать".
+C: Конечно. Только сначала найдём Костю. = Of course. But let's find Kostya first.
+t You are Kostya, a cheerful tram driver and amateur repairman in a communal flat in St Petersburg. Alex comes to you because something in their room isn't working. Use "ты". Ask what happened, when, and what they've tried. | Say what isn't working / Say what you've already tried / Ask for help and thank him
+
+# a2-02 | У меня болит горло | Explain symptoms at the pharmacy | limon
+can Describe how you feel and follow simple advice
+scene Three days of wet snow have won. You're at the pharmacy, in two scarves.
+Y(Аптекарь): Здравствуйте. Что вас беспокоит? = Hello. What's troubling you?
+^T: Здравствуйте. У меня болит горло. = Hello. My throat hurts.
+Y(Аптекарь): Давно болит? = Has it hurt for long?
+T: Два дня. И голова тоже болит. = Two days. And my head hurts too.
+Y(Аптекарь): Температура есть? = Do you have a temperature?
+T: Вчера была, а сегодня нет. = I did yesterday, but not today.
+Y(Аптекарь): Аллергия на лекарства есть? = Any allergies to medicines?
+T: Нет, аллергии нет. = No, no allergies.
+Y(Аптекарь): Вот таблетки. По одной три раза в день, после еды. = Here are some tablets. One, three times a day, after food.
+^T: Три раза в день, после еды. Понятно. = Three times a day, after food. Got it.
+Y(Аптекарь): И пейте больше чая. Если не станет лучше, идите к врачу. = And drink more tea. If you don't get better, go to a doctor.
+T: Спасибо. Мне это все говорят. = Thanks. Everyone tells me that.
+? How long has Alex's throat hurt? = Two days / One day / A week
+? How should Alex take the tablets? = One, three times a day, after food / Three at once, before food / One a day, with tea
++ У меня болит горло. = My throat hurts. | Several things: болят глаза, болят ноги.
++ Давно? = For long? | One word, a whole question. "Давно болит?", "давно ждёте?"
++ По одной, три раза в день. = One at a time, three times a day. | "По" is "one each time". Echo the dose back at the counter.
++ Мне плохо. = I feel unwell. | "Мне лучше" is I feel better, "мне холодно" is I'm cold.
++ Выздоравливай! = Get well soon! | To someone you call "вы": "выздоравливайте!". A good workout for the mouth.
+! How you feel is "to me" | States happen to you in Russian: мне холодно (I'm cold), мне плохо (I feel bad), мне скучно (I'm bored), мне лучше (I'm better). The word ends in "-о" and never changes. If you say "я холодный", you're describing the temperature of your body, or your heart.
+g У меня {болит|болят|болею} голова. = My head hurts. | One head: болит. Two eyes: болят.
+g {Мне|Я|Меня} холодно. = I'm cold. | How you feel is "to me": мне.
+g Пейте воду пять {раз|раза|разы} в день. = Drink water five times a day. | Два, три, четыре раза, but пять раз.
+s Tell the doctor your head hurts and you have a temperature. = У меня болит голова и есть температура / У меня болит голова и температура / Болит голова и температура
+s Ask Kostya how he's feeling and tell him to get well soon. = Как ты себя чувствуешь? Выздоравливай! / Как ты? Выздоравливай! / Ну как ты? Выздоравливай!
+C: Алекс, что с вами? Вы такой бледный! = Alex, what's the matter? You're so pale!
+> (You feel unwell, your throat hurts) Мне плохо. У меня болит горло. ~ Two short sentences and she's already putting the kettle on. / Я плохой. У меня болит горло. ~ "Я плохой" says you're a bad person. / Я болит горло. ~ Start with "у меня": "у меня болит горло".
+C: Давно? = For long?
+> (Since yesterday) Со вчерашнего дня. ~ Learn it as one piece: "since yesterday". / Завтра. ~ That's tomorrow. A talent, but no. / Три раза в день. ~ That's a dose.
+C: Так. Чай с малиной и мёдом, и под одеяло! = Right. Tea with raspberries and honey, and under the blanket!
+> (Thank her. You already have tablets.) Спасибо. У меня уже есть таблетки. ~ Polite and useful. She'll still bring the raspberries. / Спасибо. Таблетки уже я. ~ "У меня есть" is how you have things. / Нет. Не надо. ~ Two hard words to someone bringing you jam.
+C: Таблетки — это хорошо, а малина лучше. Вам не холодно? = Tablets are good, but raspberries are better. Aren't you cold?
+> (A little) Немного. ~ Prepare for a third scarf. / Да, я холодный. ~ This describes you, not how you feel. "Да, мне холодно." / Холодно был. ~ For the past: "было холодно". And she's asking about now.
+C: Я так и знала. Вот шарф. Ещё один. = I knew it. Here's a scarf. Another one.
+t You are a calm, slightly strict pharmacist in St Petersburg. Alex comes in feeling ill. Use "вы". Ask about symptoms, how long, temperature and allergies, then give simple advice with a dose. | Say what hurts and for how long / Answer the pharmacist's questions / Repeat the instructions back
+
+# a2-03 | Один билет до Павловска | Buy a train ticket and catch the train | poezd
+can Buy a ticket, ask about times and platforms, and deal with a change
+scene Vitebsky station, Saturday morning. You want to see the palace at Pavlovsk. The woman at the ticket window has seen everything.
+^T: Здравствуйте. Один билет до Павловска, пожалуйста. = Hello. One ticket to Pavlovsk, please.
+Y(Кассир): Туда и обратно? = There and back?
+T: Да, туда и обратно. = Yes, a return.
+Y(Кассир): Сто шестьдесят рублей. = A hundred and sixty roubles.
+^T: А когда следующий поезд? = And when's the next train?
+Y(Кассир): В десять двадцать, с третьего пути. = At ten twenty, from track three.
+T: Сколько ехать до Павловска? = How long does it take to get to Pavlovsk?
+Y(Кассир): Полчаса. = Half an hour.
+T: А последний поезд обратно? = And the last train back?
+Y(Кассир): В одиннадцать вечера. Не опоздайте. = At eleven at night. Don't miss it.
+T: С третьего пути, в десять двадцать. Спасибо! = From track three, at ten twenty. Thank you!
+Y(Кассир): Счастливого пути! = Have a good journey!
+? Which track does the train leave from? = Track three / Track ten / Track two
+? How long is the journey? = Half an hour / An hour / Ten minutes
++ Один билет до… = One ticket to … | "До" is "as far as", and the place changes its ending: до Москвы, до Павловска.
++ Туда и обратно. = There and back. | One way only: "только туда" or "в одну сторону".
++ Когда следующий поезд? = When's the next train? | Swap the first word: первый (first), последний (last).
++ Сколько ехать? = How long does it take? | By transport. On foot: "сколько идти?".
++ Счастливого пути! = Have a good journey! | You can say it to anyone who's leaving, for anywhere.
+! Going on foot, going on wheels | Russian has two verbs for "go". On your own legs it's "идти": я иду в магазин. On anything with wheels it's "ехать": я еду в Павловск. Say "я иду в Москву" and people will admire your boots.
+g Я {еду|иду|хожу} в Павловск на поезде. = I'm going to Pavlovsk by train. | On a train, so "еду".
+g Один билет {до|на|из} Москвы, пожалуйста. = One ticket to Moscow, please. | "До" is "as far as".
+g Когда {следующий|следующая|следующие} поезд? = When's the next train? | "Поезд" is masculine: следующий.
+s Buy two return tickets to Pushkin. = Два билета до Пушкина, туда и обратно, пожалуйста / Два билета до Пушкина туда и обратно / Пожалуйста, два билета до Пушкина, туда и обратно
+s Ask how long the journey to Moscow takes. = Сколько ехать до Москвы? / А сколько ехать до Москвы? / Сколько времени ехать до Москвы?
+Y(Кассир): Следующий! Слушаю вас. = Next! Go ahead.
+> (Another day, at the Finland Station. One ticket to Vyborg) Здравствуйте. Один билет до Выборга, пожалуйста. ~ Polite, complete, and the queue behind you is grateful. / Здравствуйте. Я билет до Выборга. ~ That says "I'm a ticket to Vyborg". / Где Выборг? ~ She sells tickets. Buy one and the train will show you.
+Y(Кассир): Туда и обратно? = Return?
+> (One way only) Нет, только туда. ~ Three small words, exactly right. / Нет, только обратно. ~ That's a ticket back from a place you're not in. / Да, туда. ~ "Да" says yes to a return.
+Y(Кассир): Пожалуйста. Поезд через восемь минут. = Here you are. The train's in eight minutes.
+> (Which track?!) Ой! А с какого пути? ~ Short and urgent. / Ой! А сколько стоит путь? ~ You're asking the price of a track. / Счастливого пути! ~ She's staying. You're the one leaving.
+Y(Кассир): С пятого. Направо и вниз. = From five. Right and down.
+> (Echo it and run) С пятого, направо и вниз. Спасибо! ~ Repeating it takes a second. Going to the wrong platform takes your train. / С пятого, налево и вниз. Спасибо! ~ She said "направо", right. / А что значит «пять»? ~ You know this one!
+Y(Кассир): Бегите! Счастливого пути! = Run! Have a good journey!
+t You are a brisk ticket clerk at a St Petersburg railway station. Use "вы". Trains to Pavlovsk 80 roubles one way, 10:20 and 11:05, track 3; Vyritsa 200 roubles, 10:45, track 5; Pushkin 80 roubles, every 20 minutes, track 3. | Buy the ticket you want / Find out when and where the train leaves / Ask how long the journey takes
+
+# a2-04 | Оденься потеплее! | Weather, clothes and well-meant advice | valenki
+can Talk about the weather, say what you're wearing and take advice kindly
+scene Minus fifteen, bright sun. You're heading out in a thin jacket. You get as far as the coat hooks.
+C: Алекс, вы куда в такой куртке? = Alex, where are you going in a jacket like that?
+^T: Гулять. Сегодня такое солнце! = For a walk. It's so sunny today!
+C: Солнце! На улице минус пятнадцать! = Sunny! It's minus fifteen outside!
+T: Серьёзно? А из окна тепло. = Really? It looks warm from the window.
+C: Из окна всегда тепло. Где ваша шапка? = It's always warm from the window. Where's your hat?
+T: У меня нет шапки. = I don't have a hat.
+C: Как это нет шапки? Лена! Дай Алексу шапку! = What do you mean, no hat? Lena! Give Alex a hat!
+V: Вот, возьми. И надень свитер. = Here, take it. And put on a jumper.
+T: Спасибо! Она мне идёт? = Thanks! Does it suit me?
+V: Очень. Ты теперь местный. = Very much. You're a local now.
+^C: И шарф! Без шарфа не пущу. = And a scarf! I won't let you out without a scarf.
+? Why does Alex think it's warm? = Because it's sunny / Because Lena said so / Because the heating is on
+? What does Alex not have? = A hat / A coat / Boots
++ На улице холодно. = It's cold outside. | "На улице" is "outside". Literally "on the street", even in a forest.
++ У меня нет шапки. = I don't have a hat. | After "нет" the ending changes: шапка, нет шапки. Шарф, нет шарфа.
++ Надень свитер. = Put on a jumper. | "Надеть" a thing, "одеться" yourself: оденься потеплее, dress warmly.
++ Тебе идёт. = It suits you. | Literally "it goes to you". A lovely, easy compliment.
++ Осторожно, скользко! = Careful, it's slippery! | From November to March, the most useful sentence in the country.
+! Advice is affection | In Russia strangers may tell you to put on a hat. It isn't rude, it's care, with an imperative. The polite answer is "спасибо" or "хорошо, надену" ("OK, I'll put it on"). Then you can take it off round the corner.
+g У меня нет {шарфа|шарф|шарфу}. = I don't have a scarf. | After "нет": шарфа.
+g {На улице|В улице|Улица} минус десять. = It's minus ten outside. | "На улице" is outside.
+g Эта шапка {тебе|ты|тебя} идёт. = This hat suits you. | It "goes to you": тебе.
+s Say it's very cold outside today. = Сегодня на улице очень холодно / На улице сегодня очень холодно / На улице очень холодно / Сегодня очень холодно
+s Tell a friend to put on a hat. = Надень шапку / Надень шапку! / Надень шапку, пожалуйста
+R: Гулять идёте? Скользко сегодня. = Going for a walk? It's slippery today.
+> (Thank him, you'll be careful) Спасибо, я буду осторожен. ~ You took the advice as it was meant. A woman would say "осторожна". / Спасибо, я скользко. ~ That says "I'm slippery". / Я знаю. ~ True, maybe, but it closes the door on a kind old man.
+R: А перчатки у вас есть? = And have you got gloves?
+> (No, you don't) Нет, у меня нет перчаток. ~ And there's a tricky ending, handled. / Нет, у меня нет перчатки. ~ That's "I don't have a glove", one. Several: "перчаток". / Нет, я не перчатки. ~ That's "I'm not gloves".
+R: Возьмите мои. Я в них был на Северном полюсе. = Take mine. I wore them at the North Pole.
+> (Wow! Are you sure?) Ого! А вы сами как же? ~ "And what about you?" You accepted by caring about him first. / Ого! Сколько стоят? ~ He's giving, not selling. / Нет, они старые. ~ They've been to the North Pole. Show some respect.
+R: Я дома сижу. Берите, берите. = I'm staying at home. Take them, take them.
+> (Accept, and say they're warm) Спасибо большое! Какие тёплые! ~ "Какие" for a pair. He's pretending not to be pleased. / Спасибо большое! Какая тёплая! ~ Gloves are plural: "какие тёплые". / Они мне идут? ~ Good phrase, but thank him first.
+R: Идите уже. Замёрзнете на пороге. = Go on, then. You'll freeze on the doorstep.
+t You are Nina Pavlovna, 71, who believes everyone is dressed too lightly. Alex wants to go out for a walk in St Petersburg in January. Use "вы". Ask where, talk about the weather and give advice about clothes. | Say what the weather is like / Say what you have and don't have to wear / Take her advice kindly, or gently refuse it
+
+# a2-05 | Можно? Нельзя! | House rules and asking permission | klyuch
+can Ask if something is allowed, understand rules and negotiate a small exception
+scene The duty roster on the kitchen wall is in Boris Arkadyevich's capitals. It's time to learn what it says.
+T: Борис Аркадьевич, а что здесь написано? = Boris Arkadyevich, what does it say here?
+R: Правила. Ночью шуметь нельзя. = The rules. No noise at night.
+^T: А после скольки нельзя? = Not after what time?
+R: После одиннадцати. И в ванной нельзя долго сидеть. = After eleven. And you mustn't sit in the bathroom for long.
+T: А сколько можно? = How long is allowed?
+R: Пятнадцать минут. Нас шестеро. = Fifteen minutes. There are six of us.
+^T: Понятно. А можно пригласить друзей? = I see. And may I invite friends?
+R: Можно. Но надо предупредить всех. = You may. But you have to let everyone know.
+T: Хорошо. А кто убирает кухню? = Fine. And who cleans the kitchen?
+R: По очереди. На этой неделе ваша очередь. = We take turns. This week it's your turn.
+T: Моя?! = Mine?!
+R: Здесь написано. С понедельника. = It's written here. Since Monday.
+? How long can you spend in the bathroom? = 15 minutes / 11 minutes / An hour
+? What does Alex find out at the end? = It's their turn to clean / Friends aren't allowed / The rules are old
++ Можно пригласить друзей? = May I invite friends? | "Можно" plus the verb. That's the whole grammar of permission.
++ Здесь нельзя шуметь. = You can't make noise here. | "Нельзя" is not allowed. It never changes.
++ Надо предупредить. = You have to let people know. | "Надо" and "нужно" both mean "it's necessary". For a person: мне надо.
++ Чья очередь? = Whose turn is it? | Also whose place in the queue. "Кто последний?" is how you join a queue.
++ Ничего страшного. = No harm done. | What you hope to hear after you've broken a rule.
+! Four little words run the house | Можно (you may), нельзя (you mustn't), надо (you have to), не надо (don't, or no need). None of them changes, and none needs a person. To say who, add "мне, тебе, вам": мне надо идти, вам нельзя кофе.
+g Ночью {нельзя|не может|нет} шуметь. = You mustn't make noise at night. | "Нельзя" plus the infinitive.
+g {Мне|Я|Меня} надо идти. = I have to go. | Need is "to me": мне надо.
+g Можно {открыть|открою|открыл} окно? = May I open the window? | After "можно" comes the infinitive.
+s Ask if you can invite a friend on Saturday. = Можно пригласить друга в субботу? / Можно в субботу пригласить друга? / Можно я приглашу друга в субботу? / Можно пригласить подругу в субботу?
+s Say you have to work tomorrow. = Мне надо завтра работать / Завтра мне надо работать / Мне завтра надо работать / Мне нужно завтра работать
+R: Алекс! Вчера у вас была музыка. В одиннадцать сорок. = Alex! You had music on yesterday. At eleven forty.
+> (Apologise, you didn't know) Ой, извините! Я не знал, что нельзя. ~ An apology and the reason, in one breath. / Ой, извините! Я не знаю, что можно. ~ That says you still don't know what's allowed. / Да, хорошая музыка! ~ He measured it to the minute. This isn't the moment.
+R: Ну, ничего страшного. На первый раз. = Well, no harm done. For a first time.
+> (Ask if headphones are allowed) А в наушниках можно? ~ A tiny question that solves everything. / А в наушниках надо? ~ That asks if you must listen to music. / А наушники нельзя где? ~ Keep it simple: "в наушниках можно?".
+R: В наушниках можно хоть оперу. = With headphones you can even have opera.
+> (Friends are coming Friday. Is that OK?) В пятницу придут друзья. Можно? ~ You warned him, as the rules say. / В пятницу придут друзья. Нельзя! ~ You've forbidden your own party. / В пятницу я друзья. ~ That says "On Friday I'm friends".
+R: Можно. Сколько человек? = You may. How many people?
+> (Three, until eleven) Трое. И только до одиннадцати. ~ "Трое" is how you count people, and you quoted his own rule. / Три. Всю ночь. ~ "All night" will bring him out in capitals. / Пятнадцать минут. ~ That was the bathroom.
+R: Вот. Наконец-то культурный человек. = There. A civilised person at last.
+t You are Boris Arkadyevich, 76, a retired ship's radio operator and unofficial keeper of the rules in a communal flat. Use "вы". Alex has questions about what's allowed. You're strict, but you can be persuaded. | Ask about two rules / Ask permission for something specific / Agree on a small exception or a condition
+
+# a2-06 | Когда я был маленьким | Swap childhood memories | yula
+can Talk about how things used to be and compare then with now
+scene The power is out. One candle, six people, seven cups. Somebody says "когда я был маленьким" and that's the evening settled.
+I: Когда я был маленьким, я боялся темноты. = When I was little, I was afraid of the dark.
+C: А я любила темноту. В театре всегда темно. = I loved the dark. In a theatre it's always dark.
+^T: А где вы жили, когда были маленькой? = Where did you live when you were little?
+C: Здесь, в этой квартире. В вашей комнате. = Here, in this flat. In your room.
+T: В моей комнате? Правда? = In my room? Really?
+C: Да. Нас было пятеро в одной комнате. = Yes. There were five of us in one room.
+T: Пятеро! И как вы жили? = Five! And how did you live?
+C: Весело. Каждый вечер папа играл на гармони. = Merrily. Every evening Dad played the accordion.
+R: А соседи? = And the neighbours?
+C: Соседи пели. Тогда правил не было. = The neighbours sang. There were no rules then.
+^T: А я в детстве хотел стать космонавтом. = As a child I wanted to be an astronaut.
+I: Все хотели. А стали архитекторами. = Everyone did. And became architects.
+? Where did Nina Pavlovna live as a child? = In the room Alex rents now / In a theatre / In another city
+? What did the neighbours do in the evenings? = Sang along / Complained / Played chess
++ Когда я был маленьким… = When I was little … | A woman says "когда я была маленькой".
++ В детстве я любил… = As a child I loved … | "В детстве" is "in childhood". Quick and always right.
++ Каждый вечер. = Every evening. | Every day: каждый день. Every summer: каждое лето. Every week: каждую неделю.
++ Я хотел стать… = I wanted to become … | What you wanted to be comes in "-ом" or "-ой": космонавтом, актрисой.
++ Правда? = Really? | It keeps a story going. "Правда" also means "truth".
+! Used to, in one small verb | For habits and backgrounds in the past Russian uses the imperfective verb: папа играл, мы жили, я любил. It covers "played", "was playing" and "used to play". Words like каждый день, часто, всегда and обычно go with it.
+g В детстве я каждый день {играл|сыграл|играю} в футбол. = As a child I played football every day. | A habit in the past: играл. "Сыграл" is one finished game.
+g Когда я {была маленькой|была маленькую|есть маленькая}, я жила в деревне. = When I was little, I lived in a village. | After "была" the description usually takes "-ой": маленькой.
+g Я хотел стать {врачом|врач|врача}. = I wanted to become a doctor. | After "стать": врачом.
+s Say that as a child you lived in a small town. = В детстве я жил(а) в маленьком городе / Когда я был маленьким, я жил в маленьком городе / Когда я была маленькой, я жила в маленьком городе
+s Ask Timur what he wanted to be as a child. = Кем ты хотел стать в детстве? / А кем ты хотел стать в детстве? / Кем ты хотел быть в детстве? / Кем ты хотел стать, когда был маленьким?
+V: А ты где вырос, Алекс? В Торонто? = Where did you grow up, Alex? In Toronto?
+> (No, in a small town by a lake) Нет, в маленьком городе у озера. ~ A picture in five words. She can see it. / Нет, я маленький город. ~ That says "I'm a small town". / Да, вчера. ~ You grew up yesterday?
+V: Красиво! А что ты там делал? = Lovely! And what did you do there?
+> (Every summer you fished with your grandad) Каждое лето мы с дедушкой ловили рыбу. ~ "Мы с дедушкой" is grandad and me. Very Russian. / Каждое лето мы с дедушкой поймали рыбу. ~ "Поймали" is one catch, finished. For every summer: "ловили". / Каждое лето я рыба. ~ You were a fish every summer?
+V: А я ловила рыбу с папой. На Баренцевом море. = I fished with my dad. On the Barents Sea.
+> (React with surprise, ask if it was cold) Правда? Холодно было? ~ Real surprise and an easy question. / Правда? Холодный был? ~ For weather it's "было холодно". / Понятно. ~ The Barents Sea, and you say "понятно"?
+V: Ужасно! Но я была счастлива. = Terribly! But I was happy.
+> (Ask what she wanted to be) А кем ты хотела стать? ~ "Хотела", because it's Lena. / А кем ты хотел стать? ~ Lena is a woman: "хотела". / А кто ты? ~ That asks who she is. A bit late for that.
+V: Капитаном. А стала… ну, я же работаю с бумагой. Бумажные кораблики считаются? = A captain. And I became… well, I work with paper. Do paper boats count?
+t You are Nina Pavlovna, 71. The lights are out in the communal flat and everyone is telling childhood stories by candlelight. You grew up in this very flat. Use "вы". Tell one short memory, then ask Alex about childhood. | Say where you lived as a child / Say what you used to do / Say what you wanted to become / Ask her a question about her childhood
+
+# a2-07 | Поехали на дачу! | Make weekend plans with a group | gribok
+can Talk about plans, offer to bring things and sort out how to get there
+scene Thursday. Nina Pavlovna's friend Tamara has a dacha, a leaking roof and a sauna. She's invited everyone.
+M: В субботу едем на дачу! Ты с нами? = On Saturday we're going to the dacha! Are you with us?
+^T: Конечно! А что мы будем делать? = Of course! And what will we do?
+M: Гулять, париться в бане, жарить шашлыки. = Walk, sit in the sauna, grill kebabs.
+T: А крышу чинить? = And fix the roof?
+M: Ну… и крышу. Немножко. = Well… the roof too. A little.
+T: Я так и знал. Что мне взять с собой? = I knew it. What should I bring?
+M: Тёплые носки и хорошее настроение. = Warm socks and a good mood.
+^T: Я могу купить мясо. = I can buy the meat.
+M: Мясо купит Тимур. Ты купи хлеб и овощи. = Timur will buy the meat. You buy bread and vegetables.
+T: Договорились. А как мы поедем? = It's a deal. And how are we getting there?
+M: На электричке. Выезжаем в восемь утра. = By local train. We leave at eight in the morning.
+T: В восемь?! В субботу?! = At eight?! On a Saturday?!
+? What is Alex going to buy? = Bread and vegetables / Meat / Warm socks
+? What did Kostya try to leave out? = They'll be fixing the roof / The train is slow / There's no sauna
++ Что мне взять с собой? = What should I bring? | The best question a guest can ask.
++ Я могу купить мясо. = I can buy the meat. | "Я могу" plus the verb is an offer. "Давай я куплю" is even friendlier.
++ Мы поедем на электричке. = We'll go by local train. | Transport takes "на": на автобусе, на машине, на такси.
++ Ты с нами? = Are you with us? | "Are you coming?" without any verb. The answer: "я с вами!".
++ Я так и знал. = I knew it. | Said with a smile when the catch appears. A woman says "я так и знала".
+! Two futures | For what you'll be doing: "буду" plus the verb: мы будем гулять. For one thing you'll get done, a single perfective verb does it: я куплю, мы поедем, Тимур приготовит. Process or result? That question will follow you all the way to C2.
+g Завтра мы {будем|будет|есть} гулять. = Tomorrow we'll go for walks. | "Мы" goes with "будем".
+g Я {куплю|буду купить|купил} хлеб. = I'll buy bread. | One finished thing: куплю. "Буду" never goes with "купить".
+g Мы поедем {на машине|в машиной|машину}. = We'll go by car. | "На" plus "-е".
+s Ask Tamara, politely, what you should bring. = Что мне взять с собой? / А что мне взять с собой? / Что взять с собой? / Что мне принести?
+s Offer to buy the bread. = Я могу купить хлеб / Давайте я куплю хлеб / Я куплю хлеб / Давай я куплю хлеб
+I: Алекс, я пеку пирог на дачу. Ты что везёшь? = Alex, I'm baking a pie for the dacha. What are you bringing?
+> (Bread and vegetables. Offer fruit too.) Хлеб и овощи. Могу ещё купить фрукты. ~ A fact and an offer. Good guest. / Хлеб и овощи. Буду купить фрукты. ~ "Купить" never goes with "буду": "куплю" or "могу купить". / Ничего. ~ He's up to his elbows in flour and you're bringing nothing?
+I: Отлично. А дождь будет, не знаешь? = Great. Do you know if it's going to rain?
+> (They say it'll be sunny) Говорят, будет солнце. ~ "Говорят" is "they say", perfect for forecasts nobody trusts. / Говорят, было солнце. ~ "Было" is the past. / Говорю, буду солнцем. ~ That says "I'll be the sun".
+I: Ага, говорят. Возьми зонт. = Sure, they say. Bring an umbrella.
+> (Agree. Ask when you leave.) Хорошо, возьму. Во сколько выезжаем? ~ "Возьму", one finished promise. / Хорошо, беру. Сколько выезжаем? ~ For clock time it's "во сколько". / Хорошо, взял. Куда? ~ "Взял" says it's already packed, and you know where.
+I: В восемь. Электричка в восемь сорок. = At eight. The train's at eight forty.
+> (Ask him to wake you) Ой. Разбудишь меня? ~ A perfect small favour between neighbours. / Ой. Разбудил меня? ~ That asks if he already woke you. / Ой. Спокойной ночи. ~ It's Thursday afternoon.
+I: Костя разбудит. Он поёт. = Kostya will. He sings.
+t You are Tamara Ilyinichna, 70, who has invited the whole flat to her dacha near St Petersburg this weekend. Use "вы". There is a sauna, an apple tree, a leaking roof and one very cold river. Plan the weekend with Alex. | Ask what you'll be doing / Offer to bring or do something / Settle how and when you'll travel
+
+# a2-08 | Вы выходите? | Survive a full bus | avtobus
+can Get around on public transport, ask people to move and check your stop
+scene Trolleybus No. 10, rush hour. You're wedged between a cello and a fir tree. Your stop is coming.
+^T: Извините, вы сейчас выходите? = Excuse me, are you getting off now?
+X(Мужчина): Нет, на следующей. = No, at the next one.
+T: Можно пройти? = May I get past?
+X(Мужчина): Проходите. Осторожно, ёлка. = Go ahead. Mind the tree.
+^T: Скажите, пожалуйста, это Невский? = Could you tell me, is this Nevsky?
+Y(Женщина): Нет, Невский через две остановки. = No, Nevsky's in two stops.
+T: Ой, мне ещё рано! = Oh, it's too early for me!
+Y(Женщина): А вам куда? = Where do you need to go?
+T: В музей, на площадь Искусств. = To the museum, Arts Square.
+Y(Женщина): Тогда выходите на следующей. Так быстрее. = Then get off at the next one. It's quicker that way.
+X(Мужчина): Не слушайте, на Невском удобнее! = Don't listen, Nevsky is easier!
+T: Спасибо! Я, наверное, пойду пешком. = Thanks! I think I'll walk.
+? How far is Nevsky? = Two stops / One stop / They've passed it
+? What does the woman advise? = Getting off at the next stop / Staying until Nevsky / Going on foot
++ Вы выходите? = Are you getting off? | In a full bus it means "if not, please let me through".
++ Можно пройти? = May I get past? | Or "разрешите пройти", a touch more formal.
++ На следующей. = At the next one. | "Остановка" (stop) is understood. "Через две" is in two stops.
++ Как доехать до…? = How do I get to …? | By transport. On foot: "как дойти до…?".
++ Передайте, пожалуйста. = Pass it along, please. | In minibuses, money and change travel from hand to hand with these words.
+! In and out, to and past | Little front pieces steer Russian verbs: вы-ходить (go out), в-ходить (go in), про-ходить (go through), под-ходить (come up to), пере-ходить (cross). Learn the pieces and you'll understand verbs you've never met.
+g Вы {выходите|входите|уходите} на следующей? = Are you getting off at the next one? | "Вы-" is out. "Входите" is go in.
+g Музей {через|после|на} две остановки. = The museum is in two stops. | "Через" is "after a gap of".
+g Как {доехать|приехать|уехать} до Невского? = How do I get to Nevsky? | "До-" is reaching a place, and it matches "до".
+s The door is blocked. Ask the man if he's getting off. = Вы выходите? / Извините, вы выходите? / Вы сейчас выходите? / Вы на следующей выходите?
+s Ask how to get to the train station. = Как доехать до вокзала? / Скажите, пожалуйста, как доехать до вокзала? / Как дойти до вокзала? / Извините, как доехать до вокзала?
+Y(Бабушка): Молодой человек, это какая остановка? = Young man, what stop is this?
+> (You think it's the market) По-моему, это рынок. ~ "По-моему" is "I think", honest and polite. / Моё, это рынок. ~ "Моё" is "mine". You want "по-моему". / Я не выхожу. ~ She asked where we are.
+Y(Бабушка): Ой, а мне на вокзал! = Oh, and I need the station!
+> (It's in three stops) Вокзал через три остановки. ~ Clear and calm. / Вокзал три остановки назад был. ~ Heartbreaking, and not what you mean. / Вокзал не работает. ~ You'd frighten her.
+Y(Бабушка): Спасибо, сынок. Ты садись, садись. = Thank you, dear. You sit down, sit down.
+> (No, she should sit) Нет-нет, садитесь, пожалуйста! ~ "Садитесь" for her. The whole bus approves. / Нет-нет, садись, пожалуйста! ~ She can say "ты" to you. You say "вы" to her. / Спасибо! ~ You took a grandmother's seat. The whole bus is looking.
+Y(Бабушка): Какой воспитанный! А тебе где выходить? = So well brought up! And where do you get off?
+> (Right now!) Мне сейчас! Можно пройти? ~ Go, go, go. / Я сейчас! Пройдите. ~ That tells her to move along. / Мне вчера. ~ That's "yesterday".
+Y(Бабушка): Пропустите человека! = Let the man through!
+t You are a chatty older lady on a crowded trolleybus in St Petersburg, sitting next to Alex. You have opinions about which stop is best. You say "ты" or "вы" as you like; Alex should use "вы". | Ask which stop this is or how to get somewhere / Ask someone to let you past / Offer her something politely or thank her
+
+# a2-09 | С днём рождения! | Gifts, wishes and a first toast | tort
+can Congratulate someone, give a present and say a short toast
+scene Timur is twenty-five today. The cake has collapsed on one side. Everyone agrees it looks better that way.
+^T: Тимур, с днём рождения! = Timur, happy birthday!
+I: Спасибо! Заходи, садись. = Thanks! Come in, sit down.
+T: Это тебе. Маленький подарок. = This is for you. A little present.
+I: Ой, не надо было! Можно открыть? = Oh, you shouldn't have! May I open it?
+T: Конечно, открывай. = Of course, open it.
+I: Кулинарная книга! Спасибо тебе огромное! = A cookbook! Thank you so much!
+C: А теперь тост! Алекс, скажите что-нибудь. = And now a toast! Alex, say something.
+T: Я? Ну… Тимур, я желаю тебе здоровья и счастья. = Me? Well… Timur, I wish you health and happiness.
+^T: И чтобы ты наконец выспался! = And that you finally get some sleep!
+R: Вот это тост. За Тимура! = Now that's a toast. To Timur!
+C: За Тимура! = To Timur!
+I: Спасибо. Сейчас заплачу. Или усну. = Thank you. I'm going to cry. Or fall asleep.
+? What did Alex give Timur? = A cookbook / A cake / A pillow
+? What does Alex wish him at the end? = A good night's sleep / Good exam results / A better cake
++ С днём рождения! = Happy birthday! | Every holiday works like this: с Новым годом!, с праздником!
++ Это тебе. = This is for you. | Two words and hold out your hands. Politely: "это вам".
++ Я желаю тебе счастья. = I wish you happiness. | The thing you wish changes its ending: здоровья, счастья, удачи.
++ За тебя! = To you! | The short toast. "За Тимура", "за дружбу" (to friendship), "за хозяйку" (to the hostess).
++ Не надо было! = You shouldn't have! | What you say with your hands already on the wrapping paper.
+! How to build a toast | Name the person, wish two things, add something true and a little funny, then raise the glass with "за". Здоровья and счастья are never wrong. Nobody clinks before the last word, and at a Russian table your turn will come.
+g С {днём|день|дня} рождения! = Happy birthday! | "С" plus "днём", short for "congratulations with the day".
+g Желаю вам {здоровья|здоровье|здоровьем}! = I wish you health! | After "желаю" the thing wished takes "-я": здоровья, счастья.
+g Этот подарок {Тимуру|Тимур|Тимура}. = This present is for Timur. | "To Timur" is "Тимуру".
+s Wish Nina Pavlovna a happy birthday, health and happiness. = С днём рождения! Желаю вам здоровья и счастья / Нина Павловна, с днём рождения! Желаю вам здоровья и счастья / С днём рождения! Здоровья вам и счастья
+s Raise your glass to friendship. = За дружбу! / Давайте выпьем за дружбу! / Выпьем за дружбу!
+M: Алекс! А у меня сегодня именины! = Alex! It's my name day today!
+> (Congratulate him) Поздравляю, Костя! ~ "Поздравляю" works for anything good. / Извини, Костя! ~ That's sorry. / С днём Костя! ~ The pattern is right, but he's not a day. "Поздравляю!"
+M: Спасибо! А подарок? = Thanks! And the present?
+> (You have chocolate. It's for him.) Вот, это тебе. Шоколад! ~ Saved by your own snack. / Вот, это ты. Шоколад! ~ That says "this is you: chocolate". / Вот, это мне. Шоколад! ~ "Мне" is for me. Cruel.
+M: Ого, настоящий друг! Скажешь тост? = Wow, a true friend! Will you say a toast?
+> (Wish him luck and green lights) Желаю тебе удачи и зелёного света! ~ For a tram driver, there's no better toast. / Желаю тебе удача и зелёный свет! ~ After "желаю" the endings change: удачи, зелёного света. / Желаю мне удачи! ~ It's his day. "Тебе".
+M: Красиво сказал! = Beautifully said!
+> (Raise your glass to him) За тебя, Костя! ~ Short, warm, clink. / Без тебя, Костя! ~ "Without you, Kostya". Oh dear. / С тебя, Костя! ~ That's "you owe us, Kostya". Also a tradition.
+M: Спасибо, друзья. А шоколад-то вкусный! = Thank you, friends. And the chocolate's good!
+t You are Timur, turning 25 in a communal kitchen in St Petersburg. Alex has come to your party. Use "ты". You're delighted, a little sentimental and very short of sleep. | Congratulate him / Give him a present and say what it is / Say a short toast with two wishes
+
+# a2-11 | Как он выглядит? | Describe someone you're meeting | arbuz
+can Describe what someone looks like and what they're wearing, and recognise a stranger
+scene Kostya's Uncle Gena is coming from Astrakhan, two days by train, and Kostya is driving his tram until eight. You've offered to meet the uncle at the station.
+^T: Костя, а как он выглядит? = Kostya, what does he look like?
+M: Высокий, полный, с усами. = Tall, stout, with a moustache.
+T: А волосы какие? = And what's his hair like?
+M: Волос нет. Совсем. = There's no hair. None at all.
+T: Понятно. А сколько ему лет? = I see. And how old is he?
+M: Шестьдесят, но он говорит, что сорок. = Sixty, but he says forty.
+^T: А в чём он будет? = And what will he be wearing?
+M: В синей куртке. И с арбузом. = A blue jacket. And he'll have a watermelon.
+T: С арбузом? В поезде? = A watermelon? On a train?
+M: Он всегда привозит арбуз. = He always brings a watermelon.
+T: Извините, вы дядя Гена? = Excuse me, are you Uncle Gena?
+X(Дядя Гена): Алекс! Я тебя сразу узнал! = Alex! I recognised you straight away!
+T: Как? = How?
+X(Дядя Гена): Костя сказал: он улыбается всем на вокзале. = Kostya said: he smiles at everyone in the station.
+? What does Uncle Gena look like? = Tall and bald, with a moustache / Tall, with long hair and a beard / Short and bald, with glasses
+? How did he recognise Alex? = Alex was smiling at everyone / Alex was holding a sign / Kostya had sent a photo
++ Как он выглядит? = What does he look like? | For looks. To ask what someone is like as a person: "какой он?".
++ Он высокий, с усами. = He's tall, with a moustache. | "С" plus the feature: с усами, с бородой (with a beard).
++ Он в синей куртке. = He's in a blue jacket. | "В" plus what someone has on: в шапке, в очках (in glasses).
++ У неё длинные волосы. = She has long hair. | "Волосы" is plural. And no "есть" here, since you're saying what her hair is like, not that she has some.
++ Я тебя сразу узнал. = I recognised you straight away. | A woman says "узнала". To someone you call "вы": "я вас сразу узнал".
+! The smile | In Russia people don't often smile at strangers in the street or at a till. It isn't coldness. A smile is meant for someone, so it's kept for people you know. Once you've met, there'll be plenty.
+g Она {в очках|в очки|с очках} и в шапке. = She's wearing glasses and a hat. | What someone has on: "в" plus "очках", "шапке".
+g У него {короткие|короткий|короткая} волосы. = He has short hair. | "Волосы" is plural: короткие.
+g Мой дядя {с бородой|с борода|в бороде}. = My uncle has a beard. | "С" (with) plus "-ой": с бородой.
+s Ask what she looks like. = Как она выглядит? / А как она выглядит?
+s Say he's tall and wears glasses. = Он высокий, в очках / Он высокий и в очках / Он высокий и носит очки / Он высокий, носит очки
+V: Я встречу твоего брата в аэропорту. Как он выглядит? = I'll meet your brother at the airport. What does he look like?
+> (Tall, with a beard) Высокий, с бородой. ~ Two details and she can already see him. / Высокий, с борода. ~ After "с" it's "бородой". / Высоко, с бородой. ~ "Высоко" is "high up". He's landing soon, but no.
+V: Таких много. А волосы какие? = There are lots of those. And what's his hair like?
+> (Short and dark) Короткие, тёмные. ~ Plural, like "волосы". / Короткий, тёмный. ~ "Волосы" is plural: "короткие, тёмные". / Короткие, весёлые. ~ "Весёлые" is cheerful. Lovely idea for hair.
+V: Он похож на тебя? = Does he look like you?
+> (A bit, but he's more serious) Немного, но он серьёзнее. ~ One "-ее" and the comparison is done. / Немного, но он серьёзно. ~ "Серьёзно" is "seriously". He's "серьёзнее", more serious. / Нет, он похож на арбуз. ~ Brothers do say that. She'll repeat it to him.
+V: А в чём он будет? = And what will he be wearing?
+> (A red hat) В красной шапке. ~ Now she can't miss him. / В красная шапка. ~ After "в" the endings change: "в красной шапке". / С красной шапкой. ~ That's "with a red hat", in his hand perhaps. On his head: "в красной шапке".
+V: Отлично. Найду его по шапке. = Great. I'll find him by the hat.
+t You are Kostya, 30, a cheerful tram driver in St Petersburg. Use "ты". Alex asks you to meet a friend at the station. You've never seen the friend, so keep asking, and mix up one detail so that Alex has to correct you. | Describe how your friend looks / Say what they'll be wearing / Correct Kostya when he gets something wrong
+
+# a2-12 | Покороче, пожалуйста | Get the haircut you wanted | nozhnitsy
+can Explain what you want done, ask for a change and leave happy with the result
+scene Nina Pavlovna has been looking at your hair for a week and saying nothing, which is worse. The hairdresser's round the corner has a free chair.
+Y(Мастер): Здравствуйте! Вы записаны? = Hello! Do you have an appointment?
+T: Нет, я без записи. А можно сейчас? = No, I don't have an appointment. Would now be possible?
+Y(Мастер): Можно. Садитесь. Что будем делать? = It would. Take a seat. What are we doing?
+^T: Покороче, пожалуйста. Но не очень коротко. = A bit shorter, please. But not too short.
+Y(Мастер): Сколько убираем? = How much are we taking off?
+T: Сантиметра два. = About two centimetres.
+Y(Мастер): А чёлку? = And the fringe?
+T: Чёлку не трогайте, пожалуйста. = Leave the fringe alone, please.
+Y(Мастер): Хорошо… Вот, посмотрите. Так нормально? = All right… There, have a look. Is that OK?
+^T: Сзади ещё чуть-чуть покороче. = A tiny bit shorter at the back.
+Y(Мастер): Сейчас. А теперь? = One moment. And now?
+T: Теперь отлично! Спасибо большое. = Now it's great! Thank you very much.
+Y(Мастер): Вам очень идёт. = It really suits you.
+? What should the hairdresser leave alone? = The fringe / The back / The sides
+? What does Alex ask for at the end? = A bit more off the back / A bit more off the fringe / Another appointment
++ Вы записаны? = Do you have an appointment? | You'll hear it at the hairdresser's, the doctor's and the bank. No? "Я без записи."
++ Покороче, пожалуйста. = A bit shorter, please. | "По-" means "a bit" and keeps you safe: покороче, подлиннее (longer), потише (quieter).
++ Не трогайте чёлку. = Leave the fringe alone. | Literally "don't touch". Say it before the scissors come out.
++ Чуть-чуть. = A tiny bit. | Works for hair, sugar, salt and patience.
++ Так нормально? = Is that OK? | Answer "да, отлично" or name the one thing to change. It's what the mirror is for.
+! About two | "Два сантиметра" is two centimetres. Turn it round and it becomes "about two": сантиметра два. The trick works with other numbers too: минут пять (about five minutes), лет сорок (about forty years).
+g Сделайте {покороче|короткий|короткая}, пожалуйста. = Make it a bit shorter, please. | "Покороче" never changes.
+g Не {трогайте|трогаете|трогает} чёлку, пожалуйста! = Leave the fringe alone, please! | The request is "трогайте". "Трогаете" only says what you're doing.
+g Подождите {минут пять|минут пятый|пять минута}. = Wait about five minutes. | The number after the noun means "about".
+s Say you don't have an appointment. = Я без записи / Нет, я без записи / У меня нет записи / Нет, у меня нет записи / Я не записан(а) / Нет, я не записан(а)
+s Ask for a bit shorter at the back. = Сзади покороче, пожалуйста / Сзади чуть-чуть покороче, пожалуйста / Сзади ещё покороче, пожалуйста / Покороче сзади, пожалуйста / Сзади ещё чуть-чуть покороче / Чуть-чуть покороче сзади, пожалуйста / Сзади немного покороче, пожалуйста / Можно сзади покороче?
+X(Мастер): Добрый день! Что будем делать? = Good afternoon! What are we doing?
+> (A bit shorter at the sides) По бокам покороче, пожалуйста. ~ Where and how much. He can start. / По бокам подлинне́е, пожалуйста. ~ That's longer. He's good, but not that good. / По бокам короткий, пожалуйста. ~ "Короткий" describes a thing. You want "покороче".
+X(Мастер): А сверху? = And on top?
+> (Leave the top alone) Сверху не трогайте, пожалуйста. ~ Clear, and just in time. / Сверху не трогаю, пожалуйста. ~ That says "I'm not touching it". / Сверху тоже, пожалуйста. ~ That's "the top as well". There goes the top.
+X(Мастер): Понял. Подождёте минут пять? = Got it. Could you wait about five minutes?
+> (Of course, you'll wait) Конечно, я подожду. ~ Relaxed and correct. / Конечно, я подождите. ~ "Подождите" is what you'd tell him to do. For yourself: "подожду". / Конечно, лет пять. ~ "About five years". Your hair will be longer by then.
+X(Мастер): Ну вот, готово. Так нормально? = There, all done. Is that OK?
+> (Great, just a tiny bit shorter at the back) Отлично! Только сзади чуть-чуть покороче. ~ Praise, then one exact request. / Отлично! Только сзади чуть-чуть подешевле. ~ "Подешевле" is cheaper. Good try. / Отлично! Только не трогайте. ~ That tells him to keep his hands off, so the back stays long.
+X(Мастер): Сейчас сделаем. Вот теперь красота! = Coming right up. Now that's a beauty!
+t You are a chatty hairdresser in St Petersburg. Use "вы". Alex has come without an appointment. Ask what to do at the back, the sides, the top and with the fringe. Then show the result, which isn't quite right yet. | Say what you want / Say what to leave alone / Ask for one more change
+
+# a2-10 | Лучше или дешевле? | Compare and choose | kurtka
+can Compare things, ask for another size and make up your mind
+scene The thin jacket has been officially condemned by the flat. Lena takes you shopping before Nina Pavlovna can knit something.
+V: Вот эта куртка теплее. = This jacket's warmer.
+T: Да, но та красивее. = Yes, but that one's nicer.
+V: Красивее, но дороже. И холоднее. = Nicer, but more expensive. And colder.
+^T: А есть размер побольше? = Is there a bigger size?
+Y(Продавец): Есть. Вот, примерьте. = There is. Here, try it on.
+T: Ну как? = Well?
+V: Рукава слишком длинные. = The sleeves are too long.
+T: А по-моему, нормально. = I think it's fine.
+V: Ты в ней как медведь. = You look like a bear in it.
+^T: Зато самая тёплая! = But it's the warmest one!
+V: Ладно, медведь. Берём? = All right, bear. Shall we take it?
+T: Берём! = We'll take it!
+? What's wrong with the jacket Alex chooses? = The sleeves are too long / It's too cold / It's too small
+? Why does Alex take it? = It's the warmest / It's the cheapest / Lena likes it
++ Эта теплее. = This one's warmer. | Most comparisons just add "-ее": теплее, красивее, холоднее.
++ А есть подешевле? = Is there anything cheaper? | "По-" softens it: a bit cheaper, побольше, поменьше.
++ Можно примерить? = Can I try it on? | "Примерочная" is the fitting room.
++ Слишком дорого. = It's too expensive. | "Слишком" is too much. "Очень" is only "very".
++ Зато… = But on the plus side … | Turns a flaw around: старый, зато красивый.
+! Better, worse, cheaper, dearer | The most common comparisons are irregular, so learn them as words: лучше (better), хуже (worse), больше (more, bigger), меньше (less, smaller), дешевле (cheaper), дороже (dearer). For the most of all, use "самый": самый тёплый, самая тёплая.
+g Эта комната {больше|более|большой}, чем моя. = This room is bigger than mine. | "Больше, чем" is bigger than.
+g Это {самый|самая|самое} старый дом на улице. = This is the oldest house in the street. | "Дом" is masculine: самый старый.
+g Чай {лучше|лучший|хорошее}, чем кофе. = Tea is better than coffee. | "Лучше" is better. "Лучший" is "the best", before a noun.
+s Ask the shop assistant if there's anything cheaper. = А есть подешевле? / Есть что-нибудь подешевле? / У вас есть подешевле? / А есть что-нибудь подешевле?
+s Say this jacket is warmer, but more expensive. = Эта куртка теплее, но дороже / Эта теплее, но дороже / Эта куртка теплее, но и дороже
+X(Продавец): Добрый день! Что-нибудь подсказать? = Good afternoon! Can I help with anything?
+> (You're looking for winter boots) Да, я ищу зимние ботинки. ~ "Я ищу" is the shopper's key phrase. / Да, я зимние ботинки. ~ That says "I'm winter boots". / Да, где зима? ~ Outside. Tell him what you're looking for.
+X(Продавец): Вот эти самые популярные. Восемь тысяч. = These are the most popular. Eight thousand.
+> (Too expensive. Anything cheaper?) Слишком дорого. А есть подешевле? ~ Clear, calm, and the "по-" keeps it soft. / Очень дёшево. А есть подороже? ~ You've just asked for something more expensive. / Слишком популярные. ~ Funny, but your wallet isn't laughing.
+X(Продавец): Есть вот эти, четыре тысячи. Но они не такие тёплые. = There are these, four thousand. But they're not as warm.
+> (Ask to try them on, size 43) Можно примерить? Сорок третий размер. ~ Request and size together. Efficient. / Можно попробовать? Сорок три года. ~ That's "43 years old", and "попробовать" is for tasting. / Можно надеть? До свидания. ~ You're not leaving in them. Not yet.
+X(Продавец): Конечно. Ну как, не жмут? = Of course. So, do they pinch?
+> (No, they're comfortable. You'll take them.) Нет, очень удобные. Я их беру. ~ A decision, in three words. / Нет, очень удобно. Я их бери. ~ "Бери" is an order: take them! For yourself: "беру". / Да, зато дешёвые. ~ Cheap and painful. You'll be back next week.
+X(Продавец): Отличный выбор! Касса слева. = Great choice! The till's on the left.
+t You are Lena, 29, helping Alex buy warm clothes in a St Petersburg shop. Use "ты". You have firm, funny opinions. Show Alex two or three things that differ in price, warmth and looks. | Compare two things / Say what's wrong with one of them / Decide and give a reason
+
+# a2-cp | День на даче | A day out where everything needs Russian | grib
+can Report a problem and ask for help / Plan, travel and buy tickets / Talk about your childhood and your health / Compare things and choose / Congratulate, wish and toast
+scene Saturday at Tamara's dacha. The sauna is heating, the roof is dripping, and there are mushrooms. No text this time. Listen first.
+Y(Тамара): Приехали, наконец! А я вас с девяти жду. = You're here at last! I've been waiting for you since nine.
+M: Извините, Тамара Ильинична. Электричка опоздала на час. = Sorry, Tamara Ilyinichna. The train was an hour late.
+Y(Тамара): Ничего страшного. Алекс, вы умеете чинить крышу? = No harm done. Alex, do you know how to fix a roof?
+T: Я архитектор. Я умею её рисовать. = I'm an architect. I know how to draw one.
+V: Тогда мы с Алексом пойдём за грибами. А крышу починит Костя. = Then Alex and I will go for mushrooms. And Kostya will fix the roof.
+Y(Тамара): Только далеко не ходите, после обеда будет дождь. = Just don't go far, there'll be rain after lunch.
+M: Дождь? А я на крыше? = Rain? And me on the roof?
+? Why are they late? = The train was delayed / Kostya overslept / They got lost
+? Who is going to fix the roof? = Kostya / Alex / Lena
+? What's the weather going to do? = Rain after lunch / Snow in the evening / Sun all day
+V: Смотри, гриб! Красивый какой, красный. Возьмём? = Look, a mushroom! Such a pretty one, red. Shall we take it?
+> (Is it safe to eat that kind?) Подожди. А такой есть можно? ~ "Можно" at the moment it matters most. / Подожди. А такой есть надо? ~ That asks whether you have to eat it. / Да, самый красный, самый вкусный. ~ The red ones with white dots are how stories end.
+V: Ой. Нельзя, конечно. Это мухомор. А ты в детстве собирал грибы? = Oh. No, of course not. It's a fly agaric. Did you pick mushrooms as a child?
+> (No, but you fished with your grandad every summer) Нет, но каждое лето мы с дедушкой ловили рыбу. ~ A habit in the past, perfectly put. / Нет, но каждое лето мы с дедушкой поймаем рыбу. ~ "Поймаем" is the future: we'll catch. / Нет, я не гриб. ~ She didn't ask if you were a mushroom.
+Y(Тамара): Алекс, что с вами? Вы хромаете! = Alex, what's the matter? You're limping!
+> (Your foot hurts) У меня болит нога. ~ Four words and she's running for the first aid box. / У меня болят нога. ~ One foot: "болит". / Моя нога не работает. ~ She'll laugh. For pain, it's "болит".
+Y(Тамара): Садитесь скорее. Давно болит? = Sit down quickly. Has it hurt for long?
+> (An hour. It's already better.) Час. Но мне уже лучше. ~ An answer, and you calmed her down. / Час. Но я уже лучший. ~ That says "but I'm already the best". / С детства. ~ "Since childhood"? You walked fine this morning.
+M: Алекс! Поднимайся ко мне, помоги с крышей! = Alex! Come up here, help me with the roof!
+> (You can't, your foot. Offer something else.) Не могу, нога болит. Давай я приготовлю чай! ~ A no, a reason, and an offer. Nobody can be cross. / Не могу. ~ True, but he's alone on a roof in the rain. / Не хочу, там холодно. ~ Honest. He'll remember it.
+M: Чай! Ты настоящий друг. Осторожно, крыша упала! Нет, шучу. = Tea! You're a true friend. Careful, the roof's fallen in! No, just kidding.
+> (Ask him when the train back is) Костя! А во сколько поезд обратно? ~ "Во сколько" and "обратно". You won't be sleeping here. / Костя! А сколько поезд обратно? ~ For a time you need "во сколько". / Костя! Счастливого пути! ~ He's not going anywhere, he's on a roof.
+Y(Тамара): Какой поезд? Сначала баня и ужин. Алекс, скажите тост! = What train? Sauna and dinner first. Alex, give us a toast!
+> (Thank the hostess, wish her health and a dry roof) Тамара Ильинична, желаю вам здоровья и сухой крыши! За вас! ~ Name, two wishes, a smile and a "за". Straight from the book. / Тамара Ильинична, желаю вам здоровье и сухая крыша! ~ Lovely thought. After "желаю": здоровья, сухой крыши. / За меня! ~ Bold. Maybe next time.
+Y(Тамара): Ой, спасибо, дорогой! Приезжайте летом! = Oh, thank you, my dear! Come again in the summer!
+t You are Tamara Ilyinichna, 70, hostess at a slightly falling-down dacha near St Petersburg. Alex is spending the day. Use "вы". Things keep going wrong: rain, the roof, the samovar. Ask about childhood, health and plans. | Report or react to a problem / Tell her something from your childhood / Offer to help with something / Finish with a toast to the hostess

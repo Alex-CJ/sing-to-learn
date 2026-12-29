@@ -1,0 +1,14 @@
+A1 | зонт = umbrella | Это нужно, когда идёт дождь. = You need it when it’s raining.
+A1 | ключ = key | Он маленький, из металла. Им открывают дверь. = It’s small, made of metal. You open the door with it.
+A1 | завтрак = breakfast | Это еда утром, до работы. = It’s the food in the morning, before work.
+A2 | шарф = scarf | Это длинная тёплая вещь. Её носят на шее, когда холодно. = It’s a long, warm thing. People wear it round the neck when it’s cold.
+A2 | холодильник = fridge | Он стоит на кухне, и внутри очень холодно. Там лежит молоко. = It stands in the kitchen, and it’s very cold inside. The milk is in there.
+A2 | свекровь = mother-in-law | Это мама моего мужа. = She’s my husband’s mum.
+A2 | банкомат = cash machine | Это такой автомат на улице или в банке. Туда вставляют карту, и он даёт деньги. = It’s a machine in the street or at the bank. You put your card in and it gives you money.
+B1 | переезд = moving house | Это когда человек меняет квартиру и перевозит все свои вещи. = It’s when a person changes flats and takes all their things along.
+B1 | чек = receipt | Это бумажка, которую дают в магазине. Там написано, что ты купил и сколько это стоило. = It’s the bit of paper they give you in a shop. It says what you bought and how much it cost.
+B1 | штраф = fine | Это деньги, которые надо заплатить, если нарушишь правила, например, поставишь машину не там. = It’s money you have to pay if you break the rules, for example by parking in the wrong place.
+B2 | зависть = envy | Это чувство, когда у другого есть то, чего очень хочется тебе самому. = It’s the feeling when someone else has the thing you badly want yourself.
+B2 | срок = deadline | Это время, за которое надо что-то закончить. Если не успеть, будут неприятности. = It’s the time in which you have to finish something. If you don’t make it, there’ll be trouble.
+B2 | сплетня = gossip | Это то, что рассказывают о человеке, когда его нет рядом, и не всегда это правда. = It’s what people tell about someone when they’re not around, and it isn’t always true.
+C1 | обида = hurt, a grudge | Это когда тебе сделали больно, и ты ещё долго об этом помнишь, хотя вслух ничего не говоришь. = It’s when someone has hurt you and you remember it for a long time, though you say nothing out loud.

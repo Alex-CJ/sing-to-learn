@@ -1,0 +1,225 @@
+% measure | A cup of, a pair of | 一杯，一双，三张 | A1
+~ Between a number and a thing there’s a counting word, much like “a sheet of paper”. 个 is the all-rounder, but many things have their own. The same words follow 这 (this), 那 (that) and 几 (how many).
+| 个 | people and most things | 一个人
+| 杯 | drinks in a cup | 一杯茶
+| 本 | books | 一本书
+| 张 | flat things: tickets, paper, tables | 一张票
+| 条 | long bendy things: rivers, trousers, fish | 一条鱼
+| 件 | tops and coats, also matters | 一件衬衫
+| 双 | pairs | 一双鞋
+| 只 | animals, or one of a pair | 一只猫
+| 家 | shops and companies | 一家饭馆
+people | 我 家 有 四 {个} 人。 = There are four people in my family. | People take the all-rounder.
+drinks | 请 给 我 一 {杯} 水。 = A cup of water, please. | What’s in a cup is counted by the cup.
+books | 这 {本} 书 很 好看。 = This book’s very good. | 本 is for bound things. 这 needs it too.
+flat things | 我 要 两 {张} 票。 = I’d like two tickets. | Tickets, photos, paper and tables: 张.
+shoes | 这 {双} 鞋 多少 钱？ = How much is this pair of shoes? | A pair is 双.
+animals | 我 有 一 {只} 猫。 = I have a cat. | Most animals are counted with 只.
+trousers | 这 {条} 裤子 太 长 了。 = These trousers are too long. | Trousers are long and bendy: 条. And there’s only one of them.
+shirts | 我 想 买 一 {件} 衬衫。 = I’d like to buy a shirt. | Things for the top half: 件.
+restaurants | 那 {家} 饭馆 很 有名。 = That restaurant’s very famous. | Businesses are counted with 家, home.
+
+% two | Two and two | 二，两 | A1
+~ Two is 二 when you count and 两 when you say how many there are, that is, in front of a counting word. In bigger numbers 二 stays inside: 十二, 二十.
+| 二 | counting, dates, floors, numbers | 二月，二楼，十二
+| 两 | how many | 两个人，两点，两杯
+coffees | 我们 要 {两} 杯 咖啡。 = We’d like two coffees. | In front of a counting word: 两.
+floor | 我 住 {二} 楼。 = I live on the second floor. | Which floor, not how many: 二.
+o’clock | 我们 {两} 点 见。 = See you at two. | Two o’clock is 两点.
+children | 他 有 {两} 个 孩子。 = He has two children. | How many: 两.
+month | 他 的 生日 在 {二} 月。 = Their birthday’s in February. | The second month: 二月. 两个月 would be two months.
+twelve | 一 年 有 十{二} 个 月。 = A year has twelve months. | Inside a bigger number: 二.
+people | 就 我们 {两} 个 人。 = Just the two of us. | Before 个: 两.
+
+% de | My, your, the red one | 我的，红的，谁的 | A1
+~ 的 sticks a description to a thing: whose it is, or what it’s like. The description always comes first. With close people you may leave it out: 我妈妈. With nothing behind it, it means “the … one”.
+| whose | 我的手机 | my phone
+| what like | 很大的房间 | a very big room
+| the … one | 红的 | the red one
+| family | 我妈妈 | my mum, no 的 needed
+whose, I | 这 是 {我 的} 手机。 = This is my phone. | 我 plus 的: my.
+whose, she | 那 是 {她 的} 伞。 = That’s her umbrella. | 她 plus 的: her.
+whose, question | 这 是 {谁 的} 包？ = Whose bag is this? | 谁 plus 的: whose. No change of order.
+the red one | 我 要 {红 的}，不 要 蓝 的。 = I’d like the red one, not the blue one. | No need to repeat the thing.
+whose, teacher | 这 是 {老师 的} 书。 = This is the teacher’s book. | 的 does the work of ’s.
+the big one | 你 要 {大 的} 还是 小 的？ = Would you like the big one or the small one? | The size plus 的.
+mine | 这 杯 茶 是 {我 的}。 = This cup of tea’s mine. | 我的 on its own is “mine”.
+
+% not | Two ways to say no | 不，没 | A1
+~ 不 is for habits, wishes, opinions and the future. 没 is for what didn’t happen, and it’s the only one that goes with 有. After 没 there’s no 了.
+| 不 | habits, wishes, what things are like | 我不喝茶。
+| 没 | didn’t, haven’t | 我没喝茶。
+| 没有 | haven’t got, there isn’t | 我没有时间。
+| 别 | don’t! | 别走！
+habit | 我 {不} 吃 肉。 = I don’t eat meat. | A habit: 不.
+yesterday | 昨天 他 {没} 来。 = He didn’t come yesterday. | It didn’t happen: 没.
+have | 我 {没} 有 时间。 = I haven’t got time. | 有 only ever takes 没.
+want | 我 {不} 想 去。 = I don’t want to go. | A wish: 不.
+not yet | 我 还 {没} 吃饭。 = I haven’t eaten yet. | Up to now it hasn’t happened: 还没.
+tomorrow | 明天 我 {不} 上班。 = I’m not working tomorrow. | The future: 不.
+describe | 今天 {不} 冷。 = It isn’t cold today. | What something’s like: 不.
+order | {别} 担心！ = Don’t worry! | Telling someone not to: 别.
+seen | 我 {没} 看见 你 的 猫。 = I haven’t seen your cat. | Seeing didn’t happen: 没.
+
+% ask | Asking without 吗 | 是不是，还是，几，多 | A1
+~ Chinese questions keep the order of the answer. Put the question word where the answer will stand. Or offer both sides: 是不是, 好不好. And never add 吗 to any of these.
+| yes or no | 你忙吗？ | you, busy, question
+| both sides | 你忙不忙？ | busy, not busy
+| A or B | 茶还是咖啡？ | 还是 only in questions
+| how many | 几个？多少钱？ | 几 up to ten or so
+what | 你 叫 {什么} 名字？ = What’s your name? | “You are called what name?”
+where | 洗手间 在 {哪儿}？ = Where’s the toilet? | The question word stands where the place will be.
+or | 你 喝 茶 {还是} 咖啡？ = Would you like tea or coffee? | A choice in a question: 还是.
+price | 这个 {多少} 钱？ = How much is this? | An open number: 多少.
+few | 你 有 {几} 个 孩子？ = How many children do you have? | A small number, before a counting word: 几.
+who | 他 是 {谁}？ = Who’s he? | “He is who?”
+both sides | 你 去 {不 去}？ = Are you going? | Verb, 不, verb. 吗 stays at home.
+how | 这个 字 {怎么} 写？ = How do you write this character? | How to do something: 怎么 before the verb.
+and you | 我 很 好，你 {呢}？ = I’m fine, and you? | Hands the question back.
+
+% le | It has happened | 我吃了，下雨了 | A2
+~ 了 after a verb means that it’s done. 了 at the end of a sentence means that something’s new: a change. It isn’t the past tense: 昨天我很忙 needs none, and 明天我吃了饭就去 has one.
+| done | 我买了两本书。 | I bought two books.
+| new | 下雨了。 | It’s raining (it wasn’t before).
+| not any more | 我不喝酒了。 | I don’t drink any more.
+| not done | 我没买。 | no 了 after 没
+buy | 我 {买 了} 三 个 苹果。 = I bought three apples. | Done, and with an amount: the verb plus 了.
+rain | 你 看，{下雨 了}！ = Look, it’s started raining! | Something new: 了 at the end.
+not any more | 我 {不 去 了}。 = I’m not going any more (I’ve changed my mind). | 不 … 了: no longer.
+drink | 他 {喝 了} 五 杯 咖啡。 = He drank five coffees. | Done, with an amount.
+age | 我 女儿 {八 岁 了}。 = My daughter’s eight now. | A change, even though no verb is there.
+late | 太 {晚 了}，我们 走 吧。 = It’s too late, let’s go. | 太 likes a 了 at the end.
+not | 昨天 我 {没 买} 牛奶。 = I didn’t buy any milk yesterday. | After 没 there’s no 了.
+
+% guo | Ever and never | 去过，没吃过 | A2
+~ 过 after a verb means that you’ve had the experience, at some time or other. 了 tells what happened, 过 tells what you know from life. The no is 没…过.
+| ever | 你去过北京吗？ | Have you ever been to Beijing?
+| have | 我去过。 | I have.
+| never | 我没去过。 | I haven’t.
+| never ever | 我从来没去过。 | 从来 makes it stronger
+go | 你 {去 过} 上海 吗？ = Have you ever been to Shanghai? | An experience: 过 right after the verb.
+eat | 我 没 {吃 过} 臭豆腐。 = I’ve never eaten stinking tofu. | With 没, 过 stays.
+see | 这 部 电影 我 {看 过}。 = I’ve seen this film. | At some time or other: 过.
+learn | 他 {学 过} 一点儿 法语。 = He once learned a little French. | 过 often means that it’s over now.
+never | 我 {从来} 没 见 过 雪。 = I’ve never in my life seen snow. | 从来没…过 is the strongest never.
+think | 你 {想 过} 这个 问题 吗？ = Have you ever thought about this question? | 过 works for thoughts, too.
+yesterday | 昨天 我 {去 了} 银行。 = Yesterday I went to the bank. | A single trip on a known day: 了, not 过.
+
+% bi | Bigger than | 比，没有，跟…一样 | A2
+~ A 比 B plus the plain word. No 很, ever. How much more comes at the end: 一点儿, 多了, 三岁. “Not as … as” is 没有.
+| more | 他比我高。 | He’s taller than me.
+| much more | 他比我高多了。 | much taller
+| a bit more | 他比我高一点儿。 | a bit taller
+| not as | 我没有他高。 | I’m not as tall as he is.
+| the same | 我跟他一样高。 | as tall as he is
+than | 今天 {比} 昨天 冷。 = It’s colder today than yesterday. | A 比 B, then the word.
+much | 地铁 比 公交车 快 {多 了}。 = The metro’s much faster than the bus. | Much more: 多了, at the end.
+a bit | 这个 比 那个 贵 {一点儿}。 = This one’s a bit dearer than that one. | A bit more: 一点儿, at the end.
+not as | 我 {没有} 你 忙。 = I’m not as busy as you. | “Doesn’t have your busyness.”
+same | 她 跟 我 {一样} 大。 = She’s the same age as me. | 跟…一样, then the word.
+years | 我 姐姐 比 我 大 {三 岁}。 = My older sister’s three years older than me. | The exact difference goes last.
+even more | 他 高，他 弟弟 {更} 高。 = He’s tall, and his brother’s even taller. | Even more: 更.
+most | 这 是 {最} 好 的 茶。 = This is the best tea. | The most: 最.
+
+% result | Seen, found, finished | 看见，找到，做完 | A2
+~ Many verbs carry their result with them: 看 is looking, 看见 is seeing. 找 is looking for, 找到 is finding. The no is 没: 没找到.
+| 到 | reached it | 找到 found, 买到 managed to buy
+| 见 | took it in | 看见 saw, 听见 heard
+| 完 | finished | 吃完 ate up
+| 懂 | understood | 听懂 understood by ear
+| 好 | done and ready | 做好 ready
+| 错 | wrongly | 打错 dialled wrong
+find | 我 {找 到} 钥匙 了！ = I’ve found the key! | Looked, and got there: 找到.
+understand | 对不起，我 没 {听 懂}。 = Sorry, I didn’t understand. | Heard, but not understood.
+finish | 你 {吃 完} 了 吗？ = Have you finished eating? | Ate to the end: 吃完.
+see | 我 在 公园 {看 见} 他 了。 = I saw him in the park. | 看 alone is only looking.
+wrong | 对不起，我 {打 错} 了。 = Sorry, wrong number. | Dialled wrongly: 打错.
+ready | 晚饭 {做 好} 了！ = Dinner’s ready! | Made, and ready: 做好.
+hear | 你 {听 见} 那个 声音 了 吗？ = Did you hear that sound? | 听 is listening, 听见 is hearing.
+
+% potential | Can’t reach, can’t hear | 看不见，听得懂 | B1
+~ Put 得 or 不 between a verb and its result, and it says whether it’s possible: 听得懂 can understand, 听不懂 can’t. Much more common than 不能听懂. 了 (liǎo) makes “manage”: 去不了, can’t make it.
+| can | 看得见 | can see it
+| can’t | 看不见 | can’t see it
+| question | 看得见看不见？ | or 看得见吗？
+| manage | 吃得了，吃不了 | can or can’t manage to eat it
+see | 太 黑 了，我 什么 都 {看 不 见}。 = It’s too dark, I can’t see a thing. | 看见 with 不 in the middle.
+understand | 你 说 慢 一点儿，我 就 {听 得 懂}。 = If you speak a bit slower I can understand. | 听懂 with 得 in the middle.
+manage to go | 明天 我 有 事，{去 不 了}。 = I’ve got something on tomorrow, I can’t make it. | 了 here is read liǎo.
+find | 我 {找 不 到} 我 的 眼镜。 = I can’t find my glasses. | 找到 with 不.
+finish | 这么 多，我 {吃 不 完}。 = That’s so much, I can’t eat it all. | 吃完 with 不.
+buy | 这 种 茶 在 国外 {买 不 到}。 = You can’t get this tea abroad. | Can’t get hold of: 买不到.
+sleep | 我 昨天 晚上 {睡 不 着}。 = I couldn’t get to sleep last night. | 着 is read zháo here: to drop off.
+
+% ba | What I did to it | 把门关上 | B1
+~ 把 lifts the thing in front of the verb, when you do something to it that changes it or moves it. The verb can’t stay bare: it needs a result, a place or a 了.
+| usual | 我关门。 | I shut doors.
+| with 把 | 我把门关上了。 | I shut the door (and it’s shut).
+| place | 把书放在桌子上。 | Put the book on the table.
+| no | 别把手机弄丢了。 | 别 and 没 stand before 把
+door | 请 {把} 门 关上。 = Please shut the door. | A thing, and what’s to happen to it: 把.
+table | 把 书 {放 在} 桌子 上。 = Put the book on the table. | After 把 comes the thing, then where it ends up.
+lost | 我 把 钥匙 {弄 丢} 了。 = I’ve lost my key. | A result: 弄丢, “made lost”.
+drink | 把 药 {喝 完}！ = Finish your medicine! | The verb needs its end: 喝完.
+give | 请 把 盐 {给} 我。 = Please pass me the salt. | To someone: 把 the salt 给 me.
+forget | 别 把 伞 {忘 在} 车上。 = Don’t leave your umbrella on the bus. | Forgotten where: 忘在.
+don’t | {别 把} 这 件 事 告诉 他。 = Don’t tell him about this. | The no stands in front of 把.
+
+% bei | It was done to me | 被偷了 | B1
+~ 被 is for things that happen to somebody or something, mostly unwelcome ones. Who did it comes right after 被, or stays out of it. Like 把, it needs a result or a 了. In speech, 让 and 叫 do the same.
+| did | 雨淋湿了我。 | The rain soaked me.
+| was | 我被雨淋湿了。 | I was soaked by the rain.
+| nobody named | 我的车被偷了。 | My bike’s been stolen.
+stolen | 我 的 钱包 {被} 偷 了。 = My wallet’s been stolen. | It happened to the wallet: 被.
+eaten | 蛋糕 {被 猫} 吃 了。 = The cake’s been eaten by the cat. | Who did it comes right after 被.
+woken | 我 被 雨 声 {吵 醒} 了。 = I was woken by the rain. | The result: 醒, awake.
+found out | 秘密 被 他 {发现} 了。 = The secret’s been found out by him. | 被 plus the person plus the verb plus 了.
+laughed at | 他 怕 {被} 别人 笑。 = He’s afraid of being laughed at. | 被 also works for what might happen.
+soaked | 我 的 书 {被 雨} 淋湿 了。 = My book got soaked by the rain. | The rain did it, so it follows 被.
+
+% de3 | How it’s done | 说得很快，慢慢地走 | B1
+~ Three little words, all said “de”. 的 describes a thing (红的花). 地 stands before a verb and says how it’s being done (慢慢地走). 得 stands after a verb and says how it turned out (说得很好).
+| 的 | before a thing | 安静的房间
+| 地 | before a verb | 安静地坐着
+| 得 | after a verb | 坐得很直
+fast | 他 说 {得} 太 快 了。 = He speaks too fast. | After the verb, how it turns out: 得.
+slowly | 她 慢慢 {地} 站 起来。 = She slowly stands up. | Before the verb, in what manner: 地.
+quiet | 这 是 一 个 很 安静 {的} 地方。 = This is a very quiet place. | Before a thing: 的.
+sing | 小雨 唱 {得} 真 好！ = Xiaoyu sings really well! | How well it’s done: 得.
+happily | 孩子们 高兴 {地} 跑 出去 了。 = The children ran out happily. | Before the verb: 地.
+so … that | 我 累 {得} 不 想 说话。 = I’m so tired I don’t feel like talking. | A state and where it leads: 得.
+old photo | 这 是 她 年轻 时候 {的} 照片。 = This is a photo from when she was young. | A long description, still before a thing: 的.
+
+% pairs | Words that come in pairs | 虽然…但是，只有…才 | B2
+~ English uses one linking word, Chinese likes two: one opens, one answers. The answering word stands after the person, right before the verb: 如果你去，我就去.
+| if … then | 如果…就… | 如果你去，我就去。
+| only if | 只有…才… | 只有你去，我才去。
+| as long as | 只要…就… | 只要你去，我就去。
+| although | 虽然…但是… | 虽然贵，但是好。
+| the more … the more | 越…越… | 越吃越饿。
+| no matter | 不管…都… | 不管谁去，我都去。
+only if | 只有 你 来，她 {才} 会 高兴。 = She’ll only be happy if you come. | 只有 is answered by 才.
+as long as | 只要 有 茶，他 {就} 高兴。 = As long as there’s tea, he’s happy. | 只要 is answered by 就.
+although | 虽然 很 累，{但是} 我 很 开心。 = Although I’m tired, I’m happy. | 虽然 is answered by 但是.
+the more | 中文 越 学 {越} 有意思。 = The more you learn Chinese, the more interesting it gets. | 越 comes twice.
+no matter | 不管 下 不 下雨，我们 {都} 去。 = We’re going whether it rains or not. | 不管 is answered by 都.
+if | 如果 有 时间，我 {就} 去 看 你。 = If I have time, I’ll come and see you. | 如果 is answered by 就.
+not only | 他 不但 会 说 中文，{而且} 说 得 很 好。 = He not only speaks Chinese, he speaks it well. | 不但 is answered by 而且.
+rather than | 与其 在 家 等，{不如} 出去 走走。 = Rather than waiting at home, better go out for a walk. | 与其 is answered by 不如.
+
+% written | Paper Chinese | 于，将，并，若 | C1
+~ Notices, news and contracts use short old words where speech uses longer ones. You’ll read them every day and hardly ever say them.
+| 在 | 于 | 会议于三点开始
+| 要，会 | 将 | 明日将有雨
+| 和，而且 | 并，及 | 检查并签字
+| 如果 | 若，如 | 如有问题
+| 不要 | 勿，请勿 | 请勿拍照
+| 是 | 为 | 时间为两小时
+| 的 | 之 | 三分之一
+don’t (不要) | 请 {勿} 拍照。 = No photographs, please. | On signs 不要 becomes 勿.
+will (会) | 明天 {将} 有 大 雨。 = There will be heavy rain tomorrow. | The news says 将 for 会.
+at (在) | 会议 {于} 下午 三 点 开始。 = The meeting begins at three. | Written 在, for times and places: 于.
+if (如果) | {如} 有 问题，请 联系 我们。 = Should you have questions, please contact us. | 如果 loses its second half.
+and (而且) | 请 检查 {并} 签字。 = Please check and sign. | Linking two actions: 并.
+is (是) | 上课 时间 {为} 两 个 小时。 = The lesson lasts two hours. | Written 是: 为, second tone.
+of (的) | 三 分 {之} 一 的 人 同意。 = One third of the people agree. | Fractions keep the old 的: 三分之一, one of three parts.

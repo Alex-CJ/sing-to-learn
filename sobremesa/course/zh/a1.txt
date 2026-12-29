@@ -1,0 +1,513 @@
+% A1 | Arriving | 到了 | You land in Hangzhou with a suitcase, a microphone and an address. By the end you can introduce yourself, order, ask the way, shop and make a simple plan.
+
+# a1-01 | 你好！ | Meet your landlady at the door | llave
+can Greet someone politely, say your name and accept a cup of tea
+scene You're Alex, but in Chinese you're 艾力. You record sounds for a living, and you've rented the top-floor room above a teahouse on the Grand Canal in Hangzhou. It's called 听雨, "listening to the rain". The door is open. 陈阿姨 looks up with a kettle in her hand.
+C: 你好！ = Hello!
+T: 您好！ 我 是 艾力。 = Hello! I'm Alex.
+C: 啊，艾力！ 请 进，请 进！ = Ah, Alex! Come in, come in!
+^T: 谢谢 您。 = Thank you.
+C: 我 姓 陈。 = My surname's Chen.
+^T: 陈 阿姨，很 高兴 认识 您。 = Auntie Chen, I'm very glad to meet you.
+C: 我 也 很 高兴。 这 是 钥匙。 = Me too. This is the key.
+T: 谢谢！ = Thank you!
+C: 房间 在 三 楼。 = The room's on the third floor.
+T: 三 楼？ 好。 = Third floor? OK.
+C: 喝 茶 吗？ = Would you like some tea?
+T: 好，谢谢！ = Yes, thank you!
+? What does Auntie Chen give you? = The key / An umbrella / The bill
+? Where is your room? = On the third floor / Next to the kitchen / In another house
++ 你好！ = Hello! | "You good". Fine at any time of day. To someone older, say 您好.
++ 我 是 艾力。 = I'm Alex. | 是 joins two nouns. It never changes: I 是, you 是, she 是.
++ 很 高兴 认识 您。 = Very glad to meet you. | Literally "very happy know you". Say it once, with a small nod.
++ 谢谢！ = Thank you! | The second 谢 is short and light: xièxie.
++ 好。 = OK. | "Good". It says yes to an offer and closes a plan.
+! 陈阿姨, Auntie Chen | Surnames come first: Chen is the family name. A woman of your mother's age is 阿姨, "auntie", whether you're related or not. It's warm and polite at the same time, and nobody uses her first name.
+g 我 {是|好|姓} 艾力。 = I'm Alex. | 是 for who you are. 姓 only takes a surname.
+g 很 高兴 {认识|谢谢|喝} 您。 = Very glad to meet you. | 认识 is to know or get to know a person.
+g 喝 茶 {吗|您|很}？ = Would you like some tea? | 吗 at the end turns any sentence into a yes-or-no question.
+s Say hello politely and say who you are. = 您好， 我 是 艾力 / 您好！ 我 是 艾力 / 你好， 我 是 艾力 / 您好， 我 叫 艾力 / 你好， 我 叫 艾力
+s Someone offers you tea. Accept and say thank you. = 好， 谢谢 / 好， 谢谢 您 / 好的， 谢谢 / 好， 谢谢 你
+C: 你好！ = Hello!
+> (Greet her politely and say who you are) 您好！ 我 是 艾力。 = Hello! I'm Alex. ~ 您 is the polite "you". She noticed. / 您好！ 您 是 艾力。 ~ That says she's Alex. You are 我. / 谢谢！ 我 是 艾力。 ~ 谢谢 is "thank you". Start with 您好.
+C: 请 进！ 我 姓 陈。 = Come in! My surname's Chen.
+> (Say you're glad to meet her) 陈 阿姨，很 高兴 认识 您。 = Auntie Chen, very glad to meet you. ~ Surname, then 阿姨. Exactly right. / 阿姨 陈，很 高兴 认识 您。 ~ The surname comes first: 陈阿姨. / 陈，很 高兴 认识 您。 ~ A bare surname sounds like a roll call. Add 阿姨.
+C: 喝 茶 吗？ = Would you like some tea?
+> (Yes, please) 好，谢谢！ = Yes, thank you! ~ 好 says yes to an offer. The cup is already there. / 我 是 茶。 ~ That says "I am tea". / 茶 吗？ ~ That asks her whether it's tea. It is. Say 好.
+C: 这 是 钥匙。 房间 在 三 楼。 = This is the key. The room's on the third floor.
+> (Thank her) 谢谢 您，陈 阿姨。 = Thank you, Auntie Chen. ~ Lovely. / 您好，陈 阿姨。 ~ You've already said hello. Now it's 谢谢. / 请 进，陈 阿姨。 ~ That's "come in", and it's her house.
+C: 欢迎 你，艾力。 = Welcome, Alex.
+t You are 陈阿姨 (Auntie Chen), 66, who runs the 听雨 teahouse on the Grand Canal in Hangzhou and lets the room upstairs. You are warm, quick and a little ironic. The learner, 艾力 (Alex), has just walked in. | Greet her and say who you are / Say you're glad to meet her / Accept or turn down a cup of tea
+
+# a1-02 | 一笼小笼包 | Buy breakfast at the corner | bao
+can Order food, answer the follow-up questions and pay
+scene Seven in the morning, and there's steam all over the corner. 小马 came from Lanzhou to pull noodles, married the smell of Hangzhou dumplings and stayed. There are six people behind you.
+M: 早！ 你 要 什么？ = Morning! What would you like?
+T: 早！ 我 要 一 笼 小笼包。 = Morning! I'd like a basket of soup dumplings.
+M: 在 这儿 吃 吗？ = To eat here?
+^T: 对，在 这儿 吃。 = Yes, to eat here.
+M: 喝 什么？ = What would you like to drink?
+T: 有 豆浆 吗？ = Do you have soya milk?
+M: 有。 要 热 的 吗？ = We do. Do you want it hot?
+^T: 要 一 杯 热 的。 = A hot one, please.
+M: 还 要 什么？ = Anything else?
+T: 不 要 了，谢谢。 多少 钱？ = No, thanks. How much is it?
+M: 十五 块。 = Fifteen yuan.
+T: 给 你。 = Here you are.
+M: 慢慢 吃！ = Enjoy your meal!
+? What does Alex eat? = A basket of soup dumplings / A bowl of noodles / An egg pancake
+? How does Alex want the soya milk? = Hot / Cold / Without sugar
++ 我 要 一 笼 小笼包。 = I'd like a basket of soup dumplings. | 要 is "want", and in a shop it's perfectly polite.
++ 有 豆浆 吗？ = Do you have soya milk? | 有…吗 asks if there is any. The answer is 有 or 没有.
++ 在 这儿 吃。 = To eat here. | The place comes before the action: "at here eat".
++ 不 要 了，谢谢。 = No more, thanks. | It closes your order.
++ 多少 钱？ = How much is it? | "How much money". It works for a dumpling and for a flat.
+! 一杯, 一笼, 一个 | Between a number and a thing, Chinese puts a counting word: 一杯茶 "a cup of tea", 一笼包子 "a basket of buns". When you don't know which, use 个. Everyone will understand.
+g 我 要 一 {杯|笼|吗} 茶。 = I'd like a cup of tea. | Tea comes by the cup, 杯. Dumplings come by the basket, 笼.
+g {有|是|要} 豆浆 吗？ = Do you have soya milk? | 有 asks if there is any.
+g 我 {在|要|有} 这儿 吃。 = I'm eating here. | 在 plus a place, before the verb.
+s Ask whether they have tea. = 有 茶 吗 / 你们 有 茶 吗 / 你 有 茶 吗
+s Say that's all, thanks, and ask how much it is. = 不 要 了， 谢谢。 多少 钱 / 不要 了， 谢谢， 多少 钱 / 不 要 了， 多少 钱
+M: 早！ 你 要 什么？ = Morning! What would you like?
+> (Good morning, and a basket of soup dumplings) 早！ 我 要 一 笼 小笼包。 = Morning! I'd like a basket of soup dumplings. ~ He's lifting the lid already. / 早！ 我 是 一 笼 小笼包。 ~ That says you are a basket of dumplings. / 早！ 我 要 一 小笼包。 ~ A counting word is missing: 一笼小笼包.
+M: 喝 什么？ = What would you like to drink?
+> (Ask if they have soya milk) 有 豆浆 吗？ = Do you have soya milk? ~ Short and natural. / 是 豆浆 吗？ ~ That asks "is it soya milk?" about something you can see. / 有 豆浆。 ~ Without 吗 you're telling him that he has some.
+M: 有。 还 要 什么？ = We do. Anything else?
+> (No. Ask how much it is) 不 要 了，谢谢。 多少 钱？ = No, thanks. How much is it? ~ Two short pieces and you're done. / 要 了。 多少 钱？ ~ Without 不 he keeps on adding things. / 不 要 了。 什么 钱？ ~ "What money?" The question is 多少钱.
+M: 十五 块。 = Fifteen yuan.
+> (Hand him the money) 给 你。 = Here you are. ~ "Give you". It goes with anything you hand over. / 给 我。 ~ That's "give me". / 十五 杯。 ~ Fifteen cups? He asked for fifteen yuan.
+M: 谢谢！ 慢慢 吃！ = Thanks! Enjoy your meal!
+t You are 小马, 33, who runs a steaming dumpling and noodle stall on the corner in Hangzhou. You're cheerful and fast. Greet the learner, ask what they'd like, whether they eat here, what they drink, and give the price. | Order something to eat / Order something to drink / Ask how much it is
+
+# a1-03 | 请慢一点儿 | Rescue a conversation you can't follow | libro
+can Say you don't understand, ask for a word, and get someone to slow down
+scene The kitchen of the teahouse. 陈阿姨 is explaining something important, very fast, about a small thing with a red button. You catch the word for "don't" and nothing else.
+C: 艾力，晚上 别 忘了 关 煤气！ = Alex, don't forget to turn off the gas at night!
+T: 对不起，我 没 听懂。 = Sorry, I didn't understand.
+C: 煤气！ 晚上 要 关！ = The gas! It has to be off at night!
+^T: 请 您 说 慢 一点儿。 = Please speak a little more slowly.
+C: 好。 晚上，关，煤气。 = OK. At night, turn off, the gas.
+T: "关" 是 什么 意思？ = What does 关 mean?
+C: 你 看：开，关。 开，关。 = Look: on, off. On, off.
+T: 啊，懂 了！ 这个 中文 怎么 说？ = Ah, I get it! How do you say this in Chinese?
+C: 这个？ 煤气。 = This? Gas.
+^T: 您 再 说 一 遍，好 吗？ = Could you say it again?
+C: 煤，气。 = Gas.
+T: 煤气。 晚上 关 煤气。 = Gas. Turn off the gas at night.
+C: 对！ 你 真 聪明！ = Right! You're really clever!
+? What does Alex have to do at night? = Turn off the gas / Close the window / Feed the bird
+? How does Auntie Chen explain the word? = She shows Alex / She writes it down / She calls a neighbour
++ 我 没 听懂。 = I didn't understand. | "I not hear-understand". Useful every day for a year.
++ 请 说 慢 一点儿。 = Please speak a little more slowly. | 慢 is slow, 一点儿 is "a bit".
++ 这个 中文 怎么 说？ = How do you say this in Chinese? | Point, and ask.
++ 是 什么 意思？ = What does it mean? | Put the word you heard in front.
++ 再 说 一 遍，好 吗？ = Could you say it again? | 再 is "again", 一遍 is "one time through". 好吗 makes it a friendly request.
+! 不 and 没 | Chinese has two everyday words for "not". 不 is for what you don't do, don't want, or isn't so: 我不喝茶. 没 is for what didn't happen, and for 有: 我没听懂, 没有.
+g 我 {没|不|别} 听懂。 = I didn't understand. | It didn't happen, so 没.
+g 这个 中文 {怎么|什么|多少} 说？ = How do you say this in Chinese? | 怎么 is "how", 什么 is "what".
+g 请 说 {慢|很|再} 一点儿。 = Please speak a little more slowly. | 慢 is slow. 再 on its own means "again".
+s Say you're sorry, you didn't understand. = 对不起， 我 没 听懂 / 不好意思， 我 没 听懂 / 我 没 听懂 / 对不起， 没 听懂
+s Ask what 开 means. = 开 是 什么 意思 / "开" 是 什么 意思
+C: 艾力，明天 早上 要 搬 桌子！ = Alex, the tables have to be moved tomorrow morning!
+> (Sorry, you didn't understand) 对不起，我 没 听懂。 = Sorry, I didn't understand. ~ Clear and polite. She takes a breath. / 对不起，我 不 好。 ~ "Sorry, I'm not good." Too hard on yourself. / 对不起，我 没 有。 ~ "I don't have any." She didn't ask for anything.
+C: 桌子！ 明天 早上！ = The tables! Tomorrow morning!
+> (Ask her to speak more slowly) 请 您 说 慢 一点儿。 = Please speak a little more slowly. ~ She will, for two sentences. / 请 您 慢慢 吃。 ~ That's what you say to somebody eating. / 请 您 再 慢。 ~ Nearly. The set phrase is 说慢一点儿.
+C: 好。 明天 早上 搬 桌子。 = OK. Move the tables tomorrow morning.
+> (Ask what 搬 means) "搬" 是 什么 意思？ = What does 搬 mean? ~ The word first, the question after. / "搬" 怎么 说？ ~ That asks how to say 搬. You've just said it. / 什么 "搬"？ ~ "Which 搬?" You need 是什么意思.
+C: 搬 桌子，你 看！ = Move a table, look!
+> (You've got it now) 啊，懂 了！ = Ah, I get it! ~ 了 marks the change: a moment ago you didn't. / 啊，懂 吗？ ~ That asks whether she understands. / 啊，没 懂！ ~ That says you still don't, and she'll lift the table again.
+C: 对！ 谢谢 你，艾力。 = Right! Thank you, Alex.
+t You are 陈阿姨, 66, explaining a house rule to the learner in the teahouse kitchen (when the door is locked, where the rubbish goes, how the kettle works). Start with a normal, slightly long sentence. Only slow down or repeat when the learner asks you to. | Say you didn't understand / Ask her to slow down or repeat / Ask what one word means
+
+# a1-04 | 你是哪国人？ | Small talk with someone your age | taza
+can Say where you're from, what you do and what you're learning, and ask it all back
+scene A bench by the canal at sunset. A young woman in a captain's cap is eating sunflower seeds beside a small green passenger boat. The boat is hers for eight hours a day.
+V: 你好！ 你 是 新 来 的 吗？ = Hi! Are you new here?
+T: 对，我 叫 艾力。 你 呢？ = Yes, I'm Alex. And you?
+V: 我 叫 林月。 你 是 哪 国 人？ = I'm Lin Yue. Where are you from?
+^T: 我 是 加拿大 人。 = I'm Canadian.
+V: 加拿大！ 冷 不 冷？ = Canada! Is it cold?
+T: 很 冷！ 你 是 杭州 人 吗？ = Very cold! Are you from Hangzhou?
+V: 是 啊。 你 做 什么 工作？ = I am. What work do you do?
+T: 我 录 声音。 你 呢？ = I record sounds. And you?
+V: 我 开 船！ = I drive a boat!
+T: 这 是 你 的 船？ 真 好！ = Is this your boat? That's great!
+^V: 你 的 中文 很 好！ = Your Chinese is very good!
+T: 哪里 哪里，我 在 学。 = Oh, not at all, I'm still learning.
+? Where is Lin Yue from? = Hangzhou / Shanghai / Canada
+? What does Lin Yue do? = She drives a boat / She records music / She sells tea
++ 你 是 哪 国 人？ = Where are you from? | "You are which country person?" 哪 is "which".
++ 我 是 加拿大 人。 = I'm Canadian. | Country plus 人. It works for cities as well: 杭州人.
++ 你 做 什么 工作？ = What work do you do? | Question words stay where the answer will go.
++ 你 呢？ = And you? | Two syllables that hand the question back.
++ 哪里 哪里。 = Oh, not at all. | "Where, where?" The old modest answer to praise. 谢谢 is fine too.
+! The question stays put | English moves the question word to the front. Chinese leaves it where the answer belongs: 你是哪国人, 我是加拿大人. So an answer is the question with one word swapped.
+g 你 是 {哪|什么|几} 国 人？ = Which country are you from? | 哪 is "which", with 国 after it.
+g 我 {叫|姓|做} 林月， 你 呢？ = My name's Lin Yue, and you? | 叫 takes the full name or the first name. 姓 takes only the surname: 我姓林.
+g 你 做 {什么|怎么|哪} 工作？ = What work do you do? | 什么 stands in front of a noun: what work.
+s Say you're Canadian and ask "and you?" = 我 是 加拿大 人， 你 呢 / 我 是 加拿大人， 你 呢 / 我 是 加拿大 人。 你 呢
+s Ask someone what work they do. = 你 做 什么 工作 / 您 做 什么 工作 / 你 的 工作 是 什么
+V: 你好！ 你 是 哪 国 人？ = Hi! Where are you from?
+> (You're Canadian. Ask it back) 我 是 加拿大 人。 你 呢？ = I'm Canadian. And you? ~ Answer, then hand it back. That's small talk. / 我 是 加拿大。 你 呢？ ~ That says you are Canada, all of it. Add 人. / 我 在 加拿大 人。 ~ 在 is for being in a place. Who you are takes 是.
+V: 我 是 杭州 人。 你 做 什么 工作？ = I'm from Hangzhou. What work do you do?
+> (You record sounds) 我 录 声音。 = I record sounds. ~ Her eyebrows go up. She has questions. / 我 是 声音。 ~ "I am a sound." Poetic. / 我 做 很 好。 ~ "I do very well." Perhaps, but what do you do?
+V: 真 有意思！ 我 开 船。 = How interesting! I drive a boat.
+> (Say that's great) 真 好！ 这 是 你 的 船 吗？ = That's great! Is this your boat? ~ Praise plus a question. She pats the boat. / 真 冷！ ~ That's "really cold". / 真 好 吗？ ~ Now you're asking her whether it's really good.
+V: 对！ 你 的 中文 很 好！ = Yes! Your Chinese is very good!
+> (Be modest) 哪里 哪里，我 在 学。 = Oh, not at all, I'm still learning. ~ The most Chinese sentence you've said so far. / 哪 国？ ~ That asks "which country?" / 对，很 好。 ~ "Yes, very good." Honest, but she'll tease you for a week.
+V: 明天 来 坐 船！ = Come for a boat ride tomorrow!
+t You are 林月, 29, who captains a small water bus on the Grand Canal in Hangzhou, on a bench at sunset. You're open, funny and curious. Ask the learner where they're from, what they do and why they're learning Chinese. | Say where you're from / Say what you do / Ask 林月 two questions
+
+# a1-05 | 怎么走？ | Ask for directions and follow them | mapa
+can Ask where something is, follow left, right and straight on, and check how far it is
+scene You're looking for a place that sells batteries for your recorder. Everyone agrees that there is one. Nobody agrees where.
+T: 请问，超市 在 哪儿？ = Excuse me, where's the supermarket?
+X(大叔): 超市？ 在 前面。 = The supermarket? It's up ahead.
+^T: 怎么 走？ = How do I get there?
+X(大叔): 一直 走，到 桥 那儿 往 左 拐。 = Go straight on, and at the bridge turn left.
+T: 到 桥 往 左 拐？ = Turn left at the bridge?
+X(大叔): 对。 超市 在 银行 旁边。 = That's right. The supermarket's next to the bank.
+^T: 远 不 远？ = Is it far?
+X(大叔): 不 远，走路 五 分钟。 = Not far, five minutes on foot.
+T: 太 好 了，谢谢 您！ = Great, thank you!
+X(大叔): 不 客气。 哎，那 是 右边！ = You're welcome. Hey, that's the right!
+T: 啊，对不起！ 左边，左边！ = Ah, sorry! Left, left!
+? Where do you turn left? = At the bridge / At the bank / At the teahouse
+? How far is the supermarket? = Five minutes on foot / Twenty minutes by bus / Two stops by boat
++ 请问，超市 在 哪儿？ = Excuse me, where's the supermarket? | 请问 is "may I ask". It opens every question to a stranger.
++ 怎么 走？ = How do I get there? | "How walk?"
++ 一直 走。 = Go straight on. | 一直 also means "all the time".
++ 往 左 拐。 = Turn left. | 往 is "towards". Right is 右.
++ 远 不 远？ = Is it far? | "Far not far?" Say the word, then 不, then the word again, and you have a question.
+! Where things are | The place goes after 在, and words like "beside" come last: 在银行旁边 is "at the bank's side". 前面 in front, 后面 behind, 旁边 beside, 里面 inside.
+g 超市 {在|是|有} 哪儿？ = Where's the supermarket? | Where something is takes 在.
+g 到 桥 那儿 {往|在|到} 左 拐。 = Turn left at the bridge. | 往 is for the direction you move in.
+g 银行 远 {不|没|吗} 远？ = Is the bank far? | 远不远: the word, 不, the word.
+s Ask politely where the bank is. = 请问， 银行 在 哪儿 / 请问， 银行 在 哪里 / 请问 银行 在 哪儿 / 请问， 银行 怎么 走
+s Say it's not far, ten minutes on foot. = 不 远， 走路 十 分钟 / 不 远， 走 十 分钟 / 不 远， 十 分钟
+T: 请问…… = Excuse me…
+X(大叔): 哎，你好！ = Yes, hello!
+> (Ask where the bank is) 银行 在 哪儿？ = Where's the bank? ~ He points with his whole arm. / 银行 是 哪儿？ ~ Close. A place where something is found takes 在. / 哪儿 银行？ ~ The question word stays at the end: 银行在哪儿.
+X(大叔): 在 前面，超市 旁边。 = Up ahead, next to the supermarket.
+> (Ask how to get there) 怎么 走？ = How do I get there? ~ Two words, and he's drawing a map in the air. / 怎么 说？ ~ That's "how do you say it?" / 什么 走？ ~ "What walk?" You want 怎么, how.
+X(大叔): 一直 走，往 右 拐。 = Straight on, then turn right.
+> (Check: turn right?) 往 右 拐？ = Turn right? ~ Repeating the key word is the best way to check. / 往 左 拐？ ~ He said 右. You'd end up in the canal. / 拐 右边 不？ ~ He gets it, but it's 往右拐.
+X(大叔): 对，往 右。 = Yes, right.
+> (Ask if it's far) 远 不 远？ = Is it far? ~ Perfect rhythm. / 远 没 远？ ~ With a description it's 不: 远不远. / 很 远。 ~ You've just told him that it's very far.
+X(大叔): 不 远！ 五 分钟。 = Not far! Five minutes.
+t You are a retired man fishing by the Grand Canal in Hangzhou who loves giving directions. The learner asks you the way to a place nearby (a bank, a supermarket, the metro). Give two or three simple steps with 往左拐, 往右拐, 一直走 and a landmark. | Ask where a place is / Check one of the directions / Ask how far it is
+
+# a1-06 | 多少钱？ | Buy fruit at the market | naranja
+can Ask prices, choose, say something's too dear and buy fruit by weight
+scene The morning market behind the teahouse. Loquats, eels, radishes as long as your arm. A woman with a straw hat has already decided you want peaches.
+X(卖水果的): 来，尝 一 个！ 很 甜！ = Here, try one! Very sweet!
+T: 嗯，好吃！ 桃子 多少 钱 一 斤？ = Mm, delicious! How much are the peaches per half kilo?
+X(卖水果的): 十二 块。 = Twelve yuan.
+^T: 太 贵 了！ 便宜 一点儿，好 吗？ = That's too dear! A little cheaper, OK?
+X(卖水果的): 你 要 多少？ = How many do you want?
+T: 两 斤。 = One kilo.
+X(卖水果的): 两 斤，二十 块。 = A kilo, twenty yuan.
+^T: 好。 我 还 要 三 个 橘子。 = OK. And I'd like three mandarins.
+X(卖水果的): 大 的 还是 小 的？ = Big ones or small ones?
+T: 大 的。 一共 多少 钱？ = Big ones. How much is it altogether?
+X(卖水果的): 一共 二十五 块。 = Twenty-five altogether.
+T: 可以 用 手机 付 吗？ = Can I pay by phone?
+X(卖水果的): 可以，扫 这儿。 = Yes, scan here.
+? How much does Alex pay for a kilo of peaches? = Twenty yuan / Twelve yuan / Twenty-five yuan
+? How does Alex pay? = By phone / In cash / By card
++ 多少 钱 一 斤？ = How much per half kilo? | A 斤 is 500 grams. Fruit, fish and people's weight all come in 斤.
++ 太 贵 了！ = Too dear! | 太…了 goes round any word: 太大了, 太好了.
++ 便宜 一点儿，好 吗？ = A little cheaper, OK? | Smile when you say it. At a market it's half the fun.
++ 大 的 还是 小 的？ = Big ones or small ones? | 还是 is "or" in a question. 的 stands in for the noun.
++ 一共 多少 钱？ = How much is it altogether? | 一共 is "all together".
+! 二 or 两? | The number two is 二 when you count: 十二, 二十. In front of a counting word it's 两: 两斤, 两个, 两杯. Say 两个人, not 二个人.
+g 我 要 {两|二|十二 个} 斤 桃子。 = I'd like a kilo of peaches. | Before a counting word two is 两.
+g 太 贵 {了|的|吗}！ = Too dear! | 太 and 了 travel together.
+g 大 的 {还是|也|和} 小 的？ = Big ones or small ones? | A choice in a question: 还是.
+s Say it's too expensive and ask for a little off. = 太 贵 了， 便宜 一点儿， 好 吗 / 太 贵 了， 便宜 一点儿 / 太 贵 了！ 便宜 一点儿 吧 / 太 贵 了， 可以 便宜 一点儿 吗
+s Ask how much it is altogether. = 一共 多少 钱
+X(卖水果的): 你好！ 要 什么？ = Hello! What would you like?
+> (Ask how much the peaches are per half kilo) 桃子 多少 钱 一 斤？ = How much are the peaches per half kilo? ~ Exactly how it's asked. / 桃子 几 钱？ ~ Old-fashioned in some places, but in the market it's 多少钱. / 桃子 是 多少？ ~ She'll think you want to know how many there are.
+X(卖水果的): 十五 块。 = Fifteen yuan.
+> (Too dear. Ask for a little off) 太 贵 了！ 便宜 一点儿，好 吗？ = Too dear! A little cheaper, OK? ~ She laughs, which means yes. / 太 便宜 了！ ~ "Too cheap!" She'd be happy to help with that. / 很 贵 吗？ ~ You're asking her if it's expensive. Of course not, she says.
+X(卖水果的): 好，十三 块。 要 多少？ = OK, thirteen. How many do you want?
+> (One kilo) 两 斤。 = One kilo. ~ Two 斤 make a kilo. / 二 斤。 ~ She understands. Before a counting word it's 两. / 两 个。 ~ That's two peaches. She looks sad.
+X(卖水果的): 还 要 什么？ = Anything else?
+> (No. How much is it altogether?) 不 要 了。 一共 多少 钱？ = No, thanks. How much is it altogether? ~ Smooth. / 不 要 了。 一起 多少 钱？ ~ 一起 is people doing something together. A total is 一共. / 没 要 了。 多少？ ~ It's 不要了, and "how much money" needs 钱.
+X(卖水果的): 二十六 块。 谢谢！ = Twenty-six. Thank you!
+t You are a fruit seller with a straw hat at a morning market in Hangzhou. You're loud, generous with samples and enjoy a little bargaining. Offer peaches, loquats, mandarins and watermelon, with prices per 斤. | Ask a price / Get a little off the price / Buy something and ask for the total
+
+# a1-07 | 这是我的家人 | Talk about family over a photo | foto
+can Say who's in your family, how old they are and what they're like
+scene A slow afternoon in the teahouse. 陈阿姨 wants to see photos. All of them. She has put on her good glasses.
+C: 这 是 谁？ = Who's this?
+T: 这 是 我 妈妈。 = This is my mum.
+C: 真 漂亮！ 这 是 你 爸爸 吗？ = She's beautiful! Is this your dad?
+^T: 不 是，这 是 我 叔叔。 = No, this is my uncle.
+C: 你 有 没有 兄弟 姐妹？ = Do you have any brothers and sisters?
+T: 我 有 一 个 妹妹。 = I have a younger sister.
+C: 她 多 大 了？ = How old is she?
+^T: 她 二十四 岁。 = She's twenty-four.
+C: 结婚 了 吗？ = Is she married?
+T: 还 没有。 您 有 孩子 吗？ = Not yet. Do you have children?
+C: 我 有 一 个 儿子，在 上海。 = I have a son, in Shanghai.
+T: 这 张 照片 里 是 谁？ = Who's in this photo?
+C: 啊……这 是 一 个 老 朋友。 喝 茶，喝 茶！ = Ah… that's an old friend. Drink your tea, drink your tea!
+? Who does Alex have? = A younger sister / An older brother / Two sisters
+? What does Auntie Chen say about the old photo? = It's an old friend / It's her son / She doesn't know
++ 这 是 谁？ = Who's this? | 谁 is "who". It stays where the name will go.
++ 我 有 一 个 妹妹。 = I have a younger sister. | Chinese always says older or younger: 姐姐 is an older sister, 妹妹 a younger one.
++ 她 多 大 了？ = How old is she? | "How big". For a child under ten, ask 几岁了. For an old person, 多大年纪.
++ 她 二十四 岁。 = She's twenty-four. | No 是 needed: number plus 岁.
++ 还 没有。 = Not yet. | The kind answer to "are you married?"
+! 我妈妈, my mum | "My" is 我的, but with family and close friends the 的 drops out: 我妈妈, 你爸爸, 他女朋友. Things keep it: 我的船, 你的手机.
+g 我 {有|是|在} 一 个 妹妹。 = I have a younger sister. | Having takes 有.
+g 她 二十四 {岁|年|个}。 = She's twenty-four. | Ages are counted in 岁, years of time in 年.
+g 这 是 {谁|哪|几}？ = Who's this? | 谁 asks about a person.
+s Say you have an older sister. = 我 有 一 个 姐姐 / 我 有 个 姐姐 / 我 有 姐姐
+s Ask how old he is. = 他 多 大 了 / 他 多 大 / 他 几 岁 了 / 他 几 岁
+C: 这 是 你 妈妈 吗？ = Is this your mum?
+> (Yes, this is your mum) 对，这 是 我 妈妈。 = Yes, this is my mum. ~ No 的 with family. It sounds close. / 对，这 是 妈妈 我。 ~ The owner comes first: 我妈妈. / 对，这 有 我 妈妈。 ~ "Here has my mum." You need 是.
+C: 真 漂亮！ 你 有 兄弟 姐妹 吗？ = She's beautiful! Do you have brothers and sisters?
+> (You have a younger sister) 有，我 有 一 个 妹妹。 = Yes, I have a younger sister. ~ 有 answers 有吗, then the detail. / 是，我 是 妹妹。 ~ That says that you are the younger sister. / 有，我 有 一 妹妹。 ~ People need their counting word: 一个妹妹.
+C: 她 多 大 了？ = How old is she?
+> (Twenty-four) 她 二十四 岁。 = She's twenty-four. ~ Just the number and 岁. / 她 是 二十四 年。 ~ 年 is for years on the calendar. Age is 岁. / 她 二十四 块。 ~ That's a price.
+C: 结婚 了 吗？ = Is she married?
+> (Not yet) 还 没有。 = Not yet. ~ Auntie Chen writes something in her head. / 不 有。 ~ 有 never takes 不. It's 没有. / 还 好。 ~ That's "so-so". It isn't an answer to this one.
+C: 我 儿子 也 没有！ = Neither is my son!
+t You are 陈阿姨, 66, looking at the learner's family photos in your teahouse. You have one unmarried son, 32, in Shanghai. Ask about parents, brothers, sisters, ages, jobs and, of course, marriage. Be kind and curious. | Say who is in your family / Say how old someone is / Ask 陈阿姨 about her family
+
+# a1-08 | 几点？ | Make a plan and agree a time | reloj
+can Tell the time, suggest something, and fix when and where to meet
+scene A message from 林月: a voice note with a ship's horn in the middle. She wants to show you the canal at night. You ring her back.
+V: 喂，艾力！ 今天 晚上 有 空 吗？ = Hello, Alex! Are you free tonight?
+T: 有 空。 做 什么？ = I am. What are we doing?
+V: 去 坐 船，看 夜景。 = Going on the boat, to see the lights.
+^T: 太 好 了！ 几 点？ = Great! What time?
+V: 七 点，怎么样？ = Seven, how about that?
+T: 七 点 我 要 吃饭。 七 点 半 行 吗？ = At seven I have to eat. Would half past seven do?
+V: 行！ 在 哪儿 见？ = Sure! Where shall we meet?
+^T: 在 茶馆 门口 见，好 吗？ = Let's meet outside the teahouse, OK?
+V: 好。 小雨 也 来。 = Good. Xiaoyu's coming too.
+T: 小雨 是 谁？ = Who's Xiaoyu?
+V: 她 住 二 楼，唱 戏 的！ = She lives on the second floor, she sings opera!
+T: 好，七 点 半 见！ = OK, see you at half past seven!
+V: 别 迟到！ 船 不 等 人！ = Don't be late! Boats wait for nobody!
+? When do they meet? = At half past seven / At seven / At eight
+? Who else is coming? = Xiaoyu, from the second floor / Auntie Chen / Xiao Ma
++ 今天 晚上 有 空 吗？ = Are you free tonight? | 有空 is "to have an empty space", in your day.
++ 几 点？ = What time? | 几 is "how many" when you expect a small number.
++ 七 点 半。 = Half past seven. | "Seven o'clock half". Quarter past is 七点一刻.
++ 在 门口 见。 = Let's meet at the door. | 在, the place, then 见.
++ 怎么样？ = How about it? | After any suggestion. It also asks "how was it?"
+! When comes first | Time goes before the action, never at the end: 我七点半去, "I half past seven go". Big before small, too: 今天晚上七点半, "today evening seven thirty".
+g 我们 {几|多少|什么} 点 见？ = What time shall we meet? | With 点 the question is 几.
+g 七 点 {半|个|分}。 = Half past seven. | 半 is half.
+g 我们 {在|是|去} 茶馆 门口 见。 = We'll meet at the teahouse door. | 在 plus the place, before 见.
+s Ask a friend if they're free tomorrow. = 你 明天 有 空 吗 / 明天 有 空 吗 / 明天 你 有 空 吗 / 你 明天 有 时间 吗
+s Suggest half past eight. = 八 点 半， 怎么样 / 八 点 半 怎么样 / 八 点 半 行 吗 / 八 点 半， 好 吗
+V: 明天 有 空 吗？ = Are you free tomorrow?
+> (Yes. Ask what for) 有 空。 做 什么？ = I am. What are we doing? ~ Keen, but careful. / 是 空。 什么？ ~ You have time, you aren't time: 有空. / 没有。 几 点？ ~ You said no, and then asked when.
+V: 去 吃 火锅！ 六 点？ = Hotpot! Six o'clock?
+> (Suggest half past six) 六 点 半，行 吗？ = Half past six, would that do? ~ 行吗 is relaxed and quick. / 半 六 点，行 吗？ ~ The half comes after: 六点半. / 六 半 点，行 吗？ ~ 点 first, then 半: 六点半.
+V: 行！ 在 哪儿 见？ = Sure! Where shall we meet?
+> (Outside the teahouse) 在 茶馆 门口 见。 = Let's meet outside the teahouse. ~ Place first, then 见. / 见 在 茶馆 门口。 ~ English order. In Chinese the place goes before 见. / 去 茶馆 门口 吃。 ~ That's eating on the doorstep.
+V: 好，明天 见！ = OK, see you tomorrow!
+> (See you at half past six tomorrow) 明天 六 点 半 见！ = See you at half past six tomorrow! ~ Big to small, day before hour. / 六 点 半 明天 见！ ~ Day first: 明天六点半见. / 明天 六 点 半 是！ ~ The verb you want is 见.
+V: 别 迟到 哦！ = Don't be late!
+t You are 林月, 29, a canal boat captain in Hangzhou who wants to do something this weekend. Suggest an activity, propose a time that's a bit too early, and negotiate. | Accept or suggest an activity / Agree a time / Agree where to meet
+
+# a1-09 | 我很喜欢！ | Talk about what you like | erhu
+can Say what you like and don't like, ask about it and find things in common
+scene On the boat, after dark. The lights lie in long strips on the water. 小雨 is twenty-two and studies Yue opera, where all the parts are sung by women, even the handsome young men. She is one of the handsome young men.
+I: 你 喜欢 听 什么 音乐？ = What kind of music do you like?
+T: 我 喜欢 听 雨 的 声音。 = I like listening to the sound of rain.
+I: 雨？ 那 不 是 音乐！ = Rain? That isn't music!
+^T: 我 觉得 是。 你 呢？ = I think it is. What about you?
+I: 我 喜欢 越剧，也 喜欢 摇滚。 = I like Yue opera, and I like rock too.
+T: 真 的 吗？ 我 也 喜欢 摇滚！ = Really? I like rock too!
+I: 你 喜欢 吃 辣 的 吗？ = Do you like spicy food?
+^T: 不 太 喜欢。 我 爱 吃 甜 的。 = Not much. I love sweet things.
+I: 那 你 喜欢 杭州 菜！ = Then you'll like Hangzhou food!
+T: 你 会 唱歌，会 跳舞 吗？ = You can sing, can you dance?
+I: 会 一点儿。 你 想 学 吗？ = A little. Do you want to learn?
+T: 想！ 可是 我 唱 得 不 好。 = I do! But I don't sing well.
+I: 没关系，我 教 你！ = Doesn't matter, I'll teach you!
+? What sound does Alex like? = Rain / Bells / Trains
+? What do they both like? = Rock music / Spicy food / Dancing
++ 我 很 喜欢。 = I like it a lot. | 很 in front, the verb after. 不喜欢 is "don't like".
++ 我 也 喜欢。 = I like it too. | 也 always stands before the verb, never at the end.
++ 不 太 喜欢。 = I don't like it much. | "Not too like". The polite no.
++ 我 觉得…… = I think… | For opinions and for how something feels.
++ 你 会 跳舞 吗？ = Can you dance? | 会 is for things you've learned to do.
+! 喜欢 and 会 | Put another verb straight after them, with nothing in between: 喜欢听 "like listening", 会唱 "can sing". Nothing changes its shape. That's the good news about Chinese verbs.
+g 我 {也|很|都} 喜欢 摇滚， 跟 你 一样。 = I like rock too, just like you. | "Too" is 也, before the verb.
+g 我 {不|没|别} 太 喜欢 吃 辣 的。 = I don't much like spicy food. | Likes and habits take 不.
+g 你 {会|有|是} 唱歌 吗？ = Can you sing? | A skill you've learned: 会.
+s Say you like Chinese food a lot. = 我 很 喜欢 中国 菜 / 我 很 喜欢 吃 中国 菜 / 我 非常 喜欢 中国 菜
+s Ask a friend what kind of music they like. = 你 喜欢 什么 音乐 / 你 喜欢 听 什么 音乐
+I: 你 喜欢 听 什么 音乐？ = What kind of music do you like?
+> (You like rock. Ask it back) 我 喜欢 摇滚。 你 呢？ = I like rock. And you? ~ Now you have something to talk about until midnight. / 我 喜欢 摇滚。 你 吗？ ~ "And you?" is 你呢. 吗 needs a whole sentence. / 我 是 摇滚。 你 呢？ ~ "I am rock." She'd put that on a T-shirt.
+I: 我 也 喜欢！ 你 喜欢 吃 辣 的 吗？ = Me too! Do you like spicy food?
+> (Not much) 不 太 喜欢。 = Not much. ~ Honest and gentle. / 没 太 喜欢。 ~ For likes it's 不. / 太 不 喜欢。 ~ Turned round: 不太喜欢.
+I: 哈哈，那 你 喜欢 吃 什么？ = Haha, so what do you like to eat?
+> (You love sweet things) 我 爱 吃 甜 的。 = I love sweet things. ~ 爱 for food is not too strong at all. / 我 爱 甜。 ~ Understandable. Sweet things are 甜的, and you 吃 them. / 我 吃 甜 爱。 ~ The loving comes first: 我爱吃.
+I: 我 也 是！ 你 会 唱歌 吗？ = Me too! Can you sing?
+> (A little, but you don't sing well) 会 一点儿，可是 唱 得 不 好。 = A little, but I don't sing well. ~ The 得 links the singing with how well. / 是 一点儿，可是 唱 不 好。 ~ You answer 会吗 with 会. / 会 一点儿，也 唱 得 不 好。 ~ 也 is "also". You want 可是, "but".
+I: 没关系，我 教 你！ = Doesn't matter, I'll teach you!
+t You are 小雨, 22, a Yue opera student who plays young men and lives on the second floor of an old house in Hangzhou. You're dreamy and direct. Talk about tastes in music, food and free time, and look for things in common. | Say two things you like / Say something you don't like / Ask 小雨 what she likes
+
+# a1-11 | 没有热水！ | Sort out your room | grifo
+can Say what's broken or missing in a room and get someone to fix it
+scene Your third morning. The shower has made a noise like a cat, coughed once and gone cold. You're standing on the stairs in a towel.
+T: 陈 阿姨！ 没有 热水！ = Auntie Chen! There's no hot water!
+C: 啊？ 昨天 还 有！ = What? There was yesterday!
+^T: 今天 没有 了。 = Today there isn't any more.
+C: 灯 亮 不 亮？ = Is the light on?
+T: 哪个 灯？ = Which light?
+C: 热水器 上 的 红 灯。 = The red light on the water heater.
+^T: 不 亮。 热水器 坏 了 吗？ = It isn't. Is the heater broken?
+C: 别 着急，我 上来 看看。 = Don't worry, I'll come up and have a look.
+T: 谢谢 您！ 还 有，窗户 关 不 上。 = Thank you! Also, the window won't shut.
+C: 窗户 没 坏，你 用力 推！ = The window isn't broken, you push hard!
+T: ……关 上 了！ = …It's shut!
+C: 热水 也 有 了。 是 罗 大爷 关 的！ = And there's hot water again. Old Mr Luo turned it off!
+T: 罗 大爷？ 他 在 哪儿？ = Mr Luo? Where is he?
+C: 在 楼下，修 东西 呢。 = Downstairs, mending something.
+? What's wrong in the bathroom? = There's no hot water / The light is broken / The door won't open
+? Who turned off the heater? = Mr Luo / Alex / Auntie Chen
++ 没有 热水。 = There's no hot water. | 没有 says that something is missing. Add 了 if it has just run out.
++ ……坏 了。 = …is broken. | 灯坏了, 手机坏了. 了 shows it's a new state.
++ 别 着急。 = Don't worry. | 别 plus a verb is "don't". 着急 is to be in a flap.
++ 我 看看。 = I'll have a look. | Say a verb twice and it gets light and quick: 看看, 听听, 试试.
++ 还 有…… = And another thing… | For adding the next problem.
+! 了 for news | 了 at the end says that things have changed: 没有热水 "there's no hot water", 没有热水了 "there's none any more". 坏了, 好了, 懂了. It isn't a past tense. It's news.
+g 手机 {坏|好|亮} 了， 打 不 开。 = The phone's broken, it won't switch on. | 坏 is broken or gone bad.
+g {没|不|别} 有 热水。 = There's no hot water. | 有 only ever takes 没.
+g {别|不|没} 着急！ = Don't worry! | Telling someone not to: 别.
+s Say that the light in the room is broken. = 房间 里 的 灯 坏 了 / 房间 的 灯 坏 了 / 灯 坏 了
+s Tell someone not to worry, you'll have a look. = 别 着急， 我 看看 / 别 着急， 我 去 看看 / 别 着急， 我 来 看看
+C: 艾力，早！ 房间 怎么样？ = Morning, Alex! How's the room?
+> (It's good, but there's no hot water) 很 好，可是 没有 热水。 = It's good, but there's no hot water. ~ Something nice first, then the problem. / 很 好，可是 不 有 热水。 ~ 有 takes 没: 没有. / 很 好，可是 热水 不 是。 ~ "Hot water is not." You mean 没有热水.
+C: 红 灯 亮 不 亮？ = Is the red light on?
+> (No, it isn't) 不 亮。 = It isn't. ~ To answer "亮不亮", pick one of the two. / 没 红。 ~ She asked whether it's lit, 亮. / 不 是。 ~ Understandable, but the question offered you 亮 or 不亮.
+C: 我 上来 看看。 = I'll come up and have a look.
+> (Thank her. Another thing: the window won't shut) 谢谢！ 还 有，窗户 关 不 上。 = Thank you! And another thing, the window won't shut. ~ 关不上: tried, and can't. Very useful. / 谢谢！ 也 窗户 坏。 ~ 也 can't open a sentence like that. Say 还有. / 谢谢！ 还 有，窗户 关 了。 ~ That says the window is shut.
+C: 用力 推！ = Push hard!
+> (It worked!) 好 了，关 上 了！ = There, it's shut! ~ 了 twice, two pieces of good news. / 好 吗，关 上 吗？ ~ You've made it a question. / 坏 了，关 上 了！ ~ 坏了 also means "oh no!" She's running up the stairs.
+C: 哈哈，你 看！ = Haha, you see!
+t You are 陈阿姨, 66, landlady of an old house by the canal in Hangzhou. The learner has problems with the room. Ask what exactly is wrong, suggest one thing to try, and promise to come and look. | Say what's missing or broken / Answer her question about it / Thank her and mention one more thing
+
+# a1-12 | 要下雨了 | Talk about the weather, and the week | yusan
+can Talk about today's weather and tomorrow's, and say what you'll do on which day
+scene It has rained since Tuesday. You love it: the recorder is on the windowsill. 小马 loves it less. Nobody eats dumplings in the rain, he says, while serving eleven people.
+M: 今天 天气 真 差！ = The weather's really bad today!
+T: 我 喜欢 下雨。 = I like the rain.
+M: 你 喜欢？ 明天 也 下雨！ = You like it? It's raining tomorrow too!
+^T: 太 好 了！ 星期六 呢？ = Great! What about Saturday?
+M: 星期六 晴天，二十五 度。 = Sunny on Saturday, twenty-five degrees.
+T: 不 冷 也 不 热。 你 星期六 做 什么？ = Not cold and not hot. What are you doing on Saturday?
+M: 上午 工作，下午 去 西湖。 = Working in the morning, going to West Lake in the afternoon.
+^T: 我 可以 一起 去 吗？ = Can I come along?
+M: 当然 可以！ 你 带 伞 了 吗？ = Of course you can! Did you bring an umbrella?
+T: 没 带。 星期六 不 是 晴天 吗？ = I didn't. Isn't it sunny on Saturday?
+M: 我 说 现在！ 要 下 大 雨 了！ = I mean now! It's about to pour!
+T: 没关系，我 有 帽子。 = It doesn't matter, I've got a hat.
+? What will the weather be like on Saturday? = Sunny / Rainy / Very cold
+? When is Xiao Ma going to West Lake? = On Saturday afternoon / On Saturday morning / Tomorrow
++ 要 下雨 了。 = It's about to rain. | 要…了 is for something that's just about to happen.
++ 今天 天气 真 好！ = The weather's really nice today! | 真 is "really". For bad weather, 真差.
++ 星期六 晴天。 = Saturday will be sunny. | Days are numbers: 星期一 Monday to 星期六 Saturday. Sunday is 星期天.
++ 一起 去 吗？ = Shall we go together? | 一起 stands before the verb.
++ 当然 可以！ = Of course you can! | 可以 gives permission. 当然 opens the door wide.
+! Tomorrow needs no future tense | 今天下雨, 明天下雨, 昨天下雨: the verb stays the same, and the day tells you when. 要 or 会 in front only adds "is going to" or "will probably".
+g 星期{六|七|天气} 你 做 什么？ = What are you doing on Saturday? | Saturday is day six. Day seven has its own name: 星期天.
+g 天 黑 了， {要|是|有} 下雨 了。 = The sky's gone dark, it's about to rain. | 要…了: just about to.
+g 我们 {一起|一共|一直} 去， 好 吗？ = Let's go together, OK? | 一起 together, 一共 in total, 一直 straight on.
+s Say it's very hot today. = 今天 很 热 / 今天 天气 很 热 / 今天 真 热
+s Ask a friend what they're doing on Sunday. = 你 星期天 做 什么 / 星期天 你 做 什么 / 你 星期日 做 什么
+M: 早！ 今天 天气 真 好！ = Morning! Lovely weather today!
+> (Yes, not cold and not hot) 对，不 冷 也 不 热。 = Yes, not cold and not hot. ~ The highest praise a day can get. / 对，没 冷 没 热。 ~ With descriptions it's 不. / 对，很 冷 也 很 热。 ~ That would be quite a day.
+M: 可是 明天 要 下雨。 = But it's going to rain tomorrow.
+> (Ask about Saturday) 星期六 呢？ = What about Saturday? ~ 呢 saves you the whole question. / 星期六 吗？ ~ That asks if it's Saturday today. / 六 星期 呢？ ~ That's "six weeks". The number comes after: 星期六.
+M: 星期六 晴天。 我 去 西湖。 = Sunny on Saturday. I'm going to West Lake.
+> (Ask if you can go along) 我 可以 一起 去 吗？ = Can I come along? ~ He was hoping you'd ask. / 我 去 可以 一起 吗？ ~ 可以 first, then 一起, then the verb. / 我 可以 一共 去 吗？ ~ 一共 adds up bills. People go 一起.
+M: 当然！ 上午 十 点，怎么样？ = Of course! Ten in the morning, how about that?
+> (Agreed. See you on Saturday) 好，星期六 见！ = OK, see you on Saturday! ~ Day plus 见. Done. / 好，见 星期六！ ~ The other way round: 星期六见. / 好，昨天 见！ ~ 昨天 is yesterday.
+M: 带 伞！ = Bring an umbrella!
+t You are 小马, 33, behind your dumpling steamers in Hangzhou on a wet Monday. Chat about the weather today and tomorrow and ask the learner about their plans for the week, day by day. | Say what the weather is like / Say what you're going to do on two days / Ask 小马 about his plans
+
+# a1-10 | 你今天做什么了？ | Chat about an ordinary day | grabadora
+can Say what you did today, in order, and ask someone about their day
+scene Eleven at night on the stairs. 林月 is coming in and 小雨 is going out. You sit down on the seventh step, the one that creaks, and record it creaking.
+V: 艾力！ 你 今天 做 什么 了？ = Alex! What did you do today?
+T: 我 早上 六 点 起床，去 录 鸟 的 声音。 = I got up at six this morning and went to record birds.
+V: 六 点！ 然后 呢？ = Six! And then?
+^T: 然后 吃 了 两 笼 小笼包。 = Then I ate two baskets of dumplings.
+V: 两 笼！ 下午 呢？ = Two baskets! And in the afternoon?
+T: 下午 我 睡觉 了。 = In the afternoon I slept.
+V: 我 工作 了 八 个 小时！ = I worked eight hours!
+^T: 辛苦 了！ 你 吃饭 了 吗？ = You've earned a rest! Have you eaten?
+V: 还 没 吃。 小雨，你 去 哪儿？ = Not yet. Xiaoyu, where are you going?
+I: 去 买 夜宵！ 你们 要 什么？ = To buy a midnight snack! What do you two want?
+V: 我 要 炒面！ = Fried noodles for me!
+T: 我 吃 了 两 笼 包子…… = I've had two baskets of dumplings…
+I: 那 你 不 要？ = So you don't want any?
+T: 要！ = I do!
+? What time did Alex get up? = At six / At eight / At eleven
+? Who hasn't eaten yet? = Lin Yue / Alex / Xiaoyu
++ 你 今天 做 什么 了？ = What did you do today? | 了 says it's done.
++ 然后 呢？ = And then? | Keeps any story going.
++ 我 六 点 起床。 = I get up at six. | Time before the verb, as always.
++ 辛苦 了！ = You've worked hard! | Said to anyone tired: a friend, a driver, a cook. English has nothing as good.
++ 你 吃饭 了 吗？ = Have you eaten? | A real question at dinner time, and an old way of saying "how are you?"
+! 了 after a verb | 吃了两笼 "ate two baskets": 了 after the verb shows that it's finished. To say that it didn't happen, use 没 and drop the 了: 我没吃. Never 没…了 together for this.
+g 我 {没|不|了} 吃饭， 很 饿。 = I haven't eaten, I'm hungry. | It didn't happen: 没, and no 了.
+g 我 吃 {了|吗|的} 两 个 包子。 = I ate two buns. | 了 right after the verb: finished.
+g 我 早上 七 点 {起床|睡觉|工作 了}， 然后 吃 早饭。 = I get up at seven in the morning, then have breakfast. | 起床 is to get out of bed.
+s Say you got up at seven today. = 我 今天 七 点 起床 / 今天 我 七 点 起床 / 我 今天 七 点 起床 了 / 我 今天 早上 七 点 起床
+s Ask a friend whether they've eaten. = 你 吃饭 了 吗 / 吃饭 了 吗 / 你 吃 了 吗 / 你 吃饭 了 没有
+V: 艾力，你 今天 做 什么 了？ = Alex, what did you do today?
+> (You recorded birds in the morning) 我 早上 去 录 鸟 的 声音 了。 = I went to record birds this morning. ~ When, what, done. / 我 录 鸟 早上。 ~ The time goes before the verb: 我早上录鸟. / 我 早上 录音 鸟 是。 ~ No 是 needed here, and it's 录鸟的声音.
+V: 然后 呢？ = And then?
+> (Then you ate two baskets of dumplings) 然后 吃 了 两 笼 小笼包。 = Then I ate two baskets of dumplings. ~ 了 after the verb, 两 before the basket. / 然后 吃 两 笼 了 小笼包 吗？ ~ 了 goes right after 吃, and it isn't a question. / 然后 我 是 小笼包。 ~ You are what you eat, but not that quickly.
+V: 哈哈！ 我 工作 了 八 个 小时。 = Haha! I worked eight hours.
+> (Tell her she's worked hard) 辛苦 了！ = You've worked hard! ~ Two words, and she sits down next to you. / 真 好！ ~ "Great!" She was hoping for sympathy. / 辛苦 吗？ ~ It's a question now. Of course it was hard.
+V: 谢谢！ 我 还 没 吃饭。 = Thanks! I haven't eaten yet.
+> (Suggest eating together) 我们 一起 吃，好 吗？ = Let's eat together, OK? ~ The best end to any day. / 你 吃 了 吗？ ~ She's just told you that she hasn't. / 我们 吃 一起，好 吗？ ~ 一起 first: 一起吃.
+V: 好！ 走！ = OK! Let's go!
+t You are 林月, 29, a boat captain sitting on the stairs of the house in Hangzhou late at night, comparing days with the learner. Ask about their day from morning to evening, with 然后呢 to keep it going. | Say when you got up / Describe two things you did today / Ask 林月 about her day
+
+# a1-cp | 星期天的午饭 | Your first Sunday lunch with the whole house | mesa
+can Introduce yourself to a table of people / Say what you like and don't like / Talk about your day and your plans
+scene Sunday, noon. One round table, seven chairs, eleven dishes. 罗大爷 mended porcelain for fifty years, with tiny metal staples. He has a mynah bird called 豆豆 that repeats whatever people say. It's sitting on your chair.
+C: 艾力，坐！ 这 是 罗 大爷。 = Alex, sit! This is Mr Luo.
+T: 罗 大爷，您好！ 我 是 艾力。 = Hello, Mr Luo! I'm Alex.
+R: 你好，你好！ 你 是 哪 国 人？ = Hello, hello! Where are you from?
+T: 加拿大 人。 这 是 您 的 鸟 吗？ = Canada. Is this your bird?
+R: 对，它 叫 豆豆。 它 会 说话！ = Yes, it's called Doudou. It can talk!
+X(豆豆): 太 贵 了！ 太 贵 了！ = Too dear! Too dear!
+R: 吃 鱼！ 你 喜欢 吃 鱼 吗？ = Have some fish! Do you like fish?
+T: 很 喜欢！ 真 好吃！ = I love it! It's delicious!
+C: 多 吃 一点儿！ 你 今天 做 什么 了？ = Eat more! What did you do today?
+T: 上午 我 去 市场 录音 了。 = This morning I went to the market to record.
+R: 你 录 什么？ = What did you record?
+T: 录 雨，录 人 说话。 下午 想 录 豆豆，可以 吗？ = Rain, and people talking. This afternoon I'd like to record Doudou, may I?
+R: 可以！ 三 点 来，怎么样？ = You may! Come at three, how about that?
+T: 好，三 点 见！ = OK, see you at three!
+X(豆豆): 别 迟到！ = Don't be late!
+? What does Mr Luo's bird do? = It repeats what people say / It sings opera / It sleeps all day
+? What did Alex do this morning? = Recorded sounds at the market / Went to West Lake / Mended a cup
+? When does Alex go to see the bird? = At three / At one / Tomorrow at ten
+R: 你好！ 你 是 新 来 的 吧？ = Hello! You must be the new one?
+> (Greet him politely and introduce yourself) 您好！ 我 叫 艾力， 住 三 楼。 = Hello! My name's Alex, I live on the third floor. ~ Name and floor. In this house that's a full identity. / 你好！ 您 叫 艾力。 ~ You've given him your name. You are 我. / 您好！ 我 艾力 三。 ~ A few words are missing: 我叫艾力，住三楼.
+R: 你 是 哪 国 人？ 做 什么 工作？ = Where are you from? What do you do?
+> (Canadian. You record sounds) 我 是 加拿大 人， 我 录 声音。 = I'm Canadian, and I record sounds. ~ Two answers, one breath. / 我 是 加拿大， 我 是 声音。 ~ You're a country and a noise. Add 人, and 录. / 我 有 加拿大 人， 录 声音。 ~ Being takes 是, not 有.
+C: 艾力， 你 喜欢 吃 辣 的 吗？ = Alex, do you like spicy food?
+> (Not much, but you love fish) 不 太 喜欢， 可是 我 很 喜欢 吃 鱼。 = Not much, but I love fish. ~ A no with a present attached. / 没 喜欢， 可是 很 喜欢 鱼。 ~ Likes take 不: 不太喜欢. / 不 太 喜欢， 也 是 鱼。 ~ That's lost its verb. 我很喜欢吃鱼.
+C: 多 吃 一点儿！ 上午 你 去 哪儿 了？ = Eat more! Where did you go this morning?
+> (You went to the market) 我 去 市场 了。 = I went to the market. ~ 了 at the end: it's done. / 我 明天 去 市场 了。 ~ 明天 is tomorrow. / 我 在 市场 去。 ~ Going to a place is just 去市场.
+R: 下午 三 点 来 看 豆豆，好 吗？ = Come and see Doudou at three, OK?
+> (Accept: see you at three) 太 好 了， 三 点 见！ = Great, see you at three! ~ The bird repeats it. Now it's a promise. / 太 好 了， 三 个 见！ ~ Hours are 点. 三个 is three of something. / 太 贵 了， 三 点 见！ ~ You've been listening to the bird. That's "too dear".
+X(豆豆): 三 点 见！ 三 点 见！ = See you at three! See you at three!
+t You are 罗大爷, 78, a retired porcelain mender at Sunday lunch in a teahouse in Hangzhou. You have a talking mynah bird called 豆豆. You're gentle, slow and curious about the new lodger. Ask where they're from, what they do, what they like to eat and what they did this morning. | Introduce yourself / Say what you like / Say what you did this morning and agree a time

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sobremesa</title>
+<meta name="claude:search" content="Spanish, Russian, French and Arabic courses taught through conversations, like Duolingo but built around talking. Each language has seventy-two lessons and six big checkpoints from A1 to C2, laid out as plates along one long table: Mexican oilcloth for Spanish, Gzhel, Khokhloma and shawl patterns for Russian, bistro checks and Lyon silk for French, geometric tiles and embroidery for Arabic. Each lesson plays a voiced scene, teaches its key phrases, drills them, then puts you in a role play where you choose, type or say your replies. Also has Cyrillic and Arabic alphabet primers, stress and vowel marks, Russian and Arabic keyboards, a searchable phrasebook, grammar notes, branching conversations, quick replies against the clock, number practice by ear, sound pairs in six voices, role plays in three faster rounds, a page on the research behind the methods, a level finder, a listening radio, spaced review and open conversation with Claude. Tap any word for its meaning, learn 300 everyday words by theme, practise verb and noun endings, read short letters and write back. Read ten illustrated stories aloud and retell them, question four witnesses and catch the liar in eight listening mysteries, furnish a house by following spoken directions, talk about your own life with characters who remember it, and learn what to say when you’re stuck or a word won’t come.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Figtree:wght@400;500;600;700;800&family=Geologica:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Serif+SC:wght@900&family=Shrikhand&family=Vollkorn:wght@900&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="mark" href="#">Sobremesa</a>
+      <div class="links" id="links"></div>
+      <div class="stats"><button id="lang" aria-label="Change language"></button><button id="gear" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="8" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
+    </nav>
+    <div class="hero" id="hero">
+      <div class="say">
+        <h1 id="head"></h1>
+        <p id="pitch"></p>
+        <div id="resume"></div>
+      </div>
+      <div class="table" id="table"></div>
+    </div>
+  </div>
+</header>
+<div id="levels" class="levels" role="navigation" aria-label="Levels"></div>
+<main id="course"><p class="loading">Setting the table…</p></main>
+<main id="page" class="page" hidden></main>
+<footer>
+  <div class="wrap">
+    <p><b>Sobremesa</b> is Spanish for the time you spend talking at the table after the food is gone. It’s the best language class there is.</p>
+    <p><a href="#how" id="howlink">How Sobremesa teaches, and the studies behind it</a></p>
+    <p class="fine" id="fine"></p>
+  </div>
+</footer>
+<div id="player" hidden></div>
+<script src="art.js"></script>
+<script src="art-ru.js"></script>
+<script src="art-fr.js"></script>
+<script src="art-pt.js"></script>
+<script src="art-ar.js"></script>
+<script src="art-zh.js"></script>
+<script src="langs.js"></script>
+<script src="how.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

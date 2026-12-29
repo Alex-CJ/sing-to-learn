@@ -1,0 +1,14 @@
+A1 | o guarda-chuva = umbrella | É para a chuva. Abres e não ficas molhado. = It’s for the rain. You open it and you don’t get wet.
+A1 | a chave = key | É pequena e de metal. Abrimos a porta com ela. = It’s small and made of metal. We open the door with it.
+A1 | o pequeno-almoço = breakfast | É a primeira refeição do dia, de manhã. = It’s the first meal of the day, in the morning.
+A2 | o cachecol = scarf | É uma coisa comprida que pomos à volta do pescoço quando está frio. = It’s something long we put round our neck when it’s cold.
+A2 | o frigorífico = fridge | Está na cozinha e lá dentro é muito frio. Pomos lá o leite. = It’s in the kitchen and it’s very cold inside. We put the milk in it.
+A2 | a sogra = mother-in-law | É a mãe do teu marido ou da tua mulher. = She’s the mother of your husband or wife.
+A2 | o multibanco = cash machine | É uma máquina na rua ou no banco. Pões o cartão e ela dá-te dinheiro. = It’s a machine in the street or at the bank. You put your card in and it gives you money.
+B1 | a mudança = moving house | É quando trocamos de casa e temos de levar as nossas coisas todas. = It’s when you change homes and have to take all your things with you.
+B1 | o recibo = receipt | É o papel que te dão quando pagas. Diz o que compraste e quanto custou. = It’s the paper they give you when you pay. It says what you bought and how much it cost.
+B1 | a multa = fine | É dinheiro que temos de pagar porque fizemos uma coisa proibida, por exemplo estacionar mal. = It’s money you have to pay because you did something forbidden, such as parking badly.
+B2 | a inveja = envy | É o que sentimos quando outra pessoa tem aquilo que gostávamos de ter. = It’s what you feel when somebody else has what you’d like to have.
+B2 | o prazo = time allowed, deadline | É o tempo que te dão para acabar uma coisa. Se passar e não tiveres entregado nada, tens um problema. = It’s the time you’re given to finish something. If it runs out and you haven’t handed anything in, you’ve got a problem.
+B2 | o mexerico = gossip | É uma coisa que se conta sobre alguém que não está presente, e nem sempre é verdade. = It’s something people tell about someone who isn’t there, and it isn’t always true.
+C1 | o rancor = grudge | É continuar zangado com alguém muito depois do que essa pessoa nos fez, quando já mais ninguém se lembra. = It’s staying angry with someone long after what they did to you, when nobody else remembers it any more.

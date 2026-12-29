@@ -1,0 +1,321 @@
+% Format. "# id | level | title = English". "col" is one column of the notebook, options split by " / ".
+% "@ id Name | role = English | voice speed | face | answers (option numbers, one per column)". "-" is something they say at once,
+% "?" a question you can ask and ">" the answer. {x} names a line for "proof" (pairs that show the lie) and "near". [word] is a gap in the review.
+
+# cake | A1 | 谁 吃 了 蛋糕？ = Who ate the cake?
+where: Grandma Wang’s house, Suzhou
+crime: Grandma Wang made a strawberry cake for Sunday lunch. Now there’s only an empty plate, and next to it a cup of black coffee with no sugar.
+ask: Somebody in the family ate it. Who?
+col drink | 他们 说 自己 喝 什么？ = What do they say they drink? | 橙汁 = orange juice / 牛奶 咖啡 = coffee with milk / 黑 咖啡 = black coffee / 茶 = tea
+col like | 他们 吃 草莓 吗？ = Do they eat strawberries? | 吃 = yes / 不 吃 = no
+@ lucia 乐乐 | 孙女 = the granddaughter | F3 .9 | girl | 1 1
+- 你好！ 我 叫 乐乐，今年 九 岁。 = Hi. My name is Lele and I’m nine years old.
+- 我 喝 [橙汁]。 = I drink orange juice.
+? 你 喜欢 草莓 吗？ = Do you like strawberries?
+> 喜欢！ 我 最 喜欢 草莓 了！ = Yes! I love strawberries!
+? 你 叔叔 王军 喝 什么？ = What does your uncle Wang Jun drink?
+>{lucia} 我 叔叔 每天 都 喝 黑 咖啡，不 加 [糖]。 = My uncle Wang Jun drinks black coffee, no sugar. Every day.
+@ pablo 王强 | 乐乐 的 爸爸 = Lele’s dad | M1 .9 | dad | 2 1
+- 下午 好。 我 是 王强，乐乐 的 爸爸。 = Good afternoon. I’m Wang Qiang, Lele’s dad.
+- 我 喝 咖啡，但是 一定 要 加 [牛奶]。 = I drink coffee, but always with milk.
+? 您 喜欢 草莓 吗？ = Do you like strawberries?
+> 喜欢，很 喜欢。 = Yes, I like them a lot.
+? 您 太太 在 哪儿？ = Where’s your wife?
+> 李梅 在 花园 里，看 她 的 花。 = Li Mei is in the garden, with her plants.
+@ rosa 李梅 | 乐乐 的 妈妈 = Lele’s mum | F1 .9 | mum | 3 2
+- 您好，我 是 李梅。 我 是 医生。 = Hi, I’m Li Mei. I’m a doctor.
+- 我 喝 黑 咖啡，不 加 糖。 = I drink black coffee, no sugar.
+? 您 吃 草莓 吗？ = Do you eat strawberries?
+>{rosa} 不 吃。 我 对 草莓 [过敏]。 = No, I don’t eat strawberries. I’m allergic.
+? 盘子 在 哪儿？ = Where are the plates?
+> 盘子 在 厨房 里，右边。 = The plates are in the kitchen, on the right.
+@ beto 王军 | 叔叔 = the uncle | M4 .9 | uncle | 4 1
+- 嗨，你好！ 我 是 王军，王强 的 弟弟。 = Hi, how’s it going? I’m Wang Jun, Wang Qiang’s brother.
+-{beto} 我 不 喝 咖啡，只 喝 [茶]。 = I don’t drink coffee. I only drink tea.
+? 您 喜欢 草莓 吗？ = Do you like strawberries?
+> 草莓？ 喜欢 啊。 怎么 了？ = Strawberries? Yes, of course. Why?
+? 蛋糕 在 哪儿？ = Where’s the cake?
+> 蛋糕？ 不 知道。 我 什么 都 不 知道。 = The cake? I don’t know. I don’t know anything.
+culprit: beto
+proof: beto+lucia
+near: beto+rosa | Li Mei drinks black coffee too, but that doesn’t catch anyone lying. And she can’t eat strawberries.
+why: Wang Jun says he only drinks tea. Lele sees him every day, and he drinks black coffee without sugar, just like the cup beside the plate. Li Mei drinks it that way too, but strawberries make her ill.
+end: 好 吧，好 吧，是 我 吃 的。 可是 真 好吃！ = All right, all right. It was me. But it was delicious!
+
+# suitcase | A1 | 红色 的 箱子 = The red suitcase
+where: Blue Sea Hotel, Qingdao
+crime: It’s Monday, eight in the morning. Mrs Zhou puts her red suitcase down by the lift and goes to look for her glasses. A minute later the suitcase is gone.
+ask: One of these four took it. Whose story is impossible?
+col up | 他们 几 点 起床？ = What time do they get up? | 五 点 半 = half past five / 六 点 一 刻 = quarter past six / 七 点 = seven / 七 点 三 刻 = quarter to eight
+col at | 八 点 他们 在 哪儿？ = Where are they at eight? | 在 家 = at home / 在 前台 = at the front desk / 在 咖啡馆 = at the café / 在 游泳池 = at the pool
+@ julian 高阳 | 前台 服务员 = the receptionist | M2 .9 | clerk | 1 2
+- 早上 好。 我 是 高阳，在 前台 工作。 = Good morning. I’m Gao Yang, I work at the front desk.
+- 我 起床 很 早，五 点 [半]。 = I get up very early, at half past five.
+? 八 点 你 在 哪儿？ = Where are you at eight?
+> 八 点 我 在 这儿，在 前台 打 电话。 = At eight I’m here, at the front desk. I’m on the phone.
+? 红色 的 箱子 是 谁 的？ = Whose is the red suitcase?
+> 是 周 太太 的，她 住 二二〇 房间。 = It’s Mrs Zhou’s, from room 220.
+@ marta 唐宁 | 游客 = a tourist | F4 .9 | tourist | 3 4
+- 嗨！ 我 叫 唐宁，从 成都 来。 我 在 休假。 = Hi! I’m Tang Ning, from Chengdu. I’m on holiday.
+- 在 这儿 我 七 点 [起床]。 = Here I get up at seven.
+? 八 点 你 在 哪儿？ = Where are you at eight?
+> 我 在 游泳池。 水 很 [冷]。 = I’m at the pool. The water is very cold.
+? 今天 星期 几？ = What day is it today?
+> 今天 星期一，是 我 来 海边 的 第一 天！ = Today is Monday. My first day at the beach!
+@ ivan 何平 | 音乐家 = a musician | M4 .9 | musician | 4 3
+- 你好，我 叫 何平，是 做 音乐 的。 = Hello. My name is He Ping. I’m a musician.
+- 我 起床 比较 晚，七 点 三 刻。 = I get up late, at quarter to eight.
+? 八 点 你 在 哪儿？ = Where are you at eight?
+>{ivan} 我 在 旁边 的 咖啡馆，喝 咖啡，看 报纸。 = I’m in the café next door. I have a coffee and read the paper.
+? 你 的 箱子 是 什么 颜色 的？ = What colour is your suitcase?
+> 我 的 箱子 是 黑色 的。 又 黑 又 [小]。 = My suitcase is black. Well, black and very small.
+@ ortiz 沈 太太 | 咖啡馆 的 老板 = the owner of the café | F1 .9 | owner | 2 1
+- 早上 好，我 姓 沈。 旁边 的 咖啡馆 是 我 的。 = Good morning. I’m Mrs Shen. The café next door is my café.
+- 我 六 点 一 刻 起床。 = I get up at quarter past six.
+? 今天 八 点 您 在 哪儿？ = Where are you at eight today?
+> 今天 我 在 家，跟 孩子 在 一起。 = Today I’m at home, with my children.
+? 咖啡馆 几 点 开门？ = What time does the café open?
+>{ortiz} 星期二 到 星期天，七 点 开门。 星期一 [休息]。 = Tuesday to Sunday, at seven. On Mondays it’s closed.
+culprit: ivan
+proof: ivan+ortiz
+why: He Ping says he’s in the café next door at eight. But today is Monday, and on Mondays the café is closed.
+end: 对不起。 我 的 箱子 又 旧 又 破，那个 红 的 真 漂亮。 = Sorry. My suitcase is old and broken, and the red one is very pretty.
+
+# rain | A2 | 银 杯子 = The silver cup
+where: Chess club, Nanjing
+crime: On Tuesday at four somebody broke a window at the chess club and took the silver cup. At five the members arrived for their meeting and found the glass on the floor.
+ask: Only someone who knew the club could do it. Who’s inventing their afternoon?
+col at | 四 点 他们 在 哪儿？ = Where were they at four? | 在 电影院 = at the cinema / 在 家 = at home / 在 牙医 那儿 = at the dentist / 在 公园 = in the park
+col by | 他们 怎么 去 俱乐部 的？ = How did they get to the club? | 走路 = on foot / 骑 自行车 = by bike / 坐 地铁 = by metro / 打车 = by taxi
+@ ines 尹 女士 | 会长 = the president | F2 .95 | president | 3 4
+- 我 姓 尹，是 这个 俱乐部 的 会长。 四 点 我 在 看 牙，现在 牙 还 [疼]。 = My name’s Yin and I’m the president of the club. At four I was at the dentist’s. My tooth still hurts.
+- 我 是 打车 来 的，因为 我 没 带 伞。 = I came by taxi, because I didn’t have an umbrella.
+? 星期二 天气 怎么样？ = What was the weather like on Tuesday?
+>{ines} 很 糟糕。 从 两 点 到 六 点，[雨] 一直 没 停。 = Horrible. It rained non-stop from two until six.
+? 去年 谁 赢 了 这个 杯子？ = Who won the cup last year?
+> 去年 是 娜娜 赢 的。 贾波 一点儿 都 不 高兴。 = Last year Na Na won. Jia Bo didn’t like it at all.
+@ tomas 童 老师 | 退休 老师 = a retired teacher | M2 .93 | teacher | 1 3
+- 我 姓 童。 四 点 我 跟 孙女 在 电影院。 = My name is Mr Tong. At four I was at the cinema with my granddaughter.
+- 后来 我 坐 地铁 过来 的，人 特别 多。 = Then I came here by metro. It was really crowded.
+? 你们 看 了 什么 电影？ = What film did you see?
+> 恐龙 的。 看 到 一半 我 就 [睡着] 了。 = One about dinosaurs. I fell asleep halfway through.
+? 谁 第一 个 到 俱乐部？ = Who got to the club first?
+> 好像 是 贾波。 我 到 的 时候，他 已经 在 门口 了。 = I think Jia Bo did. He was already at the door when I came.
+@ nadia 娜娜 | 冠军 = the champion | F3 .97 | student | 2 2
+- 我 是 娜娜。 我 一 下午 都 在 家，准备 化学 考试。 = I’m Na Na. I stayed at home all afternoon and studied for a chemistry exam.
+- 我 是 骑 自行车 来 的，跟 平时 一样。 = I came by bike, as always.
+? 骑车 没 淋湿 吗？ = Didn’t you get wet on the bike?
+>{nadia} 当然 淋湿 了！ 到 的 时候 全身 都 是 水。 你 看 我 的 [鞋]。 = Of course I did. I arrived soaked. Look at my shoes.
+? 杯子 放 在 哪儿？ = Where was the cup?
+> 在 窗户 旁边 的 玻璃 柜子 里。 星期一 我 刚 擦 过。 = In the glass case, next to the window. I cleaned it on Monday.
+@ gabriel 贾波 | 以前 的 冠军 = the former champion | M3 .95 | champion | 4 1
+-{gabriel} 我 是 贾波。 四 点 我 在 公园，坐 在 草地 上 看 了 一 个 小时 报纸。 = I’m Jia Bo. At four I was in the park. I sat on the grass and read the paper for an hour.
+- 然后 走路 来 的，公园 很 近。 = Then I came on foot. The park is very close.
+? 你 喜欢 那个 杯子 吗？ = Do you like the cup?
+> 我 赢 过 三 次。 差不多 是 我 的 了，对 吧？ = I won it three times. It’s nearly mine, isn’t it?
+? 你 在 公园 看见 谁 了 吗？ = Did you see anyone in the park?
+> 没 看见 人。 那 天 下午 特别 [安静]。 = No, nobody. It was a very quiet afternoon.
+culprit: gabriel
+proof: gabriel+ines, gabriel+nadia
+why: Jia Bo says he sat on the grass and read a newspaper for an hour. But it rained without a break from two to six, and Na Na arrived soaked. Nobody reads a paper on wet grass in the rain.
+end: 那个 杯子 我 连 着 赢 了 三 年。 我 只是 想 在 家里 再 看看 它。 = I won that cup three years in a row. I just wanted to see it at home again.
+
+# violin | A2 | 半夜 的 二胡 = The midnight erhu
+where: Night bus from Chengdu to Kunming
+crime: A young musician got on the night bus with his grandfather’s erhu. At about two in the morning, while he slept, the erhu disappeared. The bus was still moving when he woke up.
+ask: Four people were awake near him, or say they weren’t. Who’s lying?
+col seat | 他们 坐 哪个 座位？ = Which is their seat? | 司机 的 = the driver’s / 四 号 = four / 十一 号 = eleven / 十七 号 = seventeen
+col at | 两 点 他们 在 做 什么？ = What were they doing at two? | 睡觉 = sleeping / 开车 = driving / 看 电视剧 = watching a series / 买 水 = buying water
+@ ramiro 雷 师傅 | 司机 = the driver | M2 .95 | driver | 1 2
+- 我 姓 雷，这 趟 车 我 开 了 十二 年 了。 = I’m Mr Lei. I’ve been driving this bus for twelve years.
+- 两 点 我 当然 在 开车。 路上 特别 [黑]。 = At two I was driving, of course. The road was very dark.
+? 车 在 宜宾 停 了 吗？ = Did the bus stop in Yibin?
+>{ramiro} 平时 会 在 那儿 [停] 十 分钟，昨天 晚上 没 停。 我们 晚 了，我 就 一直 开。 = Normally we stop there for ten minutes, but not last night. We were late and I drove straight on.
+? 车上 有 多少 人？ = How many people were travelling?
+> 不 多。 昨天 是 星期三，又 很 冷。 = Not many. It was Wednesday and it was very cold.
+@ paula 包兰 | 大学生 = a student | F3 .97 | student2 | 3 3
+- 我 叫 包兰，坐 十一 号，靠 窗户。 = My name is Bao Lan. I was in seat eleven, by the window.
+- 我 睡不着，两 点 在 手机 上 [看] 电视剧。 = I couldn’t sleep. At two I was watching a series on my phone.
+? 你 看见 什么 奇怪 的 事 了 吗？ = Did you see anything strange?
+>{paula} 有 一 个 男 的 在 过道 里 走。 太 黑 了，我 没 看清 他 的 脸。 = Yes, a man was walking down the aisle. It was dark and I didn’t see his face.
+? 他 拿 着 什么 吗？ = Was he carrying anything?
+> 好像 有，一 个 长长 的 东西。 我 以为 是 雨伞。 = I think so, something long. I thought it was an umbrella.
+@ silvia 习薇 | 厨师 = a cook | F1 .95 | cook | 2 1
+- 我 是 习薇，坐 四 号，在 门 旁边。 = I’m Xi Wei. I was in seat four, near the door.
+- 我 在 睡觉。 我 吃 了 一 片 [药]，因为 我 总是 晕车。 = I was asleep. I took a pill, because I always get travel sick.
+? 二胡 放 在 哪儿？ = Where was the erhu?
+> 在 我 座位 上面，一 个 黑 盒子 里。 我 醒 的 时候 已经 没 了。 = Above my seat, in a black case. When I woke up, it wasn’t there any more.
+? 你 跟 那个 音乐家 说话 了 吗？ = Did you talk to the musician?
+> 说 了，他 人 很 好，还 给 了 我 一 个 橘子。 = Yes, he was very kind. He gave me a tangerine.
+@ ernesto 欧山 | 卖 鞋 的 = a shoe salesman | M5 .97 | salesman | 4 4
+- 我 叫 欧山，您好 您好。 我 是 卖 鞋 的，坐 十七 号。 = Ou Shan, pleased to meet you. I sell shoes. I had seat seventeen.
+-{ernesto} 两 点 我 在 宜宾 下车，买 了 一 瓶 [水]。 = At two I got off in Yibin and bought a bottle of water.
+? 你 跟 那个 音乐家 说话 了 吗？ = Did you talk to the musician?
+> 说 了 几 句。 二胡 是 他 爷爷 的。 那 种 东西 很 值钱，对 吧？ = A little. The erhu was his grandfather’s. Those things cost a lot of money, don’t they?
+? 你 这个 包 里 是 什么？ = What have you got in that bag?
+> 这个？ 鞋。 都 是 鞋。 = In this one? Shoes. Lots of shoes.
+culprit: ernesto
+proof: ernesto+ramiro
+near: ernesto+paula | Bao Lan saw a man with something long, but she didn’t see his face. Look for something that makes Ou Shan’s own story impossible.
+why: Ou Shan says he got off in Yibin at two to buy water. But last night the bus was late and didn’t stop there. He was the man in the aisle, and what he carried wasn’t an umbrella.
+end: 在 鞋 下面。 我 发誓，一点儿 都 没 坏。 = It’s under the shoes. Nothing happened to it, I swear.
+
+# recipe | B1 | 秘密 配方 = The secret recipe
+where: A hotpot restaurant in Chengdu
+crime: Sister Hua’s hotpot base is famous, and nobody else has the recipe. Today it was stolen from her office. You’ve told the others only one thing: “a document” is missing.
+ask: Who knows more than you’ve told them?
+col office | 他们 上 次 进 办公室 是 什么 时候？ = When were they last in the office? | 今天 早上 = this morning / 昨天 = yesterday / 星期一 = on Monday / 一 个 月 以前 = a month ago
+col wish | 他们 想 做 什么？ = What would they like to do? | 退休 = retire / 旅行 = travel / 多 挣 钱 = earn more / 开 饭馆 = open a restaurant
+@ amparo 花姐 | 老板 = the owner | F1 .97 | amparo | 1 1
+-{amparo} 今天 早上 我 买 了 一 个 蓝色 的 文件夹，把 配方 放 进去 了。 一 点 的 时候，抽屉 [空] 了。 = This morning I bought a blue folder and put the recipe in it. At one, the drawer was empty.
+- 明年 我 要 退休，配方 我 要 留 给 女儿。 = Next year I’m retiring, and I’m going to leave the recipe to my daughter.
+? 谁 知道 那个 文件夹？ = Who knew about the folder?
+>{nadie} 没 人 知道。 我 谁 都 没 [告诉]，连 我 先生 都 没 说。 = Nobody. I haven’t told anyone, not even my husband.
+? 您 怀疑 谁 吗？ = Do you suspect anyone?
+> 我 不 想 说 谁。 可是 做 这 行 的，谁 不 想 要 我 的 火锅 底料？ = I don’t want to accuse anyone, but in this business everybody wants my hotpot base.
+@ rodrigo 罗迪 | 副 厨师长 = the sous-chef | M1 1 | chef | 2 2
+- 我 在 这个 厨房 干 了 八 年，从来 没 碰 过 别人 的 东西。 = I’ve been in this kitchen for eight years and I’ve never touched anything that wasn’t mine.
+- 上 次 进 办公室 是 昨天，去 请假。 = The last time I went into the office was yesterday, to ask for time off.
+? 你 会 做 这个 底料 吗？ = Do you know how to make the hotpot base?
+> 差不多。 总 [少] 一点儿 什么。 我 问 她，她 就 笑。 = Almost. I’m always missing something, and she laughs when I ask her what it is.
+? 要是 有 时间，你 想 干什么？ = What would you do with more free time?
+> 要是 可以，我 想 去 欧洲 玩儿 一 年。 = If I could, I’d travel around Europe for a year.
+@ nico 小宁 | 服务员 = the waiter | M4 1 | waiter | 3 3
+- 我 星期一 进 过 办公室，那 天 发 工资。 后来 就 没 去 过。 = I went into the office on Monday, when I got paid. Since then, no.
+- 说 实话，我 只 想 [涨] 工资。 = Look, the only thing I want is for them to raise my pay.
+? 你 看见 谁 在 办公室 附近 吗？ = Did you see anyone near the office?
+>{nico} 中午 我 看见 戴丽 在 走廊 里。 她 说 她 在 找 洗手间。 = I saw Dai Li in the corridor at midday. She told me she was looking for the toilet.
+? 你 跟 花姐 关系 好 吗？ = Do you get on well with Sister Hua?
+> 好 啊，虽然 她 老 喊。 喊 完 了，就 给 你 饭 吃。 = Yes, although she shouts a lot. She shouts, and then she feeds you.
+@ delia 戴丽 | 送 菜 的 = the vegetable supplier | F2 1 | supplier | 4 4
+-{delia1} 我 每 个 星期四 来 送 菜，那个 办公室 我 一 个 月 没 进 过 了。 = I come every Thursday with the vegetables, but I haven’t been in that office for a month.
+- 今年 要是 顺利 的话，我 要 开 自己 的 饭馆。 = This year, if everything goes well, I’m going to open my own restaurant.
+? 丢 了 的 文件，你 知道 什么 吗？ = What do you know about the missing document?
+>{delia} 不 知道。 我 要 一 个 蓝色 的 [文件夹] 干什么？ 我 是 卖 西红柿 的。 = Nothing. What would I want a blue folder for? I sell tomatoes.
+? 你 的 饭馆 准备 得 怎么样 了？ = How’s your restaurant going?
+> 地方 有 了，桌子 也 有 了。 就 差 一 个 让 人 忘不了 的 菜。 = I’ve already got the premises and the tables. All I need is a dish people will remember.
+culprit: delia
+proof: delia+nadie, delia+amparo
+near: delia1+nico | Good eye, but a corridor isn’t an office. Dai Li could explain that away. Look for something she couldn’t possibly know.
+why: You only spoke of “a document”. Dai Li talks about a blue folder. Sister Hua bought it that same morning and told nobody, so the only way to know its colour is to have held it.
+end: 配方 上 写 的 我 都 放 了，可是 味道 还是 不 像 她 的。 = I put in everything the recipe said, and even so it didn’t come out like hers.
+
+# blackout | B1 | 停电 = The power cut
+where: An old building in Shanghai
+crime: Last night the lights went out in the whole building. When they came back, a brand-new bicycle had disappeared from the courtyard. The front door was locked the whole time.
+ask: It was one of the neighbours. Whose evening can’t have happened?
+col floor | 他们 住 几 楼？ = Which floor do they live on? | 一 楼 = ground floor / 二 楼 = second / 四 楼 = fourth / 五 楼 = fifth
+col at | 九 点 半 他们 在 干什么？ = What were they doing at half past nine? | 找 蜡烛 = looking for candles / 看 球赛 = watching the match / 在 电梯 里 = in the lift / 在 楼梯 上 = on the stairs
+@ lupita 陆 阿姨 | 看门 的 = the caretaker | F1 1 | caretaker | 1 1
+-{lupita} 我 住 一 楼。 九 点 整 停 的 电，十 点 才 [来] 电。 = I live on the ground floor. The power went at nine on the dot and didn’t come back until ten.
+- 九 点 半 我 还 在 找 蜡烛。 蜡烛 从来 不 在 我 放 的 地方。 = At half past nine I was still looking for candles. They’re never where I leave them.
+? 谁 有 院子 的 钥匙？ = Who has a key to the courtyard?
+> 邻居们 都 有。 所以 我 说，一定 是 楼里 的 人。 = All the neighbours. That’s why I’m telling you it was someone from the building.
+? 整 栋 楼 都 停电 了 吗？ = Did the power go in the whole building?
+>{lupita2} 整 栋 楼，整 条 街，都 停 了。 什么 都 看不见。 = In the whole building and the whole street. You couldn’t see a thing.
+@ irene 艾琳 | 二 楼 的 邻居 = the neighbour from the second floor | F4 1 | neighbour | 2 3
+-{irene} 我 住 二 楼，可是 昨天 晚上 没 到 家。 我 拿 着 超市 的 袋子，被 [关] 在 电梯 里 了。 = I live on the second floor, but last night I didn’t make it home. I got stuck in the lift with my shopping.
+- 我 就 开始 唱歌，不 让 自己 紧张。 = I started singing so I wouldn’t get nervous.
+? 一直 都 是 你 一 个 人 吗？ = Were you alone the whole time?
+> 里面 是，不过 单 先生 在 楼梯 上 陪 我 说话。 他 人 真 好。 = Inside, yes, but Mr Shan was talking to me from the stairs. He was very good to me.
+? 你 几 点 出来 的？ = What time did you get out?
+> 十 点，一 来 电 就 出来 了。 冰淇淋 已经 变成 汤 了。 = At ten, as soon as the power came back. The ice cream was already soup.
+@ samuel 单 先生 | 五 楼 的 邻居 = the neighbour from the fifth floor | M2 1 | oldman | 4 4
+- 我 住 五 楼，正在 走 楼梯。 听见 艾琳 在 电梯 里，我 就 坐 下来 [陪] 她。 = I live on the fifth floor and I was walking up. I heard Ai Lin in the lift and sat down on the stairs to keep her company.
+- 我们 什么 都 聊。 我 好多 年 没 跟 邻居 说 过 这么 多 话 了。 = We talked about everything. I hadn’t talked to a neighbour that much in years.
+? 有 人 从 楼梯 上 过 吗？ = Did anyone come past on the stairs?
+> 有，有 个 人 急急忙忙 地 下 楼，连 招呼 都 没 打。 = Yes, someone went down in a great hurry. They didn’t even say good evening.
+? 你 听出来 是 谁 了 吗？ = Did you recognise the voice?
+> 他 没 说话。 可是 他 身上 有 爆米花 的 味道，这 我 很 [肯定]。 = They didn’t speak. But they smelled of popcorn, I’m sure of that.
+@ oscar 敖凯 | 四 楼 的 邻居 = the neighbour from the fourth floor | M4 1.02 | fan | 3 2
+- 我 住 四 楼。 昨天 晚上 我 一直 在 家，没 出去 过。 = I live on the fourth floor. I didn’t leave my flat at all last night.
+-{oscar} 九 点 半 我 在 看 电视 上 的 球赛，吃 着 爆米花。 那个 球 进 得 真 漂亮！ = At half past nine I was watching the match on TV, with some popcorn. What a goal!
+? 你 以前 见 过 那 辆 自行车 吗？ = Had you seen the bicycle before?
+> 见 过，很 漂亮。 要是 我 有 多余 的 [钱]，我 也 买 一 辆。 = Of course. It’s beautiful. If I had money to spare, I’d buy one just like it.
+? 你 听见 什么 奇怪 的 声音 了 吗？ = Did you hear anything strange?
+> 有 个 女 的 在 唱歌。 我 以为 是 收音机。 = A woman singing. I thought it was the radio.
+culprit: oscar
+proof: oscar+lupita, oscar+lupita2
+near: oscar+irene | The lift stopped because the power was out, so you’re close. Find the person who says exactly when it went.
+why: Ao Kai says he was watching the match on TV at half past nine. From nine to ten there was no electricity in the whole building. And the person on the stairs smelled of popcorn.
+end: 球赛 我 是 在 车里 听 的，自行车 就 在 后座 上。 = I heard the match on the car radio, with the bike on the back seat.
+
+# letter | B2 | 一九八七 年 的 信 = The letter from 1987
+where: A family house in Wuxi
+crime: Old Mr Ou has died, and his nephew Ou Bo has turned up with a letter. It begins: “幸福 路 14 号，1987 年 5 月 3 日。我把房子留给侄子欧波。” (14 Happiness Road, 3 May 1987. I leave my house to my nephew Ou Bo.)
+ask: Is the letter real? Find the detail that gives it away.
+col who | 他们 是 谁？ = Who are they? | 女儿 = the daughter / 侄子 = the nephew / 邻居 = the neighbour / 公证员 = the notary
+col want | 他们 想 要 什么？ = What do they want? | 房子 = the house / 手表 = the watch / 书 = the books / 什么 都 不 要 = nothing
+@ bruno 欧波 | 一 个 很 讲究 的 男人 = a very elegant man | M3 1.02 | nephew | 2 1
+-{bruno} 这 封 信 是 我 叔叔 八七 年 五月 当着 我 的 [面] 写 的，从 头 到 尾。 = My uncle wrote this letter in front of me, in May ’87, from beginning to end.
+- 请 相信 我，这 不 是 钱 的 事。 可是 说 话 要 算话，这 房子 应该 是 我 的。 = It’s not about the money, believe me. But a promise is a promise, and the house is rightfully mine.
+? 这 封 信 你 为什么 不 早 拿 出来？ = Why didn’t you show the letter before?
+> 出于 尊重。 叔叔 还 在 的 时候，我 觉得 提 这个 不 [合适]。 = Out of respect. While my uncle was alive, it didn’t seem right to bring it up.
+? 你 常常 去 看 你 叔叔 吗？ = Did you see your uncle often?
+> 没有 我 希望 的 那么 多。 你 知道，生活 嘛。 = Less than I’d have liked. You know how life is.
+@ teresa 欧婷 | 穿 黑 衣服 的 女人 = a woman in mourning | F2 1 | daughter | 1 2
+- 他 是 我 爸爸。 他 跟 欧波 几乎 不 说话，给 他 留 一 把 勺子 我 都 会 觉得 奇怪。 = He was my father. He and Ou Bo barely spoke, so I’m surprised he left him so much as a spoon.
+- 房子 我 无所谓。 我 只 想 [留] 下 他 的 手表。 = I don’t care about the house. The only thing I’d like to keep is his watch.
+? 你 认得 出 这 是 谁 的 字 吗？ = Do you recognise the handwriting?
+> 很 像 我 爸爸 的。 如果 是 假 的，写 的 人 真 有 本事。 = It looks a lot like his. If it’s a copy, whoever made it was talented.
+? 你 爸爸 提 过 这 封 信 吗？ = Did your father ever mention this letter?
+> 从来 没有。 我 爸爸 可 是 个 什么 秘密 都 藏不住 的 人。 = Never. And that’s even though my father couldn’t keep a secret.
+@ fermin 老费 | 八十三 岁 的 老人 = an 83-year-old man | M2 .97 | elder | 3 3
+- 我 从 出生 就 住 在 对面。 老欧 答应 把 他 的 棋谱 给 我，我 就 满足 了。 = I’ve lived across the street since I was born. Old Ou promised me his chess books, and I’m happy with that.
+- 这儿 什么 都 [变] 了：商店、人，连 名字 都 变 了。 = Everything here has changed: the shops, the people and even the names.
+? 什么 名字 变 了？ = Which names have changed?
+>{fermin} 比如 这 条 路。 一九九五 年 才 改 叫 幸福 路，以前 叫 菜市 街。 = The street’s, for example. It’s been called Happiness since 1995. Before that it was Market Street.
+? 欧波 以前 常 来 吗？ = Did Ou Bo use to come here?
+> 八十 年代 有时候 来，来 要 钱。 后来 就 不 来 了。 = In the eighties, now and then, to ask for money. Then he stopped coming.
+@ robles 罗 女士 | 拿 公文包 的 女人 = a woman with a briefcase | F5 1 | notary | 4 4
+- 我 是 公证员。 这 件 事 跟 我 个人 没 有 关系。 = I’m a notary. I have no personal interest in this matter.
+- 纸 看 起来 很 旧，可是 这 不 能 [证明] 什么。 旧 纸 哪个 市场 都 买 得到。 = The paper looks old, but that proves nothing. You can buy old paper at any market.
+? 还 有 别的 遗嘱 吗？ = Is there another will?
+>{robles} 有，二〇一〇 年 的，当着 我 的 面 签 的。 他 把 所有 东西 都 留 给 了 女儿。 = Yes, one from 2010, signed in front of me, in which he leaves everything to his daughter.
+? 这 封 信 有 用 吗？ = What would the letter be worth?
+> 用处 不 大。 就算 是 真 的，也 要 看 最后 一 份。 = Little. Even if it were genuine, the most recent document is the one that counts.
+culprit: bruno
+proof: bruno+fermin
+near: bruno+robles | The 2010 will decides who gets the house. It doesn’t show that Ou Bo is lying about 1987. Look at the letter’s first line again.
+why: Ou Bo says he watched his uncle write the letter in May 1987. Its first line says “Happiness Road”, and the street has only had that name since 1995. In 1987 it was Market Street.
+end: 我 练 他 的 字 练 了 三十 年，结果 输 在 一 条 路 的 名字 上。 = Thirty years practising his handwriting, and the name of a street gives me away.
+
+# leak | C1 | 泄密 = The leak
+where: Metro headquarters, Guangzhou
+crime: This morning a newspaper printed what nobody was meant to know: the new metro line will be “eleven weeks” late. Only four people were in the meeting where the report was handed out, on paper, one copy each.
+ask: Someone passed it on. Listen to how they say things, not only to what they say.
+col copy | 他们 那 份 报告 上 写 的 是 晚 多久？ = What delay did their copy give? | 十二 个 星期 = twelve weeks / 十 个 星期 = ten weeks / 两 个 月 = two months / 三 个 月 = three months
+col seat | 他们 坐 在 哪儿？ = Where did they sit? | 桌子 最 前面 = at the head of the table / 门口 = by the door / 背 对着 钟 = with their back to the clock / 中间 = in the middle
+@ valdes 魏 主任 | 主任 = the director | F1 1.03 | director | 1 1
+- 会议 是 我 主持 的，我 坐 在 最 前面。 真正 的 数字，我 那 份 上 的，是 十二 个 星期。 = I was chairing the meeting, from the head of the table. The real figure, the one in my copy, is twelve weeks.
+- 我 早 就 怀疑 有 人 了，所以 做 了 一点儿 [准备]。 = I’d suspected someone for a while, so I took precautions.
+? 您 做 了 什么 准备？ = What precautions did you take?
+>{valdes} 每 一 份 报告，我 都 写 了 不 一样 的 数字。 写 着 十一 个 星期 的 那 份，给 了 坐 在 窗户 旁边 的 人。 = I put a different figure in each copy. I gave the one with eleven weeks to whoever was by the window.
+? 您 为什么 不 直接 说 出来？ = Why don’t you say it openly?
+> 因为 [知道] 是 一 回 事，能 证明 是 另 一 回 事。 = Because knowing it is one thing, and being able to prove it is quite another.
+@ maite 梅婷 | 新闻 部 主任 = the head of press | F4 1.05 | press | 3 3
+- 我 的 工作 就是 天天 跟 记者 打交道，大家 怀疑 我，我 能 理解。 = Because of my job I talk to journalists every day, so I understand that all eyes are on me.
+- 我 那 份 写 的 是 两 个 月。 我 背 对着 钟，觉得 会 永远 开 不 完。 = Mine talked about two months. I had my back to the clock, and it felt endless.
+? 谁 坐 在 您 对面？ = Who was opposite you?
+>{maite} 易南。 他 跟 平时 一样，又 [占] 了 窗户 旁边 的 位子。 = Yi Nan, who, as usual, had taken over the seat by the window.
+? 您 觉得 是 不 小心 说 出去 的 吗？ = Do you think it was a slip?
+> 忘 了 拿 伞，那 叫 不 小心。 这 件 事，是 故意 的。 = A slip is leaving your umbrella behind. Someone did this on purpose.
+@ ruben 陆斌 | 总 工程师 = the chief engineer | M1 1.03 | engineer | 4 2
+-{ruben} 我 又 迟到 了，只 剩 门口 那 一 把 椅子。 = I arrived late, for a change, and got the only free chair, the one by the door.
+- 我 那 份 写 着 三 个 月。 三 个 月 就 好 了！ 照 这个 速度，一 年 都 不 够。 = Three months, my copy said. I wish: at this rate, not even in a year.
+? 这个 消息 对 谁 不 好？ = Who does the news hurt?
+> 对 我 的 组。 他们 [干] 了 几 个 月 的 夜班，最后 还 被 人 说 没用。 = My team, who’ve been working nights for months only to be called useless.
+? 出来 的 时候 你 跟 谁 说话 了？ = Did you talk to anyone on the way out?
+> 跟 易南 说 了 两 句。 他 急 着 去 打 电话，急 得 有点儿 奇怪。 = With Yi Nan, for a moment. He was in a suspicious hurry to make a phone call.
+@ ignacio 易南 | 财务 主任 = the finance director | M5 1.03 | finance | 2 4
+-{copy} 要是 我 没 记错，我 那 份 上 写 的 是 十 个 星期。 我 也 没 拿 着 放大镜 看。 = In my copy, if I remember rightly, it said ten weeks. Not that I read it with a magnifying glass.
+-{seat} 哪儿 有 位子 我 就 坐 哪儿，好像 是 中间 吧。 我 没 太 [注意]。 = I sat where I could, in the middle, I think. I didn’t pay much attention to it.
+? 您 跟 记者 说 过 话 吗？ = Have you spoken to the press?
+> 恕 我 直言，我 有 更 重要 的 事 要 做。 不过 话 说 回来，大家 也 有 权利 知道。 = With all due respect, I have better things to do. That said, people had a right to know.
+? 您 出来 以后 给 谁 打 的 电话？ = Who did you call on the way out?
+> 给 我 太太，说 我 晚 点儿 回去。 这 总 不 [犯法] 吧？ = My wife, to tell her I’d be late. I don’t suppose that’s a crime.
+culprit: ignacio
+proof: seat+maite, copy+valdes
+near: seat+valdes | You’re holding half of it. The director says what the person by the window was given. Now find who puts Yi Nan there.
+why: The figure in the paper, eleven weeks, was only in the copy given to the person by the window. Mei Ting sat opposite Yi Nan and places him exactly there. He says he sat in the middle and read “ten weeks”.
+end: 就 算 是 我 觉得 应该 这么 做 吧。 没 想到 的 是，这个 圈套 这么 漂亮。 = Let’s say it seemed only fair. What I wasn’t expecting was such an elegant trap.

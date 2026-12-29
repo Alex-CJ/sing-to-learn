@@ -1,0 +1,489 @@
+% A2 | Settling in | الاِسْتِقْرار | You have a key, a job behind the blue door and a favourite glass. By the end you can talk about yesterday, put things right and read a letter on the radio.
+
+# a2-01 | اليَوْمُ الأَوَّل | Your first day at the station | grabadora
+can Understand simple instructions at work and ask what to do
+scene Down seven steps, behind the blue door: egg boxes on the walls, a red light, two microphones and a kettle. This is Radio Jasmine, and since this morning it has a new assistant.
+C: صَباحَ الخَيْر! هَلْ نِمْتَ جَيِّداً؟ = Good morning! Did you sleep well?
+T: نَعَم، نِمْتُ جَيِّداً. ماذا أَفْعَلُ الآن؟ = Yes, I slept well. What do I do now?
+C: أَوَّلاً، اِفْتَحِ الرَّسائِل. = First, open the letters.
+T: كُلَّ هٰذِهِ الرَّسائِل؟ = All these letters?
+C: نَعَم. وَصَلَتْ أَمْس. = Yes. They arrived yesterday.
+^T: وَبَعْدَ ذٰلِك؟ = And after that?
+C: بَعْدَ ذٰلِكَ اكْتُبْ أَسْماءَ المُرْسِلين. = After that, write down the senders' names.
+T: حَسَناً. وَما هٰذا الزِّرُّ الأَحْمَر؟ = OK. And what's this red button?
+C: لا تَلْمِسْهُ! = Don't touch it!
+T: لِماذا؟ = Why?
+C: لِأَنَّنا الآنَ عَلى الهَواء! = Because we're on air right now!
+^T: آسِف! لَمْ أَعْرِف! = Sorry! I didn't know!
+? What should Alex do first? = Open the letters / Make the tea / Press the red button
+? Why mustn't Alex touch the button? = They're on air / It's broken / It's hot
++ ماذا أَفْعَلُ الآن؟ = What do I do now? | The best question on any first day.
++ أَوَّلاً… بَعْدَ ذٰلِك… = First… after that… | Two hooks to hang any instructions on.
++ لا تَلْمِسْهُ! = Don't touch it! | “لا” plus the “you” form of the verb: a no in a hurry.
++ آسِف. = Sorry. | A woman says “آسِفَة”.
++ لَمْ أَعْرِف. = I didn't know. | “لَمْ” turns the present form into “didn't”.
+! What happened | The past is one word with an ending: “نِمْتُ” I slept, “نِمْتَ” you slept, “نامَ” he slept, “نامَتْ” she slept. The ending tells you who, so “أَنا” isn't needed.
+g أَمْسِ {نِمْتُ|أَنامُ|نامَ} جَيِّداً. = I slept well yesterday. | “ـتُ” at the end: I did it.
+g أَوَّلاً، {اِفْتَحْ|فَتَحَ|يَفْتَحُ} الباب. = First, open the door. | An order to one man: “اِفْتَحْ”.
+g {لا|لَمْ|لَيْسَ} تَلْمِسْ هٰذا! = Don't touch this! | “Don't” is “لا”.
+s Ask what you should do now. = ماذا أَفْعَلُ الآن / ماذا أَفْعَل / وَالآن، ماذا أَفْعَل / ماذا يَجِبُ أَنْ أَفْعَلَ الآن
+s Apologise and say you didn't know. = آسِف، لَمْ أَعْرِف / آسِفَة، لَمْ أَعْرِف / آسِف، لَمْ أَكُنْ أَعْرِف / أَنا آسِف، لَمْ أَعْرِف / عَفْواً، لَمْ أَعْرِف
+C: صَباحَ الخَيْر. هَلْ نِمْتَ جَيِّداً؟ = Good morning. Did you sleep well?
+> (Yes, you did) نَعَم، نِمْتُ جَيِّداً. شُكْراً. = Yes, I slept well. Thank you. ~ “ـتَ” in the question, “ـتُ” in the answer. / نَعَم، نامَ جَيِّداً. ~ That says “he slept well”. Who did? / نَعَم، أَنا نَوْمٌ جَيِّد. ~ “I am good sleep”. A nice thing to be.
+C: أَوَّلاً اِفْتَحِ الرَّسائِل. = First, open the letters.
+> (And then what?) حَسَناً. وَبَعْدَ ذٰلِك؟ = OK. And after that? ~ You're already thinking one step ahead. / حَسَناً. وَأَمْس؟ ~ And yesterday? / حَسَناً. وَفَوْق؟ ~ And upstairs? Not quite.
+C: اُكْتُبْ أَسْماءَ المُرْسِلين. لا، لا تَلْمِسْ هٰذا! = Write down the senders' names. No, don't touch that!
+> (Apologise, you didn't know) آسِف! لَمْ أَعْرِف. = Sorry! I didn't know. ~ Short and honest. She's already smiling. / آسِف! لا أَعْرِفُك. ~ That says “I don't know you”. / شُكْراً! لَمْ أَعْرِف. ~ Thank you, I didn't know. The machine disagrees.
+C: لا بَأْس. الضَّوْءُ الأَحْمَرُ يَعْني: نَحْنُ عَلى الهَواء. = Never mind. The red light means: we're on air.
+> (Say you've understood) فَهِمْت. الأَحْمَرُ يَعْني الصَّمْت. = I've understood. Red means silence. ~ “يَعْني” means “means”. She'll repeat that sentence to every guest. / أَفْهَمُكِ الأَحْمَر. ~ That's “I understand you the red”. / فَهِمْت. الأَحْمَرُ لَذيذ. ~ The red is delicious?
+C: أَحْسَنْت! وَالآنَ الشّاي. = Well done! And now tea.
+t You are Salma, showing your new assistant around the tiny radio station in your basement. Give simple instructions, one at a time. | Answer how you slept / Ask what to do / Ask what comes next / Apologise for something small
+
+# a2-02 | ماذا فَعَلْتَ أَمْس؟ | Tell someone about yesterday | chile
+can Say what you did, in order, and ask someone else
+scene Saturday morning in Yusuf's kitchen. He's peeling onions and crying, and he wants to hear everything.
+M: ماذا فَعَلْتَ أَمْس؟ = What did you do yesterday?
+^T: ذَهَبْتُ إِلى وَسَطِ البَلَد. = I went downtown.
+M: وَحْدَك؟ = On your own?
+T: لا، مَعَ لَيْلى. شاهَدْنا المَسْرَحَ الرّومانِيّ. = No, with Layla. We saw the Roman theatre.
+M: وَبَعْدَ ذٰلِك؟ = And after that?
+T: أَكَلْنا الكُنافَةَ في الشّارِع. = We ate kunafa in the street.
+M: أَكَلْتُمُ الكُنافَةَ بِدوني؟ = You ate kunafa without me?
+^T: كانَتْ لَذيذَةً جِدّاً! = It was delicious!
+M: أَنا أَعْمَلُ وَأَنْتُمْ تَأْكُلون. = I work and you eat.
+T: اِشْتَرَيْتُ لَكَ قِطْعَة! = I bought you a piece!
+M: صَديقي! أَيْنَ هِيَ؟ = My friend! Where is it?
+T: … أَكَلْتُها في الحافِلَة. = … I ate it on the bus.
+? What did Alex and Layla see? = The Roman theatre / A football match / A film
+? What happened to Yusuf's piece? = Alex ate it on the bus / Layla has it / It's in the kitchen
++ ماذا فَعَلْتَ أَمْس؟ = What did you do yesterday? | To a woman: “ماذا فَعَلْتِ؟”
++ ذَهَبْتُ إِلى… = I went to… | “ذَهَبْتُ” I went, “ذَهَبْنا” we went.
++ كانَتْ لَذيذَة. = It was delicious. | “كانَ” is he or it was, “كانَتْ” is she or it was.
++ وَحْدي = on my own | “وَحْدَك” on your own.
++ أَكَلْتُها. = I ate it. | “ـها” for a feminine thing. For a masculine one: “أَكَلْتُهُ”.
+! We and they | Past endings, continued: “أَكَلْنا” we ate, “أَكَلْتُمْ” you all ate, “أَكَلوا” they ate. Six little tails and you can tell any story.
+g أَمْسِ {ذَهَبْنا|نَذْهَبُ|ذَهَبوا} إِلى السّوق. = We went to the market yesterday. | “ـنا” is we.
+g الكُنافَةُ {كانَتْ|كانَ|كُنْتُ} لَذيذَة. = The kunafa was delicious. | “الكُنافَة” is feminine: “كانَتْ”.
+g ماذا {فَعَلْتَ|فَعَلْتُ|فَعَلَ} أَمْسِ يا يوسُف؟ = What did you do yesterday, Yusuf? | “ـتَ” is you, for a man.
+s Say you went to the market with a friend. = ذَهَبْتُ إِلى السّوقِ مَعَ صَديق / ذَهَبْتُ إِلى السّوقِ مَعَ صَديقي / ذَهَبْتُ مَعَ صَديقي إِلى السّوق / ذَهَبْتُ إِلى السّوقِ مَعَ صَديقَة / ذَهَبْتُ إِلى السّوقِ مَعَ صَديقَتي
+s Say the coffee was very good. = كانَتِ القَهْوَةُ جَيِّدَةً جِدّاً / القَهْوَةُ كانَتْ جَيِّدَةً جِدّاً / كانَتِ القَهْوَةُ لَذيذَةً جِدّاً / القَهْوَةُ كانَتْ لَذيذَةً جِدّاً
+M: كَيْفَ كانَ يَوْمُكَ أَمْس؟ = How was your day yesterday?
+> (Good. You went to the theatre) كانَ جَيِّداً. ذَهَبْتُ إِلى المَسْرَح. = It was good. I went to the theatre. ~ First the feeling, then the fact. / كانَ جَيِّداً. أَذْهَبُ إِلى المَسْرَح. ~ That says you're going now. / كانَتْ جَيِّدَة. ذَهَبَ إِلى المَسْرَح. ~ “A day” is masculine, and “ذَهَبَ” is “he went”.
+M: وَحْدَكَ أَمْ مَعَ أَحَد؟ = On your own or with somebody?
+> (With Maryam) مَعَ مَرْيَم. أَكَلْنا مَعاً أَيْضاً. = With Maryam. We ate together too. ~ “مَعاً”: together. / مِنْ مَرْيَم. أَكَلْنا مَعاً. ~ That's “from Maryam”. / مَعَ مَرْيَم. أَكَلْنا مَرْيَم. ~ That says you ate Maryam.
+M: ماذا أَكَلْتُم؟ = What did you eat?
+> (Falafel, it was excellent) أَكَلْنا الفَلافِل. كانَتْ مُمْتازَة. = We ate falafel. It was excellent. ~ “مُمْتاز”: excellent. He's a little jealous. / أَكَلوا الفَلافِل. كانَتْ مُمْتازَة. ~ That says they ate it. / نَأْكُلُ الفَلافِل. كُنْتُ مُمْتازاً. ~ “We're eating falafel. I was excellent.” Good for you.
+M: فَلافِلي أَنا أَفْضَل. = My falafel is better.
+> (Of course! Ask what he did) طَبْعاً! وَأَنْت، ماذا فَعَلْت؟ = Of course! And you, what did you do? ~ Peace restored, question returned. / طَبْعاً! وَأَنْت، ماذا فَعَلْنا؟ ~ That asks what we did. / لا. وَماذا فَعَلْت؟ ~ Brave. He's holding a knife.
+M: عَمِلْت، ثُمَّ عَمِلْت، ثُمَّ نِمْت. = I worked, then I worked, then I slept.
+t You are Yusuf, cooking and curious. You want to hear every detail of the learner's day yesterday, above all what they ate. | Say where you went / Say who with / Say what you ate and how it was / Ask about his day
+
+# a2-03 | في الصَّيْدَلِيَّة | Get something for a cold | limon
+can Say what hurts, since when, and understand how to take medicine
+scene The snow came. So did the cold. The pharmacist has kind eyes above a mask and a queue behind you that knows all the remedies.
+X(الصَّيْدَلِيّ): سَلامَتَك! ما بِك؟ = Get well soon! What's wrong?
+^T: رَأْسي يُؤْلِمُني، وَعِنْدي سُعال. = My head hurts and I've got a cough.
+X(الصَّيْدَلِيّ): مُنْذُ مَتى؟ = Since when?
+T: مُنْذُ يَوْمَيْن. = For two days.
+X(الصَّيْدَلِيّ): هَلْ عِنْدَكَ حُمّى؟ = Have you got a fever?
+T: لا أَعْرِف. أَنا بَرْدانٌ ثُمَّ حَرّان. = I don't know. I'm cold and then hot.
+X(الصَّيْدَلِيّ): خُذْ هٰذا الدَّواءَ ثَلاثَ مَرّاتٍ في اليَوْم. = Take this medicine three times a day.
+^T: قَبْلَ الأَكْلِ أَمْ بَعْدَهُ؟ = Before or after eating?
+X(الصَّيْدَلِيّ): بَعْدَ الأَكْل. وَاشْرَبِ الكَثيرَ مِنَ الماء. = After eating. And drink a lot of water.
+Y(سَيِّدَة): وَاللَّيْمونَ مَعَ العَسَل! = And lemon with honey!
+T: شُكْراً لَكُمْ جَميعاً. = Thank you all.
+? How long has Alex been ill? = Two days / A week / Since this morning
+? When should Alex take the medicine? = After eating / Before eating / At night only
++ رَأْسي يُؤْلِمُني. = My head hurts. | “My head pains me”. Swap the part: “بَطْني”, my stomach.
++ عِنْدي سُعال. = I've got a cough. | Illnesses, like brothers, are something you have.
++ مُنْذُ يَوْمَيْن = for two days | “مُنْذُ” is since and for, as long as it's still going on.
++ ثَلاثَ مَرّاتٍ في اليَوْم = three times a day | Once is “مَرَّة”, twice “مَرَّتَيْن”.
++ سَلامَتَك! = Get well soon! | Everybody will say it. Answer “سَلَّمَكَ الله” or simply “شُكْراً”.
+! Two days, one word | The ending “-ayn” makes two of anything: “يَوْمَيْن” two days, “مَرَّتَيْن” twice, “أُسْبوعَيْن” two weeks. It's quicker than counting.
+g {رَأْسي|رَأْسُك|أَنا} يُؤْلِمُني. = My head hurts. | It hurts you, so it's your own: “ـي”.
+g أَنا مَريضٌ {مُنْذُ|قَبْلَ|في} يَوْمَيْن. = I've been ill for two days. | “مُنْذُ” for something still going on.
+g خُذِ الدَّواءَ {بَعْدَ|تَحْتَ|بِدونِ} الأَكْل. = Take the medicine after eating. | “بَعْدَ” is after.
+s Say your throat (حَلْق) hurts. = حَلْقي يُؤْلِمُني / يُؤْلِمُني حَلْقي
+s Say you've been ill for three days. = أَنا مَريضٌ مُنْذُ ثَلاثَةِ أَيّام / أَنا مَريضَةٌ مُنْذُ ثَلاثَةِ أَيّام / مُنْذُ ثَلاثَةِ أَيّام
+X(الصَّيْدَلِيّ): أَهْلاً. ما بِك؟ = Hello. What's wrong?
+> (Your stomach hurts) بَطْني يُؤْلِمُني. = My stomach hurts. ~ Clear. He doesn't ask about the kunafa, but he knows. / أَنا بَطْن. ~ That says you are a stomach. / بَطْنُكَ يُؤْلِمُني. ~ “Your stomach hurts me.” Unusual.
+X(الصَّيْدَلِيّ): مُنْذُ مَتى؟ = Since when?
+> (Since yesterday) مُنْذُ أَمْس. = Since yesterday. ~ Two words, all he needs. / مُنْذُ غَد. ~ Since tomorrow. A medical wonder. / أَمْسِ مُنْذُ. ~ The other way round: “مُنْذُ أَمْس”.
+X(الصَّيْدَلِيّ): خُذْ هٰذا مَرَّتَيْنِ في اليَوْم. = Take this twice a day.
+> (Before or after food?) قَبْلَ الأَكْلِ أَمْ بَعْدَهُ؟ = Before or after eating? ~ The question every pharmacist hopes for. / قَبْلَ الأَكْلِ ثُمَّ بَعْدَهُ؟ ~ “Before and then after?” That would be four times. / فَوْقَ الأَكْل؟ ~ On top of the food? Like cheese?
+X(الصَّيْدَلِيّ): بَعْدَ الأَكْل. سَلامَتَك! = After eating. Get well soon!
+> (Thank him) شُكْراً جَزيلاً. = Many thanks. ~ And wear a scarf. / سَلامَتَكَ أَنْتَ! ~ That wishes him to get well. He feels fine. / الحِسابَ وَبَطْني. ~ The bill and my stomach. They do go together.
+X(الصَّيْدَلِيّ): مَعَ السَّلامَة. = Goodbye.
+t You are a calm, kind pharmacist in Amman. The learner looks pale. Ask what's wrong and since when, and explain how to take the medicine. | Say what hurts / Say since when / Ask how often or when to take it / Thank the pharmacist
+
+# a2-04 | كَيْفَ شَكْلُهُ؟ | Describe a person | foto
+can Describe what someone looks like and is like
+scene Abu Samir, the plumber, has been coming “in an hour” for three days. Salma sends you to the café to find him. You've never seen him.
+T: كَيْفَ شَكْلُ أَبي سَمير؟ = What does Abu Samir look like?
+C: هُوَ طَويل، وَشَعْرُهُ أَبْيَض. = He's tall, and his hair's white.
+^T: هَلْ عِنْدَهُ لِحْيَة؟ = Has he got a beard?
+C: لا، عِنْدَهُ شارِبٌ كَبير. = No, he's got a big moustache.
+T: وَماذا يَلْبَسُ عادَةً؟ = And what does he usually wear?
+C: يَلْبَسُ قُبَّعَةً زَرْقاءَ دائِماً. = He always wears a blue cap.
+T: وَكَيْفَ هُوَ؟ لَطيف؟ = And what's he like? Nice?
+C: لَطيفٌ جِدّاً، لٰكِنَّهُ يَتَكَلَّمُ كَثيراً. = Very nice, but he talks a lot.
+^T: أَكْثَرَ مِنْ يوسُف؟ = More than Yusuf?
+C: أَكْثَرَ مِنَ الرّاديو! = More than the radio!
+T: حَسَناً، سَأَجِدُهُ بِأُذُني. = OK, I'll find him by ear.
+? What does Abu Samir have? = A big moustache / A long beard / Black hair
+? What does he do a lot? = Talk / Sing / Sleep
++ كَيْفَ شَكْلُهُ؟ = What does he look like? | “How is his shape?” For a woman: “كَيْفَ شَكْلُها؟”
++ هُوَ طَويل. = He's tall. | Short is “قَصير”. She's tall: “هِيَ طَويلَة”.
++ يَلْبَسُ قُبَّعَة. = He's wearing a cap. | Same verb for wearing and putting on.
++ لٰكِنَّهُ يَتَكَلَّمُ كَثيراً. = But he talks a lot. | “لٰكِنَّهُ” is “but he” in one word.
++ أَكْثَرَ مِنْ = more than | “أَكْبَر مِنْ” bigger than, “أَصْغَر مِنْ” smaller than.
+! Colours have two faces | Colours change more than other words: “أَزْرَق” becomes “زَرْقاء” for feminine things, “أَحْمَر” “حَمْراء”, “أَبْيَض” “بَيْضاء”. A blue door, “بابٌ أَزْرَق”, but a blue cap, “قُبَّعَةٌ زَرْقاء”.
+g شَعْرُها {طَويل|طَويلَة|طَويلات}. = Her hair is long. | “شَعْر” is masculine, even on a woman.
+g عِنْدَها سَيّارَةٌ {حَمْراء|أَحْمَر|حُمْر}. = She has a red car. | “سَيّارَة” is feminine: “حَمْراء”.
+g هُوَ أَطْوَلُ {مِنْ|عَنْ|في} أَخيهِ. = He's taller than his brother. | “Than” is “مِنْ”.
+s Ask what she (someone's sister) looks like. = كَيْفَ شَكْلُها / كَيْفَ شَكْلُ أُخْتِك / ما شَكْلُها
+s Say he's tall and wears glasses (نَظّارَة). = هُوَ طَويلٌ وَيَلْبَسُ نَظّارَة / طَويلٌ وَيَلْبَسُ نَظّارَة / هُوَ طَويل، وَعِنْدَهُ نَظّارَة / هُوَ طَويلٌ وَيَضَعُ نَظّارَة
+Y(نادِلَة): تَبْحَثُ عَنْ أَحَد؟ = Are you looking for someone?
+> (For Abu Samir) نَعَم، أَبْحَثُ عَنْ أَبي سَمير. = Yes, I'm looking for Abu Samir. ~ “أَبْحَثُ عَنْ”: the two always travel together. / نَعَم، أُحِبُّ أَبا سَمير. ~ That says you love him. You haven't met him. / نَعَم، أَنا أَبو سَمير. ~ That says you are him. Then fix the tap.
+Y(نادِلَة): كَيْفَ شَكْلُهُ؟ = What does he look like?
+> (Tall, white hair) هُوَ طَويل، وَشَعْرُهُ أَبْيَض. = He's tall, and his hair's white. ~ Enough to rule out half the café. / هِيَ طَويلَة، وَشَعْرُها أَبْيَض. ~ That describes a woman. / هُوَ أَبْيَض، وَشَعْرُهُ طَويل. ~ He's white and his hair's long. A ghost?
+Y(نادِلَة): عِنْدَهُ لِحْيَة؟ = Has he got a beard?
+> (No, a moustache) لا، عِنْدَهُ شارِبٌ كَبير. = No, he's got a big moustache. ~ She's laughing. Now she knows who. / لا، عِنْدي شارِبٌ كَبير. ~ That says you've got one. / لا، هُوَ شارِبٌ كَبير. ~ That says he is one. Nearly true.
+Y(نادِلَة): آه! هُوَ هُناك، يَتَكَلَّمُ مُنْذُ ساعَتَيْن. = Ah! He's over there, he's been talking for two hours.
+> (Thank her and comment) شُكْراً! نَعَم، يَتَكَلَّمُ كَثيراً. = Thank you! Yes, he talks a lot. ~ You've never met and already you're friends. / شُكْراً! نَعَم، يَتَكَلَّمُ قَليلاً. ~ A little? In two hours? / شُكْراً! أَتَكَلَّمُ كَثيراً. ~ That's about you.
+Y(نادِلَة): خُذْ مَعَكَ شايَهُ! = Take his tea with you!
+t You are a waitress in a busy old café in Amman. The learner is looking for somebody. You need a description before you can help. | Say who you're looking for / Describe hair and height / Say what they wear / Say one thing about their character
+
+# a2-05 | لَيْسَ هٰذا طَلَبي | The wrong dish arrives | tacos
+can Politely send something back and sort it out
+scene A restaurant with white tablecloths, Layla's birthday. You ordered vegetable soup. In front of you is a whole fish, and it's looking at you.
+X(النّادِل): تَفَضَّل، السَّمَك. = Here you are, the fish.
+^T: عَفْواً، هٰذا لَيْسَ طَلَبي. = Excuse me, this isn't my order.
+X(النّادِل): أَلَمْ تَطْلُبِ السَّمَك؟ = Didn't you order the fish?
+T: لا، طَلَبْتُ حَساءَ الخُضار. = No, I ordered the vegetable soup.
+X(النّادِل): أَعْتَذِرُ جِدّاً! هٰذا خَطَئي. = I'm so sorry! That's my mistake.
+^T: لا مُشْكِلَة. يَحْدُثُ هٰذا. = No problem. It happens.
+X(النّادِل): دَقيقَةً واحِدَة. = One minute.
+V: وَأَنا طَلَبْتُ الدَّجاج، لٰكِنَّ هٰذا لَذيذ! = And I ordered chicken, but this is delicious!
+T: ماذا أَكَلْت؟ = What did you eat?
+V: لا أَعْرِف، وَلَنْ أَسْأَل! = I don't know, and I'm not going to ask!
+T: كُلَّ عامٍ وَأَنْتِ بِخَيْر يا لَيْلى! = Happy birthday, Layla!
+? What did Alex order? = Vegetable soup / Fish / Chicken
+? What does Layla do about the mistake? = She eats it anyway / She sends it back / She swaps with Alex
++ هٰذا لَيْسَ طَلَبي. = This isn't my order. | “لَيْسَ” makes “is” into “isn't”.
++ طَلَبْتُ… = I ordered… | Also “I asked for”.
++ لا مُشْكِلَة. = No problem. | Takes the heat out of any mistake.
++ أَعْتَذِر. = I apologise. | More formal than “آسِف”. The same for men and women.
++ كُلَّ عامٍ وَأَنْتِ بِخَيْر! = Happy birthday! | “Every year may you be well”. For birthdays, new year and all holidays. To a man: “وَأَنْتَ بِخَيْر”.
+! Won't | “سَـ” in front of a verb is will: “سَأَسْأَلُ”, I'll ask. For won't, it's “لَنْ”: “لَنْ أَسْأَلَ”, I won't ask. Past “لَمْ”, present “لا”, future “لَنْ”: three ways to say no.
+g هٰذا {لَيْسَ|لا|لَمْ} طَلَبي. = This isn't my order. | No verb in the sentence, so “لَيْسَ”.
+g أَمْسِ {لَمْ|لَنْ|لا} أَطْلُبِ السَّمَك. = I didn't order fish yesterday. | For the past, “لَمْ”.
+g غَداً {لَنْ|لَمْ|لَيْسَ} أَعْمَل. = I won't work tomorrow. | For the future, “لَنْ”.
+s Say this isn't your coffee. = هٰذِهِ لَيْسَتْ قَهْوَتي / عَفْواً، هٰذِهِ لَيْسَتْ قَهْوَتي / لَيْسَتْ هٰذِهِ قَهْوَتي
+s Say that you ordered tea without sugar. = طَلَبْتُ شاياً بِدونِ سُكَّر / أَنا طَلَبْتُ شاياً بِدونِ سُكَّر / طَلَبْتُ الشّايَ بِدونِ سُكَّر
+X(النّادِل): تَفَضَّل، القَهْوَةُ مَعَ الحَليب. = Here you are, the coffee with milk.
+> (That isn't your order) عَفْواً، هٰذا لَيْسَ طَلَبي. = Excuse me, this isn't my order. ~ “عَفْواً” first, and nobody feels attacked. / هٰذا خَطَأ! ~ “This is wrong!” Correct, and very loud. / لا أُحِبُّ طَلَبي. ~ That says you don't like your order.
+X(النّادِل): آه! ماذا طَلَبْت؟ = Oh! What did you order?
+> (Tea with mint) طَلَبْتُ شاياً بِالنَّعْناع. = I ordered mint tea. ~ “بِالنَّعْناع”: with mint. / أَطْلُبُ شاياً بِالنَّعْناع. ~ That orders it now. He'll bring it, but the story's lost. / طَلَبْتَ شاياً بِالنَّعْناع. ~ That says he ordered it.
+X(النّادِل): أَعْتَذِرُ مِنْك. هٰذا خَطَئي. = I do apologise. It's my mistake.
+> (No problem) لا مُشْكِلَة. يَحْدُثُ هٰذا. = No problem. It happens. ~ He brings the tea and three biscuits. / نَعَم، خَطَؤُك. ~ “Yes, your mistake.” True, and cold. / لا يوجَدُ شاي. ~ “There's no tea.” That's his line.
+X(النّادِل): هَلْ تُريدُ شَيْئاً آخَر؟ = Would you like anything else?
+> (The bill later) لا، شُكْراً. الحِسابَ بَعْدَ قَليل. = No, thank you. The bill in a little while. ~ “بَعْدَ قَليل”: in a little while. / لا، شُكْراً. الحِسابُ قَليل. ~ That says the bill is small. / نَعَم، لا. ~ Yes, no. He'll wait.
+X(النّادِل): عَلى راحَتِك. = Take your time.
+t You are a nervous young waiter on your third day. You've just brought the learner the wrong thing. | Say it isn't your order / Say what you ordered / Accept the apology / Order or refuse something else
+
+# a2-06 | تَذْكِرَتانِ إِلى البَتْراء | Buy tickets and catch a bus | maleta
+can Buy tickets, ask about times and understand a change
+scene Half past five in the morning at the bus station. Mr Hamdan has decided, at eighty, to see Petra again. He's wearing a tie.
+T: صَباحَ الخَيْر. تَذْكِرَتَيْنِ إِلى البَتْراء، مِنْ فَضْلِك. = Good morning. Two tickets to Petra, please.
+X(المُوَظَّف): ذَهاباً فَقَطْ أَمْ ذَهاباً وَإِياباً؟ = One way or return?
+^T: ذَهاباً وَإِياباً. مَتى تَنْطَلِقُ الحافِلَة؟ = Return. When does the bus leave?
+X(المُوَظَّف): في السّادِسَةِ وَالنِّصْف. = At half past six.
+T: وَمَتى نَصِلُ إِلى هُناك؟ = And when do we get there?
+X(المُوَظَّف): بَعْدَ ثَلاثِ ساعاتٍ تَقْريباً. = In about three hours.
+R: هَلْ يُمْكِنُني أَنْ أَجْلِسَ بِجانِبِ النّافِذَة؟ = Can I sit by the window?
+X(المُوَظَّف): طَبْعاً يا سَيِّدي. = Of course, sir.
+^T: مِنْ أَيِّ رَصيف؟ = From which platform?
+X(المُوَظَّف): مِنَ الرَّصيفِ الرّابِع. بِسُرْعَة! = From platform four. Quickly!
+R: لا أَرْكُضُ أَبَداً يا بُنَيّ. الحافِلَةُ سَتَنْتَظِر. = I never run, my son. The bus will wait.
+? What kind of tickets do they buy? = Return tickets / One-way tickets / Tickets for tomorrow
+? Where does Mr Hamdan want to sit? = By the window / At the front / Beside the driver
++ ذَهاباً وَإِياباً = return, there and back | One way is “ذَهاباً فَقَط”.
++ مَتى تَنْطَلِقُ الحافِلَة؟ = When does the bus leave? | Trains, planes and buses all “set off”.
++ مَتى نَصِل؟ = When do we arrive? | “وَصَلْنا!” is “we've arrived!”
++ هَلْ يُمْكِنُني أَنْ…؟ = Can I…? | The polite key to almost anything.
++ تَقْريباً = about, roughly | Put it after the number. An honest word.
+! Can I sit? | After “أَنْ” the verb usually ends in “-a”: “أُريدُ أَنْ أَجْلِسَ”, I want to sit. You'll hear “أَنْ” after can, want, must and hope.
+g هَلْ {يُمْكِنُني|عِنْدي|مَتى} أَنْ أَجْلِسَ هُنا؟ = Can I sit here? | “يُمْكِنُني أَنْ”: it's possible for me to.
+g أُريدُ {تَذْكِرَتَيْن|تَذْكِرَة|تَذاكِر اثْنَيْن}. = I'd like two tickets. | Two of something: the ending “-ayn”.
+g {مَتى|أَيْنَ|كَمْ} تَنْطَلِقُ الحافِلَة؟ = When does the bus leave? | “مَتى” is when.
+s Buy one return ticket to Aqaba (العَقَبَة). = تَذْكِرَةً إِلى العَقَبَة، ذَهاباً وَإِياباً / تَذْكِرَةً واحِدَةً إِلى العَقَبَة، ذَهاباً وَإِياباً، مِنْ فَضْلِك / أُريدُ تَذْكِرَةً إِلى العَقَبَةِ ذَهاباً وَإِياباً
+s Ask if you can sit here. = هَلْ يُمْكِنُني أَنْ أَجْلِسَ هُنا / هَلْ يُمْكِنُني الجُلوسُ هُنا / عَفْواً، هَلْ يُمْكِنُني أَنْ أَجْلِسَ هُنا
+X(المُوَظَّف): إِلى أَيْنَ تُريدُ أَنْ تَذْهَب؟ = Where do you want to go?
+> (Two tickets to Jerash) تَذْكِرَتَيْنِ إِلى جَرَش، مِنْ فَضْلِك. = Two tickets to Jerash, please. ~ Said like someone who travels. / تَذْكِرَتَيْنِ مِنْ جَرَش. ~ That's from Jerash. / أَنا وَجَرَش. ~ Me and Jerash. A love story.
+X(المُوَظَّف): ذَهاباً وَإِياباً؟ = Return?
+> (Yes. When does the bus leave?) نَعَم. مَتى تَنْطَلِقُ الحافِلَة؟ = Yes. When does the bus leave? ~ Two jobs in one breath. / نَعَم. أَيْنَ تَنْطَلِقُ الحافِلَة؟ ~ That asks where. Also useful, but later. / نَعَم. مَتى أَنْطَلِق؟ ~ When do I leave? Entirely up to you.
+X(المُوَظَّف): بَعْدَ عَشْرِ دَقائِق. = In ten minutes.
+> (Which platform?) مِنْ أَيِّ رَصيف؟ = From which platform? ~ Good. You need to hurry. / مِنْ أَيِّ حافِلَة؟ ~ From which bus? / كَمْ رَصيف؟ ~ How many platforms? Seven, but the time's running out.
+X(المُوَظَّف): مِنَ الرَّصيفِ الثّاني. = From platform two.
+> (Ask if you can sit at the front) هَلْ يُمْكِنُني أَنْ أَجْلِسَ في الأَمام؟ = Can I sit at the front? ~ Polite, and just in time. / هَلْ يُمْكِنُني في الأَمام؟ ~ The verb's missing: “أَنْ أَجْلِسَ”. / أَجْلِسُ في السّائِق؟ ~ Shall I sit in the driver? No.
+X(المُوَظَّف): طَبْعاً. رِحْلَةً سَعيدَة! = Of course. Have a good trip!
+t You are the ticket clerk at the bus station in Amman. You're fast and helpful. Buses go to Petra, Jerash and Aqaba. | Say where you want to go / Say one way or return / Ask when it leaves / Ask for a seat or a platform
+
+# a2-07 | دَرْسُ الطَّبْخ | Cook with Yusuf | olla
+can Follow a recipe and ask about amounts
+scene Yusuf's kitchen after closing. An aubergine burns on the open flame, on purpose. Tonight you're making mutabbal.
+M: أَوَّلاً، نَشْوي الباذِنْجان. = First we grill the aubergine.
+T: كَمْ دَقيقَة؟ = For how many minutes?
+M: حَتّى يُصْبِحَ أَسْوَد. = Until it turns black.
+^T: وَالآن؟ ماذا أُضيف؟ = And now? What do I add?
+M: أَضِفْ مِلْعَقَتَيْنِ مِنَ الطَّحينَة. = Add two spoons of tahini.
+T: وَكَمْ مِنَ الثّوم؟ = And how much garlic?
+M: القَليل… لا، أَكْثَر! أَكْثَر! = A little… no, more! More!
+T: هَلْ أُضيفُ المِلْحَ الآن؟ = Do I add the salt now?
+M: نَعَم، ثُمَّ اعْصُرْ لَيْمونَة. = Yes, then squeeze a lemon.
+^T: ذُقْهُ! كَيْفَ هُوَ؟ = Taste it! How is it?
+M: مم… يَحْتاجُ إِلى شَيْءٍ ما. = Mm… it needs something.
+T: إِلى ماذا؟ = What?
+M: إِلى الخُبْز! = Bread!
+? How long do they grill the aubergine? = Until it's black / Ten minutes / An hour
+? What does the dish need, according to Yusuf? = Bread / Salt / More garlic
++ ماذا أُضيف؟ = What do I add? | “أَضِفْ” is the order: add!
++ مِلْعَقَتَيْنِ مِنَ الطَّحينَة = two spoons of tahini | One spoon: “مِلْعَقَة”.
++ القَليلُ مِنَ الثّوم = a little garlic | A lot is “الكَثيرُ مِنْ”.
++ ذُقْهُ! = Taste it! | To a woman: “ذوقيهِ!”
++ يَحْتاجُ إِلى… = It needs… | “أَحْتاجُ إِلى” is I need. The “إِلى” always comes along.
+! Until | “حَتّى” is until: “حَتّى يُصْبِحَ أَسْوَد”, until it becomes black. The verb after it ends in “-a”. You'll also meet it meaning “even”: “حَتّى أَنا!”, even me!
+g أَضِفِ {القَليلَ مِنَ|القَليلَ في|قَليلَ} المِلْح. = Add a little salt. | “القَليلُ مِنْ”: a little of.
+g أَحْتاجُ {إِلى|مِنْ|عَلى} مِلْعَقَة. = I need a spoon. | “أَحْتاجُ” always goes with “إِلى”.
+g اِنْتَظِرْ {حَتّى|بَعْدَ|مُنْذُ} يُصْبِحَ أَسْوَد. = Wait until it turns black. | “حَتّى” is until.
+s Ask how much salt. = كَمْ مِنَ المِلْح / وَكَمْ مِنَ المِلْح / كَمِ المِلْح
+s Say it needs lemon. = يَحْتاجُ إِلى اللَّيْمون / يَحْتاجُ إِلى لَيْمون / يَحْتاجُ إِلى لَيْمونَة / هُوَ يَحْتاجُ إِلى اللَّيْمون
+M: اليَوْمَ نَطْبُخُ الحُمُّص. هَلْ أَنْتَ جاهِز؟ = Today we're making hummus. Are you ready?
+> (Ready! Ask what comes first) جاهِز! ماذا نَفْعَلُ أَوَّلاً؟ = Ready! What do we do first? ~ He throws you an apron. / جاهِز! ماذا أَكَلْنا؟ ~ What did we eat? Patience. / أَنا حُمُّص! ~ You are hummus. Not yet.
+M: نَضَعُ الحُمُّصَ في الخَلّاط. = We put the chickpeas in the blender.
+> (How much tahini?) وَكَمْ مِنَ الطَّحينَة؟ = And how much tahini? ~ The question on which families have split. / وَمَتى الطَّحينَة؟ ~ And when's the tahini? Also fair, but he asked for amounts. / وَأَيْنَ الطَّحينَةُ مِنْك؟ ~ Hard to follow.
+M: ثَلاثَ مَلاعِق. ثُمَّ الثّوم. = Three spoons. Then the garlic.
+> (Ask if you add lemon now) هَلْ أُضيفُ اللَّيْمونَ الآن؟ = Do I add the lemon now? ~ “أُضيفُ”: I add. You're cooking in Arabic. / هَلْ أَضِفِ اللَّيْمون؟ ~ “أَضِفْ” is an order. For yourself: “أُضيفُ”. / هَلْ يوجَدُ اللَّيْمونُ أَمْس؟ ~ Was there… is there… yesterday?
+M: نَعَم. وَالآنَ ذُقْ! = Yes. And now taste!
+> (It needs salt) لَذيذ! لٰكِنَّهُ يَحْتاجُ إِلى المِلْح. = Delicious! But it needs salt. ~ Praise first, then the truth. A chef's chef. / لَذيذ! لٰكِنَّهُ أَحْتاجُ المِلْح. ~ That mixes it and me. “يَحْتاجُ إِلى”. / يَحْتاجُ مِنَ المِلْح. ~ Close. The little word is “إِلى”.
+M: أَنْتَ عَلى حَقّ! = You're right!
+t You are Yusuf teaching the learner to make a simple dish. You're strict about garlic and generous with praise. | Ask what comes first / Ask about an amount / Ask what to add next / Taste it and say what it needs
+
+# a2-08 | هَلْ تَأْتي مَعَنا؟ | Accept, refuse and suggest | globo
+can Turn down an invitation kindly and suggest another time
+scene Three invitations in one day. Maryam wants to go to the sea, Huda wants to go to a poetry evening, and you want your bed.
+I: نَحْنُ ذاهِبونَ إِلى البَحْرِ المَيِّتِ غَداً. هَلْ تَأْتي مَعَنا؟ = We're going to the Dead Sea tomorrow. Are you coming with us?
+T: غَداً؟ يا لَيْتَني أَسْتَطيع! = Tomorrow? If only I could!
+^T: لٰكِنْ عَلَيَّ أَنْ أَعْمَل. = But I have to work.
+I: في يَوْمِ الجُمُعَة؟ = On a Friday?
+T: نَعَم. وَعَدْتُ سَلْمى. = Yes. I promised Salma.
+I: يا لَلْأَسَف! = What a pity!
+^T: ما رَأْيُكِ في الأُسْبوعِ القادِم؟ = How about next week?
+I: يَوْمَ السَّبْت؟ = On Saturday?
+T: السَّبْتُ مُناسِب. ماذا أُحْضِرُ مَعي؟ = Saturday suits me. What shall I bring?
+I: أَحْضِرِ البِطّيخ! وَلا تَنْسَ المِنْشَفَة. = Bring a watermelon! And don't forget a towel.
+? Why can't Alex come tomorrow? = Alex has to work / Alex is ill / Alex can't swim
+? What should Alex bring on Saturday? = A watermelon / The oud / Sandwiches
++ يا لَيْتَني أَسْتَطيع! = If only I could! | A no that sounds like a yes with its hands tied.
++ عَلَيَّ أَنْ أَعْمَل. = I have to work. | “It's on me to work”. You: “عَلَيْكَ أَنْ”.
++ يا لَلْأَسَف! = What a pity! | For invitations missed and glasses dropped.
++ ما رَأْيُكِ في…؟ = How about…? | “What's your opinion of…?” To a man: “ما رَأْيُكَ”.
++ السَّبْتُ مُناسِب. = Saturday suits me. | “مُناسِب”: suitable. It closes the deal.
+! On me | Duty in Arabic sits on your shoulders: “عَلَيَّ أَنْ أَذْهَبَ”, I have to go, literally “it's on me that I go”. Possession is with you, “عِنْدي”, and duty is on you, “عَلَيَّ”.
+g {عَلَيَّ|عِنْدي|مَعي} أَنْ أَذْهَبَ الآن. = I have to go now. | Duty is “on me”.
+g ما {رَأْيُكَ|اِسْمُكَ|بَيْتُكَ} في قَهْوَةٍ غَداً؟ = How about a coffee tomorrow? | “رَأْيُك”: your opinion.
+g نَلْتَقي في الأُسْبوعِ {القادِم|الماضي|أَمْس}. = We'll meet next week. | “القادِم” is coming, “الماضي” is past.
+s Say you'd love to but you have to study. = يا لَيْتَني أَسْتَطيع، لٰكِنْ عَلَيَّ أَنْ أَدْرُس / عَلَيَّ أَنْ أَدْرُس، يا لَلْأَسَف / لٰكِنْ عَلَيَّ أَنْ أَدْرُس / يا لَيْتَني أَسْتَطيعُ لٰكِنْ عَلَيَّ أَنْ أَدْرُس
+s Suggest a coffee on Sunday to a woman friend. = ما رَأْيُكِ في قَهْوَةٍ يَوْمَ الأَحَد / ما رَأْيُكِ في قَهْوَةٍ يَوْمَ الأَحَدِ القادِم / هَلْ نَشْرَبُ قَهْوَةً يَوْمَ الأَحَد
+Y(هُدى): هَلْ تَأْتي إِلى أُمْسِيَةِ الشِّعْرِ اللَّيْلَة؟ = Are you coming to the poetry evening tonight?
+> (If only! You have to sleep) يا لَيْتَني أَسْتَطيع! لٰكِنْ عَلَيَّ أَنْ أَنام. = If only I could! But I have to sleep. ~ Honest and warm. / لا. الشِّعْرُ مُمِلّ. ~ No, poetry's boring. She runs a bookshop. / عَلَيْكَ أَنْ تَنام. ~ That sends her to bed.
+Y(هُدى): يا لَلْأَسَف! = What a pity!
+> (Suggest next week) ما رَأْيُكِ في الأُسْبوعِ القادِم؟ = How about next week? ~ A no with a door in it. / ما رَأْيُكِ في الأُسْبوعِ الماضي؟ ~ How about last week? / ما اسْمُكِ في الأُسْبوعِ القادِم؟ ~ What's your name next week?
+Y(هُدى): جَيِّد! يَوْمَ الثُّلاثاء؟ = Good! On Tuesday?
+> (Tuesday suits you. What time?) الثُّلاثاءُ مُناسِب. في أَيِّ ساعَة؟ = Tuesday suits me. At what time? ~ Agreed and practical. / الثُّلاثاءُ لَذيذ. ~ Tuesday's delicious. / الثُّلاثاءُ أَنا. ~ I am Tuesday.
+Y(هُدى): في السّابِعَة. = At seven.
+> (Ask what to bring) مُمْتاز. ماذا أُحْضِرُ مَعي؟ = Excellent. What shall I bring? ~ The guest everybody invites again. / مُمْتاز. مَنْ أُحْضِر؟ ~ Whom shall I bring? Also possible, but she's thinking of cake. / مُمْتاز. ماذا تَأْكُلين؟ ~ What are you eating?
+Y(هُدى): أَحْضِرْ أُذُنَيْك! = Bring your ears!
+t You are Huda, a bookseller. You love organising things and you're inviting the learner somewhere tonight. Accept a no with grace and look for another day. | Turn it down kindly with a reason / Suggest another time / Agree on day and hour / Ask what to bring
+
+# a2-09 | أَبْحَثُ عَنْ مِعْطَف | Buy a coat | camisa
+can Ask for a size, try something on and say what you think
+scene You still wear Mr Hamdan's old coat, which comes down to your ankles. Maryam has had enough. She drags you into a shop.
+Y(البائِعَة): أَهْلاً. هَلْ أُساعِدُكُما؟ = Hello. Can I help you two?
+^T: نَعَم، أَبْحَثُ عَنْ مِعْطَفٍ دافِئ. = Yes, I'm looking for a warm coat.
+Y(البائِعَة): ما مَقاسُك؟ = What's your size?
+T: مُتَوَسِّط، عَلى ما أَظُنّ. = Medium, I think.
+I: هٰذا جَميل! جَرِّبْهُ! = This one's beautiful! Try it on!
+T: هُوَ ضَيِّقٌ قَليلاً. هَلْ يوجَدُ مَقاسٌ أَكْبَر؟ = It's a bit tight. Is there a bigger size?
+Y(البائِعَة): نَعَم، بِالأَزْرَقِ أَوْ بِالأَسْوَد. = Yes, in blue or in black.
+^T: أُفَضِّلُ الأَزْرَق. ما رَأْيُكِ يا مَرْيَم؟ = I prefer the blue one. What do you think, Maryam?
+I: يُناسِبُكَ كَثيراً! = It really suits you!
+T: وَكَمْ سِعْرُهُ؟ = And how much is it?
+Y(البائِعَة): أَرْبَعونَ ديناراً. = Forty dinars.
+I: خَمْسَةٌ وَثَلاثونَ وَنَشْتَريهِ الآن! = Thirty-five and we'll buy it now!
+? What's wrong with the first coat? = It's too tight / It's too long / It's too dark
+? Which colour does Alex choose? = Blue / Black / Red
++ أَبْحَثُ عَنْ… = I'm looking for… | “عَنْ” always comes along.
++ هُوَ ضَيِّق. = It's tight. | Loose is “واسِع”.
++ هَلْ يوجَدُ مَقاسٌ أَكْبَر؟ = Is there a bigger size? | Smaller: “أَصْغَر”.
++ أُفَضِّلُ الأَزْرَق. = I prefer the blue one. | A colour with “الـ” means “the … one”.
++ يُناسِبُكَ. = It suits you. | To a woman: “يُناسِبُكِ”.
+! Bigger, better | For comparing, words take one shape: “كَبير” becomes “أَكْبَر”, “صَغير” “أَصْغَر”, “جَميل” “أَجْمَل”. It stays the same for men, women and things. Better is “أَفْضَل”.
+g هَلْ يوجَدُ مَقاسٌ {أَصْغَر|صَغير مِنْ|الصَّغير}؟ = Is there a smaller size? | Comparing: “أَصْغَر”.
+g {أُفَضِّلُ|أَبْحَثُ|أُناسِبُ} الأَسْوَد. = I prefer the black one. | “أَبْحَثُ” would need “عَنْ”.
+g هٰذا المِعْطَفُ {يُناسِبُكَ|يَبْحَثُكَ|يُؤْلِمُكَ}. = This coat suits you. | “يُناسِبُ”: it suits.
+s Say you're looking for shoes (حِذاء). = أَبْحَثُ عَنْ حِذاء / أَنا أَبْحَثُ عَنْ حِذاء / أَبْحَثُ عَنْ حِذاءٍ مِنْ فَضْلِك
+s Say it's a bit big and ask for a smaller size. = هُوَ كَبيرٌ قَليلاً. هَلْ يوجَدُ مَقاسٌ أَصْغَر / كَبيرٌ قَليلاً، هَلْ يوجَدُ مَقاسٌ أَصْغَر / هٰذا كَبيرٌ قَليلاً. هَلْ عِنْدَكُمْ مَقاسٌ أَصْغَر / هَلْ يوجَدُ مَقاسٌ أَصْغَر
+Y(البائِعَة): مَرْحَباً، هَلْ أُساعِدُك؟ = Hello, can I help you?
+> (Looking for a white shirt) أَبْحَثُ عَنْ قَميصٍ أَبْيَض. = I'm looking for a white shirt. ~ The thing first, then the colour. / أَبْحَثُ عَنْ أَبْيَضَ قَميص. ~ The other way round: thing, then colour. / أَنا قَميصٌ أَبْيَض. ~ You are a white shirt.
+Y(البائِعَة): تَفَضَّل. جَرِّبْ هٰذا. = Here you are. Try this one.
+> (Too big. A smaller size?) هُوَ واسِع. هَلْ يوجَدُ مَقاسٌ أَصْغَر؟ = It's loose. Is there a smaller size? ~ Problem and solution in one go. / هُوَ واسِع. هَلْ يوجَدُ مَقاسٌ أَكْبَر؟ ~ Bigger? Two of you could live in it. / هُوَ صَغير. أَنا أَكْبَر. ~ It's small, I'm bigger. The other way round.
+Y(البائِعَة): نَعَم. بِالأَبْيَضِ أَوْ بِالأَزْرَق؟ = Yes. In white or in blue?
+> (You prefer white) أُفَضِّلُ الأَبْيَض. = I prefer the white one. ~ Decided. / أُفَضِّلُ مِنَ الأَبْيَض. ~ One word too many. / الأَبْيَضُ يُفَضِّلُني. ~ The white one prefers me. Lovely idea.
+Y(البائِعَة): يُناسِبُكَ جِدّاً. = It suits you very well.
+> (Thank her and ask the price) شُكْراً. كَمْ سِعْرُهُ؟ = Thank you. How much is it? ~ “سِعْرُهُ”: its price. / شُكْراً. كَمْ عُمْرُهُ؟ ~ How old is it? / شُكْراً. كَمْ أَنا؟ ~ How much am I?
+Y(البائِعَة): عِشْرونَ ديناراً فَقَط. = Only twenty dinars.
+t You are a shop assistant in a small clothes shop in Amman. You think everything suits everyone. | Say what you're looking for / Say something about the size / Choose a colour / Ask the price
+
+# a2-10 | أَضَعْتُ هاتِفي | Lost and found | telefono
+can Explain what you lost, where you were and what it looks like
+scene You had the phone in the taxi. Or in the café. Or on the roof. You go back through your day, backwards.
+T: عَفْواً، هَلْ وَجَدْتُمْ هاتِفاً؟ = Excuse me, did you find a phone?
+X(صاحِبُ المَقْهى): مَتى أَضَعْتَهُ؟ = When did you lose it?
+^T: قَبْلَ ساعَةٍ تَقْريباً. كُنْتُ جالِساً هُناك. = About an hour ago. I was sitting over there.
+X(صاحِبُ المَقْهى): ما لَوْنُهُ؟ = What colour is it?
+T: أَسْوَد، وَعَلَيْهِ مُلْصَقُ قِطَّة. = Black, with a cat sticker on it.
+X(صاحِبُ المَقْهى): قِطَّة؟ لَحْظَة… لا، لَمْ نَجِدْ شَيْئاً. = A cat? One moment… no, we haven't found anything.
+T: يا إِلٰهي! كُلُّ شَيْءٍ في هٰذا الهاتِف. = Oh no! Everything's on that phone.
+X(صاحِبُ المَقْهى): هَلِ اتَّصَلْتَ بِرَقْمِك؟ = Have you called your number?
+^T: فِكْرَةٌ جَيِّدَة! هَلْ يُمْكِنُني أَنْ أَسْتَعْمِلَ هاتِفَك؟ = Good idea! Can I use your phone?
+X(صاحِبُ المَقْهى): تَفَضَّل… اِسْمَعْ! مِعْطَفُكَ يَرِنّ! = Go ahead… listen! Your coat's ringing!
+T: … هٰذا مُحْرِجٌ جِدّاً. = … This is very embarrassing.
+? What's on the phone? = A cat sticker / A crack / A red cover
+? Where was the phone? = In Alex's coat / Under the table / In the taxi
++ أَضَعْتُ هاتِفي. = I've lost my phone. | “وَجَدْتُهُ” is I found it.
++ قَبْلَ ساعَة = an hour ago | “Before an hour”. In an hour is “بَعْدَ ساعَة”.
++ كُنْتُ جالِساً هُناك. = I was sitting there. | A woman says “جالِسَة”.
++ لَمْ نَجِدْ شَيْئاً. = We haven't found anything. | “شَيْئاً” after a no is “anything”.
++ هٰذا مُحْرِج. = This is embarrassing. | You'll need it sooner than you think.
+! I was | “كانَ” in all its forms: “كُنْتُ” I was, “كُنْتَ” you were, “كانَ” he was, “كانَتْ” she was, “كُنّا” we were, “كانوا” they were. What you were gets an “-an” ending: “كُنْتُ جالِساً”.
+g أَضَعْتُ مِفْتاحي {قَبْلَ|بَعْدَ|مُنْذُ} ساعَتَيْن. = I lost my key two hours ago. | “Ago” is “قَبْلَ”.
+g {كُنْتُ|كانَ|أَكونُ} في المَقْهى. = I was in the café. | “كُنْتُ”: I was.
+g لَمْ {أَجِدْ|وَجَدْتُ|أَجِدُ} المِفْتاح. = I didn't find the key. | After “لَمْ” comes the short present form.
+s Say you've lost your bag (حَقيبَة). = أَضَعْتُ حَقيبَتي / لَقَدْ أَضَعْتُ حَقيبَتي / عَفْواً، أَضَعْتُ حَقيبَتي
+s Ask if you can use someone's phone. = هَلْ يُمْكِنُني أَنْ أَسْتَعْمِلَ هاتِفَك / هَلْ يُمْكِنُني اسْتِعْمالُ هاتِفِك / هَلْ يُمْكِنُني أَنْ أَسْتَخْدِمَ هاتِفَك
+X(المُوَظَّف): مَكْتَبُ المَفْقودات. كَيْفَ أُساعِدُك؟ = Lost property. How can I help?
+> (You've lost your bag) أَضَعْتُ حَقيبَتي في الحافِلَة. = I lost my bag on the bus. ~ What and where, straight off. / أَضَعْتُ الحافِلَةَ في حَقيبَتي. ~ You lost the bus in your bag. / وَجَدْتُ حَقيبَتي. ~ That says you found it. Congratulations.
+X(المُوَظَّف): مَتى؟ = When?
+> (Two hours ago) قَبْلَ ساعَتَيْن. = Two hours ago. ~ Exactly. / بَعْدَ ساعَتَيْن. ~ In two hours. A forecast. / ساعَتَيْنِ مُنْذُ مَتى. ~ A knot. “قَبْلَ ساعَتَيْن”.
+X(المُوَظَّف): كَيْفَ شَكْلُها؟ = What does it look like?
+> (Small and brown) هِيَ صَغيرَةٌ وَبُنِّيَّة. = It's small and brown. ~ A bag is a she, and so is the colour. / هُوَ صَغيرٌ وَبُنِّيّ. ~ “حَقيبَة” is feminine: “صَغيرَة”. / أَنا صَغيرٌ وَبُنِّيّ. ~ That describes you. And a little like a biscuit.
+X(المُوَظَّف): وَماذا كانَ فيها؟ = And what was in it?
+> (Books and keys) كانَتْ فيها كُتُبٌ وَمَفاتيح. = There were books and keys in it. ~ He gets up. A good sign. / أَكَلْتُ فيها كُتُباً. ~ You ate books in it. / كانَتْ في كُتُب. ~ It was in books. The “ـها” is missing.
+X(المُوَظَّف): هَلْ هٰذِهِ هِيَ؟ = Is this the one?
+t You run the lost property office at the bus station in Amman. You have a shelf with nineteen umbrellas and one wooden leg. | Say what you lost and where / Say when / Describe it / Say what was in it
+
+# a2-11 | عِنْدَما كُنْتُ صَغيراً | Childhood stories | sombrero
+can Say how things used to be
+scene Rain, a power cut, one candle. Mr Hamdan mixes ink and talks about a city on a river.
+R: عِنْدَما كُنْتُ صَغيراً، كُنّا نَسْكُنُ قُرْبَ النَّهْر. = When I was little we lived near the river.
+^T: وَماذا كُنْتَ تَفْعَلُ هُناك؟ = And what did you use to do there?
+R: كُنْتُ أَسْبَحُ كُلَّ يَوْم. وَأَنْت؟ = I used to swim every day. And you?
+T: أَنا كُنْتُ أَلْعَبُ في الثَّلْج. = I used to play in the snow.
+R: هَلْ كُنْتَ تِلْميذاً جَيِّداً؟ = Were you a good pupil?
+^T: لا! كُنْتُ أَنامُ في الصَّفّ. = No! I used to sleep in class.
+R: أَنا كُنْتُ أَرْسُمُ الحُروفَ عَلى الجُدْران. = I used to draw letters on the walls.
+T: عَلى الجُدْران؟ وَماذا قالَ أَبوك؟ = On the walls? And what did your father say?
+R: غَضِبَ أَوَّلاً، ثُمَّ اشْتَرى لي قَلَماً. = He was angry at first, then he bought me a pen.
+T: هٰذا القَلَم؟ = This pen?
+R: هٰذا القَلَم. = This pen.
+? What did Mr Hamdan do as a child? = He wrote on the walls / He sold pens / He slept in class
+? What did his father do in the end? = He bought him a pen / He painted the walls / He sent him to Amman
++ عِنْدَما كُنْتُ صَغيراً… = When I was little… | A woman says “صَغيرَة”. The door to every good story.
++ كُنْتُ أَسْبَحُ كُلَّ يَوْم. = I used to swim every day. | “كُنْتُ” plus the present form: used to.
++ قُرْبَ النَّهْر = near the river | “بِالقُرْبِ مِنْ” means the same.
++ كُلَّ يَوْم = every day | “كُلَّ سَنَة” is every year.
++ غَضِب. = He got angry. | I got angry: “غَضِبْتُ”.
+! Used to | One event: “سَبَحْتُ”, I swam. A habit: “كُنْتُ أَسْبَحُ”, I used to swim. Both halves say who: “كانَ يَسْبَحُ”, he used to swim, “كانَتْ تَسْبَحُ”, she used to.
+g عِنْدَما كُنْتُ صَغيراً، كُنْتُ {أَلْعَبُ|لَعِبْتُ|أَلْعَبْ} هُنا. = When I was little I used to play here. | “كُنْتُ” plus the present form.
+g {كانَتْ|كانَ|كُنْتُ} جَدَّتي تَطْبُخُ كُلَّ جُمُعَة. = My grandmother used to cook every Friday. | She: “كانَتْ”.
+g كُنْتُ أَسْبَحُ {كُلَّ|بَعْضَ|كَمْ} يَوْم. = I used to swim every day. | “كُلَّ يَوْم”: every day.
+s Say you used to live near the sea. = كُنْتُ أَسْكُنُ قُرْبَ البَحْر / كُنّا نَسْكُنُ قُرْبَ البَحْر / كُنْتُ أَسْكُنُ بِالقُرْبِ مِنَ البَحْر / كُنْتُ أَعيشُ قُرْبَ البَحْر
+s Say that when you were little you didn't like coffee. = عِنْدَما كُنْتُ صَغيراً، لَمْ أَكُنْ أُحِبُّ القَهْوَة / عِنْدَما كُنْتُ صَغيرَة، لَمْ أَكُنْ أُحِبُّ القَهْوَة / عِنْدَما كُنْتُ صَغيراً، كُنْتُ لا أُحِبُّ القَهْوَة
+R: أَيْنَ كُنْتَ تَسْكُنُ عِنْدَما كُنْتَ صَغيراً؟ = Where did you live when you were little?
+> (Near a lake) كُنْتُ أَسْكُنُ قُرْبَ بُحَيْرَة. = I used to live near a lake. ~ He closes his eyes to see it. / سَأَسْكُنُ قُرْبَ بُحَيْرَة. ~ That's “I will live”. Also a nice plan. / كُنْتُ بُحَيْرَة. ~ You were a lake.
+R: وَماذا كُنْتَ تَفْعَلُ في الشِّتاء؟ = And what did you do in winter?
+> (You used to play in the snow every day) كُنْتُ أَلْعَبُ في الثَّلْجِ كُلَّ يَوْم. = I used to play in the snow every day. ~ “كُنْتُ أَلْعَبُ”: a whole childhood in two words. / لَعِبْتُ الثَّلْجَ أَمْس. ~ That's “yesterday”. He's asking about back then. / كانَ يَلْعَبُ في الثَّلْج. ~ That's “he used to”.
+R: وَهَلْ كانَ عِنْدَكَ كَلْب؟ = And did you have a dog?
+> (No, a cat) لا، كانَتْ عِنْدي قِطَّة. = No, I had a cat. ~ “كانَتْ عِنْدي”: with me there was. / لا، كُنْتُ قِطَّة. ~ You were a cat. That explains the sleeping. / لا، عِنْدي قِطَّةٌ أَمْس. ~ You need “كانَتْ” for the past.
+R: وَماذا كانَ اسْمُها؟ = And what was her name?
+> (Her name was Snow) كانَ اسْمُها «ثَلْج». = Her name was Snow. ~ He laughs, and writes the word for you, very large. / اِسْمي ثَلْج. ~ That says your name is Snow. / كانَتْ تَأْكُلُ الثَّلْج. ~ She used to eat snow. Probably true as well.
+R: اِسْمٌ جَميل. اُنْظُرْ، هٰكَذا نَكْتُبُهُ. = A beautiful name. Look, this is how we write it.
+t You are Mr Hamdan, 80. It's raining, the power is out, and you're telling and collecting childhood stories. | Say where you used to live / Say what you used to do / Ask about his childhood / Tell one small story
+
+# a2-12 | أَنا آسِف | Put something right | taza
+can Apologise properly, explain and make up for it
+scene It was Salma's glass. The thin one with the gold rim, from which she drank before every broadcast for forty years. It's now eleven glasses.
+T: سَيِّدَة سَلْمى… كَسَرْتُ كَأْسَك. = Mrs Salma… I broke your glass.
+C: أَيَّ كَأْس؟ = Which glass?
+^T: الكَأْسَ الذَّهَبِيَّة. أَنا آسِفٌ جِدّاً. = The gold one. I'm very sorry.
+C: آه… كَيْفَ حَدَثَ ذٰلِك؟ = Oh… how did it happen?
+T: كُنْتُ أَغْسِلُها فَوَقَعَتْ مِنْ يَدي. = I was washing it and it fell from my hand.
+C: هَلْ جَرَحْتَ يَدَك؟ = Did you cut your hand?
+T: لا، أَنا بِخَيْر. لٰكِنَّ الكَأْس… = No, I'm fine. But the glass…
+C: الكَأْسُ كَأْس. = A glass is a glass.
+^T: أُريدُ أَنْ أَشْتَرِيَ لَكِ واحِدَةً أُخْرى. = I'd like to buy you another one.
+C: لَنْ تَجِدَ مِثْلَها. = You won't find one like it.
+T: إِذَنْ أُصْلِحُها. الأُسْتاذُ حَمْدانُ يَعْرِفُ كَيْف. = Then I'll mend it. Mr Hamdan knows how.
+C: بِالذَّهَب؟ حَسَناً. سَتَكونُ أَجْمَل. = With gold? OK. It'll be more beautiful.
+? How did the glass break? = It fell while Alex was washing it / The cat knocked it over / Salma dropped it
+? What will Alex do? = Mend it / Buy the same one / Hide it
++ كَسَرْتُ كَأْسَك. = I broke your glass. | Say it first and say “I”. The rest is easier.
++ كَيْفَ حَدَثَ ذٰلِك؟ = How did it happen? | A good person's first question.
++ وَقَعَتْ مِنْ يَدي. = It fell from my hand. | Said after you've said “I broke it”.
++ أَنا بِخَيْر. = I'm fine. | The answer to “كَيْفَ حالُك؟” too.
++ واحِدَةً أُخْرى = another one | For masculine things: “واحِداً آخَر”.
+! And so it fell | “فَـ” stuck to the front of a verb is “and so, and then”: “كُنْتُ أَغْسِلُها فَوَقَعَتْ”, I was washing it and it fell. One letter, and the two events are cause and effect.
+g أَنا {آسِف|أَسَف|آسِفون} جِدّاً. = I'm very sorry. | One man: “آسِف”. A woman: “آسِفَة”.
+g كُنْتُ أَمْشي {فَوَقَعْتُ|لٰكِنْ وَقَعْتُ|حَتّى أَقَعُ}. = I was walking and I fell. | “فَـ”: and so.
+g سَأَشْتَري لَكِ كَأْساً {أُخْرى|آخَر|ثانٍ}. = I'll buy you another glass. | “كَأْس” is feminine: “أُخْرى”.
+s Admit that you broke the lamp and apologise. = كَسَرْتُ المِصْباح. أَنا آسِف / كَسَرْتُ المِصْباح، أَنا آسِفَة / أَنا آسِف، كَسَرْتُ المِصْباح / أَنا آسِفَة، كَسَرْتُ المِصْباح / أَنا آسِفٌ جِدّاً، كَسَرْتُ المِصْباح
+s Offer a man to buy him another one (a book). = أُريدُ أَنْ أَشْتَرِيَ لَكَ واحِداً آخَر / سَأَشْتَري لَكَ واحِداً آخَر / أُريدُ أَنْ أَشْتَرِيَ لَكَ كِتاباً آخَر / سَأَشْتَري لَكَ كِتاباً آخَر
+R: ما بِكَ يا أَلِيكْس؟ وَجْهُكَ أَصْفَر. = What's wrong, Alex? Your face is yellow.
+> (You broke his pen) كَسَرْتُ قَلَمَك. أَنا آسِفٌ جِدّاً. = I broke your pen. I'm very sorry. ~ Straight out. That took courage. / قَلَمُكَ كَسَرَ نَفْسَهُ. ~ “Your pen broke itself.” He raises one eyebrow. / كَسَرْتَ قَلَمي. ~ That says he broke yours.
+R: كَيْفَ حَدَثَ ذٰلِك؟ = How did it happen?
+> (You were writing and it fell) كُنْتُ أَكْتُبُ بِهِ فَوَقَعَ مِنْ يَدي. = I was writing with it and it fell from my hand. ~ “فَـ” does the work of a whole explanation. / كُنْتُ أَكَلْتُهُ. ~ You ate it. / يَكْتُبُ بِهِ غَداً. ~ He'll write with it tomorrow. Not any more.
+R: كانَ قَلَماً قَديماً. = It was an old pen.
+> (Offer to mend it) هَلْ يُمْكِنُني أَنْ أُصْلِحَهُ؟ = Can I mend it? ~ You offer work and not just money. He likes that. / هَلْ يُمْكِنُكَ أَنْ تُصْلِحَهُ؟ ~ That asks him to do it. / إِذَنْ لا مُشْكِلَة. ~ “No problem then.” That's for him to say.
+R: القَلَمُ يُقْطَعُ وَيَكْتُبُ مِنْ جَديد. سَأُعَلِّمُك. = A pen is cut and writes again. I'll teach you.
+> (Thank him) شُكْراً. أُحِبُّ أَنْ أَتَعَلَّم. = Thank you. I'd love to learn. ~ A broken pen, a first lesson. Good trade. / شُكْراً. لا أُحِبُّ أَنْ أَتَعَلَّم. ~ That says you don't want to. / عَفْواً. أَنا جَديد. ~ You're welcome, I'm new?
+R: غَداً في الخامِسَة. لا تَتَأَخَّرْ. = Tomorrow at five. Don't be late.
+t You are Salma. The learner has something to confess about one of your things. You're sad for a moment and then kind. | Say what you broke / Explain how it happened / Say you're sorry / Offer to make up for it
+
+# a2-cp | رِسالَةٌ عَلى الهَواء | You read your first letter on the radio | sobre
+can tell what happened yesterday / explain a problem and solve it / speak clearly in front of others
+scene Five minutes to nine. Salma has lost her voice, completely, for the first time in forty years. Tonight is “Letters That Never Arrived”. She holds out an envelope and points at you.
+V: سَلْمى لا تَسْتَطيعُ أَنْ تَتَكَلَّم! = Salma can't speak!
+T: ماذا حَدَثَ لَها؟ = What happened to her?
+V: كانَتْ في المَطَرِ أَمْس، وَالآنَ حَلْقُها يُؤْلِمُها. = She was in the rain yesterday, and now her throat hurts.
+T: وَمَنْ سَيَقْرَأُ الرِّسالَة؟ = And who's going to read the letter?
+I: أَنْت! = You!
+T: أَنا؟ لا، لا أَسْتَطيع! = Me? No, I can't!
+R: تَسْتَطيع. اِقْرَأْ بِبُطْء، وَتَنَفَّس. = You can. Read slowly, and breathe.
+T: … مَساءَ الخَيْر. هُنا إِذاعَةُ الياسَمين. = … Good evening. This is Radio Jasmine.
+T: مَعي رِسالَةٌ مِنِ امْرَأَةٍ اسْمُها نَدى. = I have a letter from a woman called Nada.
+T: «عِنْدَما كُنّا صِغاراً، كُنْتُ أَجْلِسُ خَلْفَك…» = “When we were little, I used to sit behind you…”
+? Why can't Salma read? = She has lost her voice / She has lost the letter / She's at the hospital
+? What advice does Mr Hamdan give? = Read slowly and breathe / Speak loudly / Don't look at anyone
+? What is the letter about? = Two people who sat in the same class / A lost suitcase / A trip to Petra
+I: دَقيقَتانِ فَقَط! هَلْ أَنْتَ جاهِز؟ = Only two minutes! Are you ready?
+> (No, but you'll try) لا، لٰكِنَّني سَأُحاوِل. = No, but I'll try. ~ “سَأُحاوِلُ”: I'll try. The bravest verb in the course. / لا، لٰكِنَّني حاوَلْت. ~ That says you've tried already. / نَعَم، أَنا دَقيقَتان. ~ You are two minutes.
+V: ماذا تَحْتاج؟ = What do you need?
+> (A glass of water) أَحْتاجُ إِلى كَأْسِ ماء، مِنْ فَضْلِك. = I need a glass of water, please. ~ She's already running. / أَحْتاجُ مِنَ الماء. ~ “أَحْتاجُ إِلى”. She understands you anyway. / يَحْتاجُ إِلى كَأْسِ ماء. ~ That's “he needs”.
+R: لا تَخَفْ. ماذا سَتَقولُ أَوَّلاً؟ = Don't be afraid. What will you say first?
+> (Good evening, this is Radio Jasmine) سَأَقول: مَساءَ الخَيْر، هُنا إِذاعَةُ الياسَمين. = I'll say: good evening, this is Radio Jasmine. ~ “هُنا” is how every station in the world of Arabic begins. / سَأَقول: صَباحَ الخَيْر. ~ It's nine in the evening. / قُلْت: مَعَ السَّلامَة. ~ That ends the show before it starts.
+I: الضَّوْءُ الأَحْمَر! أَنْتَ عَلى الهَواء! = The red light! You're on air!
+> (Greet the listeners and introduce the letter) مَساءَ الخَيْر. مَعي رِسالَةٌ لَمْ تَصِل. = Good evening. I have a letter that never arrived. ~ Seven words, and somewhere a woman turns up her radio. / مَساءَ الخَيْر. أَضَعْتُ الرِّسالَة. ~ That says you've lost it. Look in your hand. / مَساءَ الخَيْر. أَنا رِسالَة. ~ You are a letter. Poetic. Not tonight.
+C: … أَحْسَنْت. = … Well done.
+t You are Maryam in the control room, whispering. The learner is about to read a letter live on the radio for the first time. Afterwards you want to hear how it felt. | Say how you feel / Say what you need / Say what you'll say first / Tell what happened on air

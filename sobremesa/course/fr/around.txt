@@ -1,0 +1,14 @@
+A1 | le parapluie = umbrella | C’est pour la pluie. Tu l’ouvres et tu n’es pas mouillé. = It’s for the rain. You open it and you don’t get wet.
+A1 | la clé = key | C’est petit et en métal. On ouvre la porte avec. = It’s small and made of metal. You open the door with it.
+A1 | le petit déjeuner = breakfast | C’est le premier repas de la journée, le matin. = It’s the first meal of the day, in the morning.
+A2 | l’écharpe = scarf | C’est quelque chose de long qu’on met autour du cou quand il fait froid. = It’s something long you put round your neck when it’s cold.
+A2 | le frigo = fridge | Il est dans la cuisine et il fait très froid dedans. On y met le lait. = It’s in the kitchen and it’s very cold inside. You put the milk in it.
+A2 | la belle-mère = mother-in-law | C’est la mère de ton mari ou de ta femme. = She’s the mother of your husband or wife.
+A2 | le distributeur = cash machine | C’est une machine dans la rue ou à la banque. On met sa carte et elle donne de l’argent. = It’s a machine in the street or at the bank. You put your card in and it gives you money.
+B1 | le déménagement = moving house | C’est quand on change de logement et qu’il faut emporter toutes ses affaires. = It’s when you change homes and have to take all your things with you.
+B1 | le ticket de caisse = receipt | C’est le papier qu’on te donne quand tu paies. Il dit ce que tu as acheté et combien ça a coûté. = It’s the paper they give you when you pay. It says what you bought and how much it cost.
+B1 | l’amende = fine | C’est de l’argent qu’on doit payer parce qu’on a fait quelque chose d’interdit, par exemple mal se garer. = It’s money you have to pay because you did something forbidden, such as parking badly.
+B2 | la jalousie = envy, jealousy | C’est ce qu’on ressent quand quelqu’un d’autre a ce qu’on voudrait avoir. = It’s what you feel when somebody else has what you’d like to have.
+B2 | le délai = time allowed, deadline | C’est le temps qu’on te donne pour finir quelque chose. S’il est dépassé et que tu n’as rien rendu, tu as un problème. = It’s the time you’re given to finish something. If it runs out and you haven’t handed anything in, you’ve got a problem.
+B2 | le ragot = gossip | C’est quelque chose qu’on raconte sur une personne qui n’est pas là, et ce n’est pas toujours vrai. = It’s something people tell about someone who isn’t there, and it isn’t always true.
+C1 | la rancune = grudge | C’est rester fâché contre quelqu’un longtemps après ce qu’il t’a fait, alors que plus personne ne s’en souvient. = It’s staying angry with someone long after what they did to you, when nobody else remembers it any more.

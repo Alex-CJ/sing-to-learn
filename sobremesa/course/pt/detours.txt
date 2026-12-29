@@ -1,0 +1,390 @@
+% a1 | De quem é este gato? | There's a cat in your suitcase | You open your door and your suitcase is open on the bed. In it, on your only clean shirt, there's an orange cat. Senhor Joaquim is passing with his slippers on.
+@ start
+R: Boa tarde, Alex. Esse gato é seu? = Good afternoon, Alex. Is that cat yours?
+> Não, não é meu. É do senhor? = No, it isn't mine. Is it yours? ~ "Meu" for you, "do senhor" for him. And now it's his turn. -> his
+> É lindo! Como é que se chama? = He's gorgeous! What's his name? ~ You skipped the question and went straight to the cat. He approves. -> name
+> Não sei. Ele tem fome? = I don't know. Is he hungry? ~ In Portuguese you have hunger. This cat always has it. -> hungry
+@ his
+R: Meu? Não. Eu só tenho um rádio. = Mine? No. I only have a radio.
+R: Mas olhe, ele tem uma fita azul. = But look, he has a blue ribbon.
+> O que é que está escrito na fita? = What's written on the ribbon? ~ "O que é que" starts half the questions in Lisbon. -> name
+> Primeiro, um bocadinho de peixe para ele! = First, a little bit of fish for him! ~ "Um bocadinho" makes everything small and kind. -> hungry
+@ name
+R: Está aqui um nome: "Sardinha". = There's a name here: "Sardine".
+> Olá, Sardinha! Gostas da minha camisa? = Hello, Sardine! Do you like my shirt? ~ "Gostas da": gostar always brings its "de". -> hungry
+> Que nome engraçado! E há uma morada? = What a funny name! And is there an address? ~ "Há" asks if something exists. The practical way. -> note
+@ hungry
+R: Ele come muito bem. Já gosta de si. = He eats very well. He likes you already.
+> Eu também gosto dele. Pode dormir aqui? = I like him too. Can he sleep here? ~ "Gosto dele": de + ele. And you've decided something. -> stay
+> Está bem, mas ele tem casa. Vamos procurar? = All right, but he has a home. Shall we look for it? ~ "Vamos" plus a verb: a plan in two words. -> note
+@ note
+R: "Moro no rés do chão, com a Matilde." = "I live on the ground floor, with Matilde."
+> No rés do chão? É já aqui! Vamos lá. = On the ground floor? That's right here! Let's go. ~ "Vamos lá": let's go. You'll hear it ten times a day. -> door
+> Três andares! Que gato tão forte! = Three floors! What a strong cat! ~ "Que… tão" is how you admire something. -> door
+@ door
+Y(Matilde): Sardinha! Onde é que ele estava? = Sardine! Where was he?
+> Na minha mala. Ele está bem. = In my suitcase. He's fine. ~ "Está bem": how he is right now. That's all a six-year-old needs. -> !home
+> Ele quer viajar, acho eu. = He wants to travel, I think. ~ A little story beats an address. She believes you. -> !travel
+@ stay
+R: A Dona Amélia diz: gatos no quarto, não. = Dona Amélia says: no cats in the room.
+> Só uma noite, por favor. Ele é muito calmo! = Just one night, please. He's very quiet! ~ "Só uma noite" makes the favour small. -> !night
+> Tem razão. Então, vamos ver a fita. = You're right. Then let's look at the ribbon. ~ "Então" shows you listened and changed your mind. -> note
+! home | Home for dinner | Matilde gives you a drawing: you, the suitcase and something orange. It's on your wall now.
+! travel | A cat with plans | Every Friday Sardinha comes up and sits in your suitcase. He's waiting for the plane.
+! night | Only one night | In the morning the cat is asleep on Dona Amélia's chair, on her cushion. "What cat?" says Dona Amélia.
+
+% a1b | Isto não é um café | You ordered a coffee and got a snail | Six o'clock on a hot June afternoon. You asked for "uma bica". The waiter puts down a plate of forty tiny snails, some toast and a pin.
+@ start
+X(O empregado): Aqui tem! Caracóis! Bom proveito! = Here you are! Snails! Enjoy!
+> Desculpe, eu queria um café. = Excuse me, I'd like a coffee. ~ "Desculpe" gets his attention, "queria" keeps it polite. -> coffee
+> Caracóis? Como é que se comem? = Snails? How do you eat them? ~ Curiosity wins. Every table is listening now. -> how
+> Obrigado! Mas são para quem? = Thank you! But who are they for? ~ "Para quem?" helps him find his own mistake. -> whose
+@ coffee
+X(O empregado): Ai, desculpe! Um café. E os caracóis? = Oh, sorry! A coffee. And the snails?
+> Não sei. São para aquela senhora? = I don't know. Are they for that lady? ~ "Aquela" points far away. You did his job for him. -> lady
+> Não faz mal. Fico com os dois! = Never mind. I'll have both! ~ "Não faz mal": it doesn't matter. Brave, at six o'clock. -> both
+@ how
+X(O empregado): Com o alfinete. Assim, está a ver? = With the pin. Like this, see?
+> Está bem. Um só, para provar! = All right. Just one, to taste! ~ "Para provar" opens every kitchen. -> taste
+> São muito pequenos… Um café, por favor. = They're very small… A coffee, please. ~ You described them and escaped. Elegant. -> coffee
+@ whose
+Y(Uma senhora): Olhe! Esses caracóis são meus! = Hey! Those snails are mine!
+> Desculpe! Aqui tem. = Sorry! Here you are. ~ "Aqui tem" when you hand something over. -> lady
+> São bons, os caracóis daqui? = Are they good, the snails here? ~ You asked an expert. She's been coming since 1988. -> lady
+@ lady
+Y(Uma senhora): Está sozinho? Sente-se aqui comigo. = Are you on your own? Sit here with me.
+> Muito obrigado! Eu chamo-me Alex. = Thank you very much! My name's Alex. ~ Thank her, say your name, sit down. That's all there is to it. -> !table
+> É muito simpática, mas tenho de ir. Bom fim de semana! = You're very kind, but I have to go. Have a good weekend! ~ Kind, "mas", and a wish. A perfect little no. -> !wave
+@ both
+X(O empregado): Os dois? Tem a certeza? = Both? Are you sure?
+> Tenho! E um pão, por favor. = I am! And some bread, please. ~ You answer with the same verb: "tem?", "tenho". That's a Portuguese yes. -> !full
+> Não. Mas é sexta-feira! = No. But it's Friday! ~ In Lisbon that's a complete argument. -> taste
+@ taste
+X(O empregado): Então? É bom? = Well? Is it good?
+> É muito bom! O que é que tem o molho? = It's very good! What's in the sauce? ~ An honest answer and the one question a cook loves. -> !sauce
+> É… diferente. Água, por favor! = It's… different. Water, please! ~ "Diferente" is polite in every language. -> !full
+! table | Forty snails, two pins | Her name is Odete. She teaches you to do it without looking. You leave at nine.
+! wave | Until next Friday | She waves a pin at you as you go. The waiter says the coffee is on her.
+! full | The whole plate | You finish it. The next table claps. Your coffee is cold, and you drink that too.
+! sauce | Oregano and something else | The waiter fetches his mother. You understand three words: "alho", "orégãos" and "segredo".
+
+% a2 | A encomenda que canta | A parcel that sings | The bell rings. A courier with a helmet is holding a box with holes in it. Something inside the box is singing.
+@ start
+X(O estafeta): Bom dia. Alex? Assine aqui, se faz favor. = Good morning. Alex? Sign here, please.
+> Sou eu, mas não pedi nada. = That's me, but I didn't order anything. ~ Yes to one thing, no to the other. "Não… nada" needs both halves. -> nothing
+> Espere. Porque é que a caixa está a cantar? = Wait. Why is the box singing? ~ "Está a cantar": right now. You don't sign for a box that sings. -> noise
+> Está bem. Onde é que assino? = OK. Where do I sign? ~ Quick and friendly. And now it's your box. -> signed
+@ nothing
+X(O estafeta): Diz aqui: "Alex, Graça". E eu já estou atrasado. = It says here: "Alex, Graça". And I'm already late.
+> Posso ver a etiqueta, por favor? = Can I see the label, please? ~ A polite "posso" slows everyone down. -> label
+> Percebo, mas não posso ficar com ela. = I understand, but I can't take it. ~ "Percebo, mas" keeps a no soft. -> stuck
+@ noise
+X(O estafeta): Ah, isso. Canta desde Setúbal. Acho que é um canário. = Ah, that. It's been singing since Setúbal. I think it's a canary.
+> Um canário?! Temos de ver a morada. = A canary?! We have to look at the address. ~ "Temos de" plus a verb: calm, and it includes him. -> label
+> O meu amigo Tiago queria um canário! = My friend Tiago wanted a canary! ~ You remembered. That solves half of it. -> tiago
+@ label
+X(O estafeta): Ora bem… "Alex Tiago Matos". São dois nomes! = Let's see… "Alex Tiago Matos". That's two names!
+> É o meu amigo! Mora aqui ao lado. = That's my friend! He lives next door. ~ "Aqui ao lado": right next door. You've solved it. -> tiago
+> Não faz mal, acontece a toda a gente. = Never mind, it happens to everyone. ~ Worth more to him than a tip. -> !coffee
+@ stuck
+X(O estafeta): Se eu a levo de volta, ele passa a noite no armazém. = If I take it back, he spends the night in the warehouse.
+> Então vamos encontrar o dono. Posso ver a morada? = Then let's find the owner. Can I see the address? ~ From "I can't" to "let's". Well turned. -> label
+> Dê-me a caixa. Eu pergunto aos vizinhos. = Give me the box. I'll ask the neighbours. ~ Generous. You now look after a singer. -> signed
+@ signed
+C: Alex… porque é que há uma caixa a cantar na minha oficina? = Alex… why is there a box singing in my workshop?
+> Era para outra pessoa. Ajuda-me a encontrá-la? = It was for someone else. Will you help me find them? ~ "Era para": nobody's to blame, and you're asking for help. -> tiago
+> É uma longa história. Ainda há café? = It's a long story. Is there any coffee left? ~ Dona Amélia always has coffee for long stories. -> !shop
+@ tiago
+M: O meu canário! Estou à espera dele há uma semana! = My canary! I've been waiting for him for a week!
+> Ele cantou o caminho todo. Fez boa viagem. = He sang the whole way. He had a good trip. ~ "Fez boa viagem" is what you say about guests. -> !song
+> Precisas de ajuda com a gaiola? = Do you need help with the cage? ~ "Precisas de": the sentence that costs you your afternoon. -> !cage
+! coffee | A bica on the stairs | He puts down the box, breathes out for the first time today and has a coffee with you. The canary sings. Nobody is in a hurry.
+! shop | Music while you work | Dona Amélia puts the box by the window and paints birds all morning. She gives Tiago one of the tiles, and the bird back.
+! song | He only knows one | Every morning at six the whole street hears the canary. It's a fado. Nobody knows where he learned it.
+! cage | Some assembly required | The cage has forty-one pieces and no instructions. At midnight the canary is asleep on your lamp.
+
+% a2b | Fim da linha | You fell asleep on the tram | You wake up on the 28. It's empty, the lights are half off, and outside there's a wall and a cemetery. The driver is looking at you in the mirror.
+@ start
+X(O condutor): É o fim da linha. Para onde é que ia? = It's the end of the line. Where were you going?
+> Adormeci! Eu ia para a Graça. = I fell asleep! I was going to Graça. ~ "Adormeci" is the accident, "ia" the plan that failed. -> asleep
+> Onde é que estamos? Não conheço isto. = Where are we? I don't know this place. ~ "Conhecer" for places. Calm and clear. -> where
+> Para aqui mesmo. = Right here. ~ A small lie to save your pride. He knows. -> lie
+@ asleep
+X(O condutor): Ui. A Graça já passou há meia hora. = Ouch. Graça went by half an hour ago.
+> Meia hora! Ainda há outro elétrico? = Half an hour! Is there another tram? ~ Repeat the shocking bit, then ask the useful thing. -> back
+> Oh não! Porque é que não me acordou? = Oh no! Why didn't you wake me? ~ Honest. He's a little hurt, and he has an answer. -> wake
+@ where
+X(O condutor): Em Campo de Ourique. Há um mercado, um jardim e o melhor bolo de chocolate. = In Campo de Ourique. There's a market, a garden and the best chocolate cake.
+> Que bom! Vou dar uma volta. = How nice! I'll take a walk. ~ "Dar uma volta": you've turned a mistake into an outing. -> walk
+> E como é que volto para a Graça? = And how do I get back to Graça? ~ "Como é que volto para" is the sentence that gets you home. -> back
+@ lie
+X(O condutor): Ai sim? E vai visitar quem? O cemitério? = Oh yes? And who are you visiting? The cemetery?
+> Vou. São pessoas muito calmas. = I am. They're very quiet people. ~ He laughs so much he rings the bell by accident. -> walk
+> Na verdade, adormeci. Eu ia para a Graça. = Actually, I fell asleep. I was going to Graça. ~ "Na verdade" and all is forgiven. -> asleep
+@ wake
+X(O condutor): Estava a dormir tão bem. Não tive coragem. = You were sleeping so well. I didn't have the heart.
+> É muito simpático. Trabalhei muito esta semana. = That's very kind. I've worked a lot this week. ~ You explained without arguing. You're friends now. -> back
+> Tem razão. Dormi muito bem! = You're right. I slept very well! ~ You can't be angry with this man. -> back
+@ back
+X(O condutor): Saio outra vez daqui a vinte minutos. Pode esperar comigo. = I leave again in twenty minutes. You can wait with me.
+> Com muito gosto. Trago-lhe um café? = With pleasure. Shall I bring you a coffee? ~ "Trago-lhe": I bring you, politely. It gives something back. -> !front
+> Obrigado! Vou ver o bairro e já volto. = Thank you! I'll see the neighbourhood and be right back. ~ "Já volto": the Portuguese "back in a minute". -> walk
+@ walk
+Y(A pasteleira): Está perdido ou tem fome? = Are you lost or hungry?
+> As duas coisas! O que é que me aconselha? = Both! What do you recommend? ~ An honest answer and a question she's waited for all day. -> !cake
+> Um pouco perdido. Trabalha aqui há muito tempo? = A bit lost. Have you worked here long? ~ "Há muito tempo" starts a story. It's a long one. -> !story
+! front | The place next to the driver | He drives, you talk. He tells you who lives behind every window until Graça. This time you don't sleep for a second.
+! cake | The best in the world | That's what it says on the sign. You try two slices to be sure. You buy a third for Dona Amélia, and it doesn't reach her.
+! story | Since 1979 | She tells you about the tram that lost its brakes and the baker who stopped it with flour. She married him. You miss two more trams.
+
+% b1 | O casaco trocado | You went home in someone else's coat | It's the day after a party. The coat on your chair is grey, like yours. In the pocket there's a train ticket for tonight, a baby's sock and a phone that's ringing.
+@ start
+X(Um homem): Estou? Quem fala? Esse telemóvel é meu! = Hello? Who's speaking? That phone's mine!
+> Desculpe! Acho que trocámos os casacos ontem à noite. = Sorry! I think we swapped coats last night. ~ "Trocámos" shares the mistake between two people. Kind, and probably true. -> swap
+> Tenha calma, está tudo aqui: o telemóvel, o bilhete e a meia. = Don't worry, it's all here: the phone, the ticket and the sock. ~ You answered the question he was afraid to ask. -> sock
+> E quem é o senhor? = And who are you? ~ Careful, a little cold. Fair enough at eight in the morning. -> cold
+@ swap
+X(Um homem): Então é por isso que não encontro as minhas chaves! E o meu comboio é às seis! = So that's why I can't find my keys! And my train's at six!
+> Diga-me onde está, que eu vou já ter consigo. = Tell me where you are and I'll come straight to you. ~ "Ir ter com" someone: to go and meet them. You'll need it every week. -> meet
+> Se quiser, podemos encontrar-nos a meio caminho. = If you like, we can meet halfway. ~ "Se quiser" leaves him the choice. -> meet
+@ sock
+X(Um homem): A meia! Procurei-a por todo o lado. É do meu filho, nasceu há nove dias. = The sock! I looked everywhere for it. It's my son's, he was born nine days ago.
+> Parabéns! Então ela tem de chegar a casa hoje. = Congratulations! Then it has to get home today. ~ You treated a sock like a person. He's laughing, and nearly crying. -> meet
+> Nove dias? E o senhor foi a uma festa? = Nine days? And you went to a party? ~ Cheeky. Luckily he has a sense of humour, and hasn't slept. -> party
+@ cold
+X(Um homem): Sou o homem que tem o seu casaco. E as suas luvas. Há um bocado de bolo no bolso. = I'm the man who has your coat. And your gloves. There's a piece of cake in the pocket.
+> Ah! Peço desculpa. O bolo era para o pequeno-almoço. = Ah! I'm sorry. The cake was for breakfast. ~ An apology and a confession. The ice has melted. -> swap
+> Pode comer o bolo, se me devolver o casaco. = You can eat the cake if you give me back the coat. ~ "Se me devolver": a real "if" with its own verb form. Nicely negotiated. -> swap
+@ party
+X(Um homem): A minha mulher mandou-me sair. Disse que eu olhava demasiado para o bebé. = My wife sent me out. She said I was staring at the baby too much.
+> Percebo-a. E percebo-o a si. = I understand her. And I understand you. ~ Two pronouns, two people, no side taken. -> meet
+> Então tem de voltar com uma história. Esta serve? = Then you have to go back with a story. Will this one do? ~ "Serve?": is it good enough? You've given him something to tell. -> meet
+@ meet
+X(Um homem): Estou na estação de Santa Apolónia, ao pé do relógio. Vou estar com um casaco igual ao seu! = I'm at Santa Apolónia station, by the clock. I'll be wearing a coat just like yours!
+> Pois, é o meu. Chego daí a dez minutos. = Yes, it's mine. I'll be there in ten minutes. ~ "Pois" agrees, sighs and smiles in one syllable. -> !clock
+> Levo a meia na mão, para o senhor me reconhecer. = I'll carry the sock in my hand so that you recognise me. ~ "Para o senhor me reconhecer": a person on a plain verb. Very Portuguese. -> !sock
+! clock | Under the clock | Two men in grey coats swap coats without a word, and bow. A lady with a trolley applauds. He makes his train by a minute.
+! sock | The smallest flag in Lisbon | He sees the sock from thirty metres away. A month later you get a photo: one baby, two socks, and on the back: "Obrigado, Alex".
+
+% b1b | A chave do vizinho | You're locked out, and so is somebody else | Eleven at night. You're outside your building without a key. Next to you is a woman with a cello case and wet hair. She hasn't got one either.
+@ start
+X(A violoncelista): Não me diga que também se esqueceu da chave. = Don't tell me you've forgotten your key too.
+> Esqueci-me. Pensava que a senhora ia abrir. = I have. I thought you were going to open it. ~ "Pensava que" admits a hope that's just died. -> both
+> Não me esqueci. Só não sei onde ela está. = I haven't forgotten it. I just don't know where it is. ~ A fine distinction. She's enjoying you already. -> where
+> A senhora mora aqui? Nunca a vi. = Do you live here? I've never seen you. ~ Sensible at eleven at night, but her eyebrow has gone up. -> who
+@ both
+X(A violoncelista): Que azar! Podíamos tocar à campainha de alguém. = What bad luck! We could ring someone's bell.
+> O senhor Joaquim ouve mal, mas deita-se tarde. = Senhor Joaquim's hard of hearing, but he goes to bed late. ~ "Mas" weighs the two facts for her. Good neighbour, good plan. -> joaquim
+> A esta hora? Tenho uma ideia melhor. = At this hour? I've got a better idea. ~ You have no idea yet. You've bought yourself ten seconds. -> music
+@ where
+X(A violoncelista): Isso é quase pior. Já viu nos bolsos? = That's almost worse. Have you looked in your pockets?
+> Já vi três vezes. Só tenho um bilhete e uma castanha. = I've looked three times. All I have is a ticket and a chestnut. ~ "Já vi três vezes": case closed. And she likes chestnuts. -> both
+> Espere… oiça. Está a tocar dentro do seu estojo? = Wait… listen. Is something jingling in your case? ~ You looked in the wrong place, and found hers. -> case
+@ who
+X(A violoncelista): Mudei-me ontem. E o senhor, mora aqui ou está só à chuva? = I moved in yesterday. And you, do you live here or are you just standing in the rain?
+> Moro no terceiro andar. Desculpe, é que a rua está escura. = I live on the third floor. Sorry, it's just that the street's dark. ~ "É que" explains without making excuses. -> both
+> As duas coisas. Bem-vinda ao prédio! = Both. Welcome to the building! ~ You gave her a joke and a welcome under one small roof. -> both
+@ joaquim
+R: Quem é? Se é para vender alguma coisa, já tenho duas! = Who is it? If you're selling something, I've got two already!
+> Sou eu, o Alex! Pode abrir-nos a porta? Estamos dois cá em baixo. = It's me, Alex! Can you open the door for us? There are two of us down here. ~ Name, request, reason. He's already looking for his glasses. -> !soup
+> Desculpe acordá-lo, senhor Joaquim! = Sorry to wake you, Senhor Joaquim! ~ "Acordá-lo": the r goes and an l comes. "I wasn't asleep," he shouts, offended. -> !soup
+@ music
+X(A violoncelista): Estou a ouvir. É melhor que seja boa, porque estou gelada. = I'm listening. It had better be good, because I'm frozen.
+> Toque alguma coisa. Alguém há de vir à janela. = Play something. Someone's bound to come to the window. ~ "Há de vir": it will happen, trust me. A lovely old future. -> !concert
+> E se visse outra vez no estojo do violoncelo? = What if you looked in the cello case again? ~ "E se visse": a suggestion in its best clothes. -> case
+@ case
+X(A violoncelista): Não acredito. Está debaixo das partituras. Há quatro horas que a procuro! = I don't believe it. It's under the sheet music. I've been looking for it for four hours!
+> Fica bem escondida. Os ladrões vão ter dificuldades. = It's well hidden. Thieves will have a hard time. ~ You made her mistake sound like a security system. -> !tea
+> Se não chovesse, eu pedia-lhe uma música. = If it weren't raining, I'd ask you for a tune. ~ "Se não chovesse, pedia": the rain stops you, and she's heard the wish. -> !concert
+! soup | In slippers | Senhor Joaquim comes down in slippers with three spoons. There's soup, he says, there's always soup. She plays him something at midnight, very quietly.
+! concert | Eleven windows | She plays on the doorstep under your umbrella. By the second piece eleven windows are open. The one who finally throws you a key wants an encore.
+! tea | Third floor, left | She makes tea in a saucepan because the kettle's still in a box. From that night on, each of you keeps the other's spare key.
+
+% b2 | Uma estátua viva | You've been mistaken for an artist | You sat down on a box in Rua Augusta to change a lens, and kept still for a minute. Now there are eleven euros at your feet and a real living statue, painted gold, is walking towards you.
+@ start
+X(A estátua): Com licença. Há dezasseis anos que esse caixote é meu. = Excuse me. That box has been mine for sixteen years.
+> Não fazia ideia! Sentei-me só para trocar a lente. = I had no idea! I only sat down to change a lens. ~ "Não fazia ideia" is the most believable apology in Portuguese. -> innocent
+> Então estes onze euros também são seus. = Then these eleven euros are yours too. ~ You gave up the money before he asked. His gold face moved. -> money
+> E eu a pensar que tinha talento. = And there I was thinking I had talent. ~ "E eu a pensar que" laughs at yourself. He's trying not to. Professionally, it's a problem. -> talent
+@ innocent
+X(A estátua): Pois. Toda a gente começa assim. Um dia sentamo-nos, e dezasseis anos depois estamos pintados de dourado. = Right. That's how everyone starts. One day you sit down, and sixteen years later you're painted gold.
+> Conte-me. Como é que foi esse primeiro dia? = Tell me. What was that first day like? ~ Nobody asks a statue anything. He looks round for a chair. -> story
+> Quer dizer que ainda vou a tempo de fugir? = You mean there's still time for me to run? ~ "Ir a tempo de": to be in time to do something. He points you to the exit, grinning. -> talent
+@ money
+X(A estátua): Fique com metade. Pela regra da rua, quem fica quieto recebe. = Keep half. By the rule of the street, whoever keeps still gets paid.
+> Só se me deixar pagar-lhe um café com ela. = Only if you'll let me buy you a coffee with it. ~ "Só se me deixar": you accepted and gave it back in one breath. -> story
+> Prefiro trocá-la por uma fotografia sua. = I'd rather swap it for a photo of you. ~ You turned coins into work. Both of you understand work. -> photo
+@ talent
+X(A estátua): Mexeu o nariz duas vezes. De resto, não foi mau. = You moved your nose twice. Apart from that, it wasn't bad.
+> E qual é o segredo para não o mexer? = And what's the secret of not moving it? ~ One professional to another. He straightens his crown. -> story
+> Aposto que aguento cinco minutos ao seu lado. = I bet I can last five minutes next to you. ~ A challenge in the middle of Rua Augusta. People have started filming. -> bet
+@ story
+X(A estátua): O segredo é ter alguém em quem pensar. Eu penso na minha filha, que está em Zurique. = The secret is having someone to think about. I think of my daughter, who's in Zurich.
+> E ela já o viu trabalhar? = And has she ever seen you work? ~ A simple question, straight to the gold. He needs a moment. -> photo
+> Então, quando o vemos quieto, está em Zurique. = So when we see you standing still, you're in Zurich. ~ You said it better than he ever has. He asks you to write it down. -> photo
+@ bet
+X(Um turista): Mãe, o segundo está a transpirar! = Mum, the second one's sweating!
+> … = … ~ Not a word. The best Portuguese you've spoken all week. -> !five
+> Está calor, pá! = It's hot, man! ~ "Pá" goes on the end of anything between friends. You lost the bet and won the crowd. -> !hat
+@ photo
+X(A estátua): Uma fotografia, está bem. Mas quieto, ou a mexer-me? = A photo, fine. But standing still, or moving?
+> A mexer-se. Quieto já toda a gente o fotografou. = Moving. Everyone's already photographed you standing still. ~ You saw what sixteen years of tourists had missed. -> !zurich
+> Como quiser que a sua filha o veja. = However you'd like your daughter to see you. ~ "Como quiser que ela o veja": two wishes on one string. He takes off the crown. -> !zurich
+! five | Five minutes and nine seconds | He shakes your hand in slow motion. You've got cramp in both legs and twenty-three euros, and you spend it together on grilled sardines.
+! hat | The man who talked | The crowd roars. He makes you his partner for the afternoon: one statue who never moves and one who can't stop. It's the best day the box has ever had.
+! zurich | Print, thirty by forty | In the picture he's laughing, with gold in the wrinkles. He posts it to Zurich. In August there are two people on the box: one gold, one crying.
+
+% b2b | Uma estrela | Somebody has written something nasty about the workshop | One star. "Tiles crooked. Owner talks to the clay. Cat sat on my hat." Dona Amélia has had Tiago read it to her four times. She wants to answer. Now.
+@ start
+C: Escreve aí: "O senhor não percebe nada de barro." Com três pontos de exclamação. = Write this: "You know nothing about clay, sir." With three exclamation marks.
+> Eu escrevo, mas só enviamos amanhã. = I'll write it, but we'll only send it tomorrow. ~ You took the anger seriously and the button away. -> tomorrow
+> Antes de responder: há alguma verdade no que ele diz? = Before we answer: is there any truth in what he says? ~ The bravest question in the workshop. She's put the brush down. -> truth
+> Três? Porque não cinco? = Three? Why not five? ~ You're completely on her side. This is going to be fun, and expensive. -> war
+@ tomorrow
+C: Amanhã já não vou estar zangada. = Tomorrow I won't be angry any more.
+> A ideia é mesmo essa. = That's exactly the idea. ~ "Mesmo essa": that very one. She sees it, and hates that she sees it. -> truth
+> Então hoje escrevemos com raiva, e amanhã corrigimos com café. = Then today we write with anger, and tomorrow we correct with coffee. ~ A method. Many good letters have been written like that. -> draft
+@ truth
+C: Bom, falo com o barro, falo. Mas tortos é que os meus azulejos não são! = Well, I do talk to the clay, I do. But crooked is the one thing my tiles are not!
+> Então diga isso: ele tem razão numa coisa e não tem na outra. = Then say that: he's right about one thing and not about the other. ~ You cut the review in two and kept the useful half. -> draft
+> E se o convidássemos a vir medi-los? = What if we invited him to come and measure them? ~ "E se" plus -ássemos: a wild idea in formal dress. -> invite
+@ war
+C: Cinco! E acrescenta que o chapéu era feio! = Five! And add that the hat was ugly!
+> Já está. Leio-lho em voz alta antes de enviar. = Done. I'll read it to you aloud before I send it. ~ "Leio-lho": it, to you, in four letters. Nothing cools a letter like hearing it. -> draft
+> Enviado. = Sent. ~ One word. There's no going back. -> !famous
+@ draft
+C: Lê-mo como se fosses ele. = Read it to me as if you were him.
+> "Falo com o barro, é verdade. Quanto aos azulejos, traga uma régua." = "I talk to the clay, it's true. As for the tiles, bring a ruler." ~ An apology and a spine. That's her, in writing. -> !ruler
+> Nota-se que ficou magoada. E se o convidássemos? = One can tell you were hurt. What if we invited him? ~ You said how it lands, and gave the letter its last line. -> invite
+@ invite
+C: E se ele vier e me der outra vez uma estrela? = And if he comes and gives me one star again?
+> Pelo menos terá pintado um azulejo. = At least he'll have painted a tile. ~ "Terá pintado": the future seen from its end, used as a shrug. -> !tile
+> Então dou-lhe razão, à sua frente. = Then I'll tell him he's right, in front of you. ~ A joke that only works because you never would. -> !tile
+! famous | Five exclamation marks | By midnight three thousand people have shared it. On Saturday there's a queue down the street, and everyone wants to know if their hat is ugly.
+! ruler | Bring a ruler | He changes it to four stars and adds: "I measured. She's right." The cat has kept the hat.
+! tile | The man with the hat | He comes on a Tuesday. He's a retired surveyor and hasn't spoken to anyone since Sunday. His first tile is terribly crooked. Dona Amélia tells him it's "original" and hangs it by the door.
+
+% c1 | A ideia emprestada | In a meeting, someone presents your idea as their own | You told Mafalda from the museum about it over lunch on Tuesday: a night exhibition, lit only by the neighbours' own lamps. On Thursday, in front of the director, she says "ocorreu-me uma ideia".
+@ start
+Y(Mafalda): Ocorreu-me uma ideia: uma exposição noturna, iluminada pelos candeeiros dos vizinhos. = An idea occurred to me: a night exhibition, lit by the neighbours' lamps.
+> Fico contente que retomes aquilo de que falámos na terça. = I'm glad you're picking up what we talked about on Tuesday. ~ Friendly, precise, dated. Everyone heard "na terça". -> named
+> Interessante. E como é que a punhas em prática? = Interesting. And how would you put it into practice? ~ You politely handed her the rope. -> rope
+> Essa ideia é minha. = That idea is mine. ~ True, and four words long. The room has gone very quiet. -> blunt
+@ named
+Y(Mafalda): Ah… pois, tínhamos falado disso. O Alex tinha uma ideia mais ou menos vizinha. = Ah… right, we'd talked about it. Alex had a more or less neighbouring idea.
+> Vizinha, sim. Mora no mesmo andar. = Neighbouring, yes. It lives on the same floor. ~ You took her word and moved in. The director nearly smiled. -> director
+> Digamos que eu a plantei e tu a estás a regar. = Let's say I planted it and you're watering it. ~ A picture that credits you both. -> director
+@ rope
+Y(Mafalda): Bem… ainda não pensei nos pormenores. Surgiu-me agora mesmo. = Well… I haven't thought about the details yet. It came to me just now.
+> Se me permites, ando a trabalhar nisso há umas semanas. = If I may, I've been working on it for a few weeks. ~ "Ando a trabalhar": on and off, for a while. And then you simply know more. -> director
+> Tem graça, na terça eras tu que me pedias os pormenores. = Funny, on Tuesday it was you who was asking me for the details. ~ "Tem graça" is one of the coldest things you can say politely. -> named
+@ blunt
+Y(A diretora): Um momento. Afinal, de quem é a ideia? = One moment. Whose idea is it, then?
+> Desculpem, fui um pouco brusco. Discutimo-la os dois na terça-feira. = Forgive me, I was a little abrupt. The two of us discussed it on Tuesday. ~ You corrected the tone and kept the fact. -> director
+> Minha. Os esboços estão no seu correio, com data de dia três. = Mine. The sketches are in your inbox, dated the third. ~ Beyond dispute. Mafalda is studying the table. -> !proof
+@ director
+Y(A diretora): Pouco me importa quem a teve. Quero é saber quem a leva até ao fim. = I don't much mind who had it. What I want to know is who'll see it through.
+> Os dois. Eu trato dos candeeiros, a Mafalda trata da imprensa. = Both of us. I'll deal with the lamps, Mafalda will deal with the press. ~ You shared it out, and you did the sharing. -> after
+> Eu. E gostaria que a Mafalda se encarregasse da imprensa. = I will. And I'd like Mafalda to take charge of the press. ~ "Gostaria que se encarregasse": an order in evening dress. -> after
+@ after
+Y(Mafalda): Alex, olha… há pouco não fui muito elegante. = Alex, look… earlier on I wasn't very graceful.
+> Custou-me, confesso. Mas prefiro que mo digas. = It hurt, I admit. But I'd rather you told me. ~ "Custou-me": it cost me. You didn't pretend it was nothing. -> !lamps
+> Não se fala mais nisso. Para a próxima, cita-me e a ideia é tua. = Let's say no more about it. Next time, quote me and the idea's yours. ~ A joke with a contract inside. -> !contract
+! proof | Dated and signed | The project is yours. You work on it alone, and at the opening Mafalda greets you from across the room. You were right, and it was a little lonely.
+! lamps | Forty-three lamps | At dusk the neighbours carry their own lamps down the hill. On the wall there are two names in the same size.
+! contract | In writing | She sends you a contract as a joke: one clause, two signatures. You frame it. You go on to do three more exhibitions together.
+
+% c1b | O microfone | At a wedding, they hand you the microphone by mistake | Tiago's cousin's wedding in the Alentejo. A hundred and eighty guests. The host says "and now, a great friend of the groom" and looks at you. You met the groom two hours ago, in the car park.
+@ start
+X(O apresentador): Uma salva de palmas! O microfone é todo seu! = A round of applause! The microphone's all yours!
+> Receio que se tenham enganado no amigo. Mas já que aqui estou… = I'm afraid you've got the wrong friend. But since I'm here… ~ The truth in one line, and "já que" keeps the floor. They're laughing already. -> honest
+> O Rui e eu conhecemo-nos… há uma eternidade. = Rui and I have known each other… for an eternity. ~ Technically it felt like one. The groom has gone pale. -> bluff
+> Permitam-me que passe a palavra a quem o conhece de verdade. = Allow me to pass the floor to someone who really knows him. ~ Out like a diplomat. But who are you pointing at? -> cede
+@ honest
+X(O noivo): É a pessoa do estacionamento! = It's the person from the car park!
+> Exatamente. E, em dez minutos de estacionamento, falou dela durante nove. = Exactly. And in ten minutes in a car park, he talked about her for nine. ~ A tiny, true detail. Worth more than twenty years of friendship. -> detail
+> As grandes amizades nascem onde podem. = Great friendships are born where they can. ~ A maxim, dead serious. You could stop here and be a legend. -> detail
+@ bluff
+X(O noivo): Ai é? Então conta lá como é que nos conhecemos! = Oh yes? Then go on, tell them how we met!
+> Estava calor, ele andava à procura das chaves, e eu, da saída. = It was hot, he was looking for his keys, and I for the exit. ~ Every word is true. Half the room thinks it was the army. -> detail
+> Pronto, confesso: há duas horas. Mas bastaram-me. = All right, I confess: two hours ago. But they were enough for me. ~ "Bastaram-me" turns the confession into the compliment. -> detail
+@ cede
+Y(A avó): Não olhes para mim, filho. Eu já chorei. = Don't look at me, dear. I've already cried.
+> Diga-nos só uma coisa: o que é preciso para durar? = Just tell us one thing: what does it take to last? ~ You turned a panic into an interview with the one person who knows. -> grandma
+> Com a sua licença: eu tento, e a senhora corrige-me. = With your permission: I'll try, and you correct me. ~ You asked for a chaperone. The room is yours. -> detail
+@ grandma
+Y(A avó): Cinquenta e dois anos. Nunca nos deitámos zangados. Houve noites em que não nos deitámos. = Fifty-two years. We never went to bed angry. There were nights when we didn't go to bed.
+> Não tenho nada a acrescentar. À sua saúde. = I have nothing to add. Your health. ~ Knowing when to stop is the hardest part of a toast. -> !grandma
+> Então que durmam muito, e que as outras noites também sejam boas! = Then may they sleep a lot, and may the other nights be good too! ~ You took her line and made it a wish, with "que" and the special form. -> !grandma
+@ detail
+X(O noivo): E o que é que eu disse dela? = And what did I say about her?
+> Que ela se ri antes do fim das anedotas. E que por isso as conta mal. = That she laughs before the end of jokes. And that that's why she tells them badly. ~ She's laughing now, before the end. The whole room can see it's true. -> !laugh
+> Diz-lho tu, que ela está a um metro de ti. = Tell her yourself, she's a metre away from you. ~ "Lho" carries both the words and the bride. You gave the moment back to its owner. -> !groom
+! grandma | The only toast anyone remembers | Forty people write it down. She's asked for it at the next three weddings and charges a slice of cake.
+! laugh | Before the end of the joke | You're in eleven of the wedding photos. In the album, under your name, it says "amigo de sempre".
+! groom | He'd written nothing down | He takes the microphone and can't speak. Then he can. You go back to your seat and nobody notices, which is how it should be.
+
+% c2 | A visita da comadre | An old friend of Dona Amélia's says nothing directly. Neither can you | Dona Hortense has come up from Setúbal. She looks at your plate, your shoes and the crooked tile by the door. Everything she says is a compliment, and none of it is.
+@ start
+Y(Dona Hortense): Ah, então é este o famoso Alex. Imaginava-o mais alto. = Ah, so this is the famous Alex. I imagined you taller.
+> A Dona Amélia exagera sempre, por amizade. = Dona Amélia always exaggerates, out of friendship. ~ You put her friend between you as a shield. Elegant. -> friend
+> Ganho em ser visto sentado. = I'm best seen sitting down. ~ You laughed first, so there's nothing left to hit. -> laugh
+> E eu imaginava-a mais severa. = And I imagined you stricter. ~ Same coin, returned. She turns it over to see if it's real. -> duel
+@ friend
+Y(Dona Hortense): A Amélia foi sempre… generosa. Com toda a gente. Até com o sal. = Amélia's always been… generous. With everyone. Even with the salt.
+> Está a falar do sal ou de mim? = Are you talking about the salt or about me? ~ You named both digs and kept hold of your fork. -> laugh
+> Ela fala do seu arroz-doce sempre que o dela lhe sai mal. = She talks about your rice pudding whenever hers turns out badly. ~ A truth she wasn't expecting. Her spoon has stopped in the air. -> soft
+@ laugh
+Y(Dona Hortense): Ora vejam, tem resposta pronta. E aquele azulejo torto, é… de propósito? = Well, look at that, quick with an answer. And that crooked tile, is it… on purpose?
+> Digamos que foi perdoado. = Let's say it's been forgiven. ~ One word, exactly right. She raises an eyebrow, and that's a great deal. -> soft
+> Os direitos ninguém os recorda. = Nobody remembers the straight ones. ~ Something you could also say about Dona Hortense. She's noticed. -> soft
+@ duel
+Y(Dona Hortense): Severa, eu? Sou tal e qual a Amélia. Só que mais bem penteada. = Strict, me? I'm exactly like Amélia. Only with better hair.
+> Isso está por provar. No arroz-doce, digo eu. Com testemunhas. = That remains to be proved. In rice pudding, I mean. With witnesses. ~ "Está por provar" is a glove dropped very softly. -> kitchen
+> Tem graça, ela diz o mesmo, palavra por palavra. = Funny, she says the same, word for word. ~ You told her they're alike. It's what they never say. -> soft
+@ soft
+Y(Dona Hortense): Há nove anos que ela não me pede a receita. Como se eu lha fosse cobrar. = It's nine years since she asked me for the recipe. As if I were going to charge her for it.
+> Talvez ela esteja há nove anos à espera de que lha ofereça. = Maybe she's been waiting nine years for you to offer it. ~ You translated one silence into another. -> bridge
+> É pena. Quem perde é a mesa. = It's a pity. It's the table that loses. ~ Nobody's to blame, and still something is missing. -> bridge
+@ kitchen
+C: O que é que vocês dois estão para aí a tramar? = What are you two plotting over there?
+> A Dona Hortense faz hoje o arroz-doce. Eu só tomo notas. = Dona Hortense is making the rice pudding today. I'm only taking notes. ~ You lit the match and stepped behind the fridge. -> !duel
+> Que têm saudades uma da outra, e que nenhuma o quer dizer primeiro. = That you miss each other, and neither wants to say it first. ~ One direct sentence after an hour of indirect ones. It lands like a plate. -> !nine
+@ bridge
+Y(Dona Hortense): Hum. E o senhor mete-se sempre onde não é chamado? = Hm. And do you always meddle where you're not called?
+> Só quando me chamam sem dar por isso. = Only when people call me without noticing. ~ She moves her chair to make room for you. -> !nine
+> As paredes aqui são finas. Ouve-se a família toda. = The walls are thin here. You hear the whole family. ~ You said "a família" and counted her in. She let you. -> !recipe
+! duel | Two rice puddings | Two friends, two bowls, one stick of cinnamon. Nobody wins. You eat both and are asked eleven times which is better. You say "é difícil dizer", and it's the best sentence of your career.
+! nine | Nine years | Dona Amélia looks at the floor, then at her friend. "Passa-me a canela", she says. It's the longest apology you've ever heard.
+! recipe | On the back of a receipt | Before she leaves, Hortense writes something on the back of a receipt and slides it under your plate. It's the recipe. At the bottom it says: "for both of you. Less salt."
+
+% c2b | O que a carta não diz | A letter to translate, and the reader won't like it | Senhor Joaquim has had a letter from the brother he hasn't spoken to in thirty years. It's in English, because the nephew typed it in Newark. It says "I'm not angry any more. I just got used to it". He's asked you to read it to him in Portuguese.
+@ start
+R: Leia, leia. Sem açúcar. Para isso já tenho o médico. = Read it, go on. No sugar. I've got the doctor for that.
+> "Já não estou zangado. Habituei-me, mais nada." = "I'm not angry any more. I got used to it, nothing more." ~ Word for word. You trusted him to take it. -> exact
+> Ele diz que já não está zangado, senhor Joaquim. = He says he isn't angry any more, Senhor Joaquim. ~ True, and half. He mended radios all his life: he can hear when something's been cut. -> half
+> Antes de lha ler: o que é que gostava que ela dissesse? = Before I read it to you: what would you like it to say? ~ A door into the thirty years. He looks out of the window. -> wish
+@ exact
+R: "Habituei-me." Isso não se escreve com raiva. Escreve-se devagar. = "I got used to it." You don't write that in anger. You write it slowly.
+> Em inglês soa ainda mais calmo. E por isso mais pesado. = In English it sounds even calmer. And therefore heavier. ~ You translated the temperature as well as the words. -> why
+> E, no entanto, escreveu. Ninguém escreve a quem esqueceu. = And yet he wrote. Nobody writes to someone they've forgotten. ~ You pointed at the envelope instead of the sentence. -> why
+@ half
+R: E depois? Há outra frase atrás desse ponto. Estou a ouvi-la daqui. = And then? There's another sentence after that full stop. I can hear it from here.
+> Tem razão. "Habituei-me." Quis poupá-lo a essa. = You're right. "I got used to it." I wanted to spare you that one. ~ You confessed to the kindness as if it were a fault. It was a little of both. -> exact
+> Há, e eu não sabia como a dizer sem que doesse: "Habituei-me." = There is, and I didn't know how to say it without it hurting: "I got used to it." ~ The translator's oldest problem, admitted aloud. -> exact
+@ wish
+R: Que gritasse. A um grito, a gente responde. = That he'd shout. You can answer a shout.
+> Não grita. Mas parece-me que deixa a porta encostada: "Já não estou zangado. Habituei-me." = He doesn't shout. But I think he's leaving the door ajar: "I'm not angry any more. I got used to it." ~ You read him the tone before the text. That's how he can bear the text. -> exact
+> Então esta vai custar mais: "Já não estou zangado. Habituei-me." = Then this one will be harder: "I'm not angry any more. I got used to it." ~ You warned him, then read it straight. He takes off his glasses to listen. -> exact
+@ why
+R: Trinta anos, porque não fui capaz de dizer "enganei-me". Quatro sílabas. Contei-as. = Thirty years, because I couldn't say "I was wrong". Four syllables. I've counted them.
+> Em inglês são só três. Fica a ganhar. = In English there are only three. You come out ahead. ~ A joke at the exact edge of the cliff. He laughs, and that's how he gets down. -> reply
+> Então a resposta já está escrita. Só lhe falta a data. = Then the answer's already written. Only the date's missing. ~ You cut thirty years down to one line. He'd have cut more. -> reply
+@ reply
+R: E se ele já não quiser saber? Também uma pessoa se habitua às cartas que chegam tarde. = And if he doesn't want to know any more? You get used to letters that come late, too.
+> Fica a saber que o senhor tentou, na língua do sobrinho. Escreva, que eu corrijo. = He'll know that you tried, in his nephew's language. Write, and I'll correct it. ~ Not a promise about him. A promise about you. -> !english
+> Escreva-lhe em português. Ele há de saber o que fazer às saudades. = Write to him in Portuguese. He'll know what to do with the "saudades". ~ There's no English for it, and between those two there needn't be. -> !portuguese
+> Não escreva. Telefone-lhe, e diga as quatro sílabas. = Don't write. Phone him, and say the four syllables. ~ You closed the dictionary. Some things don't survive the post. -> !call
+! english | Three syllables | "I was wrong", he writes, in the hand of a man who soldered for a living. You find one mistake further down. You leave it in.
+! portuguese | With the accents on | He answers in Portuguese, eleven days later, with the spelling of someone who left school at ten. So did Senhor Joaquim. Neither corrects the other.
+! call | It rings four times | You go out onto the stairs and close the door. For a long time you hear nothing. Then you hear him laugh, and you go and buy bread, because it's going to be a long call.

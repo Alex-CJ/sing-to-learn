@@ -1,0 +1,505 @@
+% B2 | Making your case | Défendre | Six months to save a bookshop. You negotiate, chair a meeting, speak on the radio and hold your ground when people push back.
+
+# b2-01 | Le nœud du problème | Explain a complicated problem clearly | sobre
+can Summarise a complex situation, put it in order and check people follow
+scene Maître Vidal, the lawyer, has twenty minutes, a cold coffee and four other files on her desk.
+Y(Maître Vidal): Je vous écoute. Expliquez-moi la situation. = I'm listening. Explain the situation to me.
+^T: En deux mots : le bail se termine en décembre et le loyer va doubler. = In short: the lease ends in December and the rent's going to double.
+Y(Maître Vidal): Qui est le propriétaire ? = Who's the owner?
+T: Une société parisienne. Elle a racheté l'immeuble il y a deux ans. = A company in Paris. It bought the building two years ago.
+Y(Maître Vidal): Et la locataire veut partir ? = And the tenant wants to leave?
+T: C'est là que ça se complique. = That's where it gets complicated.
+T: D'un côté, elle est fatiguée. De l'autre, elle ne veut pas que la librairie disparaisse. = On the one hand she's tired. On the other, she doesn't want the bookshop to disappear.
+Y(Maître Vidal): Donc, vous voulez reprendre le bail à sa place. = So you want to take over the lease in her place.
+^T: Voilà. Le nœud du problème, c'est le délai. = Exactly. The heart of the problem is the deadline.
+Y(Maître Vidal): Vous avez une association ? Une société ? = Do you have an association? A company?
+T: Pour l'instant, on a une soupe et quarante chaises. = For the moment we have a soup and forty chairs.
+Y(Maître Vidal): C'est un début. Il vous faut des statuts avant la fin du mois. = It's a start. You need articles of association before the end of the month.
+? What's the heart of the problem? = Time is short / Colette wants more money / The owner can't be found
+? What must they do first? = Set up a legal body / Find a new shop / Pay the rent
++ En deux mots… = In short … | Promises to be brief. Then be brief.
++ C'est là que ça se complique. = That's where it gets complicated. | Wakes up a tired listener.
++ D'un côté… de l'autre… = On the one hand … on the other … | Two sides, one breath. No third side.
++ Le nœud du problème, c'est… = The heart of the problem is … | "Le nœud" is the knot. In a weavers' house, everyone gets it.
++ Vous me suivez ? = Are you with me? | Or "je suis clair ?", which puts the blame on you, not on them.
+! Knot first, thread after | Say the ending first: "le bail se termine en décembre". Then the story in order. A listener who knows where you're going will follow you anywhere.
+g Elle ne veut pas que la librairie {disparaisse|disparaît|disparaîtra}. = She doesn't want the bookshop to disappear. | "Vouloir que" takes the special form.
+g La société a racheté l'immeuble {il y a|depuis|pendant} deux ans. = The company bought the building two years ago. | A finished event, so many years back: "il y a".
+g Il {vous faut|vous faites|faut vous} une assurance. = You need insurance. | "Il me faut, il te faut, il vous faut": what's necessary to you.
+s Announce that you'll sum it up in short: the shop closes in December. = En deux mots, la boutique ferme en décembre / En deux mots : le magasin ferme en décembre / Bref, la boutique ferme en décembre / En deux mots, la librairie ferme en décembre
+s Say the heart of the problem is money. = Le nœud du problème, c'est l'argent / Le cœur du problème, c'est l'argent / Le vrai problème, c'est l'argent / Le problème, c'est l'argent
+Y(Un banquier): J'ai dix minutes. De quoi s'agit-il ? = I have ten minutes. What's it about?
+> (In short: you want to save a bookshop) En deux mots, nous voulons sauver une librairie. = In short, we want to save a bookshop. ~ Seven seconds. He has nine minutes fifty left. / Alors, tout a commencé en 1965… ~ He'll be at lunch by 1980. / De quoi il s'agit ? D'une chose. ~ Of one thing. Which one?
+Y(Un banquier): Qu'est-ce qui la menace ? = What's threatening it?
+> (The rent will double in December) Le loyer va doubler en décembre. = The rent will double in December. ~ A fact, a number, a date. / Le loyer, le chauffage, Internet, les jeunes… ~ Too many threats and none is dangerous. Pick the big one. / Le loyer va être double fois. ~ "Doubler" does the whole job.
+Y(Un banquier): Et vous, qui êtes-vous, exactement ? = And who are you, exactly?
+> (On one side neighbours, on the other real professionals) D'un côté des voisins, de l'autre de vrais professionnels. = On the one hand neighbours, on the other real professionals. ~ Warm and serious in one line. / Je suis une association. ~ All by yourself? "Nous sommes une association." / D'un côté des voisins, et aussi des voisins. ~ You promised another side.
+Y(Un banquier): Et l'obstacle principal ? = And the main obstacle?
+> (The heart of the problem is time) Le nœud du problème, c'est le délai. = The heart of the problem is the deadline. ~ He writes one word. The right one. / Le nœud du problème, c'est le temps qu'il fait. ~ The weather? "Le délai" is time to a deadline. / Il n'y a pas d'obstacle. ~ Then why are you in his office?
+Y(Un banquier): Envoyez-moi une page. Une seule. = Send me one page. Only one.
+t You are Maître Vidal, a sharp, overworked lawyer in Lyon. A client explains a complicated situation. Interrupt when it gets confused, ask who owns what and when, and sum up at the end. Use "vous". | Say the main point first / Explain two sides of the problem / Check that she's following
+
+# b2-02 | Si j'avais su | Talk about regrets and what might have been | reloj
+can Imagine a different past and talk about it without getting stuck there
+scene Three in the morning in the bakery. The first dough is rising. Malik only talks about himself at this hour.
+M: Tu sais que j'ai failli être danseur ? = Did you know I nearly became a dancer?
+T: Toi ? Danseur ? = You? A dancer?
+M: J'avais une place dans une école, à Bruxelles. J'avais dix-huit ans. = I had a place at a school, in Brussels. I was eighteen.
+^T: Et qu'est-ce qui s'est passé ? = And what happened?
+M: Mon père est tombé malade. Si je n'avais pas repris la boulangerie, on aurait tout perdu. = My father fell ill. If I hadn't taken over the bakery, we'd have lost everything.
+T: Tu le regrettes ? = Do you regret it?
+M: Parfois. Si j'étais parti, je n'aurais pas connu les gens d'ici. = Sometimes. If I'd left, I wouldn't have known the people here.
+M: Mais je me demande qui j'aurais été. = But I wonder who I'd have been.
+^T: Un danseur qui fait mal le pain, sûrement. = A dancer who makes bad bread, surely.
+M: Ha ! C'est possible. = Ha! It's possible.
+T: Et maintenant, qu'est-ce qui t'empêche de danser ? = And now, what's stopping you from dancing?
+M: … Il est trois heures du matin, Alex. = … It's three in the morning, Alex.
+T: Justement. Il n'y a personne. = Exactly. There's nobody here.
+? Why didn't Malik become a dancer? = His father fell ill / He wasn't good enough / The school closed
+? What does Alex suggest at the end? = Dancing right now / Going to Brussels / Selling the bakery
++ Si j'avais su… = If I'd known … | Two or three words and a sigh. You can leave it unfinished.
++ J'ai failli… = I nearly … | "J'ai failli tomber": I nearly fell. It didn't happen.
++ J'aurais pu… = I could have … | One of the three great sighs, with "j'aurais dû" and "j'aurais voulu".
++ Je me demande… = I wonder … | Literally "I ask myself".
++ Qu'est-ce qui t'empêche de… ? = What's stopping you from …? | Turns a regret into a plan.
+! Two steps for a past that wasn't | First half: "si" plus "j'avais" and the past form: "si j'avais su". Second half: "j'aurais" and the past form: "je serais venu, j'aurais dit". Never "aurais" straight after "si".
+g Si j'{avais|aurais|ai} su, je serais venu plus tôt. = If I'd known, I'd have come sooner. | After "si": "avais", never "aurais".
+g Si tu m'avais appelé, je t'{aurais|avais|aurai} aidé. = If you'd called me, I'd have helped you. | The result: "aurais" plus the past form.
+g J'ai {failli|manqué|presque} rater le train. = I nearly missed the train. | "Faillir" plus a verb: it almost happened.
+s Say: if I'd known, I would have called. = Si j'avais su, j'aurais appelé / Si j'avais su, je t'aurais appelé / Si j'avais su, j'aurais téléphoné / Si j'avais su, je vous aurais appelé
+s Say you nearly forgot. = J'ai failli oublier / J'ai presque oublié
+V: J'ai presque épousé quelqu'un, tu sais. À Marseille. = I almost married someone, you know. In Marseille.
+> (React, and ask what happened) Ah bon ? Et qu'est-ce qui s'est passé ? = Really? And what happened? ~ Open question, no surprise at the wrong place. / Tu as failli ! ~ "You nearly!" Nearly what? / Et tu l'aurais épousé pourquoi ? ~ A little quick. First let her tell it.
+V: J'ai eu le concours à Lyon. Il ne voulait pas partir. = I got the job in Lyon. He didn't want to leave.
+> (Ask gently if she regrets it) Tu le regrettes, parfois ? = Do you regret it sometimes? ~ "Parfois" leaves room for a small yes. / Si tu serais restée ? ~ After "si": "si tu étais restée". / Tu aurais dû rester. ~ She didn't ask for a verdict.
+V: Si j'étais restée, je n'aurais pas eu cette vie-là. = If I'd stayed, I wouldn't have had this life.
+> (And you wouldn't have met her) Et moi, je ne t'aurais pas rencontrée. = And I wouldn't have met you. ~ One quiet sentence. She looks at her tea. / Et moi, je ne t'avais pas rencontrée. ~ The result needs "aurais". / Et lui, il est où maintenant ? ~ Perhaps in ten years.
+V: Arrête, je vais pleurer dans mon thé. = Stop it, I'll cry into my tea.
+> (Look forward: what's stopping her from calling him one day?) Et qu'est-ce qui t'empêche de l'appeler, un jour ? = And what's stopping you from calling him one day? ~ Not advice. Just a door left ajar. / Et qu'est-ce que t'empêche de l'appeler ? ~ It does the stopping: "qu'est-ce qui". / Pleure, c'est bon pour le thé. ~ Risky. With Nour it might just work.
+V: Sa femme, je suppose. = His wife, I suppose.
+t You are Malik, 34, a baker, awake at three in the morning. You talk about the life you didn't have, without self-pity. Ask the learner about theirs. Use "tu". | Ask what would have happened / Tell one regret or near miss of your own / Turn the talk towards the present
+
+# b2-03 | On coupe la poire en deux | Negotiate so both sides win | balanza
+can Make offers, trade conditions and walk away politely
+scene The owner's agent, Monsieur Ferrand, has come to look at the shop. He runs a finger along the shelves and looks at the finger.
+Y(M. Ferrand): Le nouveau loyer sera de deux mille huit cents euros. = The new rent will be two thousand eight hundred euros.
+T: C'est le double. Une librairie ne peut pas payer ça. = That's double. A bookshop can't pay that.
+Y(M. Ferrand): C'est le prix du quartier. = It's the price round here.
+^T: Et si on s'engageait pour neuf ans ? = And if we committed for nine years?
+Y(M. Ferrand): Neuf ans… Je pourrais descendre à deux mille quatre cents. = Nine years… I could come down to two thousand four hundred.
+T: À condition que vous fassiez réparer la vitrine. = On condition that you have the shop window repaired.
+Y(M. Ferrand): La vitrine est à votre charge. = The window's at your expense.
+^T: Alors coupons la poire en deux : vous payez la vitre, on paie la peinture. = Then let's meet halfway: you pay for the glass, we pay for the paint.
+Y(M. Ferrand): Vous êtes dur en affaires. = You drive a hard bargain.
+T: J'ai appris avec une marchande de pêches. = I learnt from a woman who sells peaches.
+Y(M. Ferrand): Je dois en parler à Paris. = I have to talk to Paris about it.
+T: Bien sûr. Notre offre est valable jusqu'à vendredi. = Of course. Our offer stands until Friday.
+? What does Alex offer in return for a lower rent? = A nine-year commitment / Cash in advance / A share of the sales
+? Who pays for the glass, in Alex's proposal? = The owner / The bookshop / The city
++ Coupons la poire en deux. = Let's meet halfway. | Literally "let's cut the pear in two".
++ À condition que… = On condition that … | Followed by the special form: "à condition que vous fassiez".
++ C'est à votre charge. = It's at your expense. | "À notre charge", "à la charge du propriétaire". Look for it in every contract.
++ Je pourrais descendre à… = I could come down to … | The moment to say nothing and wait.
++ Notre offre est valable jusqu'à vendredi. = Our offer stands until Friday. | A door that closes politely.
+! Never give, always swap | Each "yes" should carry an "if": "d'accord pour neuf ans, à condition que…", "si vous…, nous…". A gift is forgotten by the evening. A swap is respected.
+g D'accord, à condition que vous {fassiez|faites|ferez} les travaux. = Agreed, on condition that you do the work. | "À condition que" plus the special form.
+g Si vous baissiez le prix, nous {signerions|signerons|signions} aujourd'hui. = If you lowered the price, we'd sign today. | "Si" plus -ait, then "would".
+g Le loyer a augmenté {de|par|à} dix pour cent. = The rent has gone up by ten per cent. | By how much: "de".
+s Suggest meeting halfway. = Coupons la poire en deux / On coupe la poire en deux / Et si on coupait la poire en deux
+s Agree, on condition that they pay for the paint. = D'accord, à condition que vous payiez la peinture / D'accord, à condition que vous payez la peinture / D'accord, si vous payez la peinture / Oui, à condition que vous payiez la peinture
+Y(M. Ferrand): Paris accepte deux mille quatre cents. Pas un euro de moins. = Paris accepts two thousand four hundred. Not one euro less.
+> (You could accept, on condition that the first three months are free) On pourrait accepter, à condition que les trois premiers mois soient gratuits. = We could accept, on condition that the first three months are free. ~ A yes with a price tag. / D'accord, merci ! ~ That was quick. He's wondering what he could have asked for. / Jamais ! ~ And now where do you go from there?
+Y(M. Ferrand): Trois mois ! Vous plaisantez ? = Three months! Are you joking?
+> (No. The work will take that long.) Pas du tout. Les travaux dureront trois mois. = Not at all. The work will take three months. ~ A reason, not a feeling. / Oui, je plaisante. ~ You've just thrown away seven thousand euros. / Les travaux dureraient trois mois si. ~ If what? Be firm: "dureront".
+Y(M. Ferrand): Un mois. = One month.
+> (Meet halfway: two months, and you sign on Friday) Coupons la poire en deux : deux mois, et on signe vendredi. = Let's meet halfway: two months, and we sign on Friday. ~ A number and a date. He's reaching for his phone. / Coupons la pomme en deux : deux mois. ~ It's a pear. Always a pear. / Un mois et demi et demi. ~ Impressive maths. Say "deux mois".
+Y(M. Ferrand): Et si Paris refuse ? = And if Paris refuses?
+> (Then, too bad: you'll look elsewhere) Dans ce cas, tant pis, nous chercherons ailleurs. = In that case, too bad, we'll look elsewhere. ~ Calm, and not a bluff he can hear. / Dans ce cas, je pleure. ~ Perhaps, but not in front of him. / Dans ce cas, tant mieux ! ~ "So much the better"? You mean "tant pis".
+Y(M. Ferrand): Ne cherchez pas tout de suite. = Don't go looking just yet.
+t You are Monsieur Ferrand, an agent for property owners in Lyon. You're polite and slippery. Start high, say "I must ask Paris", and only move when you get something in return. Use "vous". | Make an offer with a condition / Refuse one point and propose a swap / Close with a date
+
+# b2-04 | J'ai une mauvaise nouvelle | Give bad news with care | pan
+can Prepare someone, say it clearly and stay with their reaction
+scene A pipe burst in the cellar last night. Juliette's wolf was in a box down there. In Prague it's six in the evening, and she's just picked up the phone, singing.
+I: Alex ! Devine qui joue le rôle principal samedi ? = Alex! Guess who's playing the lead on Saturday?
+T: C'est génial ! Tu es assise ? Tu as un moment ? = That's great! Are you sitting down? Do you have a moment?
+I: Oui… Pourquoi tu parles comme ça ? = Yes… Why are you talking like that?
+^T: J'ai une mauvaise nouvelle. Il s'agit du loup. = I have some bad news. It's about the wolf.
+I: Quoi, le loup ? = What about the wolf?
+T: Il y a eu une fuite dans la cave cette nuit. Il a pris l'eau. = There was a leak in the cellar last night. He got soaked.
+T: Le bois est fendu et la tête est abîmée. = The wood is split and the head's damaged.
+I: … Deux mois de travail. = … Two months' work.
+^T: Je sais. Je suis vraiment désolé, Juliette. = I know. I'm really sorry, Juliette.
+I: On ne peut rien faire ? = Is there nothing we can do?
+T: Je ne sais pas encore. Monsieur Armand l'a mis à sécher près de son métier. = I don't know yet. Monsieur Armand's put him to dry beside his loom.
+I: Il parle au loup ? = Is he talking to the wolf?
+T: Toute la matinée. = All morning.
+? What happened to the wolf? = Water damaged it / It was stolen / Alex dropped it
+? How does Alex begin? = By checking she has a moment / By joking / By apologising straight away
++ J'ai une mauvaise nouvelle. = I have some bad news. | Say it early and plainly. The ear needs two seconds to get ready.
++ Il s'agit de… = It's about … | Names the subject. It's always "il".
++ Je suis vraiment désolé. = I'm truly sorry. | Then be quiet. The silence belongs to them.
++ Je ne sais pas encore. = I don't know yet. | Better than a promise you can't keep.
++ Je reste avec toi. = I'm staying with you. | On the phone too: you don't have to fill the line.
+! Warn, say, stay | One sentence to warn ("j'ai une mauvaise nouvelle"), one to say it with no fog in it ("le bois est fendu"), then stay. No "au moins", no "ce n'est pas si grave". Not yet.
+g Il s'agit {de|à|sur} ton loup. = It's about your wolf. | "S'agir de".
+g Il y a {eu|été|avait} un accident. = There's been an accident. | "Il y a" in the past: "il y a eu".
+g Je suis désolé {que|si|de} tu l'apprennes comme ça. = I'm sorry you're finding out like this. | A feeling about what someone else does: "que".
+s Prepare a friend: you have some bad news. = J'ai une mauvaise nouvelle / J'ai une mauvaise nouvelle à t'annoncer / Je dois t'annoncer une mauvaise nouvelle / J'ai une mauvaise nouvelle pour toi
+s Say it's about the cat. = Il s'agit du chat / C'est à propos du chat / C'est au sujet du chat
+R: Alors, elle l'a pris comment, la petite ? = So, how did the little one take it?
+> (Badly. And you have some bad news for him too.) Mal. Et j'ai une mauvaise nouvelle pour vous aussi. = Badly. And I have some bad news for you too. ~ You warned him. He puts down the wolf's ear. / Bien ! Tout va bien ! ~ It doesn't, and he can tell. / Mauvais. Et j'ai mal une nouvelle. ~ "Mal" for how, "mauvaise" for the news.
+R: Ah. Asseyez-vous, alors. = Ah. Then sit down.
+> (It's about the cellar: his old pattern books were down there) Il s'agit de la cave. Vos vieux cahiers de dessins y étaient. = It's about the cellar. Your old pattern books were down there. ~ Said clearly and gently. No fog. / Il s'agit la cave. Vos cahiers. ~ "Il s'agit de la cave", and finish the sentence. He's waiting. / Vous n'auriez pas dû les mettre là. ~ Not now. Perhaps not ever.
+R: … Tous ? = … All of them?
+> (Most of them. Two are safe.) Presque tous. On en a sauvé deux. = Nearly all. We saved two. ~ The truth first, then what's left. / Au moins, ce n'est que du papier. ~ "At least it's only paper." It was his whole life on paper. / Presque tout. On a sauvé en deux. ~ "Presque tous. On en a sauvé deux."
+R: Lesquels ? = Which ones?
+> (Put them in his hands and stay) Les voici. Je peux rester un peu avec vous ? = Here they are. Can I stay with you for a while? ~ Nothing to add. He's already turning the pages. / Les bleus. Bon, j'y vais ! ~ Don't leave just now. / Les voilà. Je peux rester vous ? ~ "Rester avec vous".
+R: Restez. Regardez, celui-là, c'était pour une reine. = Stay. Look, that one was for a queen.
+t You are Juliette, 23, on the phone from Prague, happy and talkative. The learner has bad news about something you love. React like a real person: disbelief, silence, a question, then a little humour at the end. Use "tu". | Prepare her for the news / Say it clearly / Stay with her reaction without making it smaller
+
+# b2-05 | Laissez-moi finir | Hold the floor in a meeting | megafono
+can Take the floor, interrupt politely, return to a point and bring a meeting to a decision
+scene First meeting of the association. Sixteen people, twelve chairs, and Monsieur Blanchet from the first floor, who has brought a list.
+^T: Bonsoir à tous. On commence ? Il y a trois points à l'ordre du jour. = Good evening, everyone. Shall we start? There are three items on the agenda.
+Y(M. Blanchet): Avant tout, je voudrais parler des poubelles. = First of all, I'd like to talk about the bins.
+T: C'est noté, on y reviendra. Le premier point, c'est le nom. = Noted, we'll come back to it. The first item is the name.
+V: Moi, je propose « La Navette ». Comme la navette des tisseurs, qui va et… = I suggest "La Navette". Like the weavers' shuttle, which goes back and …
+Y(M. Blanchet): Une navette ? On va croire que c'est un bus ! = A shuttle? People will think it's a bus!
+V: Laissez-moi finir, s'il vous plaît. = Let me finish, please.
+V: Qui va et qui vient, comme les livres. = Which goes back and forth, like books.
+^T: Si je peux me permettre, il est tard. Est-ce qu'on peut voter ? = If I may, it's getting late. Can we vote?
+C: Qui est pour ? … Quatorze. Contre ? = Who's in favour? … Fourteen. Against?
+Y(M. Blanchet): Je m'abstiens. À cause du bus. = I abstain. Because of the bus.
+T: Adopté ! Et maintenant, monsieur Blanchet : les poubelles. Deux minutes. = Carried! And now, Monsieur Blanchet: the bins. Two minutes.
+? What is the association called? = La Navette / Le Bus / Les Tisseurs
+? How does Alex deal with the bins? = Promises to come back to them, and does / Ignores them / Puts them to the vote
++ L'ordre du jour. = The agenda. | "À l'ordre du jour": on the agenda.
++ Laissez-moi finir. = Let me finish. | Add "s'il vous plaît" and don't speed up.
++ On y reviendra. = We'll come back to it. | Then you must. People remember.
++ Si je peux me permettre… = If I may … | A key for a closed door in the middle of someone's sentence.
++ Qui est pour ? Qui est contre ? = Who's in favour? Who's against? | "Je m'abstiens": I abstain.
+! Say what comes next | You keep the floor with signposts: "trois choses", "premièrement", "j'y viens", "pour finir". Nobody interrupts a list that has a number on it.
+g On {y|en|le} reviendra tout à l'heure. = We'll come back to it later. | "Revenir à" something: "y".
+g {En ce qui|En ce que|À ce qui} concerne les poubelles, on votera demain. = As for the bins, we'll vote tomorrow. | "En ce qui concerne": as far as … is concerned.
+g Je propose que nous {votions|votons|voterons} maintenant. = I suggest that we vote now. | "Proposer que" takes the special form.
+s Someone interrupts you. Ask politely to finish. = Laissez-moi finir, s'il vous plaît / S'il vous plaît, laissez-moi finir / Laissez-moi terminer, s'il vous plaît / Je voudrais finir, s'il vous plaît
+s Say: "We'll come back to that." = On y reviendra / On va y revenir / Nous y reviendrons
+Y(M. Blanchet): Et qui va payer tout ça ? Vous ? = And who's going to pay for all that? You?
+> (Thank him: it's the second item on the agenda) Merci de votre question. C'est justement le deuxième point. = Thank you for your question. That's actually the second item. ~ You took his stone and built it into the wall. / Et vous, vous payez quoi ? ~ Now it's a duel, and the meeting is over. / C'est le deuxième point du jour d'ordre. ~ "L'ordre du jour".
+Y(M. Blanchet): Parce qu'en 2009, avec le vélo de la cour… = Because in 2009, with the bike in the courtyard…
+> (Cut in politely) Si je peux me permettre, on y reviendra à la fin. = If I may, we'll come back to it at the end. ~ Soft words, firm hand. / Le vélo, on s'en fiche ! ~ "Nobody cares about the bike." He does. / Si je peux permettre, on en reviendra. ~ "Si je peux me permettre", and "on y reviendra".
+V: Moi, je voudrais juste dire que… = I'd just like to say that …
+> (Give Nour the floor) Vas-y, Nour. Et ensuite, on décide. = Go ahead, Nour. And then we decide. ~ You opened the door and showed where it leads. / Non, on décide. ~ You've just silenced your best ally. / Vas-y, Nour. Et ensuite, on est décidés. ~ That's "we're determined". Fine spirit, but: "on décide".
+V: Que chaque voisin pourrait mettre cinquante euros. = That each neighbour could put in fifty euros.
+> (Bring it to a vote) Je propose qu'on vote. Qui est pour ? = I suggest we vote. Who's in favour? ~ Nine words and it's a decision. / Alors, on pense tous pareil ? ~ That invites sixteen speeches. / Qui est pourquoi ? ~ "Qui est pour ?"
+C: Quinze voix ! Et même monsieur Blanchet ! = Fifteen votes! Even Monsieur Blanchet!
+t You are Monsieur Blanchet, 60, from the first floor of a building in Lyon. In every meeting you interrupt with side issues such as bins, bikes and the past. You aren't mean, just worried about money. The learner chairs the meeting. Use "vous". | Open the meeting and give the agenda / Stop an interruption politely / Bring one point to a vote
+
+# b2-06 | Convainquez-moi | Change a stubborn person's mind | domino
+can Build an argument around what the other person cares about
+scene The city helps shops that open an old passage to the public. Behind the dictionaries there's a walled-up door. Only Monsieur Armand knows where it leads, and he won't talk about it.
+R: Cette traboule restera fermée. Un point, c'est tout. = That passage will stay closed. Full stop.
+T: Je respecte ça. Je peux vous demander pourquoi ? = I respect that. May I ask you why?
+R: C'est mon père qui l'a murée. En 1943. = It was my father who walled it up. In 1943.
+^T: Il protégeait quelqu'un ? = Was he protecting someone?
+R: Quatre personnes. Pendant onze semaines. = Four people. For eleven weeks.
+T: Et vous ne l'avez jamais raconté ? = And you've never told anyone?
+R: On ne se vante pas de ces choses-là. = You don't boast about such things.
+^T: Vous dites toujours que les jeunes n'écoutent plus. = You always say young people don't listen any more.
+R: C'est la vérité. = It's the truth.
+T: Si vous ne racontez pas cette porte, qui le fera ? = If you don't tell the story of that door, who will?
+R: … Vous êtes malin, vous. = … You're a clever one.
+T: Ce n'est pas pour la librairie. C'est pour lui. = It isn't for the bookshop. It's for him.
+R: Alors, on ouvrira. Mais c'est moi qui donnerai le premier coup. = Then we'll open it. But I'll be the one to strike the first blow.
+? Why was the passage closed? = To hide people / Because it was dangerous / To make room for books
+? What changes his mind? = That the story would be lost / The money from the city / That Colette asks him
++ Je peux vous demander pourquoi ? = May I ask you why? | The strongest move in any argument, and the least used.
++ Vous dites toujours que… = You always say that … | Their own words, handed back with respect.
++ Un point, c'est tout. = Full stop. | Means "I'm not discussing it". Often it means "ask me once more, nicely".
++ C'est moi qui… = I'm the one who … | "C'est lui qui a raison." Puts a spotlight on the person.
++ Qui le fera ? = Who will do it? | A question that answers itself.
+! Their reason, not yours | You want a grant. He wants his father remembered. Argue from what matters to them, and you don't have to push. Ask first, or you won't know what it is.
+g C'est moi qui {ai|a|suis} fermé la porte. = It's me who closed the door. | After "c'est moi qui", the verb follows "je": "ai".
+g Si personne ne {raconte|racontera|raconterait} cette histoire, elle disparaîtra. = If nobody tells this story, it'll disappear. | After "si", the present.
+g Il a fini par {accepter|accepté|accepte}. = In the end he agreed. | "Finir par" plus the dictionary form.
+s Politely ask an older neighbour why. = Je peux vous demander pourquoi / Est-ce que je peux vous demander pourquoi / Puis-je vous demander pourquoi / Je pourrais vous demander pourquoi
+s Hand someone their own words back: "You always say that patience is important." = Vous dites toujours que la patience est importante / Tu dis toujours que la patience est importante / Vous dites toujours que la patience, c'est important / Tu dis toujours que la patience, c'est important
+C: Je ne parlerai pas à la télévision. N'insiste pas. = I won't speak on television. Don't insist.
+> (Accept it, and ask why) D'accord. Je peux te demander pourquoi ? = OK. Can I ask you why? ~ She was ready for a fight. Now she has to think. / Mais si, tu dois ! ~ She said "n'insiste pas". You lasted one second. / D'accord. Je peux demander toi pourquoi ? ~ "Te demander".
+C: Je suis vieille, et je dis des bêtises. = I'm old, and I say silly things.
+> (Use what she always says: a good book isn't perfect) Tu dis toujours qu'un bon livre n'est pas parfait. = You always say a good book isn't perfect. ~ Caught by her own sentence. She's trying not to smile. / Tu dis toujours des bêtises, c'est vrai. ~ Ouch! / Tu n'es pas si vieille. ~ Sweet, but it argues with her instead of with her reason.
+C: Un livre, on peut le corriger. = A book can be corrected.
+> (Say what's at stake for her: the children who come on Wednesdays) Et les enfants du mercredi ? Qui parlera d'eux ? = And the Wednesday children? Who'll speak for them? ~ You found it. That's what she cares about. / Et l'argent ? Qui parlera de l'argent ? ~ That's what the bank cares about. / Et les enfants ? Qui leur parlera d'eux ? ~ Too many people in there: "qui parlera d'eux ?".
+C: C'est de la triche. = That's cheating.
+> (Offer: you'll be next to her) Je serai à côté de toi. Trois minutes, pas plus. = I'll be next to you. Three minutes, no more. ~ Small, safe and together. / Je serais à côté de toi. ~ One letter: "I would be". She needs "je serai". / Oui, c'est de la triche. ~ Funny, but now give her something to hold on to.
+C: Trois minutes. Et je garde mes lunettes. = Three minutes. And I'm keeping my glasses on.
+t You are Monsieur Armand, 81, a retired weaver in Lyon who has decided to say no. You only change your mind if someone asks why and finds what really matters to you: your father's memory. Use "vous". | Ask for his reasons before you argue / Use something he cares about / Offer to make it easier
+
+# b2-07 | Qu'entendez-vous par là ? | Ask questions that get real answers | grabadora
+can Ask for clarification, follow up on vague answers and summarise back
+scene A chain called Lugdunum Souvenirs wants the shop: silk scarves made very far away. Madame Keller got you ten minutes with its spokeswoman, who's excellent at saying nothing.
+Y(Mme Daumier): Notre projet s'inscrit dans une dynamique de quartier. = Our project is part of a neighbourhood dynamic.
+^T: Qu'entendez-vous par « dynamique » ? = What do you mean by "dynamic"?
+Y(Mme Daumier): Une démarche de valorisation du patrimoine. = An approach that adds value to heritage.
+T: Concrètement, qu'est-ce que vous allez vendre ? = In concrete terms, what are you going to sell?
+Y(Mme Daumier): Des produits qui racontent la soie. = Products that tell the story of silk.
+T: Et ces produits, ils sont fabriqués où ? = And where are these products made?
+Y(Mme Daumier): Nous travaillons avec plusieurs partenaires. = We work with several partners.
+^T: Vous n'avez pas répondu à ma question. Où ? = You haven't answered my question. Where?
+Y(Mme Daumier): … À l'étranger, pour l'essentiel. = … Abroad, for the most part.
+T: Si je comprends bien, la soie de Lyon ne viendra pas de Lyon. = If I understand correctly, the Lyon silk won't come from Lyon.
+Y(Mme Daumier): Vous simplifiez. = You're simplifying.
+T: C'est mon métier. Je peux vous citer ? = That's my job. May I quote you?
+? Where will the silk be made? = Mostly abroad / In Lyon / In Monsieur Armand's flat
+? How does Alex get the answer? = By asking the same question again / By getting angry / By changing the subject
++ Qu'entendez-vous par là ? = What do you mean by that? | "Entendre" is an old word for "to mean". To a friend: "tu veux dire quoi ?".
++ Concrètement… = In concrete terms … | Lets the air out of big words.
++ Vous n'avez pas répondu à ma question. = You haven't answered my question. | Say it calmly, then repeat the question, shorter.
++ Si je comprends bien… = If I understand correctly … | Say it back in small words. They'll have to agree or correct you.
++ Pour l'essentiel. = For the most part. | A small word that hides a lot. Ask about the rest.
+! Shorter each time | First question: open. Second: "concrètement ?". Third: one word: "où ?", "combien ?", "quand ?". The vaguer the answer, the shorter your question.
+g Qu'est-ce que vous {entendez|écoutez|comprenez} par « bientôt » ? = What do you mean by "soon"? | "Entendre par": to mean.
+g Vous n'avez pas répondu {à|ma|sur} ma question. = You haven't answered my question. | You answer "to" a question.
+g Elle a refusé de dire {ce qu'|ce qui|qu'est-ce qu'} elle vendrait. = She refused to say what she would sell. | Inside a sentence, "qu'est-ce que" becomes "ce que".
+s Ask someone formally what they mean by "soon". = Qu'entendez-vous par bientôt / Qu'est-ce que vous entendez par bientôt / Que voulez-vous dire par bientôt / Qu'est-ce que vous voulez dire par bientôt
+s Check you've understood: "If I understand correctly, you're refusing." = Si je comprends bien, vous refusez / Si j'ai bien compris, vous refusez / Donc, si je comprends bien, vous refusez
+Y(Un élu): La mairie suit ce dossier avec attention. = The city's following this matter closely.
+> (Ask what he means by "closely") Qu'entendez-vous par « avec attention » ? = What do you mean by "closely"? ~ Three words of his, one question of yours. / Merci, c'est gentil. ~ He's said nothing yet and you've thanked him. / Qu'écoutez-vous par « attention » ? ~ "Entendre par", not "écouter".
+Y(Un élu): Nous sommes à l'écoute des habitants. = We're listening to residents.
+> (Concretely: will the city help, yes or no?) Concrètement, la ville va aider, oui ou non ? = In concrete terms, is the city going to help, yes or no? ~ He looks at his assistant. Good question. / Concrètement, vous écoutez quoi ? ~ Funny, but it lets him go on about listening. / Vous mentez ! ~ You can't know that, and the interview's over.
+Y(Un élu): C'est une possibilité que nous n'excluons pas. = It's a possibility we aren't ruling out.
+> (He hasn't answered. When will he decide?) Vous n'avez pas répondu. Quand allez-vous décider ? = You haven't answered. When are you going to decide? ~ Calm, and now he needs a date. / Vous n'êtes pas répondu. Quand ? ~ "Vous n'avez pas répondu." / D'accord, donc c'est oui. ~ He said nothing of the kind, and he'll say so tomorrow.
+Y(Un élu): Au conseil du 12 mars. = At the council meeting on the 12th of March.
+> (Sum it up: so an answer on the 12th of March) Si je comprends bien, nous aurons une réponse le 12 mars. = If I understand correctly, we'll have an answer on the 12th of March. ~ It's on tape now. Lovely. / Si je comprends bien, vous êtes le 12 mars. ~ He is not a date. / Le 12 mars, c'est trop tard ! ~ Maybe. First nail down what he's promised.
+Y(Un élu): C'est… une façon de le dire, oui. = That's… one way of putting it, yes.
+t You are Madame Daumier, spokeswoman for a chain of souvenir shops. You answer everything with beautiful, empty sentences and only say something concrete when a question is short and repeated. Use "vous". | Ask what a vague word means / Point out politely that she hasn't answered / Sum up what she really said
+
+# b2-08 | Là, je dis non | Set a limit without burning a bridge | llave
+can Say what you will and won't do, and hold the line under pressure
+scene Everyone comes to you now. The electrician, the lawyer, Malik at midnight. You haven't taken a photo in five weeks, and there's a knock at the door.
+M: Alex, tu dors ? = Alex, are you asleep?
+T: Plus maintenant. = Not any more.
+M: Il faudrait refaire le dossier pour la mairie. Avant demain matin. = The file for the town hall needs redoing. Before tomorrow morning.
+^T: Malik, là, je dis non. = Malik, this time I'm saying no.
+M: Mais c'est urgent ! = But it's urgent!
+T: J'entends bien. Mais je ne le ferai pas cette nuit. = I hear you. But I won't do it tonight.
+M: Tu nous laisses tomber ? = Are you letting us down?
+^T: Non. Je m'occupe des photos et de la réunion. Le dossier, c'est quelqu'un d'autre. = No. I'm taking care of the photos and the meeting. The file is someone else's job.
+M: Qui ? = Whose?
+T: Nour a proposé son aide lundi. Personne ne lui a répondu. = Nour offered to help on Monday. Nobody answered her.
+M: … C'est vrai. = … That's true.
+T: Je tiens à ce projet. C'est pour ça que je dors. = I care about this project. That's why I'm sleeping.
+M: Bonne nuit, chef. = Good night, boss.
+? What does Alex refuse? = To redo the file tonight / To go to the meeting / To take photos
+? Who could do it? = Nour / The lawyer / Nobody
++ Là, je dis non. = This time I'm saying no. | "Là" means here and now: not to you, to this.
++ J'entends bien, mais… = I hear you, but … | You heard. It doesn't change the answer.
++ Je m'occupe de…, pas de… = I'll take care of …, not of … | A limit with a yes in it.
++ Je tiens à… = I care about … | "Tenir à": to hold on to. Say it right after a no.
++ Ce n'est pas négociable. = It's not negotiable. | Keep it for once a year.
+! No, and what I will do | A bare no sounds like a wall. "Je ne ferai pas le dossier, mais je serai là demain à neuf heures" sounds like a person. Repeat the same sentence if they push. New reasons are new handles.
+g Je tiens {à|de|pour} vous. = I care about you. | "Tenir à".
+g Je ne peux pas m'occuper {de tout|tout|du tout}. = I can't take care of everything. | "S'occuper de". And "du tout" would be "at all".
+g Si je dis oui {à|de|pour} tout, je ne ferai rien de bien. = If I say yes to everything, I won't do anything well. | "Dire oui à".
+s Tell a friend you hear them, but it's no. = J'entends bien, mais c'est non / Je t'entends, mais c'est non / Je comprends, mais c'est non / J'entends bien, mais je dis non
+s Say you care about this friendship. = Je tiens à cette amitié / Je tiens à notre amitié / Je tiens beaucoup à notre amitié
+Y(L'électricien): Vous pouvez m'aider à porter les câbles ? Tout l'après-midi ? = Can you help me carry the cables? All afternoon?
+> (Not all afternoon. One hour, yes.) Tout l'après-midi, non. Une heure, oui. = All afternoon, no. One hour, yes. ~ The clearest limit there is: a number. / Euh… oui, bon, d'accord… ~ There goes your afternoon. / Non, je ne suis pas un câble. ~ True.
+Y(L'électricien): Une heure, ça ne suffira pas. = One hour won't be enough.
+> (You hear him, but that's what you can do) J'entends bien, mais c'est ce que je peux faire. = I hear you, but that's what I can do. ~ Same limit, same tone. Nothing to grab. / Bon, alors deux heures. Ou trois. ~ That's how five weeks went by. / J'écoute bien, mais je peux. ~ "J'entends bien, mais c'est ce que je peux faire."
+Y(L'électricien): Colette m'a dit que vous aidiez toujours. = Colette told me you always helped.
+> (You care about this shop, that's why you're careful) Je tiens à cette librairie. C'est pour ça que je fais attention. = I care about this bookshop. That's why I'm being careful. ~ The no comes from care. He can hear it. / Colette dit n'importe quoi. ~ "Colette talks rubbish." By tonight she'll know. / Je tiens cette librairie. ~ Without "à", that means you run it.
+Y(L'électricien): Je comprends. Et votre voisin, le boulanger ? = I understand. And your neighbour, the baker?
+> (Good idea: ask him, but not before noon) Bonne idée. Demandez-lui, mais pas avant midi. = Good idea. Ask him, but not before noon. ~ You set a limit for Malik too. That's friendship. / Bonne idée. Demandez-le, mais pas avant midi. ~ You ask "to" him: "demandez-lui". / Oui, il fera tout. ~ And who asked him?
+Y(L'électricien): Ça marche. On commence par votre heure ? = Great. Shall we start with your hour?
+t You are Malik, 34, stressed and generous, asking the learner for one favour after another late at night. Try guilt, urgency and flattery. Accept a clear, kind no. Use "tu". | Say no to one thing clearly / Say what you will do instead / Hold the line when he pushes
+
+# b2-09 | En direct | Speak live on the radio | grabadora
+can Structure an opinion, handle a tough question and finish strongly
+scene Radio Pentes, 99.3. The red light goes on. You have four minutes, and the presenter smells of peppermint.
+Y(L'animatrice): Alex, une librairie de plus ou de moins, qu'est-ce que ça change ? = Alex, one bookshop more or less, what difference does it make?
+^T: Je vous répondrai par une image. = I'll answer you with a picture.
+T: Le mercredi, il y a onze enfants assis par terre. Leurs parents travaillent. = On Wednesdays there are eleven children sitting on the floor. Their parents are at work.
+T: Une boutique de souvenirs, à dix-huit heures, elle ferme. = A souvenir shop closes at six.
+Y(L'animatrice): Mais une librairie doit gagner de l'argent. = But a bookshop has to make money.
+T: Vous avez raison de le dire. C'est pourquoi nous ouvrons aussi le soir. = You're right to say so. That's why we open in the evening as well.
+Y(L'animatrice): Et si personne ne vient ? = And if nobody comes?
+^T: Jeudi dernier, on a manqué de soupe. = Last Thursday we ran out of soup.
+Y(L'animatrice): Vous n'êtes pas d'ici. Pourquoi vous battre pour ce quartier ? = You aren't from here. Why fight for this neighbourhood?
+T: Justement. On m'a ouvert la porte. Je voudrais qu'elle reste ouverte. = Exactly. Someone opened the door to me. I'd like it to stay open.
+Y(L'animatrice): Il nous reste dix secondes. = We have ten seconds left.
+T: Alors une seule phrase : jeudi, dix-neuf heures, apportez un livre. = Then just one sentence: Thursday, seven o'clock, bring a book.
+? What picture does Alex choose? = Children on the floor on Wednesdays / An empty shop / A door in the snow
+? How does Alex end? = With an invitation / With a thank you / With a number
++ Je vous répondrai par une image. = I'll answer you with a picture. | Buys time, and people remember pictures.
++ Vous avez raison de le dire. = You're right to say so. | Takes the sting out before you answer.
++ C'est pourquoi… = That's why … | Turns their objection into your argument.
++ Justement. = Exactly. That's just it. | The best single word for turning a question round.
++ Une seule phrase : … = Just one sentence: … | Then really only one.
+! Point, picture, point | One idea, one image that proves it, the idea again in fewer words. Four minutes hold three ideas at most. If you're lost, go back to the picture.
+g Je voudrais que la porte {reste|restera|resterait} ouverte. = I'd like the door to stay open. | "Je voudrais que" takes the special form, which for -er verbs looks like the present.
+g On a manqué {de|du|des} chaises. = We ran out of chairs. | "Manquer de": to be short of.
+g Vous avez raison {de|à|pour} poser la question. = You're right to ask the question. | "Avoir raison de" plus a verb.
+s A tough question. First say they're right to ask it. = Vous avez raison de poser la question / Vous avez raison de le demander / Vous avez raison de me poser la question / Vous avez raison de le dire
+s End with one sentence: come on Thursday. = Une seule phrase : venez jeudi / Alors une seule phrase : venez jeudi / En une phrase : venez jeudi / Venez jeudi
+Y(L'animateur): On dit que les librairies, c'est du passé. = People say bookshops are a thing of the past.
+> (You'll answer with a picture) Je vous répondrai par une image. = I'll answer you with a picture. ~ He leans forward. So does the city. / Non, c'est faux. ~ True or false, there's nothing to see. Give them a picture. / Je vous répondrai une image. ~ "Par une image".
+Y(L'animateur): Je vous écoute. = I'm listening.
+> (Last Thursday, forty people stood in the rain) Jeudi dernier, quarante personnes attendaient sous la pluie. = Last Thursday forty people were waiting in the rain. ~ You can hear the umbrellas. / Il y a beaucoup de gens, souvent. ~ How many? When? Where were they standing? / Jeudi dernier, quarante personnes ont été la pluie. ~ They were not the rain.
+Y(L'animateur): Pour la soupe, peut-être ? = For the soup, perhaps?
+> (Exactly: people come for the soup and leave with a book) Justement. On vient pour la soupe et on repart avec un livre. = Exactly. People come for the soup and leave with a book. ~ His joke is now your slogan. / Non, la soupe n'est pas bonne. ~ Colette is listening. She's in the kitchen. / Oui, seulement pour la soupe. ~ And there goes your argument.
+Y(L'animateur): Le mot de la fin ? = A last word?
+> (One sentence: a shop closes, a bookshop opens) Une boutique, ça ferme. Une librairie, ça ouvre. = A shop closes. A bookshop opens. ~ Silence, then the jingle. Perfect. / Merci à ma famille, à Colette, à Malik, à… ~ And the jingle cut you off. / La fin. ~ He did ask for it.
+Y(L'animateur): C'était Alex, de La Navette. Il est dix-neuf heures. = That was Alex, from La Navette. It's seven o'clock.
+t You are a radio presenter in Lyon doing a live four-minute interview about saving a local bookshop. Be friendly, then ask two tough questions, and give a ten-second warning. Use "vous". | Make your point with one picture / Handle a tough question without getting defensive / Finish with one strong sentence
+
+# b2-11 | Donc, on récapitule | Sum up a messy meeting and share out the work | dado
+can Summarise what was agreed, hand out jobs and follow up without nagging
+scene The committee has talked for two hours. There are eleven ideas, five coffees and no plan. Nour is looking at you: you're the one with the pen.
+V: Bon, on fait quoi, alors ? = Right, so what are we doing?
+^T: Je récapitule. On a décidé trois choses. = Let me recap. We've decided three things.
+M: Trois ? Je croyais qu'on n'avait rien décidé. = Three? I thought we hadn't decided anything.
+T: Un : la soirée est le 14. Deux : l'entrée est libre. = One: the evening's on the 14th. Two: admission's free.
+T: Trois : il nous faut soixante chaises. Qui s'en charge ? = Three: we need sixty chairs. Who'll take that on?
+M: L'école en a. Je connais le gardien. = The school has some. I know the caretaker.
+^T: Parfait. Tu peux l'appeler d'ici mercredi ? = Perfect. Can you call him by Wednesday?
+M: D'ici mercredi, oui. = By Wednesday, yes.
+V: Et l'affiche ? = And the poster?
+T: C'est toi qui l'avais proposée, il me semble. = It was you who suggested it, I think.
+V: J'aurais mieux fait de me taire. = I should have kept quiet.
+T: Et ce qui n'est pas encore décidé, c'est la musique. On en reparle dimanche. = And what hasn't been decided yet is the music. We'll talk about it again on Sunday.
+? What's Malik's job? = Getting chairs / Making the poster / Choosing music
+? What's still open? = The music / The date / The price
++ Je récapitule. = Let me recap. | Works even when nobody has decided anything. Suddenly they have.
++ Qui s'en charge ? = Who'll take that on? | Then wait. Count to five.
++ D'ici mercredi. = By Wednesday. | "D'ici" plus a time: between now and then.
++ On en reparle dimanche. = We'll talk about it again on Sunday. | A place to park what's open.
++ Où en es-tu ? = How far have you got? | The follow-up that isn't nagging: "tu en es où, avec les chaises ?".
+! Who, what, by when | A job without a name belongs to nobody. A job without a date is a wish. "Malik appelle l'école d'ici mercredi" has all three, and it's shorter than the discussion was.
+g Il faut finir {d'ici|depuis|dans} vendredi. = We must finish by Friday. | "D'ici" for a limit that lies ahead.
+g Les chaises ? Je m'{en|y|les} charge. = The chairs? I'll take that on. | "Se charger de": "en".
+g Tu en es {où|quand|à} avec l'affiche ? = How far have you got with the poster? | "En être où": to be at what point.
+s Ask who'll take on the drinks. = Qui se charge des boissons / Qui s'occupe des boissons / Les boissons, qui s'en charge / Et les boissons, qui s'en charge
+s Tell a friend you need the text by Monday. = J'ai besoin du texte d'ici lundi / Il me faut le texte d'ici lundi / J'aurais besoin du texte d'ici lundi / Il me faudrait le texte d'ici lundi
+M: On a parlé de tout ! C'était une belle réunion. = We talked about everything! It was a lovely meeting.
+> (Recap: you decided two things) Je récapitule : on a décidé deux choses. = Let me recap: we decided two things. ~ Everyone stops putting on their coat. / Oui, très belle. Bonne nuit ! ~ And tomorrow nobody will know what to do. / Je répète tout depuis le début. ~ Please don't.
+M: Ah oui ? Lesquelles ? = Oh yes? Which ones?
+> (The date, and that you need a permit) La date, et il nous faut une autorisation. = The date, and we need a permit. ~ Short enough to remember on the stairs. / La date, et il nous manque de l'autorisation. ~ "Il nous faut" or "il nous manque une". / Je ne sais plus. ~ You had the pen!
+M: Oh là là, la mairie… Qui y va ? = Oh dear, the town hall… Who's going?
+> (Ask Nour nicely if she could, by Friday) Nour, tu pourrais t'en charger d'ici vendredi ? = Nour, could you take that on by Friday? ~ Name, task, date, and a "pourrais". / Quelqu'un ira bien. ~ "Somebody" has never gone to the town hall. / Nour, tu le fais. Merci. ~ She's worked all night. Ask.
+V: D'accord. Mais pas de réunion la semaine prochaine ! = OK. But no meeting next week!
+> (Promise: just a short message on Sunday to see how far you've all got) Promis. Juste un message dimanche pour voir où on en est. = Promise. Just a message on Sunday to see how far we've got. ~ A light hand on the shoulder. That's following up. / Je t'appellerai tous les jours. ~ That is nagging. / Promis. Juste une petite réunion. ~ She has a shoe in her hand.
+V: Un message. Court. = One message. A short one.
+t You are Nour, 29, at the end of a long, messy meeting in Lyon. You're tired and funny, and you try to leave without a job. The learner has to sum up and share out the work. Use "tu". | Sum up two decisions / Give her a job with a date / Say what's still open
+
+# b2-12 | Il doit y avoir une erreur | Dispute a bill by phone and win calmly | celular
+can Dispute a charge, insist politely and get a promise you can use
+scene The bookshop's electricity bill is 1,940 euros for two months. It has four bulbs and a kettle. Colette suspects the ghost of a weaver.
+Y(La conseillère): Service clients, bonjour. Votre numéro de client ? = Customer service, good morning. Your customer number?
+T: 40 72 19. J'appelle au sujet de ma dernière facture. = 40 72 19. I'm calling about my latest bill.
+Y(La conseillère): Je vois. Mille neuf cent quarante euros. = I see. One thousand nine hundred and forty euros.
+^T: Il doit y avoir une erreur. D'habitude, on paie cent quatre-vingts. = There must be a mistake. Usually we pay a hundred and eighty.
+Y(La conseillère): C'est une estimation, monsieur-dame. = It's an estimate.
+T: Une estimation de quoi ? On a quatre ampoules. = An estimate of what? We have four light bulbs.
+Y(La conseillère): Le compteur n'a pas pu être relevé. = The meter couldn't be read.
+^T: Je l'ai relevé ce matin. Je peux vous donner le chiffre ? = I read it this morning. Can I give you the number?
+Y(La conseillère): Allez-y… Ah. En effet, ça ne correspond pas. = Go ahead… Ah. Indeed, it doesn't match.
+T: Je voudrais donc que vous annuliez cette facture. = So I'd like you to cancel this bill.
+Y(La conseillère): Je transmets votre demande. = I'll pass on your request.
+T: Pouvez-vous me le confirmer par écrit ? Et votre nom, s'il vous plaît ? = Can you confirm that in writing? And your name, please?
+? Why was the bill so high? = It was an estimate / The kettle broke / Someone used the shop's power
+? What does Alex ask for at the end? = Written confirmation and a name / A discount / A new meter
++ J'appelle au sujet de… = I'm calling about … | Say this before the story.
++ Il doit y avoir une erreur. = There must be a mistake. | Blames nobody, so nobody has to defend themselves.
++ Ça ne correspond pas. = It doesn't match. | Two numbers side by side win more than anger.
++ Je voudrais que vous annuliez… = I'd like you to cancel … | Say exactly what you want to happen.
++ Pouvez-vous me le confirmer par écrit ? = Can you confirm that in writing? | A promise on the phone lasts until you hang up.
+! The mistake is a third person | "Vous vous êtes trompés" puts them against you. "Il doit y avoir une erreur" puts you both on one side, with the mistake on the other. Then a number, a date and a name.
+g Il {doit|devrait être|faut} y avoir une erreur. = There must be a mistake. | A guess you're sure of: "il doit y avoir".
+g Je voudrais que vous me {remboursiez|remboursez|rembourserez}. = I'd like you to refund me. | "Je voudrais que" plus the special form, -iez.
+g Pouvez-vous me {le|en|y} confirmer par écrit ? = Can you confirm it to me in writing? | "It": "le", after "me".
+s Say you're calling about a bill. = J'appelle au sujet d'une facture / Bonjour, j'appelle au sujet d'une facture / J'appelle au sujet de ma facture / Je vous appelle au sujet d'une facture
+s Ask for written confirmation. = Pouvez-vous me le confirmer par écrit / Vous pouvez me le confirmer par écrit / Pourriez-vous me le confirmer par écrit / Est-ce que vous pouvez me le confirmer par écrit
+Y(Le conseiller): Bonjour, que puis-je pour vous ? = Hello, what can I do for you?
+> (You're calling about a charge you don't recognise) J'appelle au sujet d'un prélèvement que je ne reconnais pas. = I'm calling about a charge I don't recognise. ~ Precise and cool. He's opening your file. / Vous m'avez volé cinquante euros ! ~ "You stole fifty euros from me!" He's now reading you paragraph four. / J'appelle au sujet que je ne reconnais pas. ~ You're calling about what? "D'un prélèvement."
+Y(Le conseiller): C'est l'option « sérénité », activée en mai. = That's the "peace of mind" option, activated in May.
+> (There must be a mistake: you never asked for it) Il doit y avoir une erreur. Je ne l'ai jamais demandée. = There must be a mistake. I never asked for it. ~ Fact against fact, no one's fault. / Je ne suis pas serein du tout ! ~ A good joke. Now say you never asked for it. / Il doit une erreur. Jamais demandé. ~ "Il doit y avoir une erreur."
+Y(Le conseiller): Je peux l'arrêter à partir de ce mois-ci. = I can stop it from this month.
+> (Good. And you'd like them to refund the last three months.) Très bien. Et je voudrais que vous me remboursiez les trois derniers mois. = Very good. And I'd like you to refund me the last three months. ~ You took the first half and asked for the second. / Très bien, merci, au revoir. ~ And your seventy-five euros? / Très bien. Et vous me remboursez, sinon… ~ Sinon what? Threats end calls. Requests end in refunds.
+Y(Le conseiller): C'est noté. Ce sera fait sous dix jours. = Noted. It'll be done within ten days.
+> (Get it in writing, with his name) Pouvez-vous me le confirmer par écrit ? Et vous êtes monsieur… ? = Can you confirm that in writing? And you are Mr…? ~ Now it isn't a promise, it's evidence. / Dix jours ? Je vous crois. ~ You're very trusting. Get it in writing. / Pouvez-vous me confirmer le par écrit ? ~ "Me le confirmer".
+Y(Le conseiller): Lopez. Vous recevrez un mail dans l'heure. = Lopez. You'll get an email within the hour.
+t You are a customer service agent for an electricity company in France. The bill really is wrong, but you begin with standard answers ("c'est une estimation"). You give in to calm facts and exact requests. Use "vous". | Say what's wrong without blaming anyone / Give a number or a date as proof / Ask for a refund and for written confirmation
+
+# b2-10 | Sauf votre respect | Argue hard and stay civil | balanza
+can Challenge an argument, defuse a personal attack and find common ground
+scene Monsieur Blanchet has changed sides. Lugdunum Souvenirs has promised to repaint the staircase, and he's telling every floor to vote for them.
+Y(M. Blanchet): Ouvrez les yeux ! Les livres, c'est fini. = Open your eyes! Books are finished.
+T: Sauf votre respect, je ne le vois pas comme ça. = With all due respect, I don't see it that way.
+Y(M. Blanchet): Vous êtes arrivé hier, et vous voulez nous donner des leçons ? = You arrived yesterday, and you want to lecture us?
+^T: Restons-en au sujet, si vous voulez bien. = Let's stick to the subject, if you don't mind.
+Y(M. Blanchet): Le sujet, c'est l'escalier ! Il tombe en ruine. = The subject is the staircase! It's falling apart.
+T: Là-dessus, on est d'accord. = On that, we agree.
+Y(M. Blanchet): Ah ! Vous voyez ! = Ah! You see!
+T: Mais qui dit que la peinture tiendra ? Dans leur boutique de Nice, ils sont partis au bout de deux ans. = But who says the paint will last? In their Nice shop, they left after two years.
+Y(M. Blanchet): Qui vous a dit ça ? = Who told you that?
+^T: Les voisins de Nice. Je les ai appelés. = The neighbours in Nice. I called them.
+Y(M. Blanchet): … Et votre association, elle repeindrait l'escalier ? = … And would your association repaint the staircase?
+T: Si on s'y met tous, en un week-end. Vous connaissez quelqu'un qui sait tenir un pinceau ? = If we all pitch in, in a weekend. Do you know anyone who can hold a brush?
+Y(M. Blanchet): J'ai été peintre pendant trente ans, figurez-vous. = I was a painter for thirty years, believe it or not.
+? What does Monsieur Blanchet really want? = A decent staircase / More books / To leave the building
+? What does Alex find out from Nice? = The chain left after two years / The paint was excellent / The rents went down
++ Sauf votre respect… = With all due respect … | Old-fashioned and a bit theatrical. It announces a no.
++ Restons-en au sujet. = Let's stick to the subject. | When someone attacks you instead of your idea.
++ Là-dessus, on est d'accord. = On that, we agree. | Find one, however small. It's where the bridge starts.
++ Qui dit que… ? = Who says that …? | Asks for proof without calling anyone a liar.
++ Si on s'y met tous… = If we all pitch in … | "S'y mettre": to get down to it.
+! Step off the line | An attack on you is an invitation to stop talking about the subject. Don't accept it. "Restons-en au sujet", then the nearest thing you agree on. He came for a fight and found a paintbrush.
+g Je ne dis pas que c'{est|était|soit été} facile, je dis que c'est possible. = I'm not saying it's easy, I'm saying it's possible. | With "je ne dis pas que", spoken French takes "est" or "soit". Here only "est" is right.
+g Restons-{en|y|le} là. = Let's leave it at that. | "En rester là": to stop at that point.
+g {Bien que|Parce que|Dès que} l'escalier soit laid, il est solide. = Although the staircase is ugly, it's solid. | "Bien que" plus the special form: although.
+s Someone attacks you personally. Bring them back to the subject. = Restons-en au sujet / Restons-en au sujet, s'il vous plaît / Restons-en au sujet, si vous voulez bien / Revenons au sujet, s'il vous plaît / Revenons au sujet
+s Say that on that point you agree. = Là-dessus, on est d'accord / Là-dessus, nous sommes d'accord / Sur ce point, on est d'accord / Sur ce point, nous sommes d'accord
+Y(Mme Rey): Une librairie ! Pour des gens qui n'ont rien à faire ! = A bookshop! For people with nothing to do!
+> (With all due respect, you don't see it that way) Sauf votre respect, je ne le vois pas comme ça. = With all due respect, I don't see it that way. ~ A raised eyebrow in words. / Vous n'avez jamais lu un livre, vous ! ~ Now it's about her, and you've lost the staircase. / Sauf ton respect, tu dis des bêtises. ~ "Vous", and no "bêtises".
+Y(Mme Rey): Et vous, avec vos photos, vous travaillez, peut-être ? = And you with your photos, you call that work?
+> (Don't bite: back to the subject) Restons-en au sujet. Qu'est-ce qui vous inquiète, au fond ? = Let's stick to the subject. What's worrying you, deep down? ~ You stepped off the line and asked the real question. / Je travaille plus que vous ! ~ You bit. She's delighted. / Restons au sujet dedans. ~ "Restons-en au sujet."
+Y(Mme Rey): Le bruit ! Le jeudi, je ne dors pas. = The noise! On Thursdays I can't sleep.
+> (On that, you agree: 10 o'clock is late enough) Là-dessus, vous avez raison. On pourrait finir à dix heures. = On that you're right. We could finish at ten. ~ She expected a war and got a bedtime. / Le bruit, c'est la vie ! ~ Not at eleven at night. / Là-dessus, vous êtes raison. ~ "Vous avez raison."
+Y(Mme Rey): Dix heures ? Qui dit que vous le ferez ? = Ten? Who says you'll do it?
+> (Give her your number: if it's one minute past, she calls) Voici mon numéro. À dix heures une, appelez-moi. = Here's my number. At one minute past ten, call me. ~ Proof beats promises. / Moi, je le dis. ~ She asked for proof, and you gave her a pronoun. / Personne. ~ Honest. And fatal.
+Y(Mme Rey): J'appellerai. Comptez sur moi. = I'll call. Count on it.
+t You are Monsieur Blanchet, 60, a retired house painter in Lyon who thinks a souvenir chain is better than a bookshop. You get personal when you're losing. Underneath, you just want someone to care about the staircase. Use "vous". | Disagree strongly but politely / Bring a personal attack back to the subject / Find something you both want
+
+# b2-cp | L'assemblée générale | Forty neighbours, one vote | megafono
+can Explain a complex situation in order / Negotiate with conditions / Hold the floor in a heated meeting / Give hard news with care / Turn an argument into a shared problem
+scene Saturday, six o'clock. Chairs all the way to the street. Madame Daumier is here with a new offer, and Monsieur Armand is wearing a tie. Listen first.
+Y(Mme Daumier): Notre groupe propose trois cent mille euros pour rénover tout l'immeuble. = Our group is offering three hundred thousand euros to renovate the whole building.
+Y(M. Blanchet): Trois cent mille ! Vous avez entendu ? = Three hundred thousand! Did you hear that?
+V: Et en échange ? = And in exchange?
+Y(Mme Daumier): La librairie, la cour… et l'accès à la cave. = The bookshop, the courtyard… and access to the cellar.
+R: La cave ? Pourquoi la cave ? = The cellar? Why the cellar?
+Y(Mme Daumier): Il semblerait qu'il y ait un passage… = It would seem there's a passage…
+C: Alex, c'est à toi. = Alex, it's your turn.
+? What does the company want besides the shop? = The courtyard and the cellar / Monsieur Armand's loom / The flats
+? Why the cellar? = Because of the hidden passage / To store scarves / To repair the pipes
+? What did Nour ask? = What they want in exchange / How long it would take / Who would do the work
+Y(M. Blanchet): Alors ? Qu'est-ce que vous avez à répondre à ça ? = So? What do you have to say to that?
+> (Give the main point first, in order) En deux mots : ils n'achètent pas une boutique, ils achètent notre passage. = In short: they aren't buying a shop, they're buying our passage. ~ One sentence and forty heads turn. / C'est compliqué. ~ They know. That's why they came. / En deux mots : c'est une longue histoire. ~ Then it isn't two words.
+Y(Mme Daumier): C'est une interprétation. Permettez-moi de… = That's one interpretation. Allow me to…
+> (Hold the floor) Laissez-moi finir, s'il vous plaît. Vous aurez la parole ensuite. = Let me finish, please. You'll have the floor afterwards. ~ Firm, and fair. The room likes fair. / Taisez-vous ! ~ "Be quiet!" And half the room is on her side. / Laissez-moi fini. ~ "Laissez-moi finir."
+Y(M. Blanchet): Trois cent mille euros, quand même. On a combien, nous ? = Three hundred thousand euros, though. How much do we have?
+> (Give the hard news plainly) Il faut être honnête : nous avons quarante et un mille euros. = We have to be honest: we have forty-one thousand euros. ~ No fog. You can hear them doing the sum, and trusting you. / Beaucoup, ne vous inquiétez pas. ~ He'll ask how much is "beaucoup". Say it now. / On a pas mal. ~ "Quite a bit". He's an accountant's brother.
+Y(Mme Rey): C'est tout ? Alors, c'est perdu ! = Is that all? Then it's hopeless!
+> (Not if the passage opens: the city will help) Pas si on ouvre le passage. Dans ce cas, la ville nous aidera. = Not if we open the passage. In that case the city will help us. ~ "Si" plus the present, then the future. Hope with grammar in it. / Pas si on ouvrira le passage. ~ No future after "si": "si on ouvre". / Oui, c'est perdu. ~ Then why did you put out forty chairs?
+Y(Mme Daumier): La ville n'a rien promis, que je sache. = The city hasn't promised anything, as far as I know.
+> (Ask what she means: she said there might be a passage; who told her?) Vous parlez d'un passage. Qui vous en a parlé, concrètement ? = You mention a passage. Who told you about it, exactly? ~ She looks at her shoes. The room looks at her. / Vous êtes une menteuse. ~ You were winning. / Vous parlez d'un passage. Qui vous a parlé le ? ~ "Vous en a parlé": told you about it.
+R: Personne ne connaît ce passage. Sauf moi. = Nobody knows about that passage. Except me.
+> (Give him the floor, gently) Monsieur Armand, si vous voulez raconter, c'est maintenant. = Monsieur Armand, if you want to tell it, now's the time. ~ He stands up. He takes his time. It takes eleven minutes and nobody coughs. / Monsieur Armand va tout vous dire ! ~ That's his decision, not yours. / Asseyez-vous, monsieur Armand. ~ He's waited eighty years to stand up.
+Y(M. Blanchet): … Mon grand-père en parlait. Il disait que c'était une légende. = … My grandfather used to talk about it. He said it was a legend.
+> (Turn it into a shared job, with him in it) Ce passage est à nous tous. Vous nous aiderez à l'ouvrir ? = This passage belongs to all of us. Will you help us open it? ~ He came against you. He'll leave with a hammer. / Vous voyez, vous aviez tort. ~ Right, and pointless. He was already coming towards you. / Ce passage est nous. ~ "Est à nous": belongs to us.
+Y(M. Blanchet): Il faudra d'abord repeindre l'escalier. = We'll have to repaint the staircase first.
+> (Accept with a condition, and call the vote) D'accord, à condition que vous choisissiez la couleur. On vote ? = Agreed, on condition that you choose the colour. Shall we vote? ~ Thirty-eight hands for, one against, and Madame Daumier is looking for her coat. / D'accord, à condition que vous choisissez la couleur. ~ "À condition que vous choisissiez". / On parlera de l'escalier plus tard. ~ He's been waiting for years. Give him his staircase.
+C: Trente-huit pour. Une contre. Et un pot de peinture. = Thirty-eight in favour. One against. And one pot of paint.
+t You are a sceptical neighbour at a crowded meeting in Lyon. A chain offers a lot of money for the bookshop. You ask hard questions about money, interrupt twice and can be won over by honesty and a clear plan. Use "vous". | Sum up the situation in order / Say one uncomfortable fact clearly / Handle an interruption / Propose a deal with a condition

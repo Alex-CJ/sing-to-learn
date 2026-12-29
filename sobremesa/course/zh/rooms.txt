@@ -1,0 +1,105 @@
+% "# room | level | name = English | intro". "o id | with article | put me: the words after Pon | English". "z id | where = English".
+% "- item zone | instruction = English" are the eight spoken instructions, in order. z lines are both "put it there" and "it is there".
+# kitchen | A1 | 厨房 = The kitchen | Start here. Short instructions, everyday things.
+o cup | 杯子 | 杯子 | cup
+o pot | 锅 | 锅 | pot
+o plant | 花盆 | 花盆 | plant
+o cat | 猫 | 猫 | cat
+o bread | 面包 | 面包 | bread
+o bottle | 瓶子 | 瓶子 | bottle
+o basket | 篮子 | 篮子 | basket
+o book | 书 | 书 | book
+z table.on | 在 桌子 上 = on the table
+z table.under | 在 桌子 下面 = under the table
+z fridge.on | 在 冰箱 上 = on top of the fridge
+z fridge.by | 在 冰箱 旁边 = next to the fridge
+z shelf | 在 架子 上 = on the shelf
+z stove | 在 炉子 上 = on the stove
+z chair | 在 椅子 上 = on the chair
+z sill | 在 窗台 上 = in the window
+- bread table.on | 先 放 面包。 请 把 它 放 在 桌子 上。 = First, the bread. Put it on the table, please.
+- pot stove | 锅 放 在 炉子 上。 = The pot goes on the stove.
+- plant sill | 把 花盆 放 在 窗台 上。 花 要 晒 太阳。 = Put the plant in the window. It needs sun.
+- cup shelf | 杯子 放 在 架子 上，小心 一点儿。 = The cup goes on the shelf, carefully.
+- basket fridge.by | 把 篮子 放 在 冰箱 旁边。 = Put the basket next to the fridge.
+- cat chair | 哦，猫！ 它 的 位子 在 椅子 上。 = Oh, the cat! His place is on the chair.
+- bottle table.under | 瓶子？ 先 放 在 桌子 下面 吧。 = The bottle? Under the table, for now.
+- book fridge.on | 还 有 那 本 书，放 在 冰箱 上。 好 了！ = And the cookbook, on top of the fridge. Done!
+
+# living | A2 | 客厅 = The living room | Longer instructions, two cushions, and a dog who won’t help.
+o red | 红 靠垫 | 红 靠垫 | red cushion
+o blue | 蓝 靠垫 | 蓝 靠垫 | blue cushion
+o guitar | 吉他 | 吉他 | guitar
+o dog | 狗 | 狗 | dog
+o box | 盒子 | 盒子 | box
+o radio | 收音机 | 收音机 | radio
+o vase | 花瓶 | 花瓶 | vase
+o ball | 球 | 球 | ball
+z sofa.on | 在 沙发 上 = on the sofa
+z sofa.behind | 在 沙发 后面 = behind the sofa
+z wall | 在 沙发 上面 的 墙 上 = above the sofa
+z rug | 在 地毯 上 = on the rug
+z coffee.on | 在 茶几 上 = on the coffee table
+z coffee.under | 在 茶几 下面 = under the coffee table
+z lamp | 在 台灯 旁边 = next to the lamp
+z door | 在 门 旁边 = by the door
+- red sofa.on | 把 红 靠垫 放 在 沙发 上。 等等，不 是 蓝 的。 = Put the red cushion on the sofa. Not the blue one, wait.
+- blue rug | 蓝 的 我 想 放 在 地毯 上，可以 坐 在 地上。 = I want the blue one on the rug, so I can sit on the floor.
+- vase coffee.on | 要是 不 太 重，就 把 花瓶 放 在 茶几 上。 = If it isn’t too heavy, put the vase on the coffee table.
+- guitar wall | 吉他 我们 挂 在 沙发 上面 的 墙 上。 = We’re going to hang the guitar above the sofa.
+- box sofa.behind | 这个 盒子 真 难看，藏 在 沙发 后面 吧。 = The box is ugly. Hide it behind the sofa.
+- radio lamp | 收音机 就 放 在 台灯 旁边，那儿 有 插座。 = Leave the radio next to the lamp, there’s a socket there.
+- ball coffee.under | 球 滚 到 茶几 下面 去 了，就 放 在 那儿 吧。 = The ball has gone under the coffee table. Leave it there.
+- dog door | 狗 呢，让 它 待 在 门 旁边，它 想 出去 了。 = And the dog, by the door, because he wants to go out now.
+
+# bedroom | A2 | 卧室 = The bedroom | Small things in particular places: in, between, behind.
+o shoes | 鞋 | 鞋 | shoes
+o hat | 帽子 | 帽子 | hat
+o suitcase | 行李箱 | 行李箱 | suitcase
+o shirt | 衬衫 | 衬衫 | shirt
+o glasses | 眼镜 | 眼镜 | glasses
+o umbrella | 雨伞 | 雨伞 | umbrella
+o teddy | 玩具 熊 | 玩具 熊 | teddy bear
+o phone | 手机 | 手机 | phone
+z bed.on | 在 床 上 = on the bed
+z bed.under | 在 床 下面 = under the bed
+z night | 在 床头柜 上 = on the bedside table
+z drawer | 在 抽屉 里 = in the drawer
+z ward.in | 在 衣柜 里 = inside the wardrobe
+z ward.on | 在 衣柜 上面 = on top of the wardrobe
+z between | 在 窗户 和 衣柜 中间 = between the window and the wardrobe
+z curtain | 在 窗帘 后面 = behind the curtain
+- suitcase ward.on | 行李箱 现在 空 了，放 到 衣柜 上面 去 吧。 = The suitcase is empty now. Put it up on top of the wardrobe.
+- shirt ward.in | 把 衬衫 挂 在 衣柜 里，别 弄 皱 了。 = Hang the shirt inside the wardrobe before it creases.
+- shoes bed.under | 鞋 不 能 放 在 床 上，要 放 在 床 下面。 = The shoes don’t go on the bed, but under it.
+- phone drawer | 把 手机 放 在 抽屉 里。 今天 谁 的 电话 都 不 接。 = Put the phone away in the drawer. We’re not answering today.
+- glasses night | 眼镜 就 放 在 床头柜 上，我 每天 早上 都 要 找。 = Leave the glasses on the bedside table, I look for them every morning.
+- umbrella between | 雨伞 正好 放 在 窗户 和 衣柜 中间。 = The umbrella fits between the window and the wardrobe.
+- hat curtain | 有 人 来 了？ 把 帽子 藏 在 窗帘 后面！ 那 是 礼物。 = Is someone coming? Hide the hat behind the curtain! It’s a present.
+- teddy bed.on | 还 有 玩具 熊，放 在 床 上。 别 告诉 别人。 = And the teddy bear, on the bed. Don’t tell anyone.
+
+# patio | B1 | 院子 = The courtyard | Real speech: reasons, changes of mind and things you shouldn’t do.
+o bike | 自行车 | 自行车 | bicycle
+o can | 水壶 | 水壶 | watering can
+o kite | 风筝 | 风筝 | kite
+o bucket | 水桶 | 水桶 | bucket
+o lantern | 灯笼 | 灯笼 | lantern
+o hen | 母鸡 | 母鸡 | hen
+o broom | 扫帚 | 扫帚 | broom
+o pumpkin | 南瓜 | 南瓜 | pumpkin
+z tree.under | 在 树荫 下 = in the shade of the tree
+z tree.in | 在 树枝 上 = among the branches
+z bench.on | 在 长椅 上 = on the bench
+z bench.behind | 在 长椅 后面 = behind the bench
+z fountain.in | 在 水池 里 = in the fountain
+z wall | 在 墙头 上 = on top of the wall
+z gate | 在 大门口 = in front of the door
+z steps | 在 台阶 下面 = at the foot of the steps
+- bike tree.under | 天 这么 热，自行车 还是 停 在 树荫 下 吧。 = In this heat, better leave the bicycle in the shade of the tree.
+- lantern wall | 灯笼 以前 挂 在 门口，不过 放 在 墙头 上 更 亮。 = The lantern used to go by the door, but it gives more light on top of the wall.
+- can fountain.in | 把 水壶 放 在 水池 里，让 它 先 装 点儿 水。 = Put the watering can in the fountain so it starts filling up.
+- pumpkin steps | 南瓜 重 得 要命，就 放 在 台阶 下面 吧。 = The pumpkin weighs a ton, so leave it at the foot of the steps.
+- kite tree.in | 风筝？ 挂 在 树枝 上 了，挺 好看 的，就 这样 吧。 = The kite? It got stuck among the branches, and it looks nice there.
+- broom bench.behind | 扫帚 别 放 在 别人 看得见 的 地方，放 在 长椅 后面 就 行。 = Don’t leave the broom where people can see it. Behind the bench is fine.
+- bucket gate | 把 水桶 放 在 大门口，谁 都 别 想 踩 着 脏 脚 进来。 = Put the bucket in front of the door, so nobody comes in with dirty feet.
+- hen bench.on | 那 只 母鸡 谁 都 搬 不动，就 让 它 待 在 长椅 上 吧。 = Nobody can move that hen. Let her stay on the bench.

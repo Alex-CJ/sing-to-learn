@@ -1,0 +1,441 @@
+% family | Family | The people everyone asks about | A1
+la mamá = mum | Mi {mamá} vive en Puebla. = My mum lives in Puebla.
+el papá = dad | Mi {papá} trabaja en un hospital. = My dad works in a hospital.
+los papás = parents | Mis {papás} vienen el sábado. = My parents are coming on Saturday.
+el hermano = brother | Tengo un {hermano} más chico. = I have a younger brother.
+la hermana = sister | Mi {hermana} estudia medicina. = My sister studies medicine.
+el hijo = son | Su {hijo} tiene tres años. = Their son is three.
+la hija = daughter | Mi {hija} habla tres idiomas. = My daughter speaks three languages.
+los abuelos = grandparents | Mis {abuelos} llevan cincuenta años casados. = My grandparents have been married for fifty years.
+el tío = uncle | Mi {tío} cuenta siempre los mismos chistes. = My uncle always tells the same jokes.
+la prima = cousin (female) | Mi {prima} se casa en mayo. = My cousin is getting married in May.
+el sobrino = nephew | Voy a cuidar a mi {sobrino} esta noche. = I’m going to look after my nephew tonight.
+la pareja = partner | Vivo con mi {pareja} desde enero. = I’ve lived with my partner since January.
+la esposa = wife | Le presento a mi {esposa}. = This is my wife.
+la novia = girlfriend | ¿Tu {novia} también es de aquí? = Is your girlfriend from here too?
+la suegra = mother-in-law | Mi {suegra} cocina mejor que yo. = My mother-in-law cooks better than me.
+
+% home | Around the house | Rooms, furniture and what breaks | A1
+la casa = house, home | Hoy me quedo en {casa}. = I’m staying at home today.
+el cuarto = room, bedroom | Mi {cuarto} da a la calle. = My room looks onto the street.
+la cocina = kitchen | Estamos todos en la {cocina}. = We’re all in the kitchen.
+el baño = bathroom | ¿Puedo pasar al {baño}? = May I use the bathroom?
+la sala = living room | Hay un sillón en la {sala}. = There’s an armchair in the living room.
+la cama = bed | Mi hermano todavía está en la {cama}. = My brother is still in bed.
+la mesa = table | Pon los platos en la {mesa}. = Put the plates on the table.
+la silla = chair | Nos falta una {silla}. = We’re one chair short.
+la puerta = door | Cierra la {puerta}, por favor. = Close the door, please.
+la ventana = window | Abre la {ventana}, hace calor. = Open the window, it’s hot.
+la llave = key | No encuentro mi {llave}. = I can’t find my key.
+la luz = light, electricity | Se fue la {luz} otra vez. = The power’s gone again.
+el piso = floor | El {piso} está mojado, con cuidado. = The floor’s wet, careful.
+el techo = ceiling, roof | Cae agua del {techo}. = Water’s dripping from the ceiling.
+la basura = rubbish | ¿Quién saca la {basura} hoy? = Who’s taking the rubbish out today?
+
+% table | At the table | What you ask for when you can’t reach it | A1
+el plato = plate, dish | ¿Me pasas un {plato}? = Can you pass me a plate?
+el vaso = glass | Un {vaso} de agua, por favor. = A glass of water, please.
+la taza = cup, mug | Esta {taza} es de mi abuela. = This cup is my grandmother’s.
+la cuchara = spoon | Me falta una {cuchara} para la sopa. = I need a spoon for the soup.
+el tenedor = fork | Los tacos no se comen con {tenedor}. = You don’t eat tacos with a fork.
+el cuchillo = knife | Este {cuchillo} no corta nada. = This knife doesn’t cut anything.
+la servilleta = napkin | ¿Me das una {servilleta}? = Can you give me a napkin?
+la sal = salt | Le falta {sal}. = It needs salt.
+la pimienta = pepper | ¿Quieres {pimienta}? = Do you want pepper?
+el azúcar = sugar | El café, sin {azúcar}. = The coffee without sugar.
+la cuenta = bill | ¿Nos trae la {cuenta}, por favor? = Could you bring us the bill, please?
+la propina = tip | La {propina} no está incluida. = The tip isn’t included.
+rico = tasty | Todo estuvo muy {rico}. = It was all delicious.
+picoso = spicy | ¿Está muy {picoso}? = Is it very spicy?
+lleno = full | Gracias, ya estoy {lleno}. = Thanks, I’m full.
+
+% market | At the market | Fruit, vegetables and how much | A1
+la fruta = fruit | Compro la {fruta} en el mercado. = I buy fruit at the market.
+la verdura = vegetables | Esta {verdura} está muy fresca. = These vegetables are very fresh.
+el jitomate = tomato | Medio kilo de {jitomate}, por favor. = Half a kilo of tomatoes, please.
+la cebolla = onion | Con {cebolla} y cilantro. = With onion and coriander.
+la papa = potato | Una {papa} con mantequilla y ya. = A potato with butter and that’s it.
+el aguacate = avocado | ¿Este {aguacate} ya está para hoy? = Is this avocado ready for today?
+el limón = lime | Échale {limón}. = Squeeze some lime on it.
+la manzana = apple | Me como una {manzana} en la mañana. = I eat an apple in the morning.
+el plátano = banana | El {plátano} está muy verde. = The banana is very green.
+la naranja = orange | Un jugo de {naranja} grande. = A large orange juice.
+el huevo = egg | Quiero un {huevo} con frijoles. = I want an egg with beans.
+el queso = cheese | ¿Qué {queso} me recomienda? = Which cheese do you recommend?
+la carne = meat | No como {carne}. = I don’t eat meat.
+la bolsa = bag | No necesito {bolsa}, gracias. = I don’t need a bag, thanks.
+barato = cheap | Aquí todo es más {barato}. = Everything’s cheaper here.
+
+% day | A normal day | The verbs you use before noon | A1
+despertarse = to wake up | Me {despierto} a las siete. = I wake up at seven.
+levantarse = to get up | Los domingos me {levanto} tarde. = On Sundays I get up late.
+bañarse = to have a shower or bath | Me {baño} en la noche. = I shower at night.
+vestirse = to get dressed | Me {visto} en cinco minutos. = I get dressed in five minutes.
+desayunar = to have breakfast | ¿Qué {desayunas} normalmente? = What do you usually have for breakfast?
+salir = to go out, to leave | {Salgo} de casa a las ocho. = I leave home at eight.
+llegar = to arrive | Siempre {llego} temprano. = I always arrive early.
+trabajar = to work | {Trabajo} de lunes a viernes. = I work Monday to Friday.
+comer = to eat, to have lunch | {Comemos} a las tres. = We have lunch at three.
+regresar = to come back | {Regreso} a casa en metro. = I go back home on the metro.
+descansar = to rest | Hoy {descanso}. = Today I’m having a rest.
+cocinar = to cook | Mi papá {cocina} los domingos. = My dad cooks on Sundays.
+lavar = to wash | Yo {lavo} los platos. = I wash the dishes.
+acostarse = to go to bed | ¿A qué hora te {acuestas}? = What time do you go to bed?
+dormir = to sleep | {Duermo} seis horas. = I sleep six hours.
+
+% time | Days and times | When, how often, how long | A1
+hoy = today | {Hoy} no puedo. = I can’t today.
+ayer = yesterday | {Ayer} llovió todo el día. = It rained all day yesterday.
+mañana = tomorrow | Nos vemos {mañana}. = See you tomorrow.
+la semana = week | La próxima {semana} no trabajo. = I’m not working next week.
+el mes = month | Pago la renta cada {mes}. = I pay the rent every month.
+el fin de semana = weekend | ¿Qué haces el {fin de semana}? = What are you doing at the weekend?
+el lunes = Monday | El {lunes} empiezo clases. = I start classes on Monday.
+el jueves = Thursday | El museo cierra el {jueves}. = The museum closes on Thursday.
+temprano = early | Es muy {temprano} para tequila. = It’s too early for tequila.
+tarde = late | Perdón, llegué {tarde}. = Sorry I’m late.
+siempre = always | {Siempre} pides lo mismo. = You always order the same thing.
+a veces = sometimes | {A veces} camino al trabajo. = Sometimes I walk to work.
+nunca = never | {Nunca} tomo café en la noche. = I never drink coffee at night.
+todavía = still, yet | {Todavía} no estoy listo. = I’m not ready yet.
+pronto = soon | Regreso {pronto}. = I’ll be back soon.
+
+% city | Around town | Finding places and asking the way | A1
+la calle = street | ¿Cómo se llama esta {calle}? = What’s this street called?
+la esquina = corner | Hay una farmacia en la {esquina}. = There’s a pharmacy on the corner.
+la cuadra = block | Está a una {cuadra}. = It’s a block away.
+el parque = park | Los domingos corro en el {parque}. = On Sundays I run in the park.
+la tienda = shop | La {tienda} abre a las nueve. = The shop opens at nine.
+el mercado = market | El {mercado} está cerrado hoy. = The market’s closed today.
+el banco = bank | Necesito ir al {banco}. = I need to go to the bank.
+la farmacia = pharmacy | ¿Hay una {farmacia} por aquí? = Is there a pharmacy around here?
+la iglesia = church | La {iglesia} es del siglo diecisiete. = The church is from the seventeenth century.
+la parada = stop | ¿Dónde está la {parada} del camión? = Where’s the bus stop?
+derecho = straight on | Siga {derecho} dos cuadras. = Go straight on for two blocks.
+la derecha = right | Está a la {derecha}. = It’s on the right.
+la izquierda = left | Dé vuelta a la {izquierda}. = Turn left.
+cerca = near | ¿Queda {cerca}? = Is it near?
+lejos = far | No está {lejos}, son diez minutos. = It’s not far, ten minutes.
+
+% clothes | Clothes | What to wear and whether it fits | A2
+la camisa = shirt | Esa {camisa} te queda muy bien. = That shirt really suits you.
+la playera = T-shirt | Compré una {playera} en el concierto. = I bought a T-shirt at the concert.
+los pantalones = trousers | Estos {pantalones} me quedan grandes. = These trousers are too big for me.
+la falda = skirt | ¿Tiene esta {falda} en azul? = Do you have this skirt in blue?
+el vestido = dress | Se puso un {vestido} rojo. = She put on a red dress.
+los zapatos = shoes | Me duelen los pies con estos {zapatos}. = My feet hurt in these shoes.
+los tenis = trainers | Mejor ven en {tenis}. = Better come in trainers.
+el suéter = jumper | Llévate un {suéter}, hace frío. = Take a jumper, it’s cold.
+la chamarra = jacket | Dejé mi {chamarra} en el taxi. = I left my jacket in the taxi.
+los lentes = glasses | No veo nada sin mis {lentes}. = I can’t see a thing without my glasses.
+el bolsillo = pocket | Lo tengo en el {bolsillo}. = I’ve got it in my pocket.
+la talla = size | ¿Qué {talla} eres? = What size are you?
+probarse = to try on | ¿Me lo puedo {probar}? = Can I try it on?
+quedar = to fit, to suit | Me {queda} un poco chico. = It’s a bit small on me.
+ponerse = to put on | No sé qué {ponerme} para la boda. = I don’t know what to wear to the wedding.
+
+% body | Body and health | What hurts and since when | A2
+la cabeza = head | Me duele la {cabeza}. = I have a headache.
+el estómago = stomach | Tengo el {estómago} revuelto. = I have an upset stomach.
+la garganta = throat | Me duele la {garganta} al hablar. = My throat hurts when I talk.
+la espalda = back | Me lastimé la {espalda}. = I hurt my back.
+la mano = hand | Dame la {mano}. = Give me your hand.
+el brazo = arm | Se rompió el {brazo}. = He broke his arm.
+la pierna = leg | Tengo un moretón en la {pierna}. = I have a bruise on my leg.
+el pie = foot | Vamos a {pie}. = Let’s go on foot.
+la fiebre = fever | Anoche tuve {fiebre}. = I had a fever last night.
+la gripa = cold, flu | Media oficina tiene {gripa}. = Half the office has a cold.
+la tos = cough | Llevo una semana con {tos}. = I’ve had a cough for a week.
+la receta = prescription | Para esto se necesita {receta}. = You need a prescription for this.
+la pastilla = pill | Una {pastilla} cada ocho horas. = One pill every eight hours.
+mareado = dizzy | Me siento {mareado}. = I feel dizzy.
+aliviarse = to get better | ¡Que te {alivies} pronto! = Get well soon!
+
+% weather | Weather | The safest small talk there is | A2
+el clima = weather | El {clima} está muy raro. = The weather’s very strange.
+el sol = sun | Hace mucho {sol}. = It’s very sunny.
+la lluvia = rain | La {lluvia} empieza a las cinco en punto. = The rain starts at five on the dot.
+llover = to rain | Va a {llover}. = It’s going to rain.
+la nube = cloud | No hay ni una {nube}. = There’s not a single cloud.
+el viento = wind | Con este {viento} no se puede comer afuera. = You can’t eat outside in this wind.
+el frío = cold | ¡Qué {frío} hace! = It’s so cold!
+el calor = heat | Con este {calor} no se puede dormir. = You can’t sleep in this heat.
+la tormenta = storm | La {tormenta} tiró un árbol. = The storm knocked down a tree.
+la nieve = snow | Aquí nunca he visto {nieve}. = I’ve never seen snow here.
+el paraguas = umbrella | Se me olvidó el {paraguas}. = I forgot my umbrella.
+el grado = degree | Estamos a treinta {grados}. = It’s thirty degrees.
+nublado = cloudy | Está {nublado}, pero no llueve. = It’s cloudy but it isn’t raining.
+mojarse = to get wet | Me {mojé} todo. = I got soaked.
+la temporada = season | Es {temporada} de lluvias. = It’s the rainy season.
+
+% travel | Getting there | Metro, buses, airports | A2
+el boleto = ticket | ¿Cuánto cuesta el {boleto}? = How much is the ticket?
+la estación = station | Bájate en la próxima {estación}. = Get off at the next station.
+el camión = bus (Mexico) | El {camión} pasa cada veinte minutos. = The bus comes every twenty minutes.
+el tren = train | El {tren} sale a las seis. = The train leaves at six.
+el avión = plane | Perdí el {avión}. = I missed my plane.
+el vuelo = flight | Mi {vuelo} está retrasado. = My flight’s delayed.
+la maleta = suitcase | Mi {maleta} no llegó. = My suitcase didn’t arrive.
+el pasaporte = passport | ¿Me permite su {pasaporte}? = May I see your passport?
+el asiento = seat | ¿Está ocupado este {asiento}? = Is this seat taken?
+el tráfico = traffic | Perdón, había mucho {tráfico}. = Sorry, there was a lot of traffic.
+subirse = to get on | Nos {subimos} al camión equivocado. = We got on the wrong bus.
+bajarse = to get off | ¿Dónde me {bajo} para el museo? = Where do I get off for the museum?
+manejar = to drive | No sé {manejar}. = I can’t drive.
+el retraso = delay | El tren trae una hora de {retraso}. = The train’s an hour late.
+el viaje = trip | ¡Buen {viaje}! = Have a good trip!
+
+% money | Money and shopping | Paying, changing, taking back | A2
+el dinero = money | No traigo {dinero}. = I have no money on me.
+el efectivo = cash | Aquí solo aceptan {efectivo}. = They only take cash here.
+la tarjeta = card | ¿Puedo pagar con {tarjeta}? = Can I pay by card?
+el cambio = change | ¿Tiene {cambio} de quinientos? = Do you have change for five hundred?
+el precio = price | ¿Ese es el {precio} final? = Is that the final price?
+el descuento = discount | ¿Me hace un {descuento}? = Could you give me a discount?
+el recibo = receipt | Guarde su {recibo}. = Keep your receipt.
+caro = expensive | Está muy {caro}, ¿no? = It’s very expensive, isn’t it?
+gratis = free | Los domingos la entrada es {gratis}. = Entry is free on Sundays.
+gastar = to spend | {Gasté} demasiado este mes. = I spent too much this month.
+ahorrar = to save | Estoy {ahorrando} para un viaje. = I’m saving for a trip.
+prestar = to lend | ¿Me {prestas} cien pesos? = Can you lend me a hundred pesos?
+deber = to owe | Todavía me {debes} una cena. = You still owe me a dinner.
+devolver = to return, to give back | Quiero {devolver} estos zapatos. = I’d like to return these shoes.
+la fila = queue | ¿Esta es la {fila} para pagar? = Is this the queue to pay?
+
+% people | What people are like | Describing someone fairly, or not | A2
+amable = kind | La vecina es muy {amable}. = The neighbour is very kind.
+simpático = nice, friendly | Tu primo es muy {simpático}. = Your cousin’s very nice.
+serio = serious | Parece {serio}, pero es muy divertido. = He looks serious, but he’s great fun.
+callado = quiet | Es {callado} hasta que lo conoces. = He’s quiet until you get to know him.
+platicador = chatty | Mi taxista era muy {platicador}. = My taxi driver was very chatty.
+flojo = lazy | No es {flojo}, está cansado. = He’s not lazy, he’s tired.
+trabajador = hard-working | Es el más {trabajador} del equipo. = He’s the hardest worker on the team.
+terco = stubborn | Es {terco}, como su papá. = He’s stubborn, like his dad.
+celoso = jealous | Se puso {celoso} por nada. = He got jealous over nothing.
+generoso = generous | Es {generoso} con todo el mundo. = He’s generous with everyone.
+tacaño = stingy | No seas {tacaño}, invítame un café. = Don’t be stingy, buy me a coffee.
+chistoso = funny | Qué {chistoso} eres. = You’re so funny.
+alto = tall | Mi hermano es más {alto} que yo. = My brother’s taller than me.
+joven = young | Se ve muy {joven} para su edad. = They look very young for their age.
+confiable = reliable | Necesitamos a alguien {confiable}. = We need someone reliable.
+
+% feelings | How you feel | Past “bien” and “mal” | B1
+feliz = happy | Estoy muy {feliz} por ti. = I’m very happy for you.
+triste = sad | Me puse {triste} con la noticia. = The news made me sad.
+enojado = angry | ¿Estás {enojado} conmigo? = Are you angry with me?
+preocupado = worried | Anda {preocupado} por el trabajo. = He’s worried about work.
+nervioso = nervous | Me pongo {nervioso} al hablar en público. = I get nervous speaking in public.
+cansado = tired | Estoy {cansado} de esperar. = I’m tired of waiting.
+aburrido = bored | Los niños están {aburridos}. = The children are bored.
+orgulloso = proud | Tu abuela estaría {orgullosa}. = Your grandmother would be proud.
+el miedo = fear | Me da {miedo} volar. = I’m scared of flying.
+la pena = embarrassment | Me da {pena} cantar en público. = I’m embarrassed to sing in public.
+la ilusión = hope, dream | Su {ilusión} es estudiar música. = Her dream is to study music.
+las ganas = desire, feeling like it | No tengo {ganas} de salir. = I don’t feel like going out.
+extrañar = to miss | Te {extraño} mucho. = I miss you a lot.
+animarse = to cheer up, to dare | ¡{Anímate}, te va a gustar! = Go on, you’ll like it!
+arrepentirse = to regret | No me {arrepiento} de nada. = I don’t regret anything.
+
+% work | Work | Offices, bosses and Fridays | B1
+la junta = meeting (Mexico) | La {junta} es a las diez. = The meeting’s at ten.
+el jefe = boss | Mi {jefe} está de vacaciones. = My boss is on holiday.
+el compañero = colleague, classmate | Es un {compañero} del trabajo. = He’s a colleague.
+la empresa = company | La {empresa} abrió otra oficina. = The company opened another office.
+el sueldo = salary | Me subieron el {sueldo}. = They gave me a raise.
+el puesto = position, job | Ofrecen un {puesto} de medio tiempo. = They’re offering a part-time position.
+el horario = schedule, hours | Tengo un {horario} flexible. = I have flexible hours.
+el correo = email | Te mandé un {correo} ayer. = I sent you an email yesterday.
+la entrevista = interview | Mañana tengo una {entrevista}. = I have an interview tomorrow.
+contratar = to hire | Van a {contratar} a dos personas. = They’re going to hire two people.
+renunciar = to resign | {Renunció} sin avisar. = He resigned without notice.
+despedir = to sack | Lo {despidieron} en diciembre. = They sacked him in December.
+entregar = to hand in | Hay que {entregar} esto hoy. = This has to be handed in today.
+pendiente = still to do, pending | Tengo mil cosas {pendientes}. = I’ve got a thousand things to do.
+encargarse = to take care of | Yo me {encargo} de eso. = I’ll take care of that.
+
+% phone | Phone and internet | When the wifi goes | B1
+la contraseña = password | Se me olvidó la {contraseña}. = I’ve forgotten the password.
+la señal = signal | Aquí no hay {señal}. = There’s no signal here.
+la pila = battery | Me queda poca {pila}. = I’m low on battery.
+el cargador = charger | ¿Alguien trae {cargador}? = Does anyone have a charger?
+la pantalla = screen | Se me rompió la {pantalla}. = My screen broke.
+el mensaje = message | No vi tu {mensaje}. = I didn’t see your message.
+la llamada = call | Tengo tres {llamadas} perdidas. = I’ve got three missed calls.
+el enlace = link | Mándame el {enlace}. = Send me the link.
+el archivo = file | No puedo abrir el {archivo}. = I can’t open the file.
+descargar = to download | Hay que {descargar} la aplicación. = You have to download the app.
+borrar = to delete | {Borré} la foto sin querer. = I deleted the photo by accident.
+guardar = to save | ¿Lo {guardaste}? = Did you save it?
+colgar = to hang up | Me {colgó} a media frase. = He hung up on me mid-sentence.
+marcar = to dial | {Marque} uno para español. = Press one for Spanish.
+funcionar = to work | El internet no {funciona}. = The internet isn’t working.
+
+% free | Free time | What you do when nobody’s asking | B1
+la película = film | Vimos una {película} buenísima. = We saw a really good film.
+la obra = play (theatre) | La {obra} dura dos horas. = The play lasts two hours.
+la canción = song | Pon esa {canción} otra vez. = Play that song again.
+el concierto = concert | Fuimos a un {concierto} gratis. = We went to a free concert.
+el partido = match | ¿Quién ganó el {partido}? = Who won the match?
+la cancha = pitch, court | Nos vemos en la {cancha}. = See you at the pitch.
+el equipo = team | Mi {equipo} perdió otra vez. = My team lost again.
+el juego = game | Es un {juego} de mesa. = It’s a board game.
+la lectura = reading | Estoy en un club de {lectura}. = I’m in a reading club.
+dibujar = to draw | Me relaja {dibujar}. = Drawing relaxes me.
+tocar = to play (an instrument) | ¿Qué instrumento {tocas}? = What instrument do you play?
+nadar = to swim | Voy a {nadar} dos veces por semana. = I go swimming twice a week.
+pasear = to go for a walk, to walk (a dog) | Salimos a {pasear} al perro. = We went out to walk the dog.
+quedar de = to arrange to | {Quedé de} verlos a las ocho. = I arranged to see them at eight.
+divertirse = to have fun | Nos {divertimos} mucho. = We had a lot of fun.
+
+% nature | Out of town | Hills, sea and what bites | B1
+el campo = countryside | Mis tíos viven en el {campo}. = My aunt and uncle live in the country.
+la montaña = mountain | Desde aquí se ve la {montaña}. = You can see the mountain from here.
+el bosque = forest | Nos perdimos en el {bosque}. = We got lost in the forest.
+el río = river | El {río} creció con la lluvia. = The river rose with the rain.
+el lago = lake | Rentamos una lancha en el {lago}. = We rented a boat on the lake.
+la playa = beach | Pasamos el día en la {playa}. = We spent the day at the beach.
+la ola = wave | Esa {ola} era enorme. = That wave was huge.
+la arena = sand | Tengo {arena} en los zapatos. = I’ve got sand in my shoes.
+el árbol = tree | Comimos debajo de un {árbol}. = We ate under a tree.
+la flor = flower | ¿Cómo se llama esta {flor}? = What’s this flower called?
+el perro = dog | El {perro} no muerde. = The dog doesn’t bite.
+el pájaro = bird | Me despertó un {pájaro}. = A bird woke me up.
+el mosquito = mosquito | Me picó un {mosquito}. = I got bitten by a mosquito.
+la estrella = star | Allá se ven todas las {estrellas}. = You can see all the stars out there.
+el temblor = earth tremor | ¿Sentiste el {temblor}? = Did you feel the tremor?
+
+% links | Words that hold a sentence together | Because, although, so | B1
+porque = because | No fui {porque} estaba enfermo. = I didn’t go because I was ill.
+así que = so | Llovía, {así que} nos quedamos. = It was raining, so we stayed.
+aunque = although, even if | {Aunque} es caro, vale la pena. = Although it’s expensive, it’s worth it.
+sin embargo = however | Es viejo; {sin embargo}, funciona bien. = It’s old; however, it works well.
+además = besides | {Además}, ya es tarde. = Besides, it’s late already.
+mientras = while | Cocina {mientras} yo pongo la mesa. = Cook while I set the table.
+en cuanto = as soon as | Te aviso {en cuanto} llegue. = I’ll let you know as soon as I arrive.
+por eso = that’s why | {Por eso} te llamé. = That’s why I called you.
+en cambio = on the other hand | Yo madrugo; ella, {en cambio}, duerme hasta las diez. = I get up early; she, on the other hand, sleeps till ten.
+a pesar de = despite | Fuimos {a pesar de} la lluvia. = We went despite the rain.
+con tal de que = as long as | Voy, {con tal de que} no cante él. = I’ll go as long as he doesn’t sing.
+a menos que = unless | No voy {a menos que} vengas tú. = I’m not going unless you come.
+es decir = that is | Vuelvo el lunes, {es decir}, pasado mañana. = I’ll be back on Monday, that is, the day after tomorrow.
+en realidad = actually | {En realidad}, no me molesta. = Actually, it doesn’t bother me.
+por cierto = by the way | {Por cierto}, ¿ya comiste? = By the way, have you eaten?
+
+% argue | Giving your view | Agreeing, doubting, conceding | B2
+el punto de vista = point of view | Entiendo tu {punto de vista}. = I understand your point of view.
+el argumento = argument, reasoning | Ese {argumento} no me convence. = That argument doesn’t convince me.
+la ventaja = advantage | La {ventaja} es que queda cerca. = The advantage is that it’s close.
+la desventaja = disadvantage | ¿Y la {desventaja}? = And the disadvantage?
+la prueba = proof, evidence | No hay {pruebas} de eso. = There’s no proof of that.
+el prejuicio = prejudice | Eso me suena a {prejuicio}. = That sounds like prejudice to me.
+la mayoría = majority | La {mayoría} votó en contra. = The majority voted against.
+suponer = to suppose | {Supongo} que tienes razón. = I suppose you’re right.
+dudar = to doubt | {Dudo} que cambie algo. = I doubt it’ll change anything.
+reconocer = to admit | {Reconozco} que me equivoqué. = I admit I was wrong.
+negar = to deny | Nadie lo {niega}. = Nobody denies it.
+demostrar = to prove, to show | Eso no {demuestra} nada. = That doesn’t prove anything.
+convencer = to convince | Me {convenciste}. = You’ve convinced me.
+apoyar = to support | {Apoyo} la idea, no el plan. = I support the idea, not the plan.
+depender = to depend | {Depende} de cómo lo mires. = It depends how you look at it.
+
+% news | In the news | What people argue about at the next table | B2
+el periódico = newspaper | Mi abuelo todavía compra el {periódico}. = My grandfather still buys the newspaper.
+la noticia = piece of news | ¿Ya viste la {noticia}? = Have you seen the news? (one story)
+el gobierno = government | El {gobierno} prometió ayuda. = The government promised help.
+la ley = law | Es una {ley} nueva. = It’s a new law.
+el derecho = right, what you’re entitled to | Tienes {derecho} a saberlo. = You have a right to know.
+la huelga = strike | Los maestros están en {huelga}. = The teachers are on strike.
+el impuesto = tax | Otra vez subieron los {impuestos}. = They’ve put taxes up again.
+el alcalde = mayor | El {alcalde} no contestó. = The mayor didn’t answer.
+la vivienda = housing | La {vivienda} está carísima. = Housing is extremely expensive.
+la encuesta = survey, poll | Hicieron una {encuesta} en la calle. = They did a survey in the street.
+el medio ambiente = the environment | Es malo para el {medio ambiente}. = It’s bad for the environment.
+la desigualdad = inequality | Cada vez hay más {desigualdad}. = There’s more and more inequality.
+votar = to vote | ¿Ya fuiste a {votar}? = Have you been to vote yet?
+exigir = to demand | Los vecinos {exigen} una respuesta. = The neighbours demand an answer.
+denunciar = to report (a crime) | Fuimos a {denunciar} el robo. = We went to report the robbery.
+
+% deal | Deals and small print | Before you sign anything | B2
+el contrato = contract | Lee bien el {contrato}. = Read the contract carefully.
+firmar = to sign | {Firme} aquí, por favor. = Sign here, please. (formal)
+la firma = signature | Solo falta tu {firma}. = Only your signature is missing.
+el plazo = time limit | El {plazo} vence el viernes. = The time limit runs out on Friday.
+el acuerdo = agreement | Por fin llegamos a un {acuerdo}. = We finally reached an agreement.
+la multa = fine | Me pusieron una {multa}. = They gave me a fine.
+el dueño = owner | Quiero hablar con el {dueño}. = I want to speak to the owner.
+la deuda = debt | Por fin pagó su {deuda}. = She finally paid off her debt.
+la garantía = guarantee | Todavía tiene {garantía}. = It’s still under guarantee.
+cumplir = to keep, to carry out | Siempre {cumple} lo que promete. = She always keeps her promises.
+ceder = to give way | Nadie quiso {ceder}. = Nobody wanted to give way.
+rechazar = to reject | {Rechazaron} nuestra oferta. = They rejected our offer.
+aplazar = to postpone | {Aplazaron} la reunión. = They postponed the meeting. (not “posponer”)
+reclamar = to complain, to claim | Llamé para {reclamar}. = I phoned to complain.
+heredar = to inherit | {Heredó} la casa de su abuela. = She inherited her grandmother’s house.
+
+% steer | Words that steer a conversation | Turning, softening, coming back | C1
+no obstante = nevertheless (formal) | Es caro; {no obstante}, lo recomiendo. = It’s expensive; nevertheless, I recommend it.
+de hecho = in fact | {De hecho}, yo la llamé primero. = In fact, I called her first.
+por otro lado = on the other hand | {Por otro lado}, es más barato. = On the other hand, it’s cheaper.
+por lo tanto = therefore | No hay dinero; {por lo tanto}, no hay viaje. = There’s no money; therefore, there’s no trip.
+más bien = rather | No es tímido, {más bien} es reservado. = He isn’t shy, he’s reserved, rather.
+siempre y cuando = as long as | Te lo presto, {siempre y cuando} lo cuides. = I’ll lend it to you, as long as you look after it.
+aun así = even so | Llovía; {aun así}, salimos. = It was raining; even so, we went out.
+en cuanto a = as for | {En cuanto a} la fecha, no hay prisa. = As for the date, there’s no hurry.
+de todos modos = anyway | {De todos modos}, ya es tarde. = Anyway, it’s already late.
+por si acaso = just in case | Lleva un suéter, {por si acaso}. = Take a jumper, just in case.
+a lo mejor = maybe | {A lo mejor} ya se fue. = Maybe he’s already left. (three words)
+con tal de = just to, if it means | Dice lo que sea {con tal de} ganar. = He’ll say anything just to win.
+mientras tanto = meanwhile | {Mientras tanto}, pongo el café. = Meanwhile, I’ll put the coffee on.
+ya que = since, seeing that | {Ya que} estás aquí, ayúdame. = Since you’re here, help me.
+al fin y al cabo = after all | {Al fin y al cabo}, es tu casa. = After all, it’s your house.
+
+% shades | Shades of character | Fairer than “good” and “bad” | C1
+humilde = humble | Es famosa y muy {humilde}. = She’s famous and very humble.
+reservado = reserved | Es un hombre {reservado}. = He’s a reserved man.
+atrevido = daring, cheeky | ¡Qué pregunta tan {atrevida}! = What a cheeky question!
+mezquino = petty, mean | No seas {mezquino} con la propina. = Don’t be mean with the tip. (to a man)
+ingenuo = naive | Fui muy {ingenuo}. = I was very naive. (a man speaking)
+envidioso = envious | Es un comentario {envidioso}. = It’s an envious comment.
+sensato = sensible | Es lo más {sensato} que oí hoy. = It’s the most sensible thing I’ve heard today.
+sensible = sensitive | Tengo la piel muy {sensible}. = I have very sensitive skin.
+soberbio = arrogant | Contestó en un tono {soberbio}. = He answered in an arrogant tone.
+cauteloso = cautious | Mi abogado es muy {cauteloso}. = My lawyer is very cautious. (a man)
+entrometido = nosy | Tengo un vecino {entrometido}. = I have a nosy neighbour. (a man)
+exigente = demanding | Mi jefa es muy {exigente}. = My boss is very demanding.
+despistado = absent-minded | Hoy ando {despistado}. = I’m absent-minded today. (a man speaking)
+rencoroso = resentful, one to hold a grudge | No soy {rencorosa}, pero me acuerdo. = I don’t hold grudges, but I remember. (a woman speaking)
+ocurrente = witty | Tu hermana es muy {ocurrente}. = Your sister is very witty.
+
+% sayings | Things nobody means literally | Pulling hair, throwing towels | C2
+meter la pata = to put your foot in it | {Metí la pata} con mi suegra. = I put my foot in it with my mother-in-law.
+tomar el pelo = to pull someone’s leg | ¿Me estás {tomando el pelo}? = Are you pulling my leg?
+echar una mano = to lend a hand | ¿Me {echas una mano}? = Can you lend me a hand?
+dar en el clavo = to hit the nail on the head | {Diste en el clavo}. = You hit the nail on the head.
+hacerse de la vista gorda = to turn a blind eye | El jefe {se hace de la vista gorda}. = The boss turns a blind eye.
+no tener pelos en la lengua = to speak your mind | Mi tía {no tiene pelos en la lengua}. = My aunt speaks her mind.
+estar hasta la coronilla = to be fed up | {Estoy hasta la coronilla} del ruido. = I’m fed up with the noise.
+quedarse de brazos cruzados = to stand by and do nothing | No voy a {quedarme de brazos cruzados}. = I’m not going to stand by and do nothing.
+costar un ojo de la cara = to cost a fortune | El vestido {costó un ojo de la cara}. = The dress cost a fortune.
+ponerse las pilas = to get a move on | {Ponte las pilas}, ya es tarde. = Get a move on, it’s late.
+tirar la toalla = to throw in the towel | No {tires la toalla} ahora. = Don’t throw in the towel now.
+irse por las ramas = to beat about the bush | No {te vayas por las ramas}. = Don’t beat about the bush.
+echarle ganas = to give it your all (Mexico) | {Échale ganas}, ya casi acabas. = Give it your all, you’re nearly done.
+dar gato por liebre = to rip someone off with a fake | Me {dieron gato por liebre}. = They sold me a fake.
+no pegar el ojo = not to sleep a wink | Anoche {no pegué el ojo}. = I didn’t sleep a wink last night.
+
+% exact | The exact verb | One word instead of five | C2
+titubear = to hesitate | Contestó sin {titubear}. = She answered without hesitating.
+susurrar = to whisper | Me lo {susurró} al oído. = He whispered it in my ear.
+regañar = to tell off | Mi mamá me {regañó} por llegar tarde. = My mum told me off for being late.
+presumir = to show off | Le encanta {presumir} su coche. = He loves to show off his car.
+añorar = to long for | {Añora} el mar de su infancia. = She longs for the sea of her childhood.
+desahogarse = to get it off your chest | Solo necesitaba {desahogarme}. = I just needed to get it off my chest.
+aguantar = to put up with, to stand | No {aguanto} este calor. = I can’t stand this heat.
+esquivar = to dodge | El alcalde {esquivó} la pregunta. = The mayor dodged the question.
+insinuar = to hint | ¿Qué estás {insinuando}? = What are you hinting at?
+tropezar = to trip | {Tropecé} con el perro. = I tripped over the dog.
+derrochar = to squander | No {derroches} el agua. = Don’t squander the water.
+fingir = to pretend | {Finge} que no le importa. = He pretends he doesn’t care.
+acertar = to get it right | {Acertaste} a la primera. = You got it right first time.
+ahuyentar = to scare away | Ese ruido {ahuyenta} a los clientes. = That noise scares the customers away.
+matizar = to qualify, to add nuance | Déjame {matizar} lo que dije. = Let me qualify what I said.

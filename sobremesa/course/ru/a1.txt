@@ -1,0 +1,498 @@
+% A1 | Arriving | Приезд | You land in St Petersburg with a suitcase and an address. By the end you can introduce yourself, order, ask the way, shop and make a simple plan.
+
+# a1-01 | Здравствуйте! | Meet your landlady at the door | llave
+can Greet someone politely, say your name and accept a cup of tea
+scene You're Alex. You've rented a room in an old communal flat on Vasilyevsky Island: one long corridor, one shared kitchen, five neighbours. You ring the bell. Nina Pavlovna opens the door.
+C: Да? Кто там? = Yes? Who's there?
+T: Здравствуйте! Я Алекс. = Hello! I'm Alex.
+C: А, Алекс! Меня зовут Нина Павловна. = Ah, Alex! My name is Nina Pavlovna.
+^T: Очень приятно, Нина Павловна. = Very nice to meet you, Nina Pavlovna.
+C: Очень приятно. Проходите, пожалуйста. = Nice to meet you. Come in, please.
+T: Спасибо. = Thank you.
+C: Вот ваша комната. А вот кухня. = Here's your room. And here's the kitchen.
+T: Спасибо большое. = Thank you very much.
+C: Чай будете? = Will you have some tea?
+^T: Да, с удовольствием. = Yes, with pleasure.
+? What does Nina Pavlovna show you first? = Your room / The kitchen / The bathroom
+? What does she offer you? = Tea / Coffee / Soup
++ Здравствуйте! = Hello! | The safe, polite hello for anyone you don't know well. The first "в" is silent: "zdrastvuyte". With friends it's "привет".
++ Меня зовут… = My name is … | Literally "me they call". "Я Алекс" works too.
++ Очень приятно. = Nice to meet you. | Literally "very pleasant". Say it back when someone says it to you.
++ Спасибо большое. = Thank you very much. | Or simply "спасибо". The answer you'll hear is "пожалуйста".
++ С удовольствием. = With pleasure. | A warm yes to any offer. It's long, but it's worth learning.
+! Why two names? | "Нина Павловна" is a first name plus a patronymic, made from her father's name: Павел gives Павловна. It's how you politely address an older person. "Mrs" doesn't really exist in everyday Russian, so learn the two names together.
+g {Меня|Я|Мой} зовут Алекс. = My name is Alex. | "Меня зовут" means "they call me", so it needs "меня". With "я" just say: "Я Алекс".
+g Очень {приятно|спасибо|пожалуйста}. = Nice to meet you. | "Очень приятно" is a fixed pair, "very pleasant".
+g С {удовольствием|удовольствие|удовольствия}! = With pleasure! | After this "с" (with) the word ends in "-ем". For now, learn the phrase as one piece.
+s Nina Pavlovna says "Очень приятно". Say it back, using her name. = Очень приятно, Нина Павловна / Очень приятно / Мне тоже очень приятно
+s Say what your name is, Alex. = Меня зовут Алекс / Я Алекс
+C: Кто там? = Who's there?
+> (Say hello and who you are) Здравствуйте! Меня зовут Алекс. ~ A polite hello, then your name. Exactly what she needs. / Привет! Меня зовут Алекс. ~ "Привет" is for friends. To a stranger, and an older one, say "здравствуйте". / Спасибо, Алекс. ~ That thanks someone called Alex. She still doesn't know who's at the door.
+C: А я Нина Павловна. = And I'm Nina Pavlovna.
+> (Say it's nice to meet her) Очень приятно, Нина Павловна. ~ And you used both names. She's charmed. / Очень спасибо, Нина Павловна. ~ "Очень" doesn't go with "спасибо". For meeting people it's "очень приятно". / Пожалуйста, Нина Павловна. ~ That's "please" or "you're welcome".
+C: Проходите! Чай будете? = Come in! Will you have tea?
+> (Yes, gladly) Да, с удовольствием. ~ A perfect, warm yes. / Да, я чай. ~ That says "Yes, I am tea". / Да, очень приятно. ~ That's only for meeting people. For an offer: "да, с удовольствием".
+C: Вот ваш чай. = Here's your tea.
+> (Thank her warmly) Спасибо большое! ~ Short, warm and correct. / Пожалуйста! ~ That's what she'll say, once you've thanked her. / Здравствуйте! ~ One hello is enough. Saying it twice sounds as if you've forgotten her.
+C: Пожалуйста. Добро пожаловать! = You're welcome. Welcome!
+t You are Nina Pavlovna, a warm, slightly theatrical 71-year-old woman in St Petersburg who rents out a room in a communal flat. She was a theatre prompter all her life. The learner, Alex, has just rung the bell. Use "вы". | Greet her and say your name / Say it's nice to meet her / Accept or turn down a cup of tea
+
+# a1-02 | Чай или кофе? | Your first breakfast in the shared kitchen | stakan
+can Say what you'd like to eat and drink and answer follow-up questions
+scene Morning. Kostya, a tram driver from the room next door, has the frying pan. He's already made too much.
+M: Доброе утро! Чай или кофе? = Good morning! Tea or coffee?
+T: Доброе утро! Кофе, пожалуйста. = Good morning! Coffee, please.
+M: С молоком? = With milk?
+T: Да, с молоком. = Yes, with milk.
+M: А сахар? = And sugar?
+^T: Нет, спасибо, без сахара. = No, thanks, without sugar.
+M: Есть хочешь? = Are you hungry?
+^T: Да, очень. А что есть? = Yes, very. What is there?
+M: Есть блины, сыр и хлеб. = There are pancakes, cheese and bread.
+T: Можно блины, пожалуйста? = Could I have pancakes, please?
+M: Конечно! Со сметаной? = Of course! With sour cream?
+T: Да! М-м-м, очень вкусно! = Yes! Mmm, delicious!
+? How does Alex take the coffee? = With milk, no sugar / Black, with sugar / With milk and sugar
+? What does Alex eat? = Pancakes with sour cream / Bread and cheese / Nothing yet
++ Кофе, пожалуйста. = Coffee, please. | Any item plus "пожалуйста" is a polite order. The word sounds like "pazhalsta".
++ С молоком. = With milk. | "С" is with. Its opposite is "без": без молока, без сахара.
++ А что есть? = What is there? | "Есть" means "there is" and also "to eat". Kostya uses both in one breakfast.
++ Можно…? = Could I have …? | The most useful word in Russian. Point at something and say "Можно?"
++ Очень вкусно! = Delicious! | Whoever cooked is waiting to hear it.
+! No "a", no "the", no "is" | Russian has no words for "a" and "the", and it skips "is" in the present. "Это кофе" means "this is coffee", "this is a coffee" and "this is the coffee". You get to leave things out from day one.
+g Чай {с|без|и} молоком, пожалуйста. = Tea with milk, please. | "С молоком" is with, "без молока" is without. The ending changes too.
+g Кофе {без|с|или} сахара. = Coffee without sugar. | "Без" is without, and it turns "сахар" into "сахара".
+g {Можно|Можете|Хорошо} блины, пожалуйста? = Could I have pancakes, please? | "Можно" asks "is it possible?". It never changes.
+s Turn down the sugar, politely. = Нет, спасибо, без сахара / Без сахара, пожалуйста / Нет, спасибо / Спасибо, без сахара
+s Ask if you could have tea with milk. = Можно чай с молоком? / Можно чай с молоком, пожалуйста? / Чай с молоком, пожалуйста
+M: Доброе утро! Что будешь? = Good morning! What'll you have?
+> (Ask what there is) Доброе утро! А что есть? ~ Greeting, then question. You already sound like a neighbour. / Доброе утро! А кто есть? ~ "Кто" is who. You're asking about food, so "что". / Доброе утро! Я чай. ~ That's "I am tea". Try "чай, пожалуйста".
+M: Есть каша, сыр и блины. = There's porridge, cheese and pancakes.
+> (Ask for the pancakes) Можно блины, пожалуйста? ~ Polite and easy. / Блины спасибо? ~ "Спасибо" is thank you. To ask, use "пожалуйста". / Есть блины. ~ That says "there are pancakes". He knows, he made them.
+M: Держи! Чай, кофе? = Here you go! Tea, coffee?
+> (Tea, no sugar) Чай без сахара, пожалуйста. ~ "Без сахара", with the right ending. / Чай с сахаром, пожалуйста. ~ That's tea with sugar. / Чай нет сахар. ~ He'd understand, but "without" is "без": "без сахара".
+M: Ну как? = So, how is it?
+> (It's delicious) Очень вкусно, спасибо! ~ You've made his morning. / Очень приятно, спасибо! ~ "Приятно" is for meeting people. Food is "вкусно". / Без вкусно. ~ That's a jumble of "without" and "tasty".
+M: Ещё? У меня много! = More? I've got lots!
+t You are Kostya, a cheerful 30-year-old tram driver who shares a communal kitchen in St Petersburg with Alex. It's breakfast time and you've cooked too much. Use "ты". There are блины, каша, сыр, хлеб, чай and кофе. | Ask what there is / Ask for something to eat and drink / Say how you like your tea or coffee
+
+# a1-03 | Помедленнее, пожалуйста | Rescue a conversation you can't follow | konj
+can Say you don't understand and get people to help you
+scene Boris Arkadyevich, a retired ship's radio operator, plays chess against himself in the kitchen. He talks as fast as Morse code.
+R: Вы, значит, новый жилец у Нины Павловны? = So you're Nina Pavlovna's new lodger?
+^T: Извините, я не понимаю. = Sorry, I don't understand.
+R: Я говорю, вы теперь здесь живёте? = I'm saying, do you live here now?
+T: Помедленнее, пожалуйста. Я плохо говорю по-русски. = Slower, please. I speak Russian badly.
+R: А. Вы… здесь… живёте? = Ah. Do you… live… here?
+T: А, да! Я здесь живу. = Oh, yes! I live here.
+R: В шахматы играете? = Do you play chess?
+^T: Что значит «шахматы»? = What does "шахматы" mean?
+R: Вот. Это шахматы. Это король, это конь. = Here. This is chess. This is the king, this is the knight.
+T: А, понятно! Да, немного играю. = Ah, I see! Yes, I play a little.
+R: Садитесь. Белые или чёрные? = Sit down. White or black?
+? What does Boris Arkadyevich want to know first? = Whether you live here / Whether you play chess / Whether you speak English
+? How does it end? = He offers you a game / He tells you to be quiet / He goes to bed
++ Извините, я не понимаю. = Sorry, I don't understand. | "Извините" also stops a stranger in the street. Say it early instead of nodding along.
++ Помедленнее, пожалуйста. = Slower, please. | People speed up again after a minute. It's fine to say it twice.
++ Что значит…? = What does … mean? | Repeat the word you caught, even if you say it badly.
++ Как сказать по-русски «key»? = How do you say "key" in Russian? | The English word goes at the end. This one keeps you in Russian.
++ Понятно. = I see. | It shows you've followed. As a question, "понятно?" means "is that clear?".
+! Staying in is the skill | Beginners often switch to English when they get lost. These five phrases let you stay in Russian and make the other person do the work. Most people will be delighted that you're trying.
+g Извините, я не {понимаю|понимает|понимать}. = Sorry, I don't understand. | "I" verbs end in -ю or -у: понимаю, говорю, живу.
+g Что {значит|зовут|говорит} «кухня»? = What does "кухня" mean? | "Значит" is "means".
+g Я плохо говорю {по-русски|русский|Россия}. = I speak Russian badly. | After "speak" it's "по-русски", literally "in the Russian way".
+s You missed all of that. Say sorry, you don't understand. = Извините, я не понимаю / Извините, не понимаю / Простите, я не понимаю / Извините, я не понял(а)
+s Ask how to say "cat" in Russian. = Как сказать по-русски «cat»? / Как по-русски «cat»? / Как будет по-русски «cat»?
+R: Ну что, обжились уже, как вам наша коммуналка? = So, have you settled in, how do you like our communal flat?
+> (You caught nothing) Извините, я не понимаю. Помедленнее, пожалуйста. ~ You told him the problem and how to fix it. / Да, да. ~ Nodding along feels safe, but the next question will be harder. / Очень приятно. ~ That's for introductions, and he's waiting for an answer.
+R: Как вам… комната? = How do you like… the room?
+> (Ask what "комната" means) Что значит «комната»? ~ You picked out the key word and asked about it. / Как сказать по-русски «комната»? ~ "Комната" already is Russian. To get its meaning: "что значит?". / Кто значит «комната»? ~ "Кто" is who. You want "что".
+R: Где вы спите. Кровать, окно… = Where you sleep. The bed, the window…
+> (Now you get it. It's good.) А, понятно! Хорошо, спасибо. ~ That "а, понятно!" is the sound of a rescued conversation. / А, понятно! Не понимаю. ~ This says "I see! I don't understand". / А, помедленнее! ~ You've got it now, so answer him.
+R: Вот и прекрасно. Партию? = Splendid. A game?
+> (Yes, but you play a little) Да, но я играю немного. ~ Honest and willing, a good mix. / Да, но я играет немного. ~ "Играет" is he or she plays. For yourself: "играю". / Нет, без сахара, спасибо. ~ He's offering chess, not tea.
+R: Ничего. Я тоже немного. Шестьдесят лет. = Never mind. Me too, a little. For sixty years.
+t You are Boris Arkadyevich, 76, a gruff but kind retired ship's radio operator who plays chess in the shared kitchen of a communal flat in St Petersburg. Use "вы". Use one or two words Alex, a beginner, probably doesn't know, then explain them simply when asked. | Say you don't understand something / Ask what a word means / Ask how to say something in Russian
+
+# a1-04 | Откуда ты? | Small talk with someone your age | bublik
+can Say where you're from and what you do, and ask back
+scene A new face at the kitchen table. Lena from the end room restores old paper for a museum. Her fingertips are blue with ink.
+V: Привет! Ты Алекс, да? Я Лена. = Hi! You're Alex, right? I'm Lena.
+T: Привет, Лена! Очень приятно. = Hi, Lena! Nice to meet you.
+^V: Откуда ты? = Where are you from?
+T: Я из Канады, из Торонто. = I'm from Canada, from Toronto.
+V: Ого! А кем ты работаешь? = Wow! And what do you do?
+T: Я архитектор. А ты? = I'm an architect. And you?
+V: Я реставратор. Я работаю в музее. = I'm a restorer. I work in a museum.
+T: Как интересно! Ты из Петербурга? = How interesting! Are you from Petersburg?
+^V: Нет, я из Мурманска, но живу здесь. = No, I'm from Murmansk, but I live here.
+V: А почему ты учишь русский? = And why are you learning Russian?
+T: Я люблю старые дома. И борщ. = I love old houses. And borscht.
+V: Тогда ты приехал по адресу. = Then you've come to the right place.
+? Where is Lena from? = Murmansk / Petersburg / Toronto
+? What does Alex do? = Architect / Restorer / Museum guide
++ Откуда ты? = Where are you from? | To someone you call "вы" it's "откуда вы?". Answer with "я из…".
++ Кем ты работаешь? = What do you do? | Literally "as whom do you work?". Answer with the job alone: "я архитектор".
++ А ты? = And you? | Tiny and essential. It hands the turn back. Polite version: "а вы?".
++ Как интересно! = How interesting! | "Как" plus a word makes a reaction: как красиво!, как вкусно!
++ Я живу здесь. = I live here. | With a place: я живу в Петербурге. "Где ты живёшь?" is the question.
+! "Ты" or "вы"? | "Ты" is for friends, family, children and people your age who are happy with it. "Вы" is for everyone else, and for older people. If you're unsure, use "вы" and wait. Someone will say "давай на ты" ("let's use ты"), and that's a small step into friendship.
+g Я {из|в|от} Канады. = I'm from Canada. | "Из" is from a country or city, and the ending changes: Канада, из Канады.
+g Я живу {в|из|на} Петербурге. = I live in Petersburg. | "В" is in, and the place usually takes "-е": в Петербурге, в Москве.
+g {Я архитектор|Я есть архитектор|Мне архитектор}. = I'm an architect. | No "am" and no "an". Two words are enough.
+s Ask Lena what she does for a living. = Кем ты работаешь? / А кем ты работаешь? / Где ты работаешь? / Чем ты занимаешься?
+s Say you live here but you're from Canada. = Я живу здесь, но я из Канады / Я живу здесь, но из Канады / Я из Канады, но живу здесь
+V: Слушай, а откуда ты точно? = Listen, where exactly are you from?
+> (Answer, add, ask) Я из Канады, из Торонто. А ты? ~ Answer, detail, question back. That's the rhythm. / Канада. ~ She gets it, but it's a closed door. Add something and ask back. / Я в Канады. ~ "В" is in. For origin it's "из": "я из Канады".
+V: Из Мурманска. Это на севере. А кем ты работаешь? = From Murmansk. It's in the north. And what do you do?
+> (Architect. Ask back.) Я архитектор. А ты? ~ Two words for the job, two to return the question. / Я работаю архитектор. ~ Close. Either "я архитектор" or "я работаю архитектором". / Я живу архитектор. ~ "Живу" is "I live". Use "я архитектор".
+V: Реставратор. Я работаю со старыми письмами. = A restorer. I work with old letters.
+> (React!) Как интересно! ~ Two words, and she'll tell you more. / Понятно. ~ Correct, but flat. After something this good, it sounds bored. / Извините. ~ Nothing to be sorry about, and with friends it's "извини".
+V: Да, я люблю свою работу. А где ты живёшь, в конце коридора? = Yes, I love my work. And where do you live, at the end of the corridor?
+> (No, here, next to the kitchen) Нет, я живу здесь, около кухни. ~ "Около" is near. Very natural. / Нет, я из здесь. ~ "Из" is for origin. For living: "я живу здесь". / Нет, ты живёшь здесь. ~ "Ты живёшь" is you live. For yourself: "я живу".
+V: Около кухни! Значит, ты знаешь все новости. = Next to the kitchen! So you know all the news.
+t You are Lena, 29, a curious, dry-humoured paper restorer from Murmansk who works in a museum in St Petersburg. You share a kitchen with Alex and you've just met. Use "ты". | Say where you're from and what you do / Find out two things about her / React to something she tells you
+
+# a1-05 | Где метро? | Ask for directions and follow them | tram
+can Ask where something is and check you understood
+scene You went out for a walk and your phone died in the cold. You need the metro. A woman is waiting at the crossing.
+^T: Извините, где метро? = Excuse me, where's the metro?
+Y(Женщина): Метро? Это близко. = The metro? It's close.
+Y(Женщина): Идите прямо, потом направо. = Go straight, then right.
+T: Прямо и направо? = Straight and to the right?
+Y(Женщина): Да. Там аптека, а метро рядом. = Yes. There's a pharmacy there, and the metro is next to it.
+T: А это далеко? = Is it far?
+Y(Женщина): Нет, пять минут пешком. = No, five minutes on foot.
+^T: Значит, прямо, потом направо. = So, straight on, then right.
+Y(Женщина): Правильно. = That's right.
+T: Спасибо большое! = Thank you very much!
+Y(Женщина): Не за что. Счастли́во! = Don't mention it. All the best!
+? Which way do you turn? = Right / Left / You don't turn
+? What is next to the metro? = A pharmacy / A museum / A bakery
++ Извините, где…? = Excuse me, where is …? | Add the place and you're done. There's no "is": где метро?, где туалет?
++ Идите прямо. = Go straight on. | "Идите" is on foot. In a taxi you'd hear "поезжайте".
++ Направо. = To the right. | To the left is "налево". Listen for the first letters: на-право, на-лево.
++ Это далеко? = Is it far? | The opposite is "близко" or "недалеко". Petersburg people walk a lot, so ask how many minutes.
++ Не за что. = Don't mention it. | A friendly answer to "спасибо". Among friends you'll hear it as often as "пожалуйста". It sounds like "nye za shta".
+! Echo to check | Repeat the last important bit as a question: "Направо?" They'll confirm or correct you, and you've bought yourself three seconds to think.
+g Извините, {где|куда|кто} аптека? = Excuse me, where's the pharmacy? | "Где" asks where something is. "Куда" asks where to: куда ты идёшь?
+g Идите прямо, потом {налево|направо|прямо}. = Go straight, then left. | "Налево" is left, "направо" is right.
+g Аптека {рядом|далеко|прямо}, две минуты пешком. = The pharmacy is nearby, two minutes on foot. | "Рядом" is right nearby. "Далеко" is far.
+s Ask a stranger, politely, where the toilet is. = Извините, где туалет? / Скажите, пожалуйста, где туалет? / Извините, где здесь туалет? / Простите, где туалет?
+s Check you got it: straight, then left? = Прямо, потом налево? / Прямо и налево? / Значит, прямо, потом налево?
+Y(Женщина): Вам помочь? = Can I help you?
+> (You need a pharmacy) Да, извините, где здесь аптека? ~ "Здесь" (here) makes it "is there one around here?". / Да, кто аптека? ~ "Кто" is who. / Да, идите прямо. ~ That gives her directions.
+Y(Женщина): Аптека? Идите прямо, потом налево. = A pharmacy? Go straight, then left.
+> (Echo it back) Прямо, потом налево? ~ Good echo, and it buys you a moment to think. / Прямо, потом направо? ~ Listen again: "налево" is left. / Как интересно! ~ Friendly, but check the directions first.
+Y(Женщина): Да, правильно. = Yes, that's right.
+> (Is it far?) А это далеко? ~ Three words, very natural. / А это медленнее? ~ "Медленнее" is slower. / А где далеко? ~ That asks "where is far?".
+Y(Женщина): Нет, три минуты. = No, three minutes.
+> (Thank her) Спасибо большое! ~ Simple and warm. / Не за что! ~ That's her line, after you thank her. / Очень приятно! ~ This introduces yourself just as you're leaving.
+Y(Женщина): Не за что! = Don't mention it!
+t You are a friendly passer-by in St Petersburg. Alex, a beginner in Russian, stops you in the street to ask the way. Use "вы" and simple directions: прямо, направо, налево, рядом, далеко, минут. | Ask where a place is / Repeat the directions back / Ask if it's far
+
+# a1-06 | Сколько стоит? | Buy fruit at the market | yabloko
+can Ask prices, say how much you want and pay
+scene Vasileostrovsky market. Nina Pavlovna has given you a list and one rule: taste first, then buy.
+X(Продавец): Подходите, пробуйте! Что вам? = Come over, have a taste! What would you like?
+^T: Сколько сто́ят яблоки? = How much are the apples?
+X(Продавец): Сто пятьдесят рублей килограмм. = A hundred and fifty roubles a kilo.
+T: А помидоры? = And the tomatoes?
+X(Продавец): Двести. Сладкие! Попробуйте. = Two hundred. Sweet ones! Try one.
+T: Ой, как вкусно! Дайте, пожалуйста, килограмм. = Oh, delicious! Give me a kilo, please.
+X(Продавец): Пожалуйста. Что ещё? = Here you are. What else?
+^T: И два килограмма яблок. = And two kilos of apples.
+X(Продавец): С вас пятьсот рублей. = That's five hundred roubles.
+T: Вот, пожалуйста. Можно картой? = Here you are. Can I pay by card?
+X(Продавец): Можно картой, можно наличными. = Card is fine, cash is fine.
+? How much are the tomatoes per kilo? = 200 roubles / 150 roubles / 500 roubles
+? What does Alex ask at the end? = Whether a card is OK / For a discount / For a bag
++ Сколько стоит? = How much is it? | One thing: стоит. Several things: сто́ят.
++ Дайте, пожалуйста… = Give me … please. | It sounds blunt in English, but in a Russian shop it's perfectly polite.
++ Можно попробовать? = May I try it? | At a market, the answer is nearly always yes.
++ С вас пятьсот рублей. = That's five hundred roubles. | You'll hear this at every till: "from you, 500 roubles". Listen for the number.
++ Можно картой? = Can I pay by card? | The other option is "наличными", in cash.
+! Numbers change the noun | After 2, 3 and 4 you'll hear one ending (два килограмма, три рубля), after 5 and up another (пять килограммов, пять рублей). People understand you whichever you use, so get the number right first and let the endings come later.
+g Сколько {сто́ят|стоит|стою} помидоры? = How much are the tomatoes? | Several tomatoes, so "сто́ят".
+g {Дайте|Дай мне|Даю}, пожалуйста, килограмм яблок. = Give me a kilo of apples, please. | "Дайте" is the polite form, for "вы". "Дай" is for friends.
+g Можно {картой|карта|карту}? = Can I pay by card? | "By card" is "картой". The ending does the work of "by".
+s Ask how much the apples cost. = Сколько сто́ят яблоки? / Почём яблоки? / Скажите, пожалуйста, сколько сто́ят яблоки?
+s Ask for a kilo of tomatoes, please. = Дайте, пожалуйста, килограмм помидоров / Килограмм помидоров, пожалуйста / Можно килограмм помидоров?
+Y(Продавщица): Здравствуйте! Что вам? = Hello! What would you like?
+> (Ask the price of the cucumbers) Здравствуйте! Сколько сто́ят огурцы? ~ Greeting, question, right verb for several things. / Здравствуйте! Сколько стоит огурцы? ~ Nearly. Several cucumbers need "сто́ят". / Здравствуйте! Я огурцы. ~ That's "I am cucumbers".
+Y(Продавщица): Сто двадцать. Свежие! = A hundred and twenty. Fresh ones!
+> (Ask to taste) Можно попробовать? ~ Nina Pavlovna would be proud. / Можно картой? ~ That's for paying. Taste first! / Сколько попробовать? ~ "Сколько" is how much. Permission is "можно".
+Y(Продавщица): Конечно! Ну как? = Of course! Well?
+> (Delicious. A kilo, please) Очень вкусно! Дайте, пожалуйста, килограмм. ~ Exactly what a local would say. / Очень вкусно! Дай килограмм. ~ "Дай" is for close friends. Here it's "дайте". / Очень вкусно! До свидания. ~ You've eaten her cucumber and said goodbye.
+Y(Продавщица): Что-нибудь ещё? = Anything else?
+> (That's all. Ask about paying by card.) Нет, спасибо, это всё. Можно картой? ~ "Это всё" closes the order neatly. / Нет, спасибо. Сколько картой? ~ "Сколько" asks how much. You want "можно картой?". / Да, спасибо, это всё. ~ "Да" says yes, there's more. She's waiting.
+Y(Продавщица): Можно. С вас сто двадцать рублей. = You can. That's a hundred and twenty roubles.
+t You are a chatty fruit and vegetable seller at a St Petersburg market. Use "вы". Apples 150 roubles a kilo, tomatoes 200, cucumbers 120, pears 250. Alex wants to shop. | Ask the price of two things / Ask to try something / Buy an amount and pay
+
+# a1-07 | Это моя семья | Talk about family over photos | foto
+can Describe your family and ask about someone else's
+scene Timur, a medical student from Kazan, is showing you photos on his phone while something rises in the oven.
+I: Смотри, это моя семья. = Look, this is my family.
+T: Какая большая семья! А кто это? = What a big family! And who's this?
+I: Это моя сестра Алия. Ей двадцать лет. = This is my sister Aliya. She's twenty.
+T: А это твой папа? = And is this your dad?
+I: Да. Он очень серьёзный, но добрый. = Yes. He's very serious, but kind.
+^I: А у тебя есть братья или сёстры? = Do you have any brothers or sisters?
+T: Да, у меня есть брат. = Yes, I have a brother.
+I: Сколько ему лет? = How old is he?
+^T: Ему тридцать лет. Он врач. = He's thirty. He's a doctor.
+I: О, коллега! А это моя бабушка. = Oh, a colleague! And this is my grandma.
+T: Какая красивая! = How beautiful she is!
+I: Это её рецепт. Сейчас попробуешь. = This is her recipe. You'll taste it in a minute.
+? Who is Aliya? = Timur's sister / Timur's mother / Timur's girlfriend
+? What does Alex's brother do? = He's a doctor / He's a student / He's an architect
++ Это моя сестра. = This is my sister. | "Моя" goes with feminine words, "мой" with masculine ones: мой брат, моя комната. One "это" works for everybody.
++ У меня есть брат. = I have a brother. | Russian says "at me there is". This is how you have anything.
++ Сколько ему лет? = How old is he? | For her: "сколько ей лет?". To you: "сколько тебе лет?".
++ Ему тридцать лет. = He's thirty. | "To him, thirty years." You don't have your age or be it, it's given to you.
++ Какая красивая! = How beautiful! | For a man or a masculine thing: "какой красивый!".
+! Having things in Russian | "У меня есть" is literally "by me there is". Swap the person: у тебя есть (you have), у него есть (he has), у неё есть (she has). To say you don't have something, use "нет": у меня нет брата.
+g {У меня есть|Я есть|Мой есть} сестра. = I have a sister. | "By me there is": у меня есть.
+g Это {мой|моя|моё} брат. = This is my brother. | "Брат" is masculine, so "мой". Сестра is feminine: моя.
+g {Ей|Она|Её} двадцать лет. = She's twenty. | Age is given to a person: ей (to her), ему (to him), мне (to me).
+s Say you have a sister. = У меня есть сестра / Да, у меня есть сестра
+s Ask Timur how old his sister is. = Сколько лет твоей сестре? / Сколько ей лет? / А сколько ей лет? / Сколько лет сестре?
+I: Ну, теперь ты. У тебя есть фото семьи? = Well, your turn. Do you have a photo of your family?
+> (Yes, here. This is my brother.) Да, вот. Это мой брат. ~ "Вот" hands him the picture. / Да, вот. Это моя брат. ~ "Брат" is masculine: "мой брат". / Да, вот. Я брат. ~ That says "I'm a brother".
+I: Похож! Сколько ему лет? = He looks like you! How old is he?
+> (He's thirty) Ему тридцать лет. ~ "To him, thirty years." Perfect. / Он тридцать лет. ~ Age needs "ему", not "он". / У него тридцать лет. ~ "У него есть" is for things he has. Age is "ему".
+I: А сестра у тебя есть? = And do you have a sister?
+> (No, ask about his) Нет, только брат. А сколько лет твоей сестре? ~ Short answer, question back. / Нет, я не сестра. ~ That's "No, I'm not a sister". True, but not what he asked. / Нет, спасибо. ~ He's not offering you one.
+I: Двадцать. Вот она, смотри. = Twenty. Here she is, look.
+> (Say something nice) Какая красивая! ~ "Какая", feminine, because it's about her. / Какой красивая! ~ Both words should be feminine: "какая красивая". / Очень вкусная! ~ That means she tastes good. Save it for the baking.
+I: Скажу ей! Так, пирог готов. = I'll tell her! Right, the pie's ready.
+t You are Timur, 24, a warm, talkative medical student from Kazan who loves baking. You share a kitchen in St Petersburg with Alex. You're showing each other family photos. Use "ты". | Say who is in your family / Say how old someone is / Ask two questions about Timur's family
+
+# a1-08 | Во сколько встречаемся? | Make a plan and agree a time | reloj
+can Suggest something, agree a time and place, and confirm it
+scene Kostya has the evening off and an idea.
+M: Алекс, что ты делаешь сегодня вечером? = Alex, what are you doing this evening?
+T: Ничего. А что? = Nothing. Why?
+^M: Пойдём в кино? = Shall we go to the cinema?
+T: Давай! А во сколько? = Let's! What time?
+M: Фильм в восемь. = The film's at eight.
+T: Хорошо. Где встречаемся? = Good. Where do we meet?
+M: У метро, в половине восьмого. = By the metro, at half past seven.
+T: Подожди. В половине восьмого, это семь тридцать? = Wait. Is that seven thirty?
+M: Да, семь тридцать. = Yes, seven thirty.
+^T: Отлично. Тогда до вечера! = Great. See you this evening, then!
+M: До вечера! Не опаздывай. = See you this evening! Don't be late.
+? What time do they meet? = 7:30 / 8:00 / 8:30
+? Where do they meet? = By the metro / At the cinema / In the kitchen
++ Пойдём в кино? = Shall we go to the cinema? | "Пойдём" is "let's go". Swap the place: в кафе, в музей, в парк.
++ Давай! = Let's! | The all-purpose yes to an idea. To several people or politely: "давайте".
++ Во сколько? = At what time? | "Сколько времени?" is different: that's "what time is it now?".
++ Где встречаемся? = Where do we meet? | The usual answer uses "у" (by): у метро, у входа.
++ До вечера! = See you this evening! | "До" is until: до завтра (tomorrow), до субботы (Saturday), до свидания (goodbye).
+! Half of the eighth | "Половина восьмого" is "half of the eighth hour", so 7:30, not 8:30. Russian counts towards the next hour. When in doubt, do what Alex did and say it back in plain numbers: семь тридцать?
+g Пойдём {в кино|в кине|кино}? = Shall we go to the cinema? | "В" plus the place you're going to. "Кино" never changes.
+g Фильм {в|на|у} восемь. = The film's at eight. | Clock times take "в": в восемь, в семь тридцать.
+g {До|В|У} завтра! = See you tomorrow! | "До" is until.
+s Kostya suggests the cinema. Say yes and ask what time. = Давай! Во сколько? / Давай! А во сколько? / Хорошо, во сколько? / Да, давай. Во сколько?
+s Suggest going to a café. = Пойдём в кафе? / Давай пойдём в кафе / Пошли в кафе? / Может, пойдём в кафе?
+V: Привет! Что ты делаешь в субботу? = Hi! What are you doing on Saturday?
+> (Nothing. Why?) Ничего. А что? ~ "А что?" shows you're open to ideas. / Ничего. А кто? ~ "Кто" is who. "Why do you ask?" is "а что?". / Суббота. ~ She knows which day it is.
+V: Пойдём в музей? У меня есть билеты. = Shall we go to a museum? I've got tickets.
+> (Great idea. What time?) Давай! Во сколько? ~ Yes, plus the question that turns an idea into a plan. / Давай! Сколько времени? ~ That asks what time it is now. / Пойдём. Сколько стоит? ~ She already has the tickets, and money first sounds cold.
+V: В одиннадцать. = At eleven.
+> (Ask where to meet) Хорошо. А где встречаемся? ~ Now all that's missing is the place. / Хорошо. А где живёшь? ~ She lives down the corridor. / Хорошо. А куда одиннадцать? ~ "Куда" is where to. You want "где встречаемся?".
+V: У входа. = At the entrance.
+> (Confirm everything) Отлично. В субботу, в одиннадцать, у входа. ~ Day, time, place. Nobody gets lost. / Отлично. В одиннадцать суббот. ~ That's "eleven Saturdays". / Отлично. Одиннадцать часов у метро. ~ She said "у входа", at the entrance.
+V: Договорились! = It's a deal!
+t You are Kostya, a cheerful 30-year-old tram driver in St Petersburg. You want to do something fun with Alex, your new neighbour, this week. Use "ты". Suggest something, then let Alex settle the time and place with you. | Say yes to an idea or suggest another / Agree on a time / Agree on a place and confirm
+
+# a1-09 | Мне нравится | Talk about what you like | borsch
+can Say what you like and don't like, and disagree without offence
+scene Nina Pavlovna has made borscht. In her kitchen, opinions about borscht are taken seriously.
+C: Алекс, вам нравится борщ? = Alex, do you like borscht?
+^T: Да, мне очень нравится! = Yes, I like it very much!
+C: А русская музыка вам нравится? = And do you like Russian music?
+T: Да, но я не всё понимаю. = Yes, but I don't understand everything.
+C: Я люблю оперу. А вы? = I love opera. And you?
+^T: Я люблю джаз. А оперу не очень. = I love jazz. Opera, not so much.
+R: Опера слишком длинная. = Opera is too long.
+C: Борис Аркадьевич, вас не спрашивают! = Boris Arkadyevich, nobody's asking you!
+T: А вы что любите, Борис Аркадьевич? = And what do you like, Boris Arkadyevich?
+R: Я? Тишину. = Me? Silence.
+C: Тогда почему вы всегда на кухне? = Then why are you always in the kitchen?
+R: Борщ тоже люблю. = I like borscht too.
+? What doesn't Alex like much? = Opera / Jazz / Borscht
+? What does Boris Arkadyevich say he likes? = Silence and borscht / Opera and jazz / Long concerts
++ Мне нравится. = I like it. | Literally "it is pleasing to me". Several things: мне нравятся.
++ Я люблю джаз. = I love jazz. | "Люблю" is for lasting loves. "Нравится" is for what's in front of you now.
++ Не очень. = Not much. | A soft no. It works for food, music, weather and how your day went.
++ Мне тоже. = Me too. | After "мне нравится". After "я люблю" it's "я тоже".
++ А вам? = And you? | The polite return after "мне нравится". To a friend: "а тебе?".
+! I like it, or it pleases me? | With "нравится" the thing you like is the subject and you are "мне" (to me): мне нравится город. With "люблю" it's the English order: я люблю город. Mixing them up ("я нравится") is the most common slip at this stage.
+g {Мне|Я|Меня} нравится этот город. = I like this city. | The city pleases "to me": мне.
+g Я {люблю|нравится|любит} оперу. = I love opera. | "Я" goes with "люблю".
+g Мне {нравятся|нравится|нравлюсь} старые дома. = I like old houses. | Several houses, so "нравятся".
+s Say you like the borscht very much. = Мне очень нравится борщ / Мне очень нравится / Борщ мне очень нравится
+s Say you love music, and ask Nina Pavlovna about herself. = Я люблю музыку. А вы? / Я очень люблю музыку. А вы? / Я люблю музыку, а вы?
+C: Алекс, вам нравится наш город? = Alex, do you like our city?
+> (Very much, especially the old houses) Да, очень! Мне нравятся старые дома. ~ A yes with a detail is worth ten plain yeses. / Да, очень! Я нравится старые дома. ~ "Я нравится" mixes two patterns. "Мне нравятся" or "я люблю". / Да, я город. ~ That says "Yes, I'm a city".
+C: А погода? = And the weather?
+> (Not really, honestly) Погода… не очень. ~ A soft no, and the pause makes her laugh. / Погода… я не люблю вас. ~ That says "I don't love you". Careful! / Погода без сахара. ~ Creative, but no.
+C: Никому не нравится! А театр вы любите? = Nobody likes it! And do you love the theatre?
+> (Yes, and return the question) Да, люблю. А вы? ~ After "вы любите", the return is "а вы?". / Да, люблю. А вам? ~ So close. "А вам?" goes with "нравится". Here it's "а вы?". / Да, мне люблю. ~ "Люблю" goes with "я".
+C: Я? Театр — это моя жизнь! = Me? The theatre is my life!
+> (React) Как интересно! А почему? ~ A question like that will give you the whole afternoon. / Понятно. Есть борщ? ~ She just told you her life's love, and you asked for soup. / Не очень. ~ That sounds as if you don't care for her life.
+C: Ой, это долгая история. Ещё борща? = Oh, it's a long story. More borscht?
+t You are Nina Pavlovna, 71, a warm, slightly theatrical retired theatre prompter in St Petersburg who loves opera, borscht and gossip. You're having lunch with Alex, your lodger. Use "вы". Ask what Alex likes. | Say two things you like / Say one thing you don't like much, politely / Ask her what she likes
+
+# a1-11 | Чья это кружка? | Find out what belongs to whom | kruzhka
+can Ask whose something is, say where things are and find your way round a shared kitchen
+scene The kitchen has five shelves, five salt cellars and one unwritten law: never take another person's mug. You're looking for a clean one.
+^T: Доброе утро! Чья это кружка? = Good morning! Whose mug is this?
+C: Синяя? Это кружка Бориса Аркадьевича. Не берите! = The blue one? That's Boris Arkadyevich's mug. Don't take it!
+T: Ой, извините! А где моя кружка? = Oh, sorry! And where's my mug?
+C: Ваша кружка на полке. Вот она, белая. = Your mug is on the shelf. Here it is, the white one.
+T: Спасибо! А где сахар? = Thank you! And where's the sugar?
+C: Сахар в шкафу. = The sugar's in the cupboard.
+T: А это чей чай? = And whose tea is this?
+C: Это чай Тимура. А мой чай на столе. Берите! = That's Timur's tea. And my tea is on the table. Help yourself!
+^T: А чьё это варенье? = And whose jam is this?
+C: Моё. Тоже берите. = Mine. Have some of that too.
+T: Спасибо! А хлеб? = Thank you! And the bread?
+C: Хлеб общий. Хлеб у нас всегда общий. = The bread is everyone's. Here, bread is always everyone's.
+? Whose is the blue mug? = Boris Arkadyevich's / Nina Pavlovna's / Timur's
+? What belongs to everyone? = The bread / The jam / The sugar
++ Чья это кружка? = Whose mug is this? | It matches the thing: чей чай (masculine), чья кружка (feminine), чьё варенье (neuter).
++ Кружка на полке. = The mug's on the shelf. | "На" is on, "в" is in. The place usually ends in "-е": полка, на полке. Стол, на столе.
++ Сахар в шкафу. = The sugar's in the cupboard. | "Шкаф" goes its own way: "в шкафу", with the stress on the end.
++ Не берите! = Don't take it! | "Берите" alone is a generous "help yourself". To a friend: "бери", "не бери".
++ Хлеб общий. = The bread is everyone's. | "Общий" is shared. In a communal flat you'll need it for the kitchen, the bill and the corridor.
+! Shelves and borders | In a communal flat each household has its own shelf, its own salt and its own idea of clean. Ask "можно?" before you touch anything. You'll nearly always hear "берите!", but people notice who asked.
+g {Чей|Чья|Чьё} это чай? = Whose tea is this? | "Чай" is masculine: чей.
+g Хлеб {на столе|на стол|стол}. = The bread's on the table. | Saying where something is changes the ending: стол, на столе.
+g Это {моя|мой|моё} комната. = This is my room. | "Комната" is feminine: моя.
+s Ask whose bread this is. = Чей это хлеб? / Это чей хлеб? / А чей это хлеб? / А это чей хлеб? / Чей хлеб? / А чей хлеб?
+s Say the tea is on the table. = Чай на столе / Чай стоит на столе
+M: Доброе утро! А где моя сковорода? = Good morning! Where's my frying pan?
+> (It's on the table) Доброе утро! Она на столе. ~ "Она", because "сковорода" is feminine. Neat. / Доброе утро! Я на столе. ~ That says "I'm on the table". / Доброе утро! Она на стол. ~ Where something is: "на столе".
+M: Нет, это не моя. Моя чёрная. = No, that's not mine. Mine's black.
+> (Ask whose it is) А чья это? ~ Two words more and you know the whole kitchen. / А чей это? ~ A frying pan is feminine: "чья". / А кто это? ~ That's "who's this?". It's a frying pan.
+M: Это Лены. А, вот моя! Блины будешь? = It's Lena's. Ah, here's mine! Want some pancakes?
+> (Yes, gladly. Ask if you may have the jam) Да, с удовольствием! А можно варенье? ~ "Можно" opens every shelf in this kitchen. / Да, с удовольствием! А чьё можно? ~ That asks "and whose is allowed?". / Да, с удовольствием! А я варенье? ~ That asks "and am I jam?".
+M: Конечно, бери. А сахар где? = Of course, help yourself. And where's the sugar?
+> (In the cupboard) В шкафу. ~ You remembered the odd ending. / В шкафе. ~ A logical guess, but this one is irregular: "в шкафу". / Без сахара, спасибо. ~ He's asking where it is, not offering it.
+M: Точно! Садись, всё готово. = Right! Sit down, it's all ready.
+t You are Nina Pavlovna, 71, who runs the shared kitchen of a communal flat in St Petersburg. Use "вы". Alex is looking for things to make breakfast. Say where things are and whose they are, in short simple sentences. | Ask where two things are / Ask whose something is / Ask if you may take something
+
+# a1-12 | Можно счёт? | Eat out with a friend | menyu
+can Get a table, order for two and ask for the bill
+scene A small café near Lena's museum. It's her lunch break and there's one table left by the window.
+Y(Официантка): Здравствуйте! Вас двое? = Hello! Are there two of you?
+T: Да. А можно у окна? = Yes. Could we sit by the window?
+Y(Официантка): Конечно. Вот меню. = Of course. Here's the menu.
+T: Лена, что ты будешь? = Lena, what are you having?
+^V: Я буду суп и салат. А ты? = I'll have soup and a salad. And you?
+T: А я буду рыбу. = And I'll have the fish.
+Y(Официантка): А пить что будете? = And what would you like to drink?
+V: Мне чай с лимоном, пожалуйста. = Tea with lemon for me, please.
+T: А мне воду без газа. = And still water for me.
+V: Ну как рыба? = So, how's the fish?
+T: Очень вкусная! = Delicious!
+^T: Извините, можно счёт? = Excuse me, could we have the bill?
+Y(Официантка): Конечно. Вместе или отдельно? = Of course. Together or separately?
+T: Вместе, пожалуйста. = Together, please.
+? What does Alex eat? = Fish / Soup and a salad / Pancakes
+? How do they pay? = On one bill / Separately / Lena pays by card
++ Я буду суп. = I'll have soup. | "Буду" plus the food is the normal way to order. Words in "-а" change to "-у": рыба, я буду рыбу.
++ Мне чай с лимоном. = Tea with lemon for me. | "To me, tea". The easiest way to order when you're with other people.
++ А можно у окна? = Could we sit by the window? | "У" is by or next to: у окна, у входа.
++ Можно счёт? = Could I have the bill? | Nobody brings it until you ask. "Счёт, пожалуйста" works too.
++ Вместе или отдельно? = Together or separately? | The question you'll hear when there are two of you. Pick one of the two words and you're done.
+! Getting noticed | Catch the waiter's eye and say "извините!". You'll also hear people call "девушка!" (to a woman) or "молодой человек!" (to a man). It sounds odd translated, and it's perfectly normal in Russian.
+g Я буду {рыбу|рыба|рыбой}. = I'll have the fish. | You're ordering it, so "-а" becomes "-у": рыбу.
+g {Мне|Я|Меня} кофе без сахара, пожалуйста. = Coffee without sugar for me, please. | "To me": мне.
+g Что вы {будете|буду|будешь}? = What will you have? | "Вы" goes with "будете", "ты" with "будешь".
+s Order soup and a salad. = Я буду суп и салат / Суп и салат, пожалуйста / Мне суп и салат, пожалуйста / Можно суп и салат, пожалуйста? / Можно суп и салат? / Я буду суп и салат, пожалуйста / Суп и салат / Мне, пожалуйста, суп и салат
+s Ask for the bill. = Можно счёт? / Можно счёт, пожалуйста? / Счёт, пожалуйста / Извините, можно счёт? / Принесите счёт, пожалуйста / Принесите, пожалуйста, счёт
+X(Официант): Здравствуйте! Вас двое? = Hello! Are there two of you?
+> (Yes. Could you sit by the window?) Да. А можно у окна? ~ Polite, short, and you get the view. / Да. А можно окно? ~ That orders a window. / Да. А где окно? ~ You're asking where the window is. He'll point at it.
+X(Официант): Да, пожалуйста. Что будете? = Yes, please do. What will you have?
+> (The fish) Я буду рыбу, пожалуйста. ~ And the ending is right. / Я рыба, пожалуйста. ~ That says "I'm a fish, please". / Я буду рыбе, пожалуйста. ~ The ending you need is "-у": "рыбу".
+X(Официант): Хорошо. А пить? = Good. And to drink?
+> (Tea with lemon) Мне чай с лимоном, пожалуйста. ~ "Мне" makes it sound natural straight away. / Мне чай без лимона, пожалуйста. ~ "Без" is without. With lemon: "с лимоном". / Я чай с лимоном. ~ That says "I'm tea with lemon".
+X(Официант): Вот, пожалуйста. Ну как, вкусно? = Here you are. Well, is it good?
+> (Very. Ask for the bill) Очень вкусно! Можно счёт? ~ Praise first, bill second. Everybody's happy. / Очень приятно! Можно счёт? ~ "Приятно" is for meeting people. Food is "вкусно". / Очень вкусно! Можно меню? ~ That asks for the menu. Still hungry?
+X(Официант): Конечно. Картой или наличными? = Of course. By card or in cash?
+t You are a friendly waiter in a small St Petersburg café. Use "вы". On the menu: суп, салат, рыба, пельмени, блины, чай, кофе, вода. One of the dishes has run out today. | Ask for a table / Order something to eat and drink / Ask for the bill and pay
+
+# a1-10 | Как прошёл день? | Chat about an ordinary day | kot
+can Say how your day was and ask about someone else's
+scene Eleven at night. The kettle is on again. Lena comes in from work and Markiz, the flat's cat, comes in from nowhere.
+V: Привет! Как прошёл день? = Hi! How was your day?
+T: Хорошо, но я очень устал. = Good, but I'm very tired.
+V: Почему? Что ты делал? = Why? What did you do?
+^T: Утром я работал, а потом гулял по городу. = In the morning I worked, and then I walked around the city.
+V: Весь день? В такой холод? = All day? In this cold?
+T: Да! Я видел Неву. Очень красиво. = Yes! I saw the Neva. Very beautiful.
+V: А что ты ел? = And what did you eat?
+T: Пирожки. Пять пирожков. = Pirozhki. Five of them.
+V: Молодец! = Well done!
+^T: А ты? Что ты делала? = And you? What did you do?
+V: Работала. Потом читала письма. = I worked. Then I read letters.
+T: Какие письма? = What letters?
+V: Старые. Чужие. Это моя работа. = Old ones. Other people's. It's my job.
+? What did Alex do after work? = Walked around the city / Went to the cinema / Slept
+? What did Lena read? = Old letters / A new book / The news
++ Как прошёл день? = How was your day? | Friends and family ask this and want an answer. "Как дела?" is the everyday "how are you?".
++ Я очень устал. = I'm very tired. | A man says "устал", a woman "устала".
++ Что ты делал? = What did you do? | To a woman: "что ты делала?". Politely, to anyone: "что вы делали?".
++ А потом… = And then … | The glue for any story: утром, потом, вечером.
++ Молодец! = Well done! | Praise for a man, a woman, a child or a cat.
+! The past is easy, and it knows who you are | Take off "-ть" and add "-л" for a man, "-ла" for a woman, "-ли" for several people: работать, работал, работала, работали. Alex says "я работал". If you're a woman, say "я работала". Both count as right when you type.
+g Лена {работала|работал|работали} весь день. = Lena worked all day. | Lena is a woman: работала.
+g Утром я {гулял|гуляю|гулять} по городу. = In the morning I walked around the city. | Past tense: "-л" for a man, "-ла" for a woman.
+g Что ты {делал|делаешь|делать} вчера? = What did you do yesterday? | "Вчера" is yesterday, so past tense.
+s Say that you worked, and then you walked around the city. = Я работал(а), а потом гулял(а) по городу / Я работал(а), потом гулял(а) по городу / Утром я работал(а), а потом гулял(а) по городу
+s Ask Nina Pavlovna, politely, how her day was. = Как прошёл ваш день? / Как прошёл день, Нина Павловна? / Нина Павловна, как прошёл день? / Как ваш день?
+I: О, ты дома! Как прошёл день? = Oh, you're home! How was your day?
+> (Good, but you're tired) Хорошо, но я очень устал. ~ Honest and natural. A woman would say "устала". / Хорошо, но я очень вкусный. ~ That says "but I'm very tasty". / Очень приятно. ~ That's for meeting people.
+I: А что ты делал? = What did you do?
+> (Worked, then went to a museum) Утром работал, а потом был в музее. ~ "Был в" is the easy way to say you went somewhere. / Утром работаю, а потом музей. ~ He asked about the past: "работал", "был в музее". / Утром я музей. ~ That says "In the morning I'm a museum".
+I: Один? = On your own?
+> (No, with Lena. Ask about him.) Нет, с Леной. А ты что делал? ~ Answer, then hand the turn back. / Нет, без Лена. ~ "Без" is without. You mean "с Леной", with Lena. / Да, с Леной. ~ "Один" means alone, so "да" and "with Lena" don't fit together.
+I: Я учил анатомию. Десять часов! = I studied anatomy. Ten hours!
+> (Praise him) Ого! Молодец! ~ Exactly what a tired student needs. / Не за что. ~ That answers a thank you. / Сколько стоит? ~ Anatomy costs him his sleep, but no.
+I: Спасибо. Чай будешь? = Thanks. Want some tea?
+t You are Lena, 29, a dry-humoured paper restorer in St Petersburg. It's late, you're home from work and having tea in the shared kitchen with Alex. Use "ты". Ask about Alex's day and talk about yours. | Say two or three things you did today / Say how you feel / Ask Lena about her day
+
+# a1-cp | Ужин на кухне | Your first dinner with everyone | samovar
+can Introduce yourself to anyone / Order, shop and pay / Ask for help and directions / Talk about family, tastes and your day / Make a simple plan
+scene Sunday evening. Five tables pushed into one. Everyone's here, plus Nina Pavlovna's friend Tamara, who has never met you. No translations this time. Listen first, then hold your own.
+C: Алекс, садитесь! Это моя подруга Тамара Ильинична. = Alex, sit down! This is my friend Tamara Ilyinichna.
+Y(Тамара): Очень приятно. Вы архитектор? = Nice to meet you. Are you the architect?
+T: Да, очень приятно. Вы живёте далеко? = Yes, nice to meet you. Do you live far away?
+Y(Тамара): Нет, двадцать минут на трамвае. Я здесь каждое воскресенье. = No, twenty minutes by tram. I'm here every Sunday.
+M: Пельмени готовы! Со сметаной или с маслом? = The pelmeni are ready! With sour cream or butter?
+R: Наконец-то. Уже половина девятого, Костя. = At last. It's already half past eight, Kostya.
+M: Пельмени не трамвай, Борис Аркадьевич. Расписания нет. = Pelmeni aren't a tram, Boris Arkadyevich. There's no timetable.
+? How does Tamara get here? = By tram, twenty minutes / By metro, half an hour / On foot
+? What time is it now? = 8:30 / 9:30 / 7:30
+? What is Boris Arkadyevich complaining about? = Dinner is late / There's no butter / The tram was late
+Y(Тамара): А откуда вы, Алекс? = And where are you from, Alex?
+> (Answer, add, ask) Я из Канады, из Торонто. А вы из Петербурга? ~ Answer, detail, question, and "вы" for someone her age. / Я в Канаде. ~ That says you're in Canada right now. Origin is "я из Канады". / Я живу здесь, спасибо. ~ True, but she asked where you're from.
+Y(Тамара): Да, я родилась здесь. А у вас есть братья, сёстры? = Yes, I was born here. And do you have brothers or sisters?
+> (One brother, he's 30) Да, у меня есть брат. Ему тридцать лет. ~ "У меня" and "ему", both right. / Да, у меня есть брат. Он тридцать лет. ~ Age is given: "ему тридцать лет". / Да, я брат. ~ That says "I'm a brother".
+M: Алекс, тебе со сметаной или с маслом? = Alex, with sour cream or butter for you?
+> (Sour cream, please) Со сметаной, пожалуйста. ~ Smooth. / Без сметаны, пожалуйста. ~ That's "without sour cream". / Я сметана. ~ That says "I'm sour cream".
+R: Ну как вам наш балаган, не жалеете, что связались? = So what do you make of our circus, not sorry you got involved?
+> (You didn't catch it) Извините, я не понимаю. Что значит «балаган»? ~ You stayed in Russian and asked about the exact word. / Да, балаган, спасибо. ~ A brave guess. You've agreed it's a shambles. / Не за что. ~ He didn't thank you.
+R: Балаган — это шум, люди, хаос. = "Балаган" is noise, people, chaos.
+> (Ah! You like it a lot) А, понятно! Мне очень нравится. ~ The whole table just decided it likes you. / А, понятно! Я очень нравится. ~ Nearly: "мне нравится", it pleases me. / А, понятно! Не нравится. ~ Careful, you've just said you don't like living here.
+C: Алекс, ещё пельменей? = Alex, more pelmeni?
+> (Politely stop, with a compliment) Нет, спасибо. Очень вкусно! ~ A gentle no with a compliment on top. She'll still give you more. / Нет. ~ One bare "нет" sounds sharp. Add "спасибо". / Нет, спасибо. С вас пятьсот рублей. ~ You've just charged her for dinner.
+V: Алекс, что ты делаешь завтра? Пойдём на рынок? = Alex, what are you doing tomorrow? Shall we go to the market?
+> (Yes. What time?) Давай! Во сколько? ~ Warm yes, useful question. / Давай! Сколько времени? ~ That asks the time right now. / Я был на рынке. ~ That's "I was at the market". She's inviting you for tomorrow.
+V: В десять, у входа. = At ten, at the entrance.
+> (Confirm it) Договорились. В десять, у входа. ~ "Договорились", time, place. That's a plan. / Договорились. В десятый вход. ~ That's "into the tenth entrance". / До свидания! ~ You're leaving in the middle of dinner?
+V: Отлично! = Great!
+t You are Tamara Ilyinichna, Nina Pavlovna's talkative friend, 70, meeting Alex for the first time at Sunday dinner in a communal kitchen in St Petersburg. Use "вы". Ask about origins, family, work, tastes and the day, one question at a time. | Introduce yourself and answer her questions / Ask her at least three questions / Say something about the food / Make a plan to see each other again

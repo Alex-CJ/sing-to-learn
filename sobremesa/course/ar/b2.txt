@@ -1,0 +1,491 @@
+% B2 | The neighbours | الجيران | You can tell a story. Now you have to change minds: of strangers, officials and one man with a very good suit. Two months, one basement, forty years of letters.
+
+# b2-01 | نَحْنُ نَحْتاجُ إِلَيْكُم | Speak to a crowd | foco
+can Open a speech, give reasons and call people to act
+scene The market on a Thursday. Yusuf has put a vegetable crate on the ground and pushed you onto it. Thirty people are looking at you. One of them is eating a cucumber.
+T: مَساءَ الخَيْر جَميعاً! هَلْ تَسْمَعونَني؟ = Good evening, everybody! Can you hear me?
+X(رَجُل): اِرْفَعْ صَوْتَك! = Speak up!
+^T: أَنا مِنْ إِذاعَةِ الياسَمين. كَثيرٌ مِنْكُمْ يَعْرِفُ صَوْتَ سَلْمى. = I'm from Radio Jasmine. Many of you know Salma's voice.
+Y(سَيِّدَة): أُمّي كانَتْ تَسْمَعُها كُلَّ لَيْلَة! = My mother used to listen to her every night!
+T: في نِهايَةِ السَّنَة، سَيُغْلَقُ البابُ الأَزْرَق. = At the end of the year the blue door will be closed.
+X(رَجُل): لِماذا؟ = Why?
+T: لِأَنَّ شَرِكَةً تُريدُ أَنْ تَبْنِيَ مَوْقِفاً لِلسَّيّارات. = Because a company wants to build a car park.
+^T: لا نَطْلُبُ مِنْكُمْ مالاً، بَلْ نَطْلُبُ أَصْواتَكُم. = We're not asking you for money but for your voices.
+Y(سَيِّدَة): أَصْواتَنا؟ كَيْف؟ = Our voices? How?
+T: كُلُّ واحِدٍ مِنْكُمْ عِنْدَهُ رِسالَةٌ لَمْ يُرْسِلْها. اِقْرَؤوها مَعَنا! = Every one of you has a letter they never sent. Read it with us!
+X(رَجُل): … أَنا عِنْدي واحِدَة. = … I've got one.
+? What does the company want to build? = A car park / A hotel / A market
+? What does Alex ask people for? = Their voices / Their money / Their signatures
++ نَحْتاجُ إِلَيْكُم. = We need you. | Three seconds, and people stop walking.
++ لا نَطْلُبُ مالاً، بَلْ… = We're not asking for money but… | “بَلْ” throws the first thing out and puts the second in its place.
++ كَثيرٌ مِنْكُم = many of you | “بَعْضُكُم” some of you, “كُلُّكُم” all of you.
++ اِرْفَعْ صَوْتَك! = Speak up! | “Raise your voice”.
++ كُلُّ واحِدٍ مِنّا = every one of us | Turns a crowd into people.
+! Will be closed | When it doesn't matter who does it, the verb changes its vowels and not its letters: “يُغْلِقُ”, he closes, “يُغْلَقُ”, it is closed. “يَكْتُبُ” he writes, “يُكْتَبُ” it is written. An “u” at the front and an “a” before the end.
+g {سَيُغْلَقُ|سَيُغْلِقُ|أَغْلَقَ} المَطْعَمُ غَداً. = The restaurant will be closed tomorrow. | Nobody named: “يُغْلَقُ”.
+g لَسْتُ غاضِباً، {بَلْ|لِأَنَّ|حَتّى} مُتْعَب. = I'm not angry but tired. | “بَلْ”: but rather.
+g {كَثيرٌ|كَثيراً|أَكْثَرَ} مِنَ النّاسِ يَعْرِفونَها. = Many people know her. | Many people is “كَثيرٌ مِنَ النّاس”.
+s Tell a crowd that you need them. = نَحْتاجُ إِلَيْكُم / نَحْنُ نَحْتاجُ إِلَيْكُم / نَحْنُ بِحاجَةٍ إِلَيْكُم
+s Say you're asking for time, not money. = لا نَطْلُبُ مالاً بَلْ وَقْتاً / لا نَطْلُبُ مالاً، بَلْ نَطْلُبُ وَقْتاً / نَطْلُبُ وَقْتاً لا مالاً / لا أَطْلُبُ مالاً، بَلْ أَطْلُبُ وَقْتاً
+Y(هُدى): جاءَ دَوْرُك! النّاسُ يَنْتَظِرون. = It's your turn! People are waiting.
+> (Greet everybody and say who you are) مَساءَ الخَيْر جَميعاً! أَنا مِنْ إِذاعَةِ الياسَمين. = Good evening, everybody! I'm from Radio Jasmine. ~ Loud, clear, and nobody's leaving. / مَساءَ الخَيْر يا هُدى. ~ She knows you. The other thirty don't. / مَعَ السَّلامَةِ جَميعاً! ~ A very short speech.
+X(رَجُل): وَماذا تُريدون؟ مالاً؟ = And what do you want? Money?
+> (Not money but voices) لا نَطْلُبُ مالاً، بَلْ نَطْلُبُ أَصْواتَكُم. = We're not asking for money but for your voices. ~ “بَلْ” turns the whole square round. / نَعَم، كَثيراً. ~ “Yes, lots.” Honest. The square empties. / لا نَطْلُبُ أَصْواتاً، بَلْ مالاً. ~ That's the wrong way round.
+X(رَجُل): وَلِماذا يُغْلَقُ المَكان؟ = And why's the place being closed?
+> (Because a car park will be built) لِأَنَّ مَوْقِفاً لِلسَّيّاراتِ سَيُبْنى هُنا. = Because a car park will be built here. ~ “سَيُبْنى”: will be built. The crowd grumbles. / لِأَنَّني سَأَبْني مَوْقِفاً. ~ That says you're building it. Get off the crate. / لِأَنَّ السَّيّاراتِ تُحِبُّ الرّاديو. ~ Because cars love radio?
+Y(سَيِّدَة): وَماذا يُمْكِنُنا أَنْ نَفْعَل؟ = And what can we do?
+> (Every one of them can read a letter) كُلُّ واحِدٍ مِنْكُمْ يُمْكِنُهُ أَنْ يَقْرَأَ رِسالَة. = Every one of you can read a letter. ~ Small, doable, tonight. / لا شَيْء. ~ “Nothing.” Then why the crate? / كُلُّ واحِدٍ مِنّي. ~ “Every one of me.” How many are you?
+Y(سَيِّدَة): أَيْنَ أَقِف؟ = Where do I stand?
+t You are a market trader listening to a speech with folded arms. You've heard many promises. The learner wants to save the small radio station. | Catch my attention / Explain what's happening / Say what you want from me and what you don't / Answer my doubts
+
+# b2-02 | هَلْ يُمْكِنُكَ أَنْ تُوَضِّح؟ | Deal with a slippery answer | maletin
+can Press politely for a clear answer and sum up what was said
+scene The city council. Mr Nabil represents the company: a grey suit, a warm smile, sentences like fog.
+X(السَّيِّد نَبيل): نَحْنُ نَحْتَرِمُ تاريخَ هٰذا المَكانِ احْتِراماً كَبيراً. = We have great respect for the history of this place.
+T: شُكْراً. لٰكِنْ هَلْ سَتُغْلِقونَ الإِذاعَة؟ = Thank you. But are you going to close the station?
+X(السَّيِّد نَبيل): نَحْنُ نَدْرُسُ كُلَّ الإِمْكانِيّات. = We're studying every possibility.
+^T: هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ ذٰلِك؟ = Could you clarify that?
+X(السَّيِّد نَبيل): الأَمْرُ مُعَقَّد. = The matter's complicated.
+T: أَفْهَم. وَمَعَ ذٰلِك، سُؤالي بَسيط: نَعَم أَمْ لا؟ = I understand. Even so, my question's simple: yes or no?
+X(السَّيِّد نَبيل): … مِنَ المُمْكِنِ أَنْ نَجِدَ لَكُمْ مَكاناً آخَر. = … It's possible that we'll find you another place.
+^T: إِذا فَهِمْتُكَ جَيِّداً، فَالجَوابُ نَعَم. = If I've understood you correctly, the answer is yes.
+X(السَّيِّد نَبيل): أَنا لَمْ أَقُلْ ذٰلِك. = I didn't say that.
+C: وَلَمْ تَقُلْ غَيْرَ ذٰلِك. = And you didn't say anything else.
+T: هَلْ يُمْكِنُنا أَنْ نَحْصُلَ عَلى هٰذا كِتابِيّاً؟ = Can we have that in writing?
+X(السَّيِّد نَبيل): … بِالطَّبْع. = … Of course.
+? What does Mr Nabil offer? = Another place / Money / A new door
+? What does Alex ask for at the end? = It in writing / Another meeting / An apology
++ هَلْ يُمْكِنُكَ أَنْ تُوَضِّح؟ = Could you clarify? | Friendly and very stubborn.
++ وَمَعَ ذٰلِك… = Even so… | Nods and stays put.
++ إِذا فَهِمْتُكَ جَيِّداً… = If I've understood you correctly… | Puts fog into words. What follows starts with “فَـ”.
++ مِنَ المُمْكِنِ أَنْ… = It's possible that… | Not a promise. Listen for this one.
++ كِتابِيّاً = in writing | The opposite: “شَفَهِيّاً”, by word of mouth.
+! If… then | “إِذا” is for ifs that can happen. The verb after it is in the past even though it means now or later: “إِذا فَهِمْتُكَ”, if I understand you. If a sentence without a verb follows, it opens with “فَـ”: “فَالجَوابُ نَعَم”.
+g {إِذا|لَوْ|أَنْ} كانَ عِنْدَكَ وَقْت، فَتَعالَ غَداً. = If you have time, come tomorrow. | It can happen: “إِذا”.
+g أَنا مُتْعَب، وَ{مَعَ|بَعْدَ|بِدونِ} ذٰلِكَ سَأَجيء. = I'm tired. Even so, I'll come. | “مَعَ ذٰلِك”: even so.
+g هَلْ يُمْكِنُكَ أَنْ {تُوَضِّحَ|تَتَّضِحَ|تَوْضيحَ} السُّؤال؟ = Could you clarify the question? | “أَنْ” plus the verb.
+s Ask a man to clarify that. = هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ ذٰلِك / هَلْ يُمْكِنُكَ تَوْضيحُ ذٰلِك / هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ هٰذا / مُمْكِنٌ أَنْ تُوَضِّحَ ذٰلِك
+s Ask if you can have the answer in writing. = هَلْ يُمْكِنُني أَنْ أَحْصُلَ عَلى الجَوابِ كِتابِيّاً / هَلْ يُمْكِنُنا أَنْ نَحْصُلَ عَلى الجَوابِ كِتابِيّاً / هَلْ يُمْكِنُني الحُصولُ عَلى الجَوابِ كِتابِيّاً
+X(السَّيِّد نَبيل): سَنَفْعَلُ كُلَّ ما هُوَ مُمْكِن. = We'll do everything that's possible.
+> (Ask him to clarify) هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ ما هُوَ المُمْكِن؟ = Could you clarify what's possible? ~ You take his word and hand it back to him. / شُكْراً، هٰذا يَكْفي. ~ “Thanks, that's enough.” He'd like that very much. / أَنْتَ تَكْذِب! ~ “You're lying!” And the talk is over.
+X(السَّيِّد نَبيل): هٰذِهِ أُمورٌ فَنِّيَّةٌ مُعَقَّدَة. = These are complicated technical matters.
+> (Even so: when will the door be closed?) وَمَعَ ذٰلِك، مَتى سَيُغْلَقُ الباب؟ = Even so, when will the door be closed? ~ A question with a date in it. It's hard to put fog around that. / وَمَعَ ذٰلِك، البابُ أَزْرَق. ~ Even so, the door is blue. True. / أَنا أَيْضاً مُعَقَّد. ~ “I'm complicated too.”
+X(السَّيِّد نَبيل): رُبَّما في نِهايَةِ الشَّهْرِ القادِم. = Maybe at the end of next month.
+> (Sum up: so you have six weeks) إِذا فَهِمْتُكَ جَيِّداً، فَعِنْدَنا سِتَّةُ أَسابيع. = If I've understood you correctly, we have six weeks. ~ Now it's said. And Salma is writing it down. / إِذا فَهِمْتَني جَيِّداً، فَأَنا سِتَّةُ أَسابيع. ~ “If you understand me, I'm six weeks.” / لَوْ عِنْدَنا وَقْت! ~ If only we had time! He agrees.
+X(السَّيِّد نَبيل): تَقْريباً. = Roughly.
+> (Ask for it in writing) هَلْ يُمْكِنُنا أَنْ نَحْصُلَ عَلى ذٰلِكَ كِتابِيّاً؟ = Can we have that in writing? ~ The word he's been afraid of all morning. / هَلْ يُمْكِنُكَ أَنْ تُغَنِّيَ ذٰلِك؟ ~ “Could you sing that?” Pity, no. / تَقْريباً كِتابِيّاً. ~ Roughly in writing?
+X(السَّيِّد نَبيل): … سَأُرْسِلُ لَكُمْ رِسالَة. = … I'll send you a letter.
+t You are Mr Nabil, spokesman of a building company. You're charming, you answer with fine empty sentences and give way only when somebody stays politely stubborn. | Ask a clear question / Ask me to clarify / Sum up what I've said / Ask for something in writing
+
+# b2-03 | لا يُمْكِنُنا أَنْ نَسْمَحَ بِذٰلِك | Give a statement to the press | libro
+can Present a position with arguments and answer critical questions
+scene A journalist from the evening news stands by the blue door. She has a real microphone. Salma looks at it like an old lover.
+Y(الصَّحَفِيَّة): لِماذا يَجِبُ أَنْ تَبْقى إِذاعَةٌ بِتِسْعَةِ مُسْتَمِعين؟ = Why should a station with nine listeners stay?
+T: أَوَّلاً، صاروا الآنَ أَلْفَيْن. = First of all, there are two thousand now.
+Y(الصَّحَفِيَّة): وَثانِياً؟ = And secondly?
+^T: ثانِياً، هٰذِهِ لَيْسَتْ مُجَرَّدَ إِذاعَة، إِنَّها ذاكِرَةُ المَدينَة. = Secondly, this isn't just a radio station, it's the memory of the city.
+Y(الصَّحَفِيَّة): لٰكِنَّ المَدينَةَ تَحْتاجُ إِلى مَواقِفَ لِلسَّيّارات. = But the city needs car parks.
+T: صَحيح. غَيْرَ أَنَّ السَّيّارَةَ تَجِدُ مَكاناً آخَر، أَمّا الذّاكِرَةُ فَلا. = True. Only a car finds another place, whereas a memory doesn't.
+Y(الصَّحَفِيَّة): وَماذا تَقولونَ لِلشَّرِكَة؟ = And what do you say to the company?
+^T: نَقول: تَعالَوْا وَاسْمَعوا قَبْلَ أَنْ تَهْدِموا. = We say: come and listen before you demolish.
+Y(الصَّحَفِيَّة): وَإِذا رَفَضوا؟ = And if they refuse?
+C: سَنَبُثُّ مِنَ الرَّصيف. = We'll broadcast from the pavement.
+Y(الصَّحَفِيَّة): … هَلْ يُمْكِنُني أَنْ أَقْرَأَ رِسالَةً أَنا أَيْضاً؟ = … Can I read a letter too?
+? What is Alex's main argument? = The station is the city's memory / Radio is cheap / Cars are ugly
+? What does the journalist want at the end? = To read a letter / To buy the station / To park her car
++ أَوَّلاً… ثانِياً… وَأَخيراً… = firstly… secondly… and finally… | Three arguments are enough. Nobody remembers four.
++ هٰذِهِ لَيْسَتْ مُجَرَّدَ… = This isn't just a… | And then the big word.
++ أَمّا… فَـ… = as for… | Sets one thing against another: “أَمّا أَنا فَأُحِبُّ الشّاي”, as for me, I like tea.
++ قَبْلَ أَنْ… = before (doing) | “قَبْلَ أَنْ تَهْدِموا”, before you demolish. Always with “أَنْ”.
++ صَحيح، غَيْرَ أَنَّ… = True, only that… | First let the other side be right, then turn.
+! As for me | “أَمّا … فَـ …” puts something on a stage of its own: “أَمّا الذّاكِرَةُ فَلا”, as for memory: no. The “فَـ” is not optional. It's the drum before the point.
+g أَمّا أَنا {فَأُفَضِّلُ|وَأُفَضِّلُ|لٰكِنْ أُفَضِّلُ} البَحْر. = As for me, I prefer the sea. | After “أَمّا” comes “فَـ”.
+g اِتَّصِلْ بي قَبْلَ {أَنْ|أَنَّ|ما} تُسافِر. = Call me before you travel. | “قَبْلَ أَنْ”.
+g إِنَّها لَيْسَتْ {مُجَرَّدَ|بِدونَ|غَيْرَ} بِنايَة. = It isn't just a building. | “مُجَرَّد”: merely.
+s Say this isn't just a restaurant. = هٰذا لَيْسَ مُجَرَّدَ مَطْعَم / إِنَّهُ لَيْسَ مُجَرَّدَ مَطْعَم / لَيْسَ هٰذا مُجَرَّدَ مَطْعَم
+s Ask people to listen before they decide. = اِسْمَعوا قَبْلَ أَنْ تُقَرِّروا / تَعالَوْا وَاسْمَعوا قَبْلَ أَنْ تُقَرِّروا / اِسْتَمِعوا قَبْلَ أَنْ تُقَرِّروا
+Y(الصَّحَفِيَّة): نَحْنُ عَلى الهَواء. لِماذا تُدافِعونَ عَنْ قَبْو؟ = We're on air. Why are you defending a cellar?
+> (This isn't just a cellar) هٰذا لَيْسَ مُجَرَّدَ قَبْو. هُنا أَرْبَعونَ سَنَةً مِنَ الأَصْوات. = This isn't just a cellar. There are forty years of voices here. ~ She'll use that sentence as the headline. / القَبْوُ جَميلٌ وَدافِئ. ~ “The cellar's nice and warm.” So is an oven. / نُدافِعُ عَنِ القِطَّة. ~ For the cat? She's fine.
+Y(الصَّحَفِيَّة): أَلا يُمْكِنُكُمْ أَنْ تَبُثّوا عَبْرَ الإِنْتَرْنِت؟ = Can't you broadcast over the internet?
+> (True, only the old people don't use it) صَحيح، غَيْرَ أَنَّ كِبارَ السِّنِّ لا يَسْتَعْمِلونَهُ. = True, only that elderly people don't use it. ~ You give her a point and take two back. / لا أُحِبُّ الإِنْتَرْنِت. ~ That's taste and not an argument. / صَحيح. مَعَ السَّلامَة. ~ “True. Goodbye.” Salma closes her eyes.
+Y(الصَّحَفِيَّة): وَالشَّرِكَة؟ أَلَيْسَ مِنْ حَقِّها أَنْ تَبْنِي؟ = And the company? Doesn't it have a right to build?
+> (It has. As for us, we have a duty) بَلى. أَمّا نَحْنُ فَعَلَيْنا واجِب. = It does. As for us, we have a duty. ~ “بَلى”, “أَمّا”, “فَـ”: three hard words in one breath. / نَعَم، لَيْسَ مِنْ حَقِّها. ~ To say yes to a no you need “بَلى”. / أَمّا نَحْنُ وَواجِب. ~ The “فَـ” is missing and the point too.
+Y(الصَّحَفِيَّة): كَلِمَةٌ أَخيرَة؟ = A last word?
+> (Come and listen before it's too late) تَعالَوْا وَاسْمَعوا قَبْلَ أَنْ يَفوتَ الأَوان. = Come and listen before it's too late. ~ “قَبْلَ أَنْ يَفوتَ الأَوان”: before the time runs away. / كَلِمَة. ~ “Word.” She asked for that. / أَرْجو أَنْ تُسَجِّلَني جَيِّداً. ~ “I hope you record me well.” That's to a man, too.
+Y(الصَّحَفِيَّة): شُكْراً. كانَ مَعَكُمُ البابُ الأَزْرَق. = Thank you. That was the blue door.
+t You are a sharp, fair TV journalist in front of the station that's to be closed. You ask uncomfortable questions and won't accept slogans. | Give two good reasons / Answer an objection fairly / Contrast two sides / End with one strong sentence
+
+# b2-04 | لَنْ يَنْجَحَ ذٰلِكَ إِلّا إِذا… | Plan with difficult conditions | dado
+can Talk through conditions, risks and a plan B
+scene The big live evening on the roof is in six days. On the kitchen table: a list, a weather forecast and Abu Samir, who's supposed to fix the electricity.
+C: كَمْ شَخْصاً يَسَعُ السَّطْح؟ = How many people does the roof hold?
+X(أَبو سَمير): سِتّين. بِشَرْطِ أَلّا يَرْقُصوا. = Sixty. On condition that they don't dance.
+T: سَيَرْقُصون. = They will dance.
+^T: وَإِذا أَمْطَرَت؟ = And if it rains?
+M: عِنْدي خَيْمَةُ الأَعْراس. = I've got the wedding tent.
+X(أَبو سَمير): المُشْكِلَةُ هِيَ الكَهْرَباء. لَنْ يَنْجَحَ ذٰلِكَ إِلّا إِذا أَطْفَأْنا الثَّلّاجَة. = The problem is the electricity. It'll only work if we switch off the fridge.
+M: ثَلّاجَتي؟ عَلى جُثَّتي! = My fridge? Over my dead body!
+^T: ماذا لَوِ اسْتَعَرْنا مُوَلِّداً؟ = What if we borrowed a generator?
+X(أَبو سَمير): أَخي عِنْدَهُ واحِد، لٰكِنَّهُ لا يُعيرُهُ لِأَحَد. = My brother has one, but he doesn't lend it to anyone.
+C: إِلّا إِذا دَعَوْناهُ إِلى الغِناء. = Unless we invite him to sing.
+X(أَبو سَمير): … كَيْفَ عَرَفْتِ أَنَّهُ يُغَنّي؟ = … How did you know he sings?
+C: اِتَّصَلَ بِالإِذاعَةِ كُلَّ خَميسٍ مُنْذُ عَشْرِ سَنَوات. = He's been calling the station every Thursday for ten years.
+? Why does the electricity worry them? = It isn't enough with the fridge on / The rain got in / The bill isn't paid
+? How will they get the generator? = By letting Abu Samir's brother sing / By buying it / By paying in falafel
++ بِشَرْطِ أَنْ… = on condition that… | With a no: “بِشَرْطِ أَلّا”, on condition that not.
++ إِلّا إِذا… = unless… | “Except if”. The door in every no.
++ ماذا لَوِ اسْتَعَرْنا…؟ = What if we borrowed…? | “أَسْتَعيرُ” I borrow, “أُعيرُ” I lend.
++ عَلى جُثَّتي! = Over my dead body! | Works in Arabic too. Use it for fridges.
++ في أَسْوَأِ الأَحْوال = in the worst case | “في أَحْسَنِ الأَحْوال”: at best.
+! Only if | “لَنْ … إِلّا إِذا …”: won't, except if. Two noes that make one narrow yes. Arabic loves this building: “لا أَشْرَبُ إِلّا الشّاي”, I only drink tea, literally I don't drink except tea.
+g لا أَشْرَبُ {إِلّا|غَيْرَ أَنَّ|لٰكِنْ} الماء. = I only drink water. | “لا … إِلّا”: only.
+g سَنَخْرُج، إِلّا {إِذا|لَوْ|أَنْ} أَمْطَرَت. = We'll go out unless it rains. | “إِلّا إِذا”: unless.
+g سَأُساعِدُكَ {بِشَرْطِ|بَدَلَ|بِدونِ} أَنْ تَسْمَعَني. = I'll help you on condition that you listen to me. | “بِشَرْطِ أَنْ”.
+s Say you'll come unless you have work. = سَأَجيءُ إِلّا إِذا كانَ عِنْدي عَمَل / سَآتي إِلّا إِذا كانَ عِنْدي عَمَل / سَأَجيءُ إِلّا إِذا كانَ لَدَيَّ عَمَل
+s Ask: what if we borrowed a car? = ماذا لَوِ اسْتَعَرْنا سَيّارَة / وَماذا لَوِ اسْتَعَرْنا سَيّارَة / ما رَأْيُكُمْ لَوِ اسْتَعَرْنا سَيّارَة
+C: أَنا قَلِقَة. الطَّقْسُ سَيَكونُ سَيِّئاً. = I'm worried. The weather's going to be bad.
+> (It'll work if we have the tent) سَيَنْجَحُ ذٰلِكَ إِذا كانَتْ عِنْدَنا الخَيْمَة. = It'll work if we have the tent. ~ Calm, with a condition. / لَنْ يَنْجَحَ شَيْء. ~ “Nothing will work.” You could be Abu Samir's brother. / الطَّقْسُ مِنْ شَأْنِك. ~ The weather's her business?
+C: وَالكَهْرَباء؟ = And the electricity?
+> (Suggest: what if we switched off the lights?) ماذا لَوْ أَطْفَأْنا الأَضْواء؟ = What if we switched off the lights? ~ Candles. Nobody has ever complained about candles. / ماذا لَوْ أَطْفَأْناكِ؟ ~ “What if we switched you off?” In forty years nobody has managed. / نُطْفِئُ الشَّمْس. ~ We'll switch off the sun. Late at night it's free of charge.
+C: الشُّموع! جَميل. وَالجيران؟ قَدْ يَشْتَكون. = Candles! Lovely. And the neighbours? They might complain.
+> (Unless we invite them) إِلّا إِذا دَعَوْناهُم. = Unless we invite them. ~ Two words, and an enemy turns into a guest. / إِلّا أَنا. ~ “Except me.” Hm? / بِشَرْطِ أَلّا نَدْعُوَهُم. ~ That's “on condition that we don't invite them”.
+C: وَفي أَسْوَأِ الأَحْوال؟ = And in the worst case?
+> (In the worst case we'll broadcast from Yusuf's kitchen) في أَسْوَأِ الأَحْوال، نَبُثُّ مِنْ مَطْبَخِ يوسُف. = In the worst case we'll broadcast from Yusuf's kitchen. ~ That isn't a worst case. That's a second programme. / في أَسْوَأِ الأَحْوال، أُسافِر. ~ “In the worst case I'll leave.” She gives you a look. / في أَحْسَنِ الأَحْوال، كارِثَة. ~ “At best, a disaster.”
+C: مَعَ الثَّلّاجَةِ في الخَلْفِيَّة. اِتَّفَقْنا. = With the fridge in the background. Agreed.
+t You are Salma six days before the big live evening on the roof. You see risks everywhere and want an answer to each of them. | Say on what condition something will work / Suggest a plan B / Use an unless / Calm me down with a concrete step
+
+# b2-05 | مَعَ أَنَّني أُحِبُّكِ… | Settle an argument between friends | domino
+can Say hard things kindly, mediate and find common ground
+scene Karim, Salma's son, has come from Dubai with a laptop and a buyer's offer. Mother and son haven't spoken since breakfast. You're sitting between them with a bowl of olives.
+X(كَريم): قُلْ لِأُمّي إِنَّ العَرْضَ جَيِّد. = Tell my mother that the offer's good.
+C: قُلْ لِابْني إِنَّني أَسْمَع. = Tell my son that I can hear.
+T: … يَبْدو أَنَّكُما تُريدانِ الشَّيْءَ نَفْسَه. = … It seems that you both want the same thing.
+X(كَريم): أَنا أُريدُ أَنْ تَرْتاح! = I want her to rest!
+C: وَأَنا أُريدُ أَنْ أَعيش! = And I want to live!
+^T: كَريم، هَلْ تَخافُ عَلَيْها؟ = Karim, are you afraid for her?
+X(كَريم): طَبْعاً. تَنْزِلُ الدَّرَجَ كُلَّ لَيْلَةٍ في الظَّلام. = Of course. She goes down those steps every night in the dark.
+C: لَمْ تَقُلْ لي ذٰلِكَ أَبَداً. = You never told me that.
+X(كَريم): مَعَ أَنَّني أَتَّصِلُ كُلَّ أُسْبوع… لا أَعْرِفُ كَيْفَ أَقولُهُ. = Although I call every week… I don't know how to say it.
+^T: رُبَّما لا تَحْتاجُ أُمُّكَ إِلى بَيْتٍ جَديد، بَلْ إِلى ضَوْءٍ عَلى الدَّرَج. = Maybe your mother doesn't need a new house but a light on the steps.
+C: ضَوْءٌ… بِهٰذِهِ البَساطَة؟ = A light… as simple as that?
+X(كَريم): … أَيْنَ أَقْرَبُ مَحَلٍّ لِلْمَصابيح؟ = … Where's the nearest lamp shop?
+? What is Karim really worried about? = His mother falling on the dark steps / The money / His job in Dubai
+? What does Alex suggest? = A light on the steps / A new house / A holiday in Dubai
++ يَبْدو أَنَّ… = It seems that… | You say something without claiming to know it.
++ مَعَ أَنَّ… = although… | “مَعَ أَنَّني” although I, “مَعَ أَنَّها” although she.
++ الشَّيْءُ نَفْسُه = the same thing | “نَفْس” is self: “اليَوْمُ نَفْسُه”, the same day.
++ هَلْ تَخافُ عَلَيْها؟ = Are you afraid for her? | “أَخافُ عَلَيْكَ” for you, “أَخافُ مِنْكَ” of you. One little word, two worlds.
++ كَيْفَ أَقولُ ذٰلِك؟ = How do I say this? | Buys time and shows good will.
+! Both of you | For exactly two people Arabic has its own forms: “أَنْتُما” you two, “تُريدانِ” you two want, “هُما” they two, “يُريدانِ” they two want. Between two people in a quarrel it's the most hopeful grammar there is.
+g {مَعَ أَنَّ|لِأَنَّ|حَتّى} المَطَرَ شَديد، سَنَخْرُج. = Although it's raining hard, we'll go out. | “مَعَ أَنَّ”: although.
+g أَخافُ {عَلَيْكَ|مِنْكَ|إِلَيْكَ}، فَالطَّريقُ خَطِر. = I'm afraid for you, because the road is dangerous. | Afraid for: “عَلى”.
+g أَنْتُما {تُريدانِ|تُريدُ|يُريدونَ} الشَّيْءَ نَفْسَه. = You both want the same thing. | Two of you: “-āni”.
+s Say it seems that he's tired. = يَبْدو أَنَّهُ مُتْعَب / يَبْدو مُتْعَباً / يَبْدو لي أَنَّهُ مُتْعَب
+s Say that although it's difficult, you like it. = مَعَ أَنَّهُ صَعْب، يُعْجِبُني / مَعَ أَنَّهُ صَعْب، أُحِبُّهُ / يُعْجِبُني مَعَ أَنَّهُ صَعْب / أُحِبُّهُ مَعَ أَنَّهُ صَعْب
+X(كَريم): أُمّي لا تُريدُ أَنْ تَفْهَمَني! = My mother doesn't want to understand me!
+> (It seems he's worried) يَبْدو أَنَّكَ قَلِقٌ عَلَيْها. = It seems you're worried about her. ~ You hear what's underneath. He puts the laptop down. / يَبْدو أَنَّها عَلى حَقّ. ~ Maybe. But now you've picked a side. / يَبْدو أَنَّكَ جائِع. ~ In this house that's often right. Not now.
+X(كَريم): طَبْعاً أَنا قَلِق! وَهِيَ تَضْحَك! = Of course I'm worried! And she laughs!
+> (Although she laughs, she's scared too) مَعَ أَنَّها تَضْحَك، فَهِيَ خائِفَةٌ أَيْضاً. = Although she laughs, she's scared too. ~ A son can't always see that. A lodger can. / لِأَنَّها تَضْحَك، هِيَ سَعيدَة. ~ Not always, sadly. / مَعَ أَنَّكَ تَضْحَك، أَنْتَ أُمُّك. ~ Now he's his mother.
+X(كَريم): لَمْ أَكُنْ أَعْرِف ذٰلِك. = I didn't know that.
+> (They both want the same thing) أَنْتُما تُريدانِ الشَّيْءَ نَفْسَه. = You both want the same thing. ~ The two of them, one verb. Grammar can make peace. / أَنْتُمْ تُريدونَ أَشْياءَ كَثيرَة. ~ That's to a whole family. There are two. / أَنا أُريدُ الشَّيْءَ نَفْسَه. ~ You want it too. But it isn't about you.
+X(كَريم): وَماذا أَفْعَلُ الآن؟ = And what do I do now?
+> (Tell her what he told you) قُلْ لَها ما قُلْتَهُ لي. = Tell her what you've told me. ~ The best advice costs seven steps down. / قُلْ لي ما قُلْتَهُ لَها. ~ The wrong way round. / لا تَقُلْ لَها شَيْئاً. ~ That's exactly what's been going wrong for ten years.
+X(كَريم): هَلْ تَأْتي مَعي؟ أَحْضِرِ الزَّيْتون. = Are you coming with me? Bring the olives.
+t You are Karim, Salma's son, in his forties, successful and helpless. You think your mother should sell and rest. You're quarrelling because you're worried. | Show that you've heard my worry / Say it from her side too / Find what we have in common / Suggest a small step
+
+# b2-06 | كَما كانَ يَقولُ أَبي | Speak with proverbs | sombrero
+can Understand and use common proverbs at the right moment
+scene Mr Hamdan is teaching you to cut a reed pen. For every mistake there's a proverb. You're learning a great many proverbs.
+R: لا، لَيْسَ هٰكَذا. في التَّأَنّي السَّلامَة. = No, not like that. There's safety in going slowly.
+T: وَفي العَجَلَةِ النَّدامَة. أَعْرِفُها! = And regret in haste. I know that one!
+R: مُمْتاز! وَمَتى تَقولُها؟ = Excellent! And when do you say it?
+^T: عِنْدَما يَقودُ يوسُفُ السَّيّارَة. = When Yusuf's driving.
+R: ها! صَحيح. وَما مَعْنى «عُصْفورٌ في اليَدِ خَيْرٌ مِنْ عَشَرَةٍ عَلى الشَّجَرَة»؟ = Ha! True. And what does “a bird in the hand is better than ten in the tree” mean?
+T: يَعْني أَنَّ القَليلَ المَضْمونَ أَفْضَلُ مِنَ الكَثير. = It means that a certain little is better than a lot.
+R: وَهَلْ تُوافِق؟ = And do you agree?
+^T: لَيْسَ دائِماً. سَلْمى تَخْتارُ العَشَرَةَ دائِماً. = Not always. Salma always chooses the ten.
+R: وَلِهٰذا نُحِبُّها. اُنْظُرْ إِلى قَلَمِك. = And that's why we love her. Look at your pen.
+T: إِنَّهُ مُعْوَجّ. = It's crooked.
+R: كَما كانَ يَقولُ أَبي: مَنْ جَدَّ وَجَد. = As my father used to say: who tries hard, finds.
+? When does Alex use the first proverb? = When Yusuf's driving / When Salma cooks / At the bank
+? Which birds does Salma choose, according to Alex? = The ten in the tree / The one in the hand / None at all
++ في التَّأَنّي السَّلامَة، وَفي العَجَلَةِ النَّدامَة. = More haste, less speed. | “In slowness safety, in haste regret”. It rhymes, so it must be true.
++ عُصْفورٌ في اليَدِ خَيْرٌ مِنْ عَشَرَةٍ عَلى الشَّجَرَة. = A bird in the hand is worth two in the bush. | In Arabic there are even ten of them.
++ مَنْ جَدَّ وَجَد. = Who tries hard, finds. | Three words. On every school wall.
++ كَما كانَ يَقولُ أَبي = as my father used to say | Gives any sentence a grey beard.
++ ما مَعْنى…؟ = What does … mean? | The question that keeps on giving.
+! Better than | “خَيْرٌ مِنْ” means better than and lives almost only in proverbs and speeches: “الوِقايَةُ خَيْرٌ مِنَ العِلاج”, prevention is better than cure. In the kitchen you say “أَفْضَلُ مِنْ”.
+g الوِقايَةُ {خَيْرٌ|جَيِّدَةٌ|أَكْبَرُ} مِنَ العِلاج. = Prevention is better than cure. | In proverbs: “خَيْرٌ مِنْ”.
+g {مَنْ|ما|الَّتي} جَدَّ وَجَد. = Who tries hard, finds. | For people: “مَنْ”, who.
+g ما {مَعْنى|يَعْني أَنَّ|اِسْمُ أَنَّ} هٰذِهِ الكَلِمَة؟ = What does this word mean? | “ما مَعْنى”: what's the meaning of.
+s Say: as my grandmother used to say. = كَما كانَتْ تَقولُ جَدَّتي / كَما كانَتْ جَدَّتي تَقول / مِثْلَما كانَتْ تَقولُ جَدَّتي
+s Ask what this proverb (مَثَل) means. = ما مَعْنى هٰذا المَثَل / ماذا يَعْني هٰذا المَثَل
+R: أُريدُ أَنْ أُنْهِيَ هٰذِهِ اللَّوْحَةَ اللَّيْلَة! = I want to finish this piece tonight!
+> (Go slowly! Use the proverb) يا أُسْتاذ، في التَّأَنّي السَّلامَة! = Mr Hamdan, there's safety in going slowly! ~ His own medicine. He laughs until he coughs. / يا أُسْتاذ، مَنْ جَدَّ وَجَد. ~ That drives him on. You wanted to slow him down. / يا أُسْتاذ، عُصْفور! ~ “A bird!” Where?
+R: عَرَضوا عَلَيَّ مَعْرِضاً كَبيراً في الصَّيْف، أَوْ صَغيراً الآن. = They've offered me a big exhibition in the summer, or a small one now.
+> (A bird in the hand…) عُصْفورٌ في اليَدِ خَيْرٌ مِنْ عَشَرَةٍ عَلى الشَّجَرَة. = A bird in the hand is worth two in the bush. ~ Take the small one. He'd already decided. / عَشَرَةُ عَصافيرَ في اليَد. ~ Ten birds in the hand? You'd need a bigger hand. / الشَّجَرَةُ خَيْرٌ مِنَ اليَد. ~ A new proverb. Give it a hundred years.
+R: وَمَنْ عَلَّمَكَ هٰذا؟ = And who taught you that?
+> (As my teacher always says) كَما يَقولُ أُسْتاذي دائِماً. = As my teacher always says. ~ He looks out of the window so you can't see his face. / كَما كانَ يَقولُ يوسُف. ~ “Used to”? He's downstairs, frying onions. / لا أَحَد. ~ “Nobody.” Ouch.
+R: وَخَطُّكَ يَتَحَسَّن. = And your handwriting's getting better.
+> (Who tries hard, finds) مَنْ جَدَّ وَجَد! = Who tries hard, finds! ~ Three words and the lesson's over. / مَنْ وَجَدَ جَدّ. ~ That's “who finds, tries hard”. Also a life. / في العَجَلَةِ النَّدامَة. ~ There's regret in haste. But he was praising you.
+R: وَمَنْ جَدَّ يَشْرَبُ الشّاي. تَعال. = And who tries hard drinks tea. Come.
+t You are Mr Hamdan, 80, a calligrapher who has a proverb for every situation. You're testing whether the learner can use them at the right moment. | Use a proverb that fits / Explain what one means / Say whether you agree with it / Ask about a proverb you don't know
+
+# b2-07 | في الأَخْبار | Talk about a story in the news | domino
+can Summarise a report, separate fact from opinion and comment
+scene Yusuf reads the paper aloud while frying. Today there's a photo of the blue door in it. He has fried the same egg three times.
+M: اِسْمَعوا! «آلافُ المُسْتَمِعينَ يُدافِعونَ عَنْ إِذاعَةٍ صَغيرَة». = Listen! “Thousands of listeners defend a small radio station.”
+V: آلاف؟ كُنّا أَلْفَيْن. = Thousands? We were two thousand.
+T: أَلْفانِ هِيَ آلاف… تَقْريباً. = Two thousand is thousands… nearly.
+^V: وَماذا تَقولُ الشَّرِكَة؟ = And what does the company say?
+M: «وَفْقاً لِلْمُتَحَدِّث، لا يوجَدُ قَرارٌ نِهائِيّ». = “According to the spokesman there is no final decision.”
+T: هٰذا جَديد! في الأُسْبوعِ الماضي كانَ القَرارُ نِهائِيّاً. = That's new! Last week the decision was final.
+V: لا تَفْرَحوا كَثيراً. هٰذا رَأْيُ الصَّحيفَة، لا أَكْثَر. = Don't get too happy. That's the paper's view, nothing more.
+^T: لا، هٰذا اقْتِباس. بَيْنَ قَوْسَيْن. = No, that's a quote. In quotation marks.
+M: وَهُنا: «مِنَ المُتَوَقَّعِ أَنْ يُصَوِّتَ المَجْلِسُ يَوْمَ الثُّلاثاء». = And here: “The council is expected to vote on Tuesday.”
+V: الثُّلاثاء؟! بَعْدَ أَرْبَعَةِ أَيّام؟ = Tuesday?! In four days?
+M: … البَيْضُ يَحْتَرِق. = … The eggs are burning.
+? What has changed since last week? = The company says nothing is final / The council has voted / The station has been closed
+? When will the council vote? = On Tuesday / Next month / Tomorrow
++ وَفْقاً لِـ… = according to… | Newspaper Arabic for “he says so, we don't”.
++ مِنَ المُتَوَقَّعِ أَنْ… = it is expected that… | Nobody's responsible. Very practical.
++ لا أَكْثَر = nothing more | At the end of the sentence: “إِنَّهُ رَأْيٌ، لا أَكْثَر”.
++ في الأُسْبوعِ الماضي = last week | Next week: “القادِم”.
++ قَرارٌ نِهائِيّ = a final decision | Also for shoes, weddings and the last piece of kunafa.
+! News Arabic | In the news the verb often comes first and stays singular even for a crowd: “يُدافِعُ آلافُ المُسْتَمِعينَ عَنِ الإِذاعَة”. If the people come first, the verb agrees: “المُسْتَمِعونَ يُدافِعونَ”. Both are right. Verb first sounds like nine o'clock.
+g {يُدافِعُ|يُدافِعونَ|تُدافِعانِ} السُّكّانُ عَنِ الحَديقَة. = The residents defend the park. | The verb comes first, so it stays singular.
+g {وَفْقاً|بَدَلاً|مُجَرَّدَ} لِلْأَطِبّاء، المَشْيُ مُفيد. = According to doctors, walking is good for you. | “وَفْقاً لِـ”: according to.
+g مِنَ {المُتَوَقَّعِ|المُمْكِن أَنَّهُ|الأَخْبارِ} أَنْ تُمْطِرَ غَداً. = It's expected to rain tomorrow. | “مِنَ المُتَوَقَّعِ أَنْ”.
+s Say: according to the newspaper, the station will stay. = وَفْقاً لِلصَّحيفَة، سَتَبْقى الإِذاعَة / وَفْقاً لِلصَّحيفَة، الإِذاعَةُ سَتَبْقى / حَسَبَ الصَّحيفَة، سَتَبْقى الإِذاعَة
+s Say that's an opinion, nothing more. = هٰذا رَأْي، لا أَكْثَر / إِنَّهُ رَأْي، لا أَكْثَر / هٰذا رَأْيٌ لا أَكْثَر / هٰذا مُجَرَّدُ رَأْي
+R: نَسيتُ نَظّارَتي. ماذا في الصَّحيفَة؟ = I've forgotten my glasses. What's in the paper?
+> (A report about you: the residents defend the station) مَقالٌ عَنّا: السُّكّانُ يُدافِعونَ عَنِ الإِذاعَة. = An article about us: the residents are defending the station. ~ One sentence, everything in it. / مَقالٌ طَويلٌ جِدّاً. ~ “A very long article.” About what? / الصَّحيفَةُ مِنْ وَرَق. ~ The newspaper's made of paper. Correct.
+R: وَالشَّرِكَة؟ = And the company?
+> (According to the spokesman there's no decision) وَفْقاً لِلْمُتَحَدِّث، لا يوجَدُ قَرارٌ نِهائِيّ. = According to the spokesman there's no final decision. ~ You report it and don't vouch for it. / الشَّرِكَةُ لا تَعْرِفُ شَيْئاً. ~ That's your opinion. He asked for the paper's. / وَفْقاً لي، لا شَرِكَة. ~ “According to me, no company.” If only.
+R: وَهَلْ تُصَدِّقُهُم؟ = And do you believe them?
+> (Not quite. Last week they said something else) لَيْسَ تَماماً. في الأُسْبوعِ الماضي قالوا شَيْئاً آخَر. = Not quite. Last week they said something else. ~ Doubt with a reason. / نَعَم، الأُسْبوعَ القادِم. ~ Yes, next week? / أُصَدِّقُكَ أَنْتَ. ~ “I believe you.” Sweet, but he hasn't said anything.
+R: وَمَتى نَعْرِف؟ = And when will we know?
+> (The council is expected to vote on Tuesday) مِنَ المُتَوَقَّعِ أَنْ يُصَوِّتَ المَجْلِسُ يَوْمَ الثُّلاثاء. = The council is expected to vote on Tuesday. ~ You sound like the nine o'clock news. / الثُّلاثاءُ يُصَوِّت. ~ Tuesday votes. And Wednesday? / أَمْسِ سَنَعْرِف. ~ We'll know yesterday.
+R: إِذَنْ عِنْدي وَقْتٌ لِكِتابَةِ لافِتَة. = Then I have time to write a banner.
+t You are Mr Hamdan without his glasses. You want to know what's in the news, in detail, and ask what's fact and what's only talk. | Summarise a report / Say who claims what / Say what's expected / Give your own opinion
+
+# b2-08 | كَيْفَ تَعَرَّفْتُما؟ | Tell the story of a friendship | flor
+can Tell how a relationship began, grew and changed
+scene Maryam is on the phone from Istanbul, on loudspeaker in the middle of the table. A colleague of hers wants to know how you all met.
+Y(إِليف): كَيْفَ تَعَرَّفْتُما عَلى بَعْضِكُما؟ = How did you two get to know each other?
+I: سَرَقَ أَلِيكْس مِفْتاحي! = Alex stole my key!
+T: لَمْ أَسْرِقْهُ! أَخَذْتُهُ بِالخَطَأ. = I didn't steal it! I took it by mistake.
+^I: وَقَفْتُ أَمامَ البابِ ساعَتَيْن. = I stood outside the door for two hours.
+T: وَعِنْدَما وَصَلْتُ كانَتْ تَعْزِفُ عَلى الدَّرَج. = And when I arrived, she was playing on the steps.
+Y(إِليف): غاضِبَة؟ = Angry?
+T: في البِدايَةِ لَمْ تَتَكَلَّمْ مَعي. ثُمَّ أَحْضَرْتُ لَها الكُنافَة. = At first she didn't talk to me. Then I brought her kunafa.
+^I: وَمُنْذُ ذٰلِكَ اليَوْمِ لَمْ نَفْتَرِق. = And since that day we haven't been apart.
+T: حَتّى سافَرْتِ. = Until you left.
+I: حَتّى سافَرْت. لٰكِنَّنا نَتَكاتَبُ كُلَّ أُسْبوع. = Until I left. But we write to each other every week.
+Y(إِليف): أَنا أَيْضاً أُريدُ أَصْدِقاءَ كَهٰؤُلاء. = I'd like friends like that too.
+M: تَعالَيْ! عِنْدَنا غُرْفَةٌ فارِغَة! = Come! We have an empty room!
+? How did they meet? = Alex took Maryam's key by mistake / At a concert / In a shop
+? What made peace? = Kunafa / A song / A new key
++ كَيْفَ تَعَرَّفْتُما؟ = How did you two meet? | To more than two: “كَيْفَ تَعَرَّفْتُمْ؟”
++ بِالخَطَأ = by mistake | “عَنْ قَصْد”: on purpose.
++ في البِدايَة… = at first… | Then “ثُمَّ”, then “وَمُنْذُ ذٰلِكَ اليَوْم”. A friendship in three steps.
++ مُنْذُ ذٰلِكَ اليَوْم = since that day | The sentence where stories turn warm.
++ نَتَكاتَبُ كُلَّ أُسْبوع. = We write to each other every week. | One verb, two people.
+! Each other | A “ta-” in front and a long “ā” in the middle often mean: each other. “يَكْتُبُ” he writes, “يَتَكاتَبانِ” the two write to each other. “يَتَعاوَنونَ” they help each other, “يَتَصالَحونَ” they make up with each other.
+g {نَتَكاتَبُ|نَكْتُبُ|كَتَبَ} كُلَّ شَهْر، أَنا وَأَخي. = My brother and I write to each other every month. | Each other: “نَتَكاتَبُ”.
+g أَخَذْتُ حَقيبَتَكِ {بِالخَطَأ|بِالبِدايَة|بِالبَرْد}. = I took your bag by mistake. | “بِالخَطَأ”: by mistake.
+g {في البِدايَة|في النِّهايَة|غَداً} لَمْ أَفْهَمْ شَيْئاً، وَالآنَ أَفْهَمُ كُلَّ شَيْء. = At first I understood nothing, and now I understand everything. | “في البِدايَة”: at first.
+s Ask a couple how they met. = كَيْفَ تَعَرَّفْتُما / كَيْفَ تَعَرَّفْتُما عَلى بَعْضِكُما / كَيْفَ الْتَقَيْتُما
+s Say that since that day you've been friends. = مُنْذُ ذٰلِكَ اليَوْمِ وَنَحْنُ أَصْدِقاء / وَمُنْذُ ذٰلِكَ اليَوْمِ نَحْنُ أَصْدِقاء / مُنْذُ ذٰلِكَ اليَوْمِ أَصْبَحْنا أَصْدِقاء / نَحْنُ أَصْدِقاءُ مُنْذُ ذٰلِكَ اليَوْم
+Y(إِليف): وَكَيْفَ تَعَرَّفْتَ عَلى يوسُف؟ = And how did you meet Yusuf?
+> (At first he gave you food by mistake) في البِدايَة، أَعْطاني طَعامَ شَخْصٍ آخَرَ بِالخَطَأ. = At first he gave me somebody else's food by mistake. ~ A good beginning: something goes wrong. / أَعْرِفُ يوسُف. ~ “I know Yusuf.” That's an answer and no story. / يوسُفُ خَطَأ. ~ “Yusuf is a mistake.” Don't let him hear that.
+Y(إِليف): وَهَلْ أَكَلْتَهُ؟ = And did you eat it?
+> (Of course. And then he asked how it was) طَبْعاً! ثُمَّ جاءَ وَسَأَلَني: كَيْفَ كان؟ = Of course! Then he came and asked me: how was it? ~ You quote him. Now he's in the room. / لا، أَكَلَني. ~ “No, it ate me.” / نَعَم. النِّهايَة. ~ “Yes. The end.” She's waiting for more.
+Y(إِليف): وَبَعْدَ ذٰلِك؟ = And after that?
+> (Since that day you've eaten there every Friday) مُنْذُ ذٰلِكَ اليَوْم، آكُلُ عِنْدَهُ كُلَّ جُمُعَة. = Since that day I've eaten at his place every Friday. ~ “مُنْذُ” plus the present form: it's still going on. / مُنْذُ ذٰلِكَ اليَوْم، لَمْ آكُلْ. ~ “Since that day I haven't eaten.” You poor thing. / في ذٰلِكَ اليَوْمِ أَكَلْتُ الجُمُعَة. ~ You ate Friday.
+Y(إِليف): وَهَلْ تَتَخاصَمان؟ = And do you two quarrel?
+> (Sometimes, about garlic. Then you make up) أَحْياناً، بِسَبَبِ الثّوم. ثُمَّ نَتَصالَح. = Sometimes, because of garlic. Then we make up. ~ “نَتَصالَح”: we make up with each other. A friendship in one verb. / دائِماً، لِأَنَّهُ ثوم. ~ “Always, because he is garlic.” / لا، أَنا أُصْلِحُهُ. ~ “No, I repair him.”
+Y(إِليف): سَأَشْتَري تَذْكِرَةً إِلى عَمّان! = I'm going to buy a ticket to Amman!
+t You are Elif, a drummer from Istanbul, warm and curious. You collect stories about how people met. | Tell how you met somebody / Say what went wrong at first / Say how it changed / Say what it's like today
+
+# b2-09 | عَرْضٌ مُغْرٍ | Negotiate a deal | maletin
+can Make an offer, react, set limits and close
+scene Mr Nabil again, this time with coffee and a folder. The company would be prepared to be generous. Salma has brought her glasses and no smile.
+X(السَّيِّد نَبيل): نَعْرِضُ عَلَيْكُمْ مَكاناً جَديداً في الطّابِقِ العاشِر. = We're offering you a new place on the tenth floor.
+C: وَالإيجار؟ = And the rent?
+X(السَّيِّد نَبيل): مَجّاناً في السَّنَةِ الأولى. = Free in the first year.
+^T: وَماذا بَعْدَ السَّنَةِ الأولى؟ = And what about after the first year?
+X(السَّيِّد نَبيل): سَنَتَحَدَّثُ عَنْ ذٰلِكَ لاحِقاً. = We'll talk about that later.
+C: بَلْ نَتَحَدَّثُ عَنْهُ الآن. = No, we'll talk about it now.
+X(السَّيِّد نَبيل): ما هُوَ الحَدُّ الأَدْنى بِالنِّسْبَةِ إِلَيْكُم؟ = What's the minimum for you?
+^T: البابُ الأَزْرَق. هٰذا غَيْرُ قابِلٍ لِلتَّفاوُض. = The blue door. That's not negotiable.
+X(السَّيِّد نَبيل): وَالقَبْو؟ = And the cellar?
+T: نَحْنُ مُسْتَعِدّونَ لِمُشارَكَةِ القَبْوِ مَعَكُم. = We're prepared to share the cellar with you.
+X(السَّيِّد نَبيل): … نِصْفُهُ لَكُمْ وَنِصْفُهُ لَنا؟ = … Half for you and half for us?
+C: الثُّلُثان. وَنُسَمّيكُمْ في البَرْنامَج. = Two thirds. And we'll name you in the programme.
+? What isn't negotiable? = The blue door / The rent / The tenth floor
+? What does Salma offer in return? = To name the company in the programme / To pay more / To move out sooner
++ نَعْرِضُ عَلَيْكُم… = We're offering you… | “عَرْض” is an offer.
++ هٰذا غَيْرُ قابِلٍ لِلتَّفاوُض. = That's not negotiable. | Say it once, quietly, and with a smile.
++ نَحْنُ مُسْتَعِدّونَ لِـ… = We're prepared to… | One woman: “أَنا مُسْتَعِدَّة”.
++ بِالنِّسْبَةِ إِلَيْنا = for us, as far as we're concerned | “بِالنِّسْبَةِ إِلَيَّ”: for me.
++ في المُقابِل = in return | The hinge of every deal.
+! -able | “قابِلٌ لِـ” plus a noun makes able to be: “قابِلٌ لِلتَّفاوُض” negotiable, “قابِلٌ لِلْأَكْل” edible, “قابِلٌ لِلْكَسْر” breakable. “غَيْرُ” in front, and it's un-: “غَيْرُ قابِلٍ لِلْأَكْل”.
+g السِّعْرُ غَيْرُ {قابِلٍ|قَبْلَ|مُقابِل} لِلتَّفاوُض. = The price is not negotiable. | “قابِلٌ لِـ”: -able.
+g أَنا {مُسْتَعِدٌّ|مُسْتَعِدٌّ عَنْ|يَسْتَعِدُّ} لِلاِنْتِظار. = I'm prepared to wait. | “مُسْتَعِدٌّ لِـ”.
+g أُساعِدُكَ، وَ{في المُقابِل|في البِدايَة|بِالخَطَأ} تَطْبُخُ لي. = I'll help you, and in return you'll cook for me. | “في المُقابِل”: in return.
+s Say that for you the time is not negotiable. = بِالنِّسْبَةِ إِلَيَّ، الوَقْتُ غَيْرُ قابِلٍ لِلتَّفاوُض / الوَقْتُ غَيْرُ قابِلٍ لِلتَّفاوُضِ بِالنِّسْبَةِ إِلَيَّ / بِالنِّسْبَةِ لي، الوَقْتُ غَيْرُ قابِلٍ لِلتَّفاوُض
+s Say you're (plural) prepared to wait a week. = نَحْنُ مُسْتَعِدّونَ لِلاِنْتِظارِ أُسْبوعاً / نَحْنُ مُسْتَعِدّونَ أَنْ نَنْتَظِرَ أُسْبوعاً / مُسْتَعِدّونَ لِلاِنْتِظارِ أُسْبوعاً
+X(السَّيِّد نَبيل): نَعْرِضُ عَلَيْكُمُ القَبْوَ لِسَنَةٍ واحِدَة. = We're offering you the cellar for one year.
+> (For you, one year isn't enough) شُكْراً. بِالنِّسْبَةِ إِلَيْنا، سَنَةٌ واحِدَةٌ لا تَكْفي. = Thank you. For us one year isn't enough. ~ Thanked, refused, and still sitting there. / سَنَة؟ رائِع! ~ “A year? Great!” Salma's foot finds yours under the table. / سَنَةٌ طَويلَةٌ جِدّاً. ~ “A year's very long.” Whose side are you on?
+X(السَّيِّد نَبيل): وَما اقْتِراحُكُم؟ = And what's your proposal?
+> (Five years, and you're prepared to pay a little) خَمْسُ سَنَوات، وَنَحْنُ مُسْتَعِدّونَ لِدَفْعِ إيجارٍ بَسيط. = Five years, and we're prepared to pay a small rent. ~ You ask for something and put something on the table. / خَمْسونَ سَنَةً مَجّاناً. ~ Fifty years for free. Bold. / خَمْسُ دَقائِق. ~ Five minutes. A short broadcast.
+X(السَّيِّد نَبيل): ثَلاثُ سَنَوات. وَنُغَيِّرُ لَوْنَ الباب. = Three years. And we change the colour of the door.
+> (The door isn't negotiable) ثَلاثُ سَنَواتٍ مُمْكِن. البابُ غَيْرُ قابِلٍ لِلتَّفاوُض. = Three years is possible. The door is not negotiable. ~ You give way where it doesn't hurt. / البابُ غَيْرُ قابِلٍ لِلْأَكْل. ~ “The door isn't edible.” Also true. / أَيَّ لَوْن؟ ~ “What colour?” Now it's half painted.
+X(السَّيِّد نَبيل): وَماذا نَأْخُذُ في المُقابِل؟ = And what do we get in return?
+> (In return you'll thank the company on air every evening) في المُقابِل، نَشْكُرُكُمْ عَلى الهَواءِ كُلَّ مَساء. = In return we'll thank you on air every evening. ~ It costs nothing and it's worth gold to him. / في المُقابِل، كُنافَة. ~ In return, kunafa. In this town that has worked before. / لا شَيْءَ لَكُم. ~ “Nothing for you.” He closes the folder.
+X(السَّيِّد نَبيل): … سَأَعْرِضُ ذٰلِكَ عَلى المَجْلِس. = … I'll put that to the board.
+t You are Mr Nabil, negotiator for the company. You start low, you like to leave things vague and you respect people who know their limits. | React to my offer / Make a counter-offer / Say what isn't negotiable / Offer something in return
+
+# b2-11 | سَمِعْتُ أَنَّكَ… | Make conversation with strangers | globo
+can Start small talk, find common ground and leave gracefully
+scene The reception after the opening of an exhibition. You're holding a glass and you know nobody. A woman in a green dress is looking at the same picture.
+Y(ضَيْفَة): مُدْهِش، أَلَيْسَ كَذٰلِك؟ = Amazing, isn't it?
+T: نَعَم! وَإِنْ كُنْتُ لا أَعْرِفُ ما هُوَ. = Yes! Even if I don't know what it is.
+Y(ضَيْفَة): ها! وَلا أَنا. أَنا سَلامَة، بِالمُناسَبَة. = Ha! Nor do I. I'm Salama, by the way.
+^T: تَشَرَّفْنا. أَنا أَلِيكْس. مِنْ أَيْنَ تَعْرِفينَ الفَنّان؟ = Pleased to meet you. I'm Alex. How do you know the artist?
+Y(ضَيْفَة): أَنا أُخْتُهُ. = I'm his sister.
+T: … اللَّوْحَةُ رائِعَةٌ حَقّاً. = … The picture's really wonderful.
+Y(ضَيْفَة): لا تَقْلَق! وَأَنْت، ماذا تَعْمَل؟ = Don't worry! And you, what do you do?
+^T: أَعْمَلُ في الإِذاعَة. نَجْمَعُ الرَّسائِلَ الَّتي لَمْ تَصِل. = I work in radio. We collect letters that never arrived.
+Y(ضَيْفَة): حَقّاً؟ عِنْدي واحِدَةٌ في حَقيبَتي مُنْذُ سَنَتَيْن. = Really? I've had one in my bag for two years.
+T: أُحِبُّ أَنْ أَسْمَعَ عَنْها. هَلْ نَجْلِس؟ = I'd love to hear about it. Shall we sit down?
+Y(ضَيْفَة): بِكُلِّ سُرور. = With pleasure.
+? Why is Alex embarrassed? = She's the artist's sister / The glass falls / The name was wrong
+? What does the woman carry in her bag? = A letter / A drawing / A key
++ أَلَيْسَ كَذٰلِك؟ = isn't it? | Hang it on any sentence. It works for every person and tense.
++ بِالمُناسَبَة… = by the way… | For names, news and what you really wanted to say.
++ مِنْ أَيْنَ تَعْرِفينَ…؟ = How do you know…? | The best question at every party. To a man: “تَعْرِفُ”.
++ بِكُلِّ سُرور. = With pleasure. | A yes in a good suit.
++ سَعِدْتُ بِالحَديثِ مَعَك. = It was lovely talking to you. | That's how you leave without running away.
+! Even if | “وَإِنْ” means even if, though: “جَميل، وَإِنْ كانَ غالِياً”, beautiful, even if it's expensive. “حَتّى لَوْ” is stronger: “حَتّى لَوْ أَمْطَرَت”, even if it rains.
+g الطَّقْسُ جَميل، {أَلَيْسَ كَذٰلِك|لَيْسَ أَنا|بَلى كَذٰلِك}؟ = The weather's lovely, isn't it? | “أَلَيْسَ كَذٰلِك؟” always fits.
+g سَأَذْهَبُ {حَتّى لَوْ|لِأَنَّ|بَدَلاً مِنْ} أَمْطَرَت. = I'll go even if it rains. | “حَتّى لَوْ”: even if.
+g {بِالمُناسَبَة|بِالخَطَأ|بِالضَّبْط}، ما اسْمُك؟ = By the way, what's your name? | “بِالمُناسَبَة”: by the way.
+s Say the music is beautiful, isn't it? = الموسيقى جَميلَة، أَلَيْسَ كَذٰلِك / الموسيقى رائِعَة، أَلَيْسَ كَذٰلِك
+s Say goodbye: it was lovely talking to you. = سَعِدْتُ بِالحَديثِ مَعَك / سُرِرْتُ بِالحَديثِ مَعَك / سَعِدْتُ بِالكَلامِ مَعَك
+X(ضَيْف): حَفْلَةٌ جَميلَة، أَلَيْسَ كَذٰلِك؟ = A lovely party, isn't it?
+> (Agree and ask how he knows the host) بِالفِعْل! مِنْ أَيْنَ تَعْرِفُ صاحِبَ البَيْت؟ = Indeed! How do you know the host? ~ Yes plus a question. The ball stays in the air. / نَعَم. ~ “Yes.” And now you're both looking at your shoes. / مِنْ أَيْنَ أَعْرِفُك؟ ~ “How do I know you?” You don't. That's the point.
+X(ضَيْف): كُنّا في الجامِعَةِ مَعاً. وَأَنْت؟ = We were at university together. And you?
+> (You're his neighbour. By the way, your name) أَنا مِنَ الجيران. اِسْمي أَلِيكْس، بِالمُناسَبَة. = I'm one of the neighbours. My name's Alex, by the way. ~ Easy, warm, with a name. / أَنا لا أَعْرِفُ أَحَداً. ~ “I don't know anyone.” True. He's looking for the exit. / أَنا الجامِعَة. ~ You are the university.
+X(ضَيْف): سَمِعْتُ أَنَّكَ تَعْمَلُ في الإِذاعَة! = I've heard that you work in radio!
+> (Yes. And him, what does he do?) نَعَم، بَرْنامَجٌ عَنِ الرَّسائِل. وَأَنْت، ماذا تَعْمَل؟ = Yes, a programme about letters. And you, what do you do? ~ A little about you, then back to him. / نَعَم، وَقَبْلَ ذٰلِكَ كُنْتُ… وَقَبْلَ ذٰلِكَ… ~ Your whole life. His glass is empty. / مَنْ قالَ ذٰلِك؟! ~ “Who said that?!” Calm down.
+X(ضَيْف): أَنا طَبيبُ أَسْنان. النّاسُ يَهْرُبونَ عِنْدَما أَقولُ ذٰلِك. = I'm a dentist. People run away when I say that.
+> (Laugh, and leave politely later) ها! أَنا باقٍ. = Ha! I'm staying. ~ You've made a friend. And a dentist. / يَجِبُ أَنْ أَذْهَبَ الآن! ~ “I have to go now!” So he was right. / أَسْناني نائِمَة. ~ “My teeth are asleep.” Good for them.
+X(ضَيْف): سَأُحْضِرُ لَنا عَصيراً. بِدونِ سُكَّر! = I'll get us some juice. Without sugar!
+t You are a guest at a reception, a dentist with a dry sense of humour. The learner is standing alone beside you. You like good questions and you hate silence. | Open with a remark / Find out how I know the host / Tell something about yourself / Leave politely
+
+# b2-12 | أُريدُ أَنْ أُقَدِّمَ شَكْوى | Complain and get somewhere | telefono
+can Complain firmly and politely and insist on a solution
+scene The generator was supposed to arrive this morning. It's four in the afternoon and the big evening is tomorrow. You've been listening to violin music on the phone for nineteen minutes.
+Y(المُوَظَّفَة): خِدْمَةُ العُمَلاء، كَيْفَ أُساعِدُك؟ = Customer service, how can I help you?
+T: مَرْحَباً. أُريدُ أَنْ أُقَدِّمَ شَكْوى. = Hello. I'd like to make a complaint.
+Y(المُوَظَّفَة): تَفَضَّل. = Go ahead.
+^T: كانَ مِنَ المُفْتَرَضِ أَنْ يَصِلَ المُوَلِّدُ في الثّامِنَة. = The generator was supposed to arrive at eight.
+Y(المُوَظَّفَة): الشّاحِنَةُ تَعَطَّلَت. نَعْتَذِر. = The van's broken down. We apologise.
+T: أَتَفَهَّمُ ذٰلِك. وَلٰكِنَّنا دَفَعْنا مُسْبَقاً. = I appreciate that. But we paid in advance.
+Y(المُوَظَّفَة): يُمْكِنُنا أَنْ نُرْسِلَهُ يَوْمَ الأَحَد. = We can send it on Sunday.
+^T: هٰذا لا يَحُلُّ المُشْكِلَة. الحَفْلَةُ غَداً. = That doesn't solve the problem. The event's tomorrow.
+Y(المُوَظَّفَة): لَيْسَ بِيَدي شَيْء. = There's nothing I can do.
+T: إِذَنْ أَوَدُّ أَنْ أَتَحَدَّثَ مَعَ المُدير. = Then I'd like to speak to the manager.
+Y(المُوَظَّفَة): … اِنْتَظِر. عِنْدَنا شاحِنَةٌ أُخْرى. = … Wait. We have another van.
+? Why hasn't the generator come? = The van has broken down / It wasn't paid for / The address was wrong
+? What makes the difference? = Asking for the manager / Shouting / Hanging up
++ أُريدُ أَنْ أُقَدِّمَ شَكْوى. = I'd like to make a complaint. | “أُقَدِّمُ”: I present. Requests, complaints and cake.
++ كانَ مِنَ المُفْتَرَضِ أَنْ… = It was supposed to… | States the agreement without shouting.
++ أَتَفَهَّمُ ذٰلِك، وَلٰكِنْ… = I appreciate that, but… | Understanding isn't giving in.
++ هٰذا لا يَحُلُّ المُشْكِلَة. = That doesn't solve the problem. | Puts the conversation back on the rails.
++ أَوَدُّ أَنْ أَتَحَدَّثَ مَعَ المُدير. = I'd like to speak to the manager. | “أَوَدُّ”: I'd like, in a tie.
+! Supposed to | “مِنَ المُفْتَرَضِ أَنْ” is it's supposed that. In the past, with “كانَ”, it says what was agreed and didn't happen: “كانَ مِنَ المُفْتَرَضِ أَنْ تَتَّصِل”, you were supposed to call.
+g كانَ مِنَ {المُفْتَرَضِ|المُمْكِنِ إِنَّ|البِدايَةِ} أَنْ يَصِلَ أَمْس. = It was supposed to arrive yesterday. | “مِنَ المُفْتَرَضِ أَنْ”.
+g {أَوَدُّ|أَوَدُّ عَنْ|وَدَدْتُ مِنْ} أَنْ أَتَحَدَّثَ مَعَك. = I'd like to speak to you. | “أَوَدُّ أَنْ”.
+g هٰذا لا {يَحُلُّ|يَعْرِضُ|يَنْقُصُ} المُشْكِلَة. = That doesn't solve the problem. | “يَحُلُّ”: solves.
+s Say you'd like to make a complaint. = أُريدُ أَنْ أُقَدِّمَ شَكْوى / أَوَدُّ أَنْ أُقَدِّمَ شَكْوى / أُريدُ تَقْديمَ شَكْوى / أَوَدُّ تَقْديمَ شَكْوى
+s Say the plumber was supposed to come today. = كانَ مِنَ المُفْتَرَضِ أَنْ يَأْتِيَ السَّبّاكُ اليَوْم / كانَ مِنَ المُفْتَرَضِ أَنْ يَجيءَ السَّبّاكُ اليَوْم / كانَ مِنَ المُفْتَرَضِ أَنْ يَصِلَ السَّبّاكُ اليَوْم
+X(مُوَظَّف): اِسْتِقْبالُ الفُنْدُق، تَفَضَّل. = Hotel reception, go ahead.
+> (You'd like to complain: no hot water) أَوَدُّ أَنْ أُقَدِّمَ شَكْوى. لا يوجَدُ ماءٌ ساخِنٌ في غُرْفَتي. = I'd like to make a complaint. There's no hot water in my room. ~ Firm, clear, and still polite. / الماءُ بارِد! هٰذا عار! ~ “The water's cold! It's a disgrace!” Loud. He's holding the phone further away. / أَنا ماءٌ ساخِن. ~ You are hot water.
+X(مُوَظَّف): نَعْتَذِر. سَنُصْلِحُهُ غَداً. = We apologise. We'll mend it tomorrow.
+> (You appreciate that, but tomorrow doesn't solve it) أَتَفَهَّمُ ذٰلِك، وَلٰكِنَّ هٰذا لا يَحُلُّ المُشْكِلَة. = I appreciate that, but it doesn't solve the problem. ~ A velvet glove and a firm hand. / حَسَناً، غَداً. ~ “OK, tomorrow.” Then enjoy your cold shower. / أَنْتَ المُشْكِلَة. ~ “You're the problem.” He isn't. He's just on the phone.
+X(مُوَظَّف): وَماذا تَقْتَرِح؟ = And what do you suggest?
+> (You were supposed to have hot water. Another room?) كانَ مِنَ المُفْتَرَضِ أَنْ يَكونَ كُلُّ شَيْءٍ جاهِزاً. هَلْ توجَدُ غُرْفَةٌ أُخْرى؟ = Everything was supposed to be ready. Is there another room? ~ What was agreed plus a way out. / أَقْتَرِحُ أَنْ تَسْتَحِمَّ أَنْت. ~ “I suggest you have a shower.” / لا أَقْتَرِح. ~ Then nothing will happen.
+X(مُوَظَّف): الفُنْدُقُ مُمْتَلِئٌ لِلْأَسَف. = Unfortunately the hotel's full.
+> (Then you'd like to speak to the manager) إِذَنْ أَوَدُّ أَنْ أَتَحَدَّثَ مَعَ المُدير. = Then I'd like to speak to the manager. ~ Four seconds of silence. Then he finds a room. / إِذَنْ سَأَنامُ عِنْدَك. ~ “Then I'll sleep at yours.” It might even work. / إِذَنْ أَنا المُدير. ~ Then you're the manager. Congratulations.
+X(مُوَظَّف): لَحْظَة… الجَناحُ في الطّابِقِ السّابِعِ فارِغ. = One moment… the suite on the seventh floor is free.
+t You are a hotel receptionist on a bad day. You start with excuses. If the learner stays firm and polite you'll find a solution. | Say what's wrong / Say what was agreed / Don't accept the first excuse / Insist on a solution
+
+# b2-10 | تَخَيَّلوا مَعي… | Win people over with a story | elote
+can Build an argument out of a personal story
+scene Tuesday, the city council. Three minutes' speaking time for each speaker. Mr Hamdan was supposed to speak. He has pressed his notes into your hand and sat down.
+X(الرَّئيس): الكَلِمَةُ لَكَ. ثَلاثُ دَقائِق. = You have the floor. Three minutes.
+T: شُكْراً. تَخَيَّلوا مَعي امْرَأَةً اسْمُها نَدى. = Thank you. Imagine with me a woman called Nada.
+^T: كَتَبَتْ رِسالَةً قَبْلَ ثَلاثينَ سَنَة، وَلَمْ تُرْسِلْها قَطّ. = She wrote a letter thirty years ago and never sent it.
+X(الرَّئيس): وَما عَلاقَةُ ذٰلِكَ بِالمَوْضوع؟ = And what does that have to do with the matter?
+T: سَأَصِلُ إِلى ذٰلِك. في الشَّهْرِ الماضي قَرَأْنا رِسالَتَها عَلى الهَواء. = I'm getting there. Last month we read her letter on air.
+T: وَفي اليَوْمِ التّالي طَرَقَ رَجُلٌ بابَنا. = And the next day a man knocked at our door.
+Y(عُضْوَة): هَلْ كانَ هُوَ؟ = Was it him?
+^T: كانَ هُوَ. كانا يَسْكُنانِ في الشّارِعِ نَفْسِه. = It was him. They'd been living in the same street.
+X(الرَّئيس): … أَكْمِل. = … Go on.
+T: ما أُريدُ قَوْلَهُ هُوَ أَنَّ المَدينَةَ لَيْسَتْ حِجارَةً فَقَط. = What I want to say is that a city isn't only stones.
+T: فَإِذا أَغْلَقْنا هٰذا الباب، فَمَنْ سَيَسْمَعُ الرِّسالَةَ القادِمَة؟ = So if we close this door, who will hear the next letter?
+? What happened after the letter was read? = The man it was for came to the door / Nada became famous / Nobody listened
+? Where did the two live? = In the same street / In different countries / Above the station
++ تَخَيَّلوا مَعي… = Imagine with me… | A door into the head of the audience. To one man: “تَخَيَّلْ”.
++ لَمْ… قَطّ = never (up to now) | “لَمْ أَرَهُ قَطّ”, I've never seen him. For the future: “لَنْ … أَبَداً”.
++ وَما عَلاقَةُ ذٰلِكَ بِالمَوْضوع؟ = And what does that have to do with it? | You'll hear it. Have an answer.
++ سَأَصِلُ إِلى ذٰلِك. = I'm getting there. | Keeps the floor.
++ ما أُريدُ قَوْلَهُ هُوَ أَنَّ… = What I want to say is that… | Now everybody listens again.
+! Never, twice | Arabic has a never for behind and a never for ahead: “لَمْ أَرَهُ قَطّ”, I never saw him, and “لَنْ أَنْساهُ أَبَداً”, I'll never forget him. Mix them up and people will still understand. Keep them apart and they'll look up.
+g لَمْ أَرَ البَحْرَ {قَطّ|غَداً|كُلَّما}. = I've never seen the sea. | For the past: “قَطّ”.
+g لَنْ أَنْساكُمْ {أَبَداً|قَبْلَ|أَمْس}. = I'll never forget you. | For the future: “أَبَداً”.
+g ما أُريدُ قَوْلَهُ {هُوَ أَنَّ|إِنْ|هِيَ} الوَقْتَ قَصير. = What I want to say is that time is short. | “هُوَ أَنَّ”: is that.
+s Tell a group to imagine a city without music. = تَخَيَّلوا مَدينَةً بِدونِ موسيقى / تَخَيَّلوا مَعي مَدينَةً بِدونِ موسيقى / تَخَيَّلوا مَدينَةً بِلا موسيقى / تَخَيَّلوا مَعي مَدينَةً بِلا موسيقى
+s Say you've never forgotten that day. = لَمْ أَنْسَ ذٰلِكَ اليَوْمَ قَطّ / لَمْ أَنْسَ ذٰلِكَ اليَوْمَ أَبَداً / أَنا لَمْ أَنْسَ ذٰلِكَ اليَوْمَ قَطّ
+Y(عُضْوَة): عِنْدَكَ دَقيقَة. أَقْنِعْني. = You have a minute. Convince me.
+> (Start with a story: imagine an old man) تَخَيَّلي رَجُلاً عَجوزاً وَحْدَهُ في المَساء. = Imagine an old man, alone in the evening. ~ No figures and no slogans. She puts her pen down. / الإِذاعَةُ مُهِمَّةٌ جِدّاً جِدّاً. ~ “Very, very important.” Everybody says that. / تَخَيَّلي أَنَّكِ عَجوز. ~ “Imagine you're old.” Not a good start.
+Y(عُضْوَة): نَعَم؟ = Yes?
+> (He has never told anybody about his letter) لَمْ يُخْبِرْ أَحَداً بِرِسالَتِهِ قَطّ. = He has never told anybody about his letter. ~ A secret. Now she wants to know. / لَنْ يُخْبِرَ أَحَداً أَمْس. ~ He won't tell anybody yesterday? / عِنْدَهُ قِطَّة. ~ Nice. And?
+Y(عُضْوَة): وَما عَلاقَةُ ذٰلِكَ بِالقَبْو؟ = And what does that have to do with the cellar?
+> (You're getting there: he told us) سَأَصِلُ إِلى ذٰلِك. لَقَدْ أَخْبَرَنا نَحْنُ، عَلى الهَواء. = I'm getting there. He told us, on air. ~ And with that the cellar isn't a cellar any more. / لا عَلاقَة. ~ “None.” Then she can go to lunch. / القَبْوُ هُوَ القِطَّة. ~ “The cellar is the cat.”
+Y(عُضْوَة): … وَما الَّذي تُريدُ قَوْلَه؟ = … And what is it you want to say?
+> (That people need a place where someone listens) ما أُريدُ قَوْلَهُ هُوَ أَنَّ النّاسَ يَحْتاجونَ إِلى مَنْ يَسْمَعُهُم. = What I want to say is that people need someone who listens to them. ~ Story, turn, sentence. That's a speech. / أُريدُ قَوْلَ شَيْء. ~ “I want to say something.” Yes, what? / ما أُريدُ قَوْلَهُ هُوَ شُكْراً. ~ Polite, but a bit soon.
+Y(عُضْوَة): … اِنْتَهَتِ الدَّقيقَة. لٰكِنْ أَكْمِل. = … The minute's over. But go on.
+t You are a member of the city council, clever and tired of speeches. Figures bore you. A true story might win you over. The learner has one minute. | Start with a person and not with a claim / Make me curious / Link the story to the topic / Finish with one clear sentence
+
+# b2-cp | التَّصْويت | The vote | sobre
+can speak to a crowd and give reasons / press for clear answers / plan with conditions / mediate / negotiate / argue with a story
+scene The council chamber, a quarter to six. People are standing in the corridor, on the stairs and down in the street, all with small radios to their ears. Eleven members. Six are enough.
+X(الرَّئيس): نَبْدَأُ التَّصْويت. مَنْ يُؤَيِّدُ بَقاءَ الإِذاعَة؟ = We begin the vote. Who's in favour of the station staying?
+M: واحِد… اِثْنان… ثَلاثَة… = One… two… three…
+V: أَرْبَعَة. خَمْسَة. = Four. Five.
+M: خَمْسَةٌ فَقَط. = Only five.
+C: لا أَسْتَطيعُ أَنْ أَنْظُر. = I can't look.
+X(الرَّئيس): مَنْ يُعارِض؟ خَمْسَة. = Who's against? Five.
+T: وَمَنِ الَّذي لَمْ يُصَوِّت؟ = And who hasn't voted?
+Y(عُضْوَة): أَنا. هَلْ لي أَنْ أَقولَ شَيْئاً؟ = Me. May I say something?
+Y(عُضْوَة): مُنْذُ سَنَتَيْنِ أَحْمِلُ رِسالَةً في حَقيبَتي. = For two years I've been carrying a letter in my bag.
+Y(عُضْوَة): أَوَدُّ أَنْ أَقْرَأَها يَوْماً ما، لٰكِنْ لَيْسَ في مَوْقِفٍ لِلسَّيّارات. = I'd like to read it one day, but not in a car park.
+X(الرَّئيس): سِتَّةُ أَصْوات! الإِذاعَةُ باقِيَة، بِشَرْطِ تَأْسيسِ جَمْعِيَّة. = Six votes! The station stays, on condition that an association is founded.
+C: … مَنْ يَعْرِفُ كَيْفَ تُؤَسَّسُ جَمْعِيَّة؟ = … Who knows how you found an association?
+? How many votes does the station get in the end? = Six / Five / Eleven
+? Who decides the vote? = A woman with a letter in her bag / Mr Nabil / The chairman
+? On what condition can the station stay? = An association must be founded / The door must be painted / The rent must be paid
+Y(الصَّحَفِيَّة): سُؤالٌ سَريع! كَيْفَ تَشْعُرونَ الآن؟ = A quick question! How do you feel now?
+> (Happy, although you're trembling) نَحْنُ سُعَداء، مَعَ أَنَّني ما زِلْتُ أَرْتَجِف. = We're happy, although I'm still trembling. ~ “مَعَ أَنَّ” and “ما زِلْتُ” in one breath, after a day like this. / نَحْنُ سُعَداءُ لِأَنَّني حَزين. ~ Happy because you're sad? / أَشْعُرُ جائِعاً. ~ Hungry, understandable: “أَشْعُرُ بِالجوع”.
+Y(الصَّحَفِيَّة): وَما الَّذي غَيَّرَ رَأْيَ المَجْلِس؟ = And what changed the council's mind?
+> (Not numbers but a letter) لَيْسَتِ الأَرْقام، بَلْ رِسالَة. = Not numbers but a letter. ~ “بَلْ”. The first sentence of tomorrow's paper. / الأَرْقام. لا أَكْثَر. ~ “The numbers, nothing more.” That isn't how it was. / غَيَّرْتُ رَأْيي. ~ “I changed my mind.” Now?!
+Y(الصَّحَفِيَّة): وَالشَّرْط؟ = And the condition?
+> (It'll only work if everybody helps) لَنْ يَنْجَحَ ذٰلِكَ إِلّا إِذا ساعَدَنا الجَميع. = It'll only work if everybody helps us. ~ And by evening forty people have put their names down. / لا شَرْط. ~ There is one. Salma is already looking for a pen. / بِشَرْطِ أَلّا يُساعِدَنا أَحَد. ~ That's “on condition that nobody helps us”.
+Y(الصَّحَفِيَّة): وَكَلِمَةٌ لِمَنْ يَسْمَعُنا الآن؟ = And a word for those listening to us now?
+> (Send your letters before you forget them) أَرْسِلوا رَسائِلَكُمْ قَبْلَ أَنْ تَنْسَوْها. = Send your letters before you forget them. ~ Down in the street somebody starts clapping. Then everybody. / لا تَسْمَعونا. ~ “Don't listen to us.” Out of all sentences! / أَرْسِلوا الفَلافِل. ~ “Send falafel.” Yusuf nods.
+Y(الصَّحَفِيَّة): مِنْ أَمامِ البابِ الأَزْرَق، شُكْراً لَكُم. = From in front of the blue door, thank you.
+t You are the TV journalist outside the council chamber, minutes after the vote. You want to hear how it happened, from the learner, live. | Say how you feel / Tell what turned the vote / Explain the condition / Say a sentence to the listeners

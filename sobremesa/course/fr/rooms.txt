@@ -1,0 +1,105 @@
+% "# room | level | name = English | intro". "o id | with article | put me: the words after Pon | English". "z id | where = English".
+% "- item zone | instruction = English" are the eight spoken instructions, in order. z lines are both "put it there" and "it is there".
+# kitchen | A1 | La cuisine = The kitchen | Start here. Short instructions, everyday things.
+o cup | la tasse | la tasse | cup
+o pot | la casserole | la casserole | pot
+o plant | la plante | la plante | plant
+o cat | le chat | le chat | cat
+o bread | le pain | le pain | bread
+o bottle | la bouteille | la bouteille | bottle
+o basket | le panier | le panier | basket
+o book | le livre | le livre | book
+z table.on | sur la table = on the table
+z table.under | sous la table = under the table
+z fridge.on | sur le frigo = on top of the fridge
+z fridge.by | à côté du frigo = next to the fridge
+z shelf | sur l'étagère = on the shelf
+z stove | sur la cuisinière = on the stove
+z chair | sur la chaise = on the chair
+z sill | à la fenêtre = in the window
+- bread table.on | D'abord, le pain. Pose-le sur la table, s'il te plaît. = First, the bread. Put it on the table, please.
+- pot stove | La casserole va sur la cuisinière. = The pot goes on the stove.
+- plant sill | Mets la plante à la fenêtre. Elle a besoin de soleil. = Put the plant in the window. It needs sun.
+- cup shelf | La tasse va sur l'étagère, doucement. = The cup goes on the shelf, carefully.
+- basket fridge.by | Mets le panier à côté du frigo. = Put the basket next to the fridge.
+- cat chair | Oh, le chat ! Sa place, c'est sur la chaise. = Oh, the cat! His place is on the chair.
+- bottle table.under | La bouteille ? Sous la table, pour l'instant. = The bottle? Under the table, for now.
+- book fridge.on | Et le livre de cuisine, sur le frigo. Voilà ! = And the cookbook, on top of the fridge. Done!
+
+# living | A2 | Le salon = The living room | Longer instructions, two cushions, and a dog who won’t help.
+o red | le coussin rouge | le coussin rouge | red cushion
+o blue | le coussin bleu | le coussin bleu | blue cushion
+o guitar | la guitare | la guitare | guitar
+o dog | le chien | le chien | dog
+o box | la boîte | la boîte | box
+o radio | la radio | la radio | radio
+o vase | le vase | le vase | vase
+o ball | le ballon | le ballon | ball
+z sofa.on | sur le canapé = on the sofa
+z sofa.behind | derrière le canapé = behind the sofa
+z wall | au-dessus du canapé = above the sofa
+z rug | sur le tapis = on the rug
+z coffee.on | sur la table basse = on the coffee table
+z coffee.under | sous la table basse = under the coffee table
+z lamp | à côté de la lampe = next to the lamp
+z door | près de la porte = by the door
+- red sofa.on | Le coussin rouge, mets-le sur le canapé. Pas le bleu, attends. = Put the red cushion on the sofa. Not the blue one, wait.
+- blue rug | Le bleu, je le veux sur le tapis, pour m'asseoir par terre. = I want the blue one on the rug, so I can sit on the floor.
+- vase coffee.on | S'il n'est pas trop lourd, pose le vase sur la table basse. = If it isn’t too heavy, put the vase on the coffee table.
+- guitar wall | La guitare, on va l'accrocher au-dessus du canapé. = We’re going to hang the guitar above the sofa.
+- box sofa.behind | La boîte est moche. Cache-la derrière le canapé. = The box is ugly. Hide it behind the sofa.
+- radio lamp | Laisse la radio à côté de la lampe, il y a une prise là. = Leave the radio next to the lamp, there’s a socket there.
+- ball coffee.under | Le ballon a roulé sous la table basse. Laisse-le là. = The ball has gone under the coffee table. Leave it there.
+- dog door | Et le chien, près de la porte, parce qu'il veut déjà sortir. = And the dog, by the door, because he wants to go out now.
+
+# bedroom | A2 | La chambre = The bedroom | Small things in particular places: in, between, behind.
+o shoes | les chaussures | les chaussures | shoes
+o hat | le chapeau | le chapeau | hat
+o suitcase | la valise | la valise | suitcase
+o shirt | la chemise | la chemise | shirt
+o glasses | les lunettes | les lunettes | glasses
+o umbrella | le parapluie | le parapluie | umbrella
+o teddy | l'ours en peluche | l'ours en peluche | teddy bear
+o phone | le téléphone | le téléphone | phone
+z bed.on | sur le lit = on the bed
+z bed.under | sous le lit = under the bed
+z night | sur la table de nuit = on the bedside table
+z drawer | dans le tiroir = in the drawer
+z ward.in | dans l'armoire = inside the wardrobe
+z ward.on | sur l'armoire = on top of the wardrobe
+z between | entre la fenêtre et l'armoire = between the window and the wardrobe
+z curtain | derrière le rideau = behind the curtain
+- suitcase ward.on | La valise est vide maintenant. Monte-la sur l'armoire. = The suitcase is empty now. Put it up on top of the wardrobe.
+- shirt ward.in | Pends la chemise dans l'armoire avant qu'elle ne se froisse. = Hang the shirt inside the wardrobe before it creases.
+- shoes bed.under | Les chaussures ne vont pas sur le lit, mais sous le lit. = The shoes don’t go on the bed, but under it.
+- phone drawer | Range le téléphone dans le tiroir. Aujourd'hui, on ne répond pas. = Put the phone away in the drawer. We’re not answering today.
+- glasses night | Les lunettes, laisse-les sur la table de nuit, je les cherche tous les matins. = Leave the glasses on the bedside table, I look for them every morning.
+- umbrella between | Le parapluie tient entre la fenêtre et l'armoire. = The umbrella fits between the window and the wardrobe.
+- hat curtain | Quelqu'un arrive ? Cache le chapeau derrière le rideau ! C'est un cadeau. = Is someone coming? Hide the hat behind the curtain! It’s a present.
+- teddy bed.on | Et l'ours en peluche, sur le lit. Ne le dis à personne. = And the teddy bear, on the bed. Don’t tell anyone.
+
+# patio | B1 | La cour = The courtyard | Real speech: reasons, changes of mind and things you shouldn’t do.
+o bike | le vélo | le vélo | bicycle
+o can | l'arrosoir | l'arrosoir | watering can
+o kite | le cerf-volant | le cerf-volant | kite
+o bucket | le seau | le seau | bucket
+o lantern | la lanterne | la lanterne | lantern
+o hen | la poule | la poule | hen
+o broom | le balai | le balai | broom
+o pumpkin | la citrouille | la citrouille | pumpkin
+z tree.under | à l'ombre de l'arbre = in the shade of the tree
+z tree.in | dans les branches = among the branches
+z bench.on | sur le banc = on the bench
+z bench.behind | derrière le banc = behind the bench
+z fountain.in | dans la fontaine = in the fountain
+z wall | sur le mur = on top of the wall
+z gate | devant la porte = in front of the door
+z steps | au pied de l'escalier = at the foot of the steps
+- bike tree.under | Avec cette chaleur, laisse plutôt le vélo à l'ombre de l'arbre. = In this heat, better leave the bicycle in the shade of the tree.
+- lantern wall | La lanterne était à la porte, mais elle éclaire mieux sur le mur. = The lantern used to go by the door, but it gives more light on top of the wall.
+- can fountain.in | Mets l'arrosoir dans la fontaine pour qu'il commence à se remplir. = Put the watering can in the fountain so it starts filling up.
+- pumpkin steps | La citrouille pèse une tonne, alors laisse-la au pied de l'escalier. = The pumpkin weighs a ton, so leave it at the foot of the steps.
+- kite tree.in | Le cerf-volant ? Il s'est coincé dans les branches, et il est joli, là-haut. = The kite? It got stuck among the branches, and it looks nice there.
+- broom bench.behind | Ne laisse pas le balai là où on le voit. Derrière le banc, c'est très bien. = Don’t leave the broom where people can see it. Behind the bench is fine.
+- bucket gate | Mets le seau devant la porte, pour que personne n'entre avec les pieds sales. = Put the bucket in front of the door, so nobody comes in with dirty feet.
+- hen bench.on | La poule, personne n'arrive à la faire bouger. Qu'elle reste sur le banc. = Nobody can move that hen. Let her stay on the bench.
