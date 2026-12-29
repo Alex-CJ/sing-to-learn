@@ -62,7 +62,7 @@ const LANGS = {
     at: (t, z) => { const many = /^les /.test(t), be = many ? 'sont' : 'est'; return [`${up(t)} ${be} ${z}.`, `${many ? 'Ils sont' : 'Il est'} ${z}.`, `${many ? 'Elles sont' : 'Elle est'} ${z}.`]; },
   },
   pt: {
-    soon: true, name: 'Portuguese', own: 'Português', locale: 'pt-PT', persona: 'everyday European Portuguese as spoken in Lisbon',
+    name: 'Portuguese', own: 'Português', locale: 'pt-PT', persona: 'everyday European Portuguese as spoken in Lisbon',
     head: 'Learn Portuguese one conversation at a time',
     pitch: 'You rent a room above a tile workshop on one of Lisbon’s hills. Seventy-two lessons later you’re giving the toast.',
     pick: 'A room above Dona Amélia’s tile workshop in Lisbon. European Portuguese',
@@ -238,6 +238,7 @@ let HANZI = {};
 const pinyin = t => {
   const falls = /^[^āáǎēéěīíǐōóǒūúǔǖǘǚaeiouü]*[aeiouü]?[àèìòùǜ]/, flatTone = /^[^aeiouüàèìòùǜ]*[aeiouü]?[āáǎēéěīíǐōóǒūúǔǖǘǚ]/;
   const PIN = HANZI, cut = w => { if (PIN[w]) return w; const o = []; for (let i = 0; i < w.length;) { let n = Math.min(5, w.length - i); while (n > 1 && !PIN[w.slice(i, i + n)]) n--; o.push(w.slice(i, i + n)); i += n; } return o.join(' '); }, ws = t.replace(/([，。？！：；、…》”）])(?=[\p{L}\p{N}“《（])/gu, '$1 ').replace(/\p{Script=Han}{2,}/gu, cut).replace(/(\p{Script=Han})(?=[^\p{Script=Han}\s\p{P}])/gu, '$1 ').split(/\s+/).map(w => { const m = w.match(/^(\P{Script=Han}*)(\p{Script=Han}+)(.*)$/su); return m ? [m[1], PIN[m[2]] || [...m[2]].map(c => PIN[c] || c).join(''), m[3], m[2]] : ['', w, '', '']; });
+  ws.forEach((w, i) => { const p = ws[i - 1]; w[4] = !w[3] ? '' : PIN[`[${w[3]}] ${!w[2] && ws[i + 1]?.[3] || ''}`] || PIN[`${p?.[3] && !p[2] && !w[0] ? p[3] : p?.[1] || p?.[2] ? '^' : ''} [${w[3]}]`]; }); ws.forEach(w => { if (w[4]) w[1] = w[4]; });
   ws.forEach((w, i) => { const next = !w[2] && ws[i + 1]?.[1]; if (!next) return; if (w[3] === '不' && falls.test(next)) w[1] = 'bú'; if (w[3] === '一' && !/^[月号楼]/.test(ws[i + 1][3])) w[1] = falls.test(next) || ws[i + 1][3] === '个' ? 'yí' : flatTone.test(next) ? 'yì' : 'yī'; });
   return ws.map(w => w[0] + w[1] + w[2]).join(' ').replace(/[，。？！：；、（）《》]/g, c => ({ '，': ',', '。': '.', '？': '?', '！': '!', '：': ':', '；': ';', '、': ',', '（': '(', '）': ')', '《': '“', '》': '”' })[c]).replace(/([,;:.?!])(?=[\p{L}“])/gu, '$1 ').replace(/(^|[.?!…:]["”]? +|[“"])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()).trim();
 };

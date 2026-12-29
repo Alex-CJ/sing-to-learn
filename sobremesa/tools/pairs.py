@@ -29,11 +29,11 @@ def tilt(w):
     return float((np.linspace(0, 1, len(e)) * e).sum() / e.sum())
 
 def main(lang, k, n):
-    from supertonic import TTS
+    import voices
     from faster_whisper import WhisperModel
     from faster_whisper.tokenizer import Tokenizer
-    tts = TTS(intra_op_num_threads=1, inter_op_num_threads=1); asr = WhisperModel('small', compute_type='int8', cpu_threads=1)
-    tok = Tokenizer(asr.hf_tokenizer, True, task='transcribe', language=lang); style = {v: tts.get_voice_style(v) for v in VOICES}
+    tts = voices.load(lang); asr = WhisperModel('small', compute_type='int8', cpu_threads=1)
+    tok = Tokenizer(asr.hf_tokenizer, True, task='transcribe', language=lang)
     def lean(w, a, b):
         x = np.frombuffer(ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '16000', '-f', 'f32le', '-'], w.tobytes()), np.float32)
         f = asr.feature_extractor(x)[:, :600]; f = np.pad(f, ((0, 0), (0, 600 - f.shape[1]))); enc = asr.encode(f)
@@ -51,14 +51,14 @@ def main(lang, k, n):
             takes = [[], []]
             for seed in range(4):
                 for t, row in zip((a, b), takes):
-                    np.random.seed(seed + 3); w, _ = tts.synthesize(spoken(t, '', lang) + '.', voice_style=style[v], lang=lang, total_steps=10, speed=.88); w = tidy(w)
+                    w = tidy(tts(spoken(t, '', lang) + ('。' if lang == 'zh' else '.'), v, .88, seed + 3 if lang not in ('pt', 'zh') else seed))
                     row.append((-tilt(w) if same else lean(w, plain(a), plain(b)), w))
                 A, B = max(takes[0], key=lambda r: r[0]), min(takes[1], key=lambda r: r[0]); gap = A[0] - B[0]; ok = gap > (TILT if same else CLEAR)
                 if gap > (3 * TILT if same else 2 * CLEAR): break
             out.append((v, round(gap, 3), ok))
             if ok:
                 for side, w in ((0, A[1]), (1, B[1])):
-                    (TMP / f"{lang}-{s['id']}-{i}-{v}-{side}.mp3").write_bytes(ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '24000', '-b:a', '40k', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', '-'], w.tobytes()))
+                    (TMP / f"{lang}-{s['id']}-{i}-{v}-{side}.mp3").write_bytes(ff(['-f', 'f32le', '-ar', '44100', '-ac', '1', '-i', '-', '-ar', '24000', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', '-'], w.tobytes()))
         print(s['id'], a, b, *[f'{v}:{g}{"" if ok else "✗"}' for v, g, ok in out], flush=True)
 
 def join(lang):

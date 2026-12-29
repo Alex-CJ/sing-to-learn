@@ -142,7 +142,7 @@ def load_abc(lang):
         a = [x.strip() for x in s[1:].split(' | ')]
         if s[0] == '%': out = dict(title=a[0], local=a[1], blurb=a[2], groups=[])
         elif s[0] == '#': out['groups'].append(dict(title=a[1], blurb=a[2], letters=[], read=[], texts=[]))
-        elif s.startswith('r '):
+        elif s.startswith('r ') and s[2] != '|':  # Mandarin has a sound r
             w, o = two(s[2:]); out['groups'][-1]['read'].append(dict(w=w, o=[x.strip() for x in o.split(' / ')])); out['groups'][-1]['texts'].append(w)
         else:
             l, snd, w = s.split(' | '); w, en = two(w)

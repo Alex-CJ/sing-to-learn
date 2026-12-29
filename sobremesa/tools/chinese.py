@@ -93,21 +93,22 @@ def explain(words, base):
         else: bad.append(w)
     pin = {}
     for p in (ROOT / 'course/zh').glob('*.txt'):
-        if p.stem == 'words': continue
+        if p.stem in ('words', 'readings'): continue
         for w in HAN.findall(p.read_text()):
             for x in [w] if b.known(w) or number(w) else b.split(w): pin[x] = mark(b.pin(x))
     for w in words:
         if HAN.fullmatch(w): pin[w] = mark(b.pin(w))
     for w, p in pin.items():  # 一 and 不 change their tone before the next syllable, and names get a capital
         t = b.pin(w).split()
-        if len(t) == len(w) and (not number(w) or w == '一起'):
+        if len(t) == len(w) and (not number(w) or w == '一起' or re.search('一[百千万]', w)):
             for i, c in enumerate(w[:-1]):
-                if c == '一' and (i == 0 or w[i - 1] not in '第十期周') and w[i + 1] not in '月九': t[i] = 'yi2' if t[i + 1][-1] == '4' or w[i + 1] == '个' else 'yi4' if t[i + 1][-1] in '123' else t[i]
+                if c == '一' and (not number(w) or w == '一起' or w[i + 1] in '百千万') and (i == 0 or w[i - 1] not in '第十期周') and w[i + 1] not in '月九': t[i] = 'yi2' if t[i + 1][-1] == '4' or w[i + 1] == '个' else 'yi4' if t[i + 1][-1] in '123' else t[i]
                 if c == '不' and t[i] == 'bu4' and t[i + 1][-1] == '4': t[i] = 'bu2'
             pin[w] = mark(' '.join(t))
         if re.match('a (sur)?name|Teacher|Uncle|Chen Ayi|Mr Zhou', b.en.get(w, '')) or w in PLACES: pin[w] = pin[w][0].upper() + pin[w][1:]
     for c in {c for w in pin for c in w}: pin.setdefault(c, mark(b.pin(c)))  # for comparing characters that sound alike
     if q := [w for w, p in pin.items() if '?' in p]: print('no pinyin:', ' '.join(q))
-    (ROOT / 'data/zh/pinyin.json').write_text(json.dumps(dict(sorted(pin.items())), ensure_ascii=False, separators=(',', ':')) + '\n')
+    around = {k: mark(p) for k, _, p in (s.partition(' = ') for s in (ROOT / 'course/zh/readings.txt').read_text().splitlines() if s[0] != '%')}  # the same word read differently, by its neighbours
+    (ROOT / 'data/zh/pinyin.json').write_text(json.dumps(dict(sorted(pin.items())) | around, ensure_ascii=False, separators=(',', ':')) + '\n')
     for w, m in out.items(): out[w] = [m[0], m[1] if len(m) > 1 else '', pin.get(w, '')]
     return out, bad
